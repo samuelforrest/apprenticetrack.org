@@ -12,7 +12,7 @@ const DIR = path.join(process.cwd(), "content", "employers");
 
 /** Assessment types, each linked to the practice that fits it. */
 export const ASSESSMENTS = {
-  "online-application": { label: "Online application form", practice: { href: "/guides/why-this-apprenticeship", label: "Answering “why this role?”" } },
+  "online-application": { label: "Online application form", practice: { href: "/course/why-this-apprenticeship", label: "Answering “why this role?”" } },
   cv: { label: "CV", practice: { href: "/cv", label: "CV builder and check" } },
   "cover-letter": { label: "Cover letter", practice: { href: "/cover-letter", label: "Cover letter builder" } },
   "online-test": { label: "Online test", practice: { href: "/tests", label: "Practice tests" } },
@@ -24,7 +24,7 @@ export const ASSESSMENTS = {
   personality: { label: "Personality or work-style questionnaire", practice: { href: "/tests/personality", label: "Personality questionnaire" } },
   "video-interview": { label: "Recorded video interview", practice: { href: "/interview", label: "Video interview practice" } },
   interview: { label: "Interview", practice: { href: "/interview", label: "Interview practice" } },
-  "assessment-centre": { label: "Assessment centre", practice: { href: "/guides/assessment-centres", label: "Assessment centre guide" } },
+  "assessment-centre": { label: "Assessment centre", practice: { href: "/course/assessment-centres", label: "Assessment centre guide" } },
   "technical-test": { label: "Technical test", practice: null },
 } as const;
 

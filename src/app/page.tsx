@@ -9,15 +9,29 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
+import { CourseProgress } from "@/components/course/progress";
 import { ClosingSoon } from "@/components/roles/closing-soon";
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { RoleCard } from "@/components/roles/role-card";
 import { SectorIcon } from "@/components/roles/sector-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { COURSE_SLUGS, MODULES } from "@/lib/course";
 import { getEmployers, getRecentRoles, getRoles, getUniversities, toSummary } from "@/lib/roles";
 import { employerPath, universityPath } from "@/lib/slug";
 import { SECTORS } from "@/lib/taxonomy";
+import { TOOLS } from "@/lib/tools";
+
+// Quick links under the search box, to every main part of the site.
+const QUICK_LINKS = [
+  { href: "/roles", label: "All roles" },
+  { href: "/course", label: "Free course" },
+  { href: "/tests", label: "Practice tests" },
+  { href: "/cv", label: "CV builder" },
+  { href: "/interview", label: "Interview practice" },
+  { href: "/employers", label: "Employer fact files" },
+  { href: "/saved", label: "Track applications" },
+];
 
 const PROMISES = [
   {
@@ -102,7 +116,17 @@ export default function HomePage() {
               <span className="hidden sm:inline">Search</span>
             </Button>
           </form>
-
+          <nav aria-label="Quick links" className="flex flex-wrap justify-center gap-2">
+            {QUICK_LINKS.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="rounded-full border bg-card px-3 py-1 text-[13px] text-muted-foreground transition-colors hover:border-foreground/15 hover:text-foreground"
+              >
+                {l.label}
+              </Link>
+            ))}
+          </nav>
         </div>
       </section>
 
@@ -144,6 +168,37 @@ export default function HomePage() {
         <ClosingSoon roles={upcoming} />
       </section>
 
+      <section aria-labelledby="tools" className="space-y-4">
+        <div className="flex items-end justify-between gap-4">
+          <div className="space-y-1">
+            <h2 id="tools" className="text-xl font-semibold tracking-tight">
+              Get ready to apply
+            </h2>
+            <p className="text-sm text-muted-foreground">Free tools for every stage, with no account. Your work stays in your browser.</p>
+          </div>
+          <Link href="/tools" className="flex shrink-0 items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+            All tools <ArrowRightIcon className="size-4" />
+          </Link>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {TOOLS.map(({ href, title, description, icon: Icon }) => (
+            <Link
+              key={href}
+              href={href}
+              className="group flex flex-col gap-3 rounded-xl border bg-card p-4 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+            >
+              <span className="flex size-9 items-center justify-center rounded-lg border bg-muted/50 text-primary">
+                <Icon className="size-[18px]" aria-hidden />
+              </span>
+              <span className="space-y-1">
+                <span className="block font-semibold tracking-tight transition-colors group-hover:text-primary">{title}</span>
+                <span className="block text-sm text-muted-foreground">{description}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {recent.length > 0 && (
         <section aria-labelledby="recent" className="space-y-4">
           <div className="flex items-end justify-between gap-4">
@@ -164,19 +219,60 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      <section aria-labelledby="course" className="space-y-4 rounded-2xl border bg-card p-6 md:p-8">
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div className="space-y-1">
+            <h2 id="course" className="text-xl font-semibold tracking-tight">
+              The free course
+            </h2>
+            <p className="text-sm text-muted-foreground">
+              {COURSE_SLUGS.length} short lessons in {MODULES.length} modules, from choosing a route to your assessment centre.
+            </p>
+          </div>
+          <div className="flex items-center gap-4 md:w-80">
+            <div className="flex-1">
+              <CourseProgress total={COURSE_SLUGS} />
+            </div>
+          </div>
+        </div>
+        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          {MODULES.map((m) => (
+            <li key={m.id}>
+              <Link
+                href={`/course/${m.lessons[0].slug}`}
+                className="group flex h-full flex-col gap-2 rounded-xl border bg-background/40 p-4 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+              >
+                <span className="font-medium leading-snug transition-colors group-hover:text-primary">{m.title}</span>
+                <span className="text-sm text-muted-foreground">{m.summary}</span>
+                <span className="mt-auto text-xs text-muted-foreground">
+                  {m.lessons.length} {m.lessons.length === 1 ? "lesson" : "lessons"}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+        <Button nativeButton={false} render={<Link href="/course" />}>
+          Start the course <ArrowRightIcon />
+        </Button>
+      </section>
+
       <section aria-labelledby="browse-more" className="space-y-4">
         <h2 id="browse-more" className="sr-only">Browse by employer or university</h2>
         <div className="grid gap-6 lg:grid-cols-2">
           {(
             [
-              { title: "Top employers", href: "/employers", all: "All employers", items: employers, kind: "employer" },
-              { title: "Top universities", href: "/universities", all: "All universities", items: universities, kind: "university" },
+              { title: "Top employers", href: "/employers", all: "All employers", items: employers, kind: "employer", note: "Each has an interview fact file: what they do, recent news and questions to expect." },
+              { title: "Top universities", href: "/universities", all: "All universities", items: universities, kind: "university", note: "Where you’d study, and every role that trains with them." },
             ] as const
           ).map((col) => (
             <div key={col.href} className="space-y-3">
               <div className="flex items-end justify-between gap-4">
-                <h3 className="text-xl font-semibold tracking-tight">{col.title}</h3>
-                <Link href={col.href} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+                <div className="space-y-1">
+                  <h3 className="text-xl font-semibold tracking-tight">{col.title}</h3>
+                  <p className="text-sm text-muted-foreground">{col.note}</p>
+                </div>
+                <Link href={col.href} className="flex shrink-0 items-center gap-1 text-sm whitespace-nowrap text-muted-foreground hover:text-foreground">
                   {col.all} <ArrowRightIcon className="size-4" />
                 </Link>
               </div>

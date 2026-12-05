@@ -117,9 +117,9 @@ Don't delete a listing because it has closed: it shows as "Closed" automatically
 - **Descriptions in your own words**, kept short.
 - One listing per programme per intake. When the same scheme opens for a new year, add a new file (see [Each intake is its own listing](#each-intake-is-its-own-listing)).
 
-## Write a guide
+## Write a course lesson
 
-Guides and articles live in [`content/guides/`](content/guides), one Markdown file each. The filename becomes the address: `video-interviews.md` is published at `/guides/video-interviews`.
+Course lessons live in [`content/guides/`](content/guides), one Markdown file each. The filename becomes the address: `video-interviews.md` is published at `/course/video-interviews`. To place a lesson in a module, add its filename (without `.md`) to `MODULES` in [`src/lib/course.ts`](src/lib/course.ts); lessons not yet in a module are listed under "More lessons" on `/course`.
 
 ```markdown
 ---
@@ -135,7 +135,7 @@ Write the body in Markdown. Use ## for section headings.
 
 - **Practical and accurate.** Link to official sources for facts like pay, funding or deadlines, and avoid figures that will go out of date quickly.
 - **Written for students:** short sentences, plain English, UK spelling.
-- **Link to the site** where it helps, such as [/roles](/roles) or [/tests](/tests), or other guides.
+- **Link to the site** where it helps, such as [/roles](/roles) or [/tests](/tests), or other lessons.
 - **No promotion** of paid services or specific recruiters.
 
 The build fails with a clear message if the frontmatter is missing a field.

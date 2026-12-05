@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { githubEditUrl, site } from "@/config/site";
 import { COURSE_SLUGS, MODULES, nextLesson } from "@/lib/course";
 import { formatDate } from "@/lib/format";
-import { GUIDE_TYPES, getGuide, getGuides } from "@/lib/guides";
+import { getGuide, getGuides } from "@/lib/guides";
 
 // Anything not pre-rendered is a real 404, not a soft one.
 export const dynamicParams = false;
@@ -20,26 +20,28 @@ export function generateStaticParams() {
   return getGuides().map((g) => ({ slug: g.slug }));
 }
 
-export async function generateMetadata({ params }: PageProps<"/guides/[slug]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/course/[slug]">): Promise<Metadata> {
   const guide = getGuide((await params).slug);
   if (!guide) return {};
   return {
     title: guide.title,
     description: guide.description,
-    alternates: { canonical: `/guides/${guide.slug}` },
+    alternates: { canonical: `/course/${guide.slug}` },
     openGraph: { type: "article", title: guide.title, description: guide.description, publishedTime: guide.published },
   };
 }
 
-export default async function GuidePage({ params }: PageProps<"/guides/[slug]">) {
+export default async function LessonPage({ params }: PageProps<"/course/[slug]">) {
   const guide = getGuide((await params).slug);
   if (!guide) notFound();
 
   // Same type first, then the rest, so readers keep finding related material.
-  const more = getGuides()
-    .filter((g) => g.slug !== guide.slug)
-    .sort((a, b) => Number(b.type === guide.type) - Number(a.type === guide.type))
-    .slice(0, 3);
+  // The lessons that follow this one in the course (wrapping round), then any not yet in a module.
+  const order = [...COURSE_SLUGS, ...getGuides().map((g) => g.slug).filter((s) => !COURSE_SLUGS.includes(s))];
+  const at = order.indexOf(guide.slug);
+  const more = [...order.slice(at + 1), ...order.slice(0, at)]
+    .slice(0, 3)
+    .flatMap((s) => getGuide(s) ?? []);
 
   // Guides that are lessons in the course get "Mark as complete" and a link to the next lesson.
   const inCourse = COURSE_SLUGS.includes(guide.slug);
@@ -60,15 +62,16 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
   return (
     <div className="space-y-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
-      <article className="mx-auto max-w-2xl space-y-8">
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start">
+      <article className="min-w-0 space-y-8">
         <header className="space-y-4">
-          <Link href="/guides" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
-            <ArrowLeftIcon className="size-3.5" aria-hidden /> All guides
+          <Link href="/course" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+            <ArrowLeftIcon className="size-3.5" aria-hidden /> Course
           </Link>
           <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-4xl">{guide.title}</h1>
           <p className="text-lg text-muted-foreground">{guide.description}</p>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-muted-foreground">
-            <Badge variant="secondary">{GUIDE_TYPES[guide.type].label}</Badge>
+            <Badge variant="secondary">{lessonModule ? lessonModule.title : "Lesson"}</Badge>
             <span>{formatDate(guide.updated ?? guide.published)}</span>
             {guide.updated && <span>(updated)</span>}
             <span aria-hidden>·</span>
@@ -85,44 +88,6 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
           {guide.body}
         </Markdown>
 
-        {inCourse && lessonModule && (
-          <section aria-label="Course" className="space-y-4 rounded-xl border bg-card p-5">
-            <p className="flex items-center gap-2 text-sm text-muted-foreground">
-              <GraduationCapIcon className="size-4" aria-hidden />
-              <Link href="/course" className="hover:text-foreground">
-                Course
-              </Link>
-              <span aria-hidden>·</span>
-              {lessonModule.title}
-            </p>
-            <div className="flex flex-wrap items-center gap-2">
-              <MarkComplete slug={guide.slug} />
-              {next ? (
-                <Button variant="outline" nativeButton={false} render={<Link href={`/guides/${next.slug}`} />}>
-                  Next: {next.title} <ArrowRightIcon />
-                </Button>
-              ) : (
-                <Button variant="outline" nativeButton={false} render={<Link href="/course" />}>
-                  Back to the course <ArrowRightIcon />
-                </Button>
-              )}
-            </div>
-            {lessonModule.practice.length > 0 && (
-              <p className="text-sm text-muted-foreground">
-                Practise:{" "}
-                {lessonModule.practice.map((p, i) => (
-                  <span key={p.href}>
-                    {i > 0 && " · "}
-                    <Link href={p.href} className="text-primary">
-                      {p.label}
-                    </Link>
-                  </span>
-                ))}
-              </p>
-            )}
-          </section>
-        )}
-
         <footer className="flex flex-wrap items-center justify-between gap-3 border-t pt-6 text-sm text-muted-foreground">
           <span>Spotted something out of date or wrong?</span>
           <a
@@ -131,15 +96,76 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-primary"
           >
-            <PencilIcon className="size-3.5" aria-hidden /> Edit this guide on GitHub
+            <PencilIcon className="size-3.5" aria-hidden /> Edit this lesson on GitHub
           </a>
         </footer>
       </article>
 
+      {/* Same page width as the rest of the site; the article keeps a readable line length beside this. */}
+      <aside className="space-y-4 lg:sticky lg:top-20">
+          {inCourse && lessonModule && (
+            <section aria-label="Course" className="space-y-4 rounded-xl border bg-card p-5">
+              <p className="flex items-center gap-2 text-sm text-muted-foreground">
+                <GraduationCapIcon className="size-4" aria-hidden />
+                <Link href="/course" className="hover:text-foreground">
+                    Course
+                </Link>
+                <span aria-hidden>·</span>
+                {lessonModule.title}
+              </p>
+              <div className="grid gap-2">
+                <MarkComplete slug={guide.slug} />
+                {next ? (
+                    <Button variant="outline" className="h-auto justify-between py-2 text-left whitespace-normal" nativeButton={false} render={<Link href={`/course/${next.slug}`} />}>
+                      Next: {next.title} <ArrowRightIcon />
+                    </Button>
+                ) : (
+                    <Button variant="outline" nativeButton={false} render={<Link href="/course" />}>
+                      Back to the course <ArrowRightIcon />
+                    </Button>
+                )}
+              </div>
+              {lessonModule.practice.length > 0 && (
+                <p className="text-sm text-muted-foreground">
+                    Practise:{" "}
+                    {lessonModule.practice.map((p, i) => (
+                      <span key={p.href}>
+                        {i > 0 && " · "}
+                        <Link href={p.href} className="text-primary">
+                          {p.label}
+                        </Link>
+                      </span>
+                    ))}
+                </p>
+              )}
+            </section>
+          )}
+
+          <section aria-labelledby="tools-aside" className="space-y-3 rounded-xl border bg-card p-5 text-sm">
+            <h2 id="tools-aside" className="font-semibold">Free tools</h2>
+            <ul className="space-y-2">
+              {[
+                ["/tests", "Practice tests"],
+                ["/interview", "Video interview practice"],
+                ["/cv", "CV builder and check"],
+                ["/cover-letter", "Cover letter builder"],
+                ["/course", "The full course"],
+              ].map(([href, label]) => (
+                <li key={href}>
+                  <Link href={href} className="text-primary hover:underline">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+      </aside>
+      </div>
+
       {more.length > 0 && (
         <section aria-labelledby="more-guides" className="space-y-4">
           <h2 id="more-guides" className="text-xl font-semibold tracking-tight">
-            Keep reading
+            More lessons
           </h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {more.map((g) => (

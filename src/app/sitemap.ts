@@ -22,9 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getEmployers().map((g) => ({ url: url(`/employers/${g.slug}`), changeFrequency: "weekly" as const, priority: 0.6 })),
     { url: url("/universities"), changeFrequency: "weekly", priority: 0.8 },
     ...getUniversities().map((g) => ({ url: url(`/universities/${g.slug}`), changeFrequency: "weekly" as const, priority: 0.6 })),
-    { url: url("/guides"), changeFrequency: "weekly", priority: 0.8 },
+    { url: url("/course"), changeFrequency: "weekly", priority: 0.8 },
     ...getGuides().map((g) => ({
-      url: url(`/guides/${g.slug}`),
+      url: url(`/course/${g.slug}`),
       lastModified: g.updated ?? g.published,
       changeFrequency: "monthly" as const,
       priority: 0.6,
@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/insights"), changeFrequency: "weekly", priority: 0.7 },
     { url: url("/ai"), changeFrequency: "monthly", priority: 0.5 },
     { url: url("/cv"), changeFrequency: "monthly", priority: 0.7 },
-    ...["/tools", "/course", "/cover-letter", "/interview", "/coach", "/tests/personality"].map((p) => ({
+    ...["/tools", "/cover-letter", "/interview", "/coach", "/tests/personality"].map((p) => ({
       url: url(p),
       changeFrequency: "monthly" as const,
       priority: 0.7,

@@ -14,12 +14,12 @@ import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import { TESTS } from "@/lib/tests";
 import type { Role } from "@/lib/types";
 
-const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's), plus guides and practice tests for applicants.
+const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's), plus a free course and practice tests for applicants.
 
 - Use search_roles to find apprenticeships by keyword, sector, level or location. Closed roles are hidden unless include_closed is true.
 - Use get_role for the full details of one role, including entry requirements and the description.
 - Use list_filters to see valid sectors and the most common locations.
-- Use list_guides and get_guide for advice on applying, online tests, interviews and assessment centres.
+- Use list_guides and get_guide for the course lessons: advice on applying, online tests, interviews and assessment centres.
 
 Always give the user the role's url and remind them to confirm details on the employer's official page (applyUrl) before applying, because listings can change.`;
 
@@ -148,14 +148,14 @@ export function createServer() {
   server.registerTool(
     "list_guides",
     {
-      title: "List guides and practice tests",
-      description: "Guides and articles about applying for degree apprenticeships, plus the free practice tests on the site.",
+      title: "List course lessons and practice tests",
+      description: "Lessons from the free course on applying for degree apprenticeships, plus the free practice tests on the site.",
       inputSchema: z.object({}),
       annotations: READ_ONLY,
     },
     async () =>
       json({
-        guides: getGuides().map((g) => ({ slug: g.slug, title: g.title, description: g.description, type: g.type, url: `${site.url}/guides/${g.slug}` })),
+        guides: getGuides().map((g) => ({ slug: g.slug, title: g.title, description: g.description, type: g.type, url: `${site.url}/course/${g.slug}` })),
         practiceTests: TESTS.map((t) => ({ title: t.title, category: t.category, questions: t.questions.length, url: `${site.url}/tests/${t.slug}` })),
         cvBuilder: `${site.url}/cv`,
       }),
@@ -164,18 +164,18 @@ export function createServer() {
   server.registerTool(
     "get_guide",
     {
-      title: "Read a guide",
-      description: "The full text (Markdown) of one guide or article, by its slug from list_guides.",
+      title: "Read a course lesson",
+      description: "The full text (Markdown) of one course lesson, by its slug from list_guides.",
       inputSchema: z.object({ slug: z.string().describe("e.g. 'video-interviews'") }),
       annotations: READ_ONLY,
     },
     async ({ slug }) => {
       const guide = getGuide(slug);
       if (!guide) {
-        return { content: [{ type: "text" as const, text: `No guide with slug "${slug}". Use list_guides to find valid slugs.` }], isError: true };
+        return { content: [{ type: "text" as const, text: `No lesson with slug "${slug}". Use list_guides to find valid slugs.` }], isError: true };
       }
       return {
-        content: [{ type: "text" as const, text: `# ${guide.title}\n\n${guide.body}\n\nSource: ${site.url}/guides/${guide.slug}` }],
+        content: [{ type: "text" as const, text: `# ${guide.title}\n\n${guide.body}\n\nSource: ${site.url}/course/${guide.slug}` }],
       };
     },
   );

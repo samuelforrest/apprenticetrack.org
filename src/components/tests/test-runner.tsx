@@ -170,7 +170,7 @@ export function TestRunner({ test }: { test: Test }) {
 
 function Intro({ test, onStart }: { test: Test; onStart: (timed: boolean) => void }) {
   return (
-    <div className="mx-auto max-w-2xl space-y-6">
+    <div className="space-y-6">
       <div className="space-y-3">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
           <Link href="/tests" className="hover:text-foreground">Tests</Link>
@@ -406,7 +406,7 @@ function Results({
 }) {
   const answered = test.questions.filter((q, i) => isAnswered(q, answers[i])).length;
   return (
-    <div className="mx-auto max-w-3xl space-y-8">
+    <div className="space-y-8">
       <div className="space-y-4 rounded-xl border bg-card p-6 text-center">
         <p className="text-sm text-muted-foreground">{timedOut ? "Time's up" : "Test complete"}: {test.title}</p>
         <p className="text-5xl font-semibold tracking-tight tabular-nums text-primary">{score}%</p>

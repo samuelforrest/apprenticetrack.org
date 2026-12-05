@@ -16,7 +16,7 @@ Recorded interviews feel strange at first, because there's nobody to react to yo
 
 Expect a mix of:
 
-- **Motivation questions:** "Why this apprenticeship?" and "Why our company?" See [how to answer them](/guides/why-this-apprenticeship).
+- **Motivation questions:** "Why this apprenticeship?" and "Why our company?" See [how to answer them](/course/why-this-apprenticeship).
 - **Strength questions:** "What do you enjoy doing?" or "What are you good at?" These have no right answer. Be honest and enthusiastic.
 - **Behaviour questions:** "Tell me about a time you worked in a team" or "Describe a time you solved a problem".
 - **Questions about the company or industry:** recent news, products or challenges.

@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * The centred title block at the top of every main page (Roles, Tests, Guides, CV, AI, About), so
+ * The centred title block at the top of every main page (Roles, Course, Tests, Tools, AI, About), so
  * headings, intro text and spacing match across the site. `actions` sit centred underneath.
  */
 export function PageHeader({

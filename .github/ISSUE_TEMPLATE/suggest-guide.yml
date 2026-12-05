@@ -1,12 +1,12 @@
-name: Suggest a guide
-description: An idea for a guide or article, or a correction to an existing one.
+name: Suggest a course lesson
+description: An idea for a course lesson, or a correction to an existing one.
 labels: ["guides"]
 body:
   - type: input
     id: topic
     attributes:
       label: Topic
-      description: What should the guide cover, or which guide needs fixing?
+      description: What should the lesson cover, or which lesson needs fixing?
       placeholder: e.g. How to write a CV with no work experience
     validations:
       required: true

@@ -21,7 +21,7 @@ export function FullRun() {
   if (step === -1) {
     const minutes = FULL_RUN.reduce((m, slug) => m + getGame(slug)!.minutes, 0);
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <div className="space-y-6">
         <Header />
         <p className="text-muted-foreground">
           {FULL_RUN.length} tasks back to back, the way employers send them: about {minutes} minutes in total. Like the real thing, there are no
@@ -44,7 +44,7 @@ export function FullRun() {
 
   if (done) {
     return (
-      <div className="mx-auto max-w-3xl space-y-8">
+      <div className="space-y-8">
         <Header />
         <p className="text-muted-foreground">
           You finished all {FULL_RUN.length} tasks. Real providers turn this into a trait profile compared with people already doing the job, so
@@ -69,7 +69,7 @@ export function FullRun() {
   const Game = GAME_COMPONENTS[game.slug];
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="space-y-6">
       <div className="space-y-1">
         <p className="text-sm text-muted-foreground">
           Task {step + 1} of {FULL_RUN.length}
@@ -77,6 +77,7 @@ export function FullRun() {
         <h1 className="text-3xl font-semibold tracking-tight">{game.title}</h1>
       </div>
       {playing ? (
+        <div className="mx-auto max-w-3xl">
         <Game
           key={game.slug}
           onFinish={(r) => {
@@ -87,6 +88,7 @@ export function FullRun() {
             top();
           }}
         />
+        </div>
       ) : (
         <GameIntro
           game={game}

@@ -47,4 +47,4 @@ Employers also care about motivation: why this career, why their company and why
 
 A degree apprenticeship suits you if you're fairly sure what career you want, you'd like to start working now, and you're comfortable balancing a job with study. It's harder work than full-time university, and you'll have less free time and a smaller student social life.
 
-If you're not sure yet, read our [honest comparison with university](/guides/degree-apprenticeship-vs-university). You can also [apply for both at the same time](/guides/applying-to-uni-and-apprenticeships).
+If you're not sure yet, read our [honest comparison with university](/course/degree-apprenticeship-vs-university). You can also [apply for both at the same time](/course/applying-to-uni-and-apprenticeships).

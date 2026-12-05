@@ -259,10 +259,10 @@ export function EmployerPage({ group: g, stats: s, profile }: { group: RoleGroup
               </p>
               <ol className="space-y-3 text-sm">
                 {[
-                  ["Online application", "Your details, grades and often one to three questions such as “Why this apprenticeship?”", "/guides/why-this-apprenticeship", "How to answer “why this role?”"],
+                  ["Online application", "Your details, grades and often one to three questions such as “Why this apprenticeship?”", "/course/why-this-apprenticeship", "How to answer “why this role?”"],
                   ["Online tests", "Commonly situational judgement, numerical or verbal reasoning, or game-based assessments.", "/tests", "Practice tests"],
                   ["Video interview", "Recorded answers to motivation, strengths and “tell me about a time” questions.", "/interview", "Video interview practice"],
-                  ["Assessment centre or final interview", "Group exercises, a presentation or case study, and a final interview.", "/guides/assessment-centres", "Assessment centre guide"],
+                  ["Assessment centre or final interview", "Group exercises, a presentation or case study, and a final interview.", "/course/assessment-centres", "Assessment centre guide"],
                 ].map(([stage, detail, href, label], i) => (
                   <li key={stage} className="flex gap-3">
                     <span className="flex size-5 shrink-0 items-center justify-center rounded-full border text-[11px] font-semibold">{i + 1}</span>

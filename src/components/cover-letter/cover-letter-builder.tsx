@@ -214,11 +214,11 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
           </div>
           <p className="text-xs text-muted-foreground">
             Read{" "}
-            <Link href="/guides/cover-letters" className="text-primary">
+            <Link href="/course/cover-letters" className="text-primary">
               how to write a cover letter
             </Link>{" "}
             and{" "}
-            <Link href="/guides/why-this-apprenticeship" className="text-primary">
+            <Link href="/course/why-this-apprenticeship" className="text-primary">
               how to explain why you want the role
             </Link>
             .

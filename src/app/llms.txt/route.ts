@@ -37,15 +37,14 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 - [Video interview practice](${url("/interview")})
 - [Personality questionnaire practice](${url("/tests/personality")})
 - [Career coach prompts for AI assistants](${url("/coach")})
-- [Free course: every stage of applying](${url("/course")})
-- [Guides](${url("/guides")})
+- [Course: lessons on every stage of applying](${url("/course")})
 - [Salaries and trends](${url("/insights")}): salary, sector, location and closing-date statistics from every listing, with cited national figures
 - [About](${url("/about")})
 
-## Guides
+## Course lessons
 
 ${getGuides()
-  .map((g) => `- [${g.title}](${url(`/guides/${g.slug}`)}): ${g.description}`)
+  .map((g) => `- [${g.title}](${url(`/course/${g.slug}`)}): ${g.description}`)
   .join("\n")}
 
 ## Practice tests

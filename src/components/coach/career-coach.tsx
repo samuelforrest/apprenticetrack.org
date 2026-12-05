@@ -35,7 +35,7 @@ export function CareerCoach({ roles }: { roles: CoachRole[] }) {
         description="Get personal coaching from the AI assistant you already use. Choose what you need help with, and we'll write a detailed brief with the role's details and our listings for Claude or ChatGPT to work from. Free, and nothing is sent to us."
       />
 
-      <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
         <div className="space-y-6">
           <fieldset className="space-y-2">
             <legend className="mb-2 font-medium">1. What do you need help with?</legend>

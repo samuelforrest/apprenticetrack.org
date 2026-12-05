@@ -229,7 +229,7 @@ export function CvBuilder() {
             </div>
             <p className="text-xs text-muted-foreground">
               Tailor your CV for every application, and read{" "}
-              <Link href="/guides/why-this-apprenticeship" className="text-primary">
+              <Link href="/course/why-this-apprenticeship" className="text-primary">
                 how to explain why you want the role
               </Link>
               .

@@ -13,7 +13,7 @@ You're not usually competing directly against the other candidates. Everyone who
 
 - **Group exercise:** a team task, such as solving a business problem or planning a project, while assessors watch. They're looking at how you work with others, not who talks most. Listen, build on other people's ideas, bring quieter people in and help the group finish on time.
 - **Presentation:** a short talk, either prepared in advance or put together on the day from a brief. Keep it simple: an opening that answers the question, two or three points, and a clear conclusion. Stick to the time limit.
-- **Interview:** often a mix of motivation, strengths and "tell me about a time" questions. Prepare in the same way as for a [video interview](/guides/video-interviews).
+- **Interview:** often a mix of motivation, strengths and "tell me about a time" questions. Prepare in the same way as for a [video interview](/course/video-interviews).
 - **Case study or written exercise:** you read some information, analyse it and write a recommendation, usually in a set time. Structure matters as much as your conclusion.
 - **Role play:** you deal with a situation such as an unhappy customer or a colleague who needs help, played by an assessor. Treat it as real.
 

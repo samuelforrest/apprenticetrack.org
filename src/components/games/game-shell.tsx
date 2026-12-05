@@ -30,7 +30,7 @@ export function GameShell({ slug }: { slug: string }) {
   };
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="space-y-6">
       <div className="space-y-3">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
           <Link href="/tests" className="hover:text-foreground">Tests</Link>
@@ -43,6 +43,7 @@ export function GameShell({ slug }: { slug: string }) {
 
       {phase === "intro" && <GameIntro game={game} onStart={start} />}
       {phase === "playing" && (
+        <div className="mx-auto max-w-3xl">
         <Game
           key={attempt}
           onFinish={(r) => {
@@ -51,6 +52,7 @@ export function GameShell({ slug }: { slug: string }) {
             window.scrollTo({ top: 0 });
           }}
         />
+        </div>
       )}
       {phase === "done" && result && (
         <>

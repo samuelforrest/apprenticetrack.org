@@ -271,7 +271,7 @@ export function InterviewPractice() {
   }
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
+    <div className="space-y-6">
       <div className="flex items-center justify-between gap-4 text-sm">
         <span className="font-medium">
           Question {index + 1} <span className="text-muted-foreground">of {questions.length}</span>
@@ -382,7 +382,7 @@ function Setup({
         description="Answer real-style interview questions on camera with thinking time and a countdown, like a one-way video interview. Then watch yourself back, read a transcript of what you said and get instant feedback. Nothing is uploaded: recordings stay on this device and disappear when you leave."
       />
 
-      <div className="mx-auto max-w-3xl space-y-6">
+      <div className="space-y-6">
         <fieldset className="space-y-2">
           <legend className="mb-2 font-medium">Questions</legend>
           <div className="grid gap-2 sm:grid-cols-2">
@@ -451,10 +451,10 @@ function Setup({
           <Button size="lg" onClick={onStart}>
             Start practice
           </Button>
-          <p className="text-center text-xs text-muted-foreground">
+          <p className="max-w-2xl text-center text-xs text-muted-foreground">
             Your browser will ask to use your {settings.camera ? "camera and microphone" : "microphone"}. In Chrome, speech
             recognition is handled by your browser (Chrome sends audio to Google to transcribe it); nothing is sent to us. Read{" "}
-            <Link href="/guides/video-interviews" className="text-primary">
+            <Link href="/course/video-interviews" className="text-primary">
               how to prepare for video interviews
             </Link>
             .
@@ -566,7 +566,7 @@ function Summary({ answers, onRestart }: { answers: Answer[]; onRestart: () => v
           </>
         }
       />
-      <div className="mx-auto max-w-3xl space-y-4">
+      <div className="grid gap-4 lg:grid-cols-2">
         {scored.map((a, i) => (
           <section key={a.question.id} className="space-y-3 rounded-xl border bg-card p-5">
             <div className="flex items-start justify-between gap-4">

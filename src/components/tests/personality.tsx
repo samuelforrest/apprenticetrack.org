@@ -74,7 +74,7 @@ export function PersonalityQuestionnaire() {
             </>
           }
         />
-        <div className="mx-auto grid max-w-3xl gap-4 sm:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-3">
           {[
             ["No right answers", "Answer as you are at work or school, not how you think an employer wants you to be."],
             ["Go with your first reaction", "Real questionnaires are often untimed, but overthinking makes answers inconsistent."],
@@ -96,7 +96,7 @@ export function PersonalityQuestionnaire() {
 
   const progress = Math.round((index / STATEMENTS.length) * 100);
   return (
-    <div className="mx-auto max-w-2xl space-y-8 py-6">
+    <div className="space-y-8 py-6">
       <div className="space-y-2">
         <div className="flex justify-between text-sm">
           <span className="font-medium">
@@ -156,7 +156,7 @@ function Results({ answers, onRetry }: { answers: Record<string, number>; onRetr
             <Button variant="outline" onClick={onRetry}>
               <RotateCcwIcon /> Take it again
             </Button>
-            <Button variant="outline" nativeButton={false} render={<Link href="/guides/personality-questionnaires" />}>
+            <Button variant="outline" nativeButton={false} render={<Link href="/course/personality-questionnaires" />}>
               How employers use these
             </Button>
           </>
@@ -164,7 +164,7 @@ function Results({ answers, onRetry }: { answers: Record<string, number>; onRetr
       />
 
       {clashes >= 6 && (
-        <div className="mx-auto flex max-w-3xl gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm">
+        <div className="flex gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm">
           <TriangleAlertIcon className="mt-0.5 size-4 shrink-0 text-amber-500" aria-hidden />
           <p>
             Some of your answers point in opposite directions, such as agreeing both that you plan ahead and that you
@@ -174,7 +174,7 @@ function Results({ answers, onRetry }: { answers: Record<string, number>; onRetr
         </div>
       )}
 
-      <div className="mx-auto max-w-3xl space-y-4">
+      <div className="grid gap-4 lg:grid-cols-2">
         {TRAITS.map((t) => (
           <TraitResult key={t.id} id={t.id} score={scores[t.id]} />
         ))}

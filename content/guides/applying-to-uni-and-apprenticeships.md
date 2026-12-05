@@ -19,7 +19,7 @@ The two systems don't interfere with each other. Applying to university doesn't 
 Apprenticeship applications take far more time than one UCAS form. To keep on top of them:
 
 - **Prioritise quality over quantity.** Five well-researched applications beat twenty rushed ones.
-- **Reuse your materials.** Your personal statement and apprenticeship answers can share ideas and examples, but adapt them each time. See [how to answer "why this apprenticeship?"](/guides/why-this-apprenticeship).
+- **Reuse your materials.** Your personal statement and apprenticeship answers can share ideas and examples, but adapt them each time. See [how to answer "why this apprenticeship?"](/course/why-this-apprenticeship).
 - **Track everything** in one place: deadlines, logins, test invitations and interview dates.
 - **Protect your study time.** Your grades matter for both routes, because most offers depend on them.
 

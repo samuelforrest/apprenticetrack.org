@@ -1,4 +1,4 @@
-// The free course: the guides in a sensible order, grouped into modules, each with a hands-on
+// The free course: the lessons (content/guides) in a sensible order, grouped into modules, each with a hands-on
 // tool to practise with. Progress is kept in the browser (see components/course/progress.tsx).
 
 export type Lesson = { slug: string };

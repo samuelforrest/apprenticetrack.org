@@ -234,7 +234,7 @@ export default function InsightsPage() {
         </ul>
       </Section>
 
-      <section aria-labelledby="method" className="mx-auto max-w-3xl space-y-4 text-sm text-muted-foreground">
+      <section aria-labelledby="method" className="space-y-4 text-sm text-muted-foreground">
         <h2 id="method" className="text-base font-semibold text-foreground">
           How these figures are made
         </h2>

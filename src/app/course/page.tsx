@@ -5,7 +5,10 @@ import Link from "next/link";
 import { CourseProgress, LessonTick } from "@/components/course/progress";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { COURSE_SLUGS, MODULES } from "@/lib/course";
-import { getGuide } from "@/lib/guides";
+import { GuideCard } from "@/components/guides/guide-card";
+import { Button } from "@/components/ui/button";
+import { githubNewIssueUrl } from "@/config/site";
+import { getGuide, getGuides } from "@/lib/guides";
 
 export const metadata: Metadata = {
   title: "Free degree apprenticeship course",
@@ -15,15 +18,17 @@ export const metadata: Metadata = {
 };
 
 export default function CoursePage() {
+  // Lessons written but not yet placed in a module still get listed, so nothing is hidden.
+  const extra = getGuides().filter((g) => !COURSE_SLUGS.includes(g.slug));
   return (
     <PageShell>
       <PageHeader
         title="The degree apprenticeship course"
-        description={`Everything you need to go from "what is a degree apprenticeship?" to an offer, in ${MODULES.length} modules and ${COURSE_SLUGS.length} short lessons, each with a tool to practise with. Free, with no sign-up: your progress is kept in this browser.`}
+        description={`Short, practical lessons on everything from "what is a degree apprenticeship?" to an offer, in ${MODULES.length} modules and ${COURSE_SLUGS.length} short lessons, each with a tool to practise with. Free, with no sign-up: your progress is kept in this browser.`}
         actions={<CourseProgress total={COURSE_SLUGS} />}
       />
 
-      <ol className="mx-auto max-w-3xl space-y-4">
+      <ol className="grid gap-4 lg:grid-cols-2 lg:items-start">
         {MODULES.map((m) => (
           <li key={m.id} className="space-y-4 rounded-xl border bg-card p-5 md:p-6">
             <div className="space-y-1">
@@ -36,7 +41,7 @@ export default function CoursePage() {
                 if (!g) return null;
                 return (
                   <li key={slug}>
-                    <Link href={`/guides/${slug}`} className="group flex items-center gap-3 rounded-lg px-2 py-3 hover:bg-muted/50">
+                    <Link href={`/course/${slug}`} className="group flex items-center gap-3 rounded-lg px-2 py-3 hover:bg-muted/50">
                       <LessonTick slug={slug} />
                       <span className="min-w-0 flex-1">
                         <span className="block font-medium group-hover:text-primary">{g.title}</span>
@@ -61,6 +66,34 @@ export default function CoursePage() {
           </li>
         ))}
       </ol>
+
+      {extra.length > 0 && (
+        <section aria-labelledby="more-lessons" className="space-y-4">
+          <h2 id="more-lessons" className="text-xl font-semibold tracking-tight">
+            More lessons
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {extra.map((g) => (
+              <GuideCard key={g.slug} guide={g} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="space-y-3 rounded-xl border bg-card p-6 text-center">
+        <h2 className="text-lg font-semibold tracking-tight">Want to write a lesson?</h2>
+        <p className="mx-auto max-w-xl text-sm text-muted-foreground">
+          Every lesson is a Markdown file on GitHub. If you&apos;re an apprentice, or have been through the process, suggest a
+          topic or add your own.
+        </p>
+        <Button
+          variant="outline"
+          nativeButton={false}
+          render={<a href={githubNewIssueUrl("suggest-guide.yml")} target="_blank" rel="noopener noreferrer" />}
+        >
+          Suggest a lesson
+        </Button>
+      </section>
     </PageShell>
   );
 }

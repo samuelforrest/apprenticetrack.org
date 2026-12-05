@@ -32,4 +32,4 @@ Degree apprenticeships are often sold as simply better than university: a degree
 
 ## You don't have to choose yet
 
-Lots of students apply for both, then decide once they know which offers they have. We explain how in [applying to uni and apprenticeships at the same time](/guides/applying-to-uni-and-apprenticeships).
+Lots of students apply for both, then decide once they know which offers they have. We explain how in [applying to uni and apprenticeships at the same time](/course/applying-to-uni-and-apprenticeships).

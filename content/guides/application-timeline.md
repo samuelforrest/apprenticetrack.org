@@ -21,11 +21,11 @@ Many large employers, especially in finance, consulting, technology and engineer
 - **Apply early.** Some schemes review applications as they arrive and close when they're full, sometimes before the advertised date.
 - **Expect online assessments** soon after applying. [Practise the common formats](/tests) before your first one.
 - **Keep a list** of where you've applied, deadlines, logins and what stage you're at. A simple spreadsheet works.
-- **Apply to university as well if you're unsure.** The UCAS deadline for most courses is at the end of January. See [applying to both](/guides/applying-to-uni-and-apprenticeships).
+- **Apply to university as well if you're unsure.** The UCAS deadline for most courses is at the end of January. See [applying to both](/course/applying-to-uni-and-apprenticeships).
 
 ## January to April: interviews and assessment centres
 
-- **Prepare for video interviews and assessment centres.** See our guides to [video interviews](/guides/video-interviews) and [assessment centres](/guides/assessment-centres).
+- **Prepare for video interviews and assessment centres.** See our guides to [video interviews](/course/video-interviews) and [assessment centres](/course/assessment-centres).
 - **Keep applying.** Many smaller employers, and some large ones, open later in the year.
 - **Offers start arriving.** They usually depend on your exam results.
 

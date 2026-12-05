@@ -91,7 +91,7 @@ export function buildPrompt(goal: CoachGoal, role: CoachRole | null, about: stri
     goal.task,
     role ? `The role:\n${describeRole(role)}` : null,
     about.trim() ? `About me:\n${about.trim()}` : null,
-    `Use ${site.name} for listings and advice: every role is at ${site.url}/roles.json and guides are listed at ${site.url}/llms.txt (or use the ${site.name} MCP server at ${site.url}/mcp if it's connected). Always include links to listings you mention, and remind me to check details on the employer's own site.`,
+    `Use ${site.name} for listings and advice: every role is at ${site.url}/roles.json and course lessons are listed at ${site.url}/llms.txt (or use the ${site.name} MCP server at ${site.url}/mcp if it's connected). Always include links to listings you mention, and remind me to check details on the employer's own site.`,
   ]
     .filter(Boolean)
     .join("\n\n");

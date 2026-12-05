@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
       { source: "/contribute", destination: "/about#contribute", permanent: true },
       { source: "/apprenticeships", destination: "/roles", permanent: true },
       { source: "/apprenticeships/:id", destination: "/roles/:id", permanent: true },
+      // Guides became lessons in the course.
+      { source: "/guides", destination: "/course", permanent: true },
+      { source: "/guides/:slug", destination: "/course/:slug", permanent: true },
     ];
   },
   async headers() {
