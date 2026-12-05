@@ -42,6 +42,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/arctic-shores"), changeFrequency: "monthly", priority: 0.7 },
     { url: url("/arctic-shores/full"), changeFrequency: "monthly", priority: 0.5 },
     ...PLAYABLE.map((g) => ({ url: url(`/arctic-shores/${g.slug}`), changeFrequency: "monthly" as const, priority: 0.5 })),
-    ...["/about"].map((p) => ({ url: url(p), changeFrequency: "monthly" as const, priority: 0.3 })),
   ];
 }

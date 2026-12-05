@@ -1,8 +1,8 @@
 import { cn } from "@/lib/utils";
 
 /**
- * A titled card for long-form pages (About, AI), so their text sits at the same width and
- * indent. Pass `id` to make the section linkable, e.g. /about#contribute.
+ * A titled card for long-form pages (such as AI), so their text sits at the same width and
+ * indent. Pass `id` to make the section linkable, e.g. /ai#step-1.
  */
 export function ContentCard({
   id,

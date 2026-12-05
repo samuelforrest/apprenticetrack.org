@@ -1,6 +1,5 @@
 import { ExternalLinkIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { CopyBlock } from "@/components/ai/copy-button";
 import { ContentCard } from "@/components/site/content-card";
@@ -184,7 +183,7 @@ export default function AiPage() {
               <a href={`${site.repoUrl}/blob/main/src/lib/mcp.ts`} target="_blank" rel="noopener noreferrer" className="text-primary">
                 open source
               </a>
-              . <Link href="/about" className="text-primary">More about the project</Link>.
+              .
             </li>
           </ul>
         </ContentCard>

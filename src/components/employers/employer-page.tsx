@@ -22,7 +22,7 @@ import { CompanyLogo } from "@/components/roles/company-logo";
 import { RoleList } from "@/components/roles/role-list";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { site } from "@/config/site";
+import { githubNewIssueUrl, site } from "@/config/site";
 import { ASSESSMENTS, type EmployerProfile } from "@/lib/employer-profiles";
 import { employerFaq, monthName, similarEmployers, type EmployerStats } from "@/lib/employer-stats";
 import { formatDate, formatSalary, plural } from "@/lib/format";
@@ -472,9 +472,9 @@ export function EmployerPage({ group: g, stats: s, profile }: { group: RoleGroup
 
       <p className="text-sm text-muted-foreground print:hidden">
         Listings last checked {s.lastVerified ? formatDate(s.lastVerified) : "recently"}. Missing a role?{" "}
-        <Link href="/about#contribute" className="text-primary hover:underline">
+        <a href={githubNewIssueUrl("add-role.yml")} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
           Add it
-        </Link>
+        </a>
         . Always check details on {g.name}&apos;s site before applying.
       </p>
     </div>

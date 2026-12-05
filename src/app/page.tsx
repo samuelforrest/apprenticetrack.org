@@ -50,14 +50,16 @@ export default function HomePage() {
     <div className="space-y-16">
       <section className="mx-auto max-w-3xl space-y-8 pt-8 text-center md:pt-16">
         <div className="space-y-5">
-          <Link
-            href="/about"
+          <a
+            href={site.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-[13px] text-muted-foreground transition-colors hover:border-foreground/15 hover:text-foreground"
           >
             <HeartHandshakeIcon className="size-3.5 text-primary" aria-hidden />
             Free, open source, no sign-up
             <ArrowRightIcon className="size-3.5" aria-hidden />
-          </Link>
+          </a>
           <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-5xl">
             Free degree apprenticeship platform
           </h1>

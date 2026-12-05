@@ -41,7 +41,6 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 - [Career coach prompts for AI assistants](${url("/coach")})
 - [Course: lessons on every stage of applying](${url("/course")})
 - [Salaries and trends](${url("/insights")}): salary, sector, location and closing-date statistics from every listing, with cited national figures
-- [About](${url("/about")})
 
 ## Course lessons
 

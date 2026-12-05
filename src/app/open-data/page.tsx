@@ -69,7 +69,7 @@ export default function OpenDataPage() {
           applying.
         </p>
         <p>
-          Want to fix or add a listing? <Link href="/about#contribute" className="text-primary hover:underline">Here&apos;s how</Link>.
+          Want to fix or add a listing? <a href={`${site.repoUrl}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Here&apos;s how</a>.
           Building with AI? See <Link href="/ai" className="text-primary hover:underline">Use with AI</Link>.
         </p>
         <Button variant="outline" size="sm" nativeButton={false} render={<a href={site.repoUrl} target="_blank" rel="noopener noreferrer" />}>
