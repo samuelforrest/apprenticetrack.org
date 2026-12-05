@@ -53,7 +53,11 @@ export function ogImage({
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 28, color: C.muted }}>
-          <div style={{ width: 14, height: 14, borderRadius: 999, background: C.primary, display: "flex" }} />
+          <svg width="40" height="40" viewBox="0 0 64 64">
+            <rect width="64" height="64" rx="15" fill={C.primary} />
+            <path d="M14 50H24V40H34V30H44V24" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="44" cy="15.5" r="5.5" fill={C.success} />
+          </svg>
           <span style={{ color: C.text, fontWeight: 600 }}>{site.name}</span>
           <span>·</span>
           <span>{eyebrow}</span>
