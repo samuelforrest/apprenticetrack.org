@@ -2,7 +2,7 @@ import { site } from "@/config/site";
 import { getGuides } from "@/lib/guides";
 import { getRoles } from "@/lib/roles";
 import { PLAYABLE } from "@/lib/games";
-import { TESTS } from "@/lib/tests";
+import { TESTS, testPath } from "@/lib/tests";
 
 // A plain-text map of the site for AI assistants that browse the web (see https://llmstxt.org).
 export const dynamic = "force-static";
@@ -30,12 +30,15 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 - [Employers](${url("/employers")}): every employer, each with a page of their roles
 - [Universities and training providers](${url("/universities")}): roles by where you'd study
 - [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
-- [Practice tests](${url("/tests")})
-- [Game-based assessment practice](${url("/tests/games")})
+- [Situational judgement tests](${url("/situational-judgement")})
+- [Numerical reasoning tests](${url("/numerical-reasoning")})
+- [Verbal reasoning tests](${url("/verbal-reasoning")})
+- [Logical reasoning tests](${url("/logical-reasoning")})
+- [Game-based assessment practice](${url("/arctic-shores")})
 - [CV builder and CV check](${url("/cv")})
 - [Cover letter builder](${url("/cover-letter")})
 - [Video interview practice](${url("/interview")})
-- [Personality questionnaire practice](${url("/tests/personality")})
+- [Personality questionnaire practice](${url("/personality")})
 - [Career coach prompts for AI assistants](${url("/coach")})
 - [Course: lessons on every stage of applying](${url("/course")})
 - [Salaries and trends](${url("/insights")}): salary, sector, location and closing-date statistics from every listing, with cited national figures
@@ -49,11 +52,11 @@ ${getGuides()
 
 ## Practice tests
 
-${TESTS.map((t) => `- [${t.title}](${url(`/tests/${t.slug}`)}): ${t.description}`).join("\n")}
+${TESTS.map((t) => `- [${t.title}](${url(testPath(t))}): ${t.description}`).join("\n")}
 
 ## Game-based assessment practice
 
-${PLAYABLE.map((g) => `- [${g.title}](${url(`/tests/games/${g.slug}`)}): ${g.description}`).join("\n")}
+${PLAYABLE.map((g) => `- [${g.title}](${url(`/arctic-shores/${g.slug}`)}): ${g.description}`).join("\n")}
 `;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

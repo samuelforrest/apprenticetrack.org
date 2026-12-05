@@ -7,7 +7,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://apprenticetrack.org",
   repoUrl:
     process.env.NEXT_PUBLIC_REPO_URL ??
-    "https://github.com/samuelforrest/degreeship.org",
+    "https://github.com/samuelforrest/apprenticetrack.org",
 } as const;
 
 export const githubEditUrl = (path: string) =>

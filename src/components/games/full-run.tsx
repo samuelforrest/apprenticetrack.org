@@ -58,7 +58,7 @@ export function FullRun() {
             <GameResults game={getGame(slug)!} result={results[i]} />
           </section>
         ))}
-        <Button nativeButton={false} render={<Link href="/tests/games" />}>
+        <Button nativeButton={false} render={<Link href="/arctic-shores" />}>
           Back to all games
         </Button>
       </div>
@@ -107,9 +107,7 @@ function Header() {
   return (
     <div className="space-y-3">
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
-        <Link href="/tests" className="hover:text-foreground">Tests</Link>
-        {" / "}
-        <Link href="/tests/games" className="hover:text-foreground">Game-based</Link>
+        <Link href="/arctic-shores" className="hover:text-foreground">Arctic Shores practice</Link>
       </nav>
       <h1 className="text-3xl font-semibold tracking-tight text-balance">Full game-based assessment</h1>
     </div>

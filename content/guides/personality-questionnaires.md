@@ -47,4 +47,4 @@ It's tempting to answer the way you think an employer wants. That usually goes w
 
 ## Practise
 
-Try our [practice personality questionnaire](/tests/personality): 40 statements, then a profile across the five traits with what each means at work. Your answers stay in your browser.
+Try our [practice personality questionnaire](/personality): 40 statements, then a profile across the five traits with what each means at work. Your answers stay in your browser.

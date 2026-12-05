@@ -6,7 +6,10 @@ import {
   BrainIcon,
   Building2Icon,
   CalendarIcon,
-  ClipboardCheckIcon,
+  BookOpenTextIcon,
+  ChartColumnIcon,
+  CompassIcon,
+  PuzzleIcon,
   DatabaseIcon,
   FileTextIcon,
   Gamepad2Icon,
@@ -45,9 +48,12 @@ export const TOOLS: Tool[] = [
 ];
 
 export const PRACTICE: Tool[] = [
-  { href: "/tests", title: "Practice tests", description: "Numerical, verbal, logical and situational judgement.", icon: ClipboardCheckIcon },
-  { href: "/tests/games", title: "Assessment games", description: "Practise game-based assessments like Arctic Shores.", icon: Gamepad2Icon },
-  { href: "/tests/personality", title: "Personality questionnaire", description: "See how you come across on work-style questionnaires.", icon: BrainIcon },
+  { href: "/situational-judgement", title: "Situational judgement tests", description: "Choose the best response to workplace scenarios.", icon: CompassIcon },
+  { href: "/numerical-reasoning", title: "Numerical reasoning tests", description: "Percentages, ratios and data tables, against the clock.", icon: ChartColumnIcon },
+  { href: "/verbal-reasoning", title: "Verbal reasoning tests", description: "True, false or cannot say, from short passages.", icon: BookOpenTextIcon },
+  { href: "/logical-reasoning", title: "Logical reasoning tests", description: "Shape sequences and deductive logic.", icon: PuzzleIcon },
+  { href: "/arctic-shores", title: "Arctic Shores practice", description: "Practise the game-based assessments many employers use.", icon: Gamepad2Icon },
+  { href: "/personality", title: "Personality questionnaire", description: "See how you come across on work-style questionnaires.", icon: BrainIcon },
   { href: "/interview", title: "Video interview practice", description: "Answer timed questions on camera and watch back.", icon: VideoIcon },
 ];
 

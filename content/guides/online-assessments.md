@@ -16,7 +16,7 @@ After you apply, most large employers send you online assessments. They're used 
 - **Game-based assessments:** short games that measure things like attention, memory and how you handle risk. There's usually no right way to play, so just follow the instructions and stay focused.
 - **Personality questionnaires:** statements you agree or disagree with. Answer honestly and consistently. Trying to guess the "right" profile usually shows up as inconsistency.
 
-You can practise SJTs, numerical, verbal and logical reasoning on our [free practice tests](/tests).
+You can practise free [situational judgement](/situational-judgement), [numerical reasoning](/numerical-reasoning), [verbal reasoning](/verbal-reasoning) and [logical reasoning](/logical-reasoning) tests here.
 
 ## How to prepare
 

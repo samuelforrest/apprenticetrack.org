@@ -8,7 +8,7 @@ import { Figure } from "@/components/tests/figure";
 import { Stimulus } from "@/components/tests/stimulus";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { categoryLabel, formatTimeLimit } from "@/lib/tests";
+import { CATEGORY_PATHS, categoryLabel, formatTimeLimit } from "@/lib/tests";
 import { saveResult } from "@/lib/tests/progress";
 import { isAnswered, scoreQuestion, scoreTest } from "@/lib/tests/scoring";
 import { RATINGS, type Answer, type Question, type Rating, type Test } from "@/lib/tests/types";
@@ -173,9 +173,7 @@ function Intro({ test, onStart }: { test: Test; onStart: (timed: boolean) => voi
     <div className="space-y-6">
       <div className="space-y-3">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
-          <Link href="/tests" className="hover:text-foreground">Tests</Link>
-          {" / "}
-          {categoryLabel(test.category)}
+          <Link href={CATEGORY_PATHS[test.category]} className="hover:text-foreground">{categoryLabel(test.category)}</Link>
         </nav>
         <h1 className="text-3xl font-semibold tracking-tight text-balance">{test.title}</h1>
         <p className="text-muted-foreground">{test.description}</p>
@@ -418,8 +416,8 @@ function Results({
           <Button onClick={onRetry}>
             <RotateCcwIcon data-icon="inline-start" /> Try again
           </Button>
-          <Button variant="outline" nativeButton={false} render={<Link href="/tests" />}>
-            All tests
+          <Button variant="outline" nativeButton={false} render={<Link href={CATEGORY_PATHS[test.category]} />}>
+            More {categoryLabel(test.category).toLowerCase()} tests
           </Button>
         </div>
       </div>

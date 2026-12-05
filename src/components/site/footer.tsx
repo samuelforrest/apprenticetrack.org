@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import { site } from "@/config/site";
 
 export function Footer() {
@@ -12,16 +10,6 @@ export function Footer() {
           employer&apos;s site before applying.
         </p>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-4 gap-y-1">
-          <Link href="/roles" className="hover:text-foreground">
-            Roles
-          </Link>
-          <Link href="/tools" className="hover:text-foreground">
-            Tools
-          </Link>
-          <Link href="/about" className="hover:text-foreground">
-            About
-          </Link>
-
           <a
             href={site.repoUrl}
             target="_blank"

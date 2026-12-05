@@ -19,6 +19,19 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Every test type has its own top-level page.
+      { source: "/tests", destination: "/#tools", permanent: true },
+      { source: "/tests/sjt-:test", destination: "/situational-judgement/:test", permanent: true },
+      { source: "/tests/numerical-:test", destination: "/numerical-reasoning/:test", permanent: true },
+      { source: "/tests/verbal-:test", destination: "/verbal-reasoning/:test", permanent: true },
+      { source: "/tests/logical-:test", destination: "/logical-reasoning/:test", permanent: true },
+      { source: "/tests/personality", destination: "/personality", permanent: true },
+      { source: "/tests/games", destination: "/arctic-shores", permanent: true },
+      { source: "/tests/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
+      { source: "/games", destination: "/arctic-shores", permanent: true },
+      { source: "/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
+      // Tools are listed on the home page.
+      { source: "/tools", destination: "/#tools", permanent: false },
       { source: "/contribute", destination: "/about#contribute", permanent: true },
       { source: "/apprenticeships", destination: "/roles", permanent: true },
       { source: "/apprenticeships/:id", destination: "/roles/:id", permanent: true },

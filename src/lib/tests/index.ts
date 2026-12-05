@@ -2,7 +2,7 @@ import { logicalTests } from "@/lib/tests/data/logical";
 import { numericalTests } from "@/lib/tests/data/numerical";
 import { situationalTests } from "@/lib/tests/data/situational";
 import { verbalTests } from "@/lib/tests/data/verbal";
-import type { TestCategory } from "@/lib/tests/types";
+import type { Test, TestCategory } from "@/lib/tests/types";
 
 export const CATEGORIES: { id: TestCategory; label: string; description: string }[] = [
   {
@@ -41,3 +41,22 @@ export function shortTitle(title: string) {
 export const categoryLabel = (id: TestCategory) => CATEGORIES.find((c) => c.id === id)!.label;
 
 export const formatTimeLimit = (seconds: number) => `${Math.round(seconds / 60)} minutes`;
+
+// Each test type has its own top-level page, and each test sits under it:
+// /numerical-reasoning/business-data. The slug stays the key for saved scores.
+export const CATEGORY_PATHS: Record<TestCategory, string> = {
+  situational: "/situational-judgement",
+  numerical: "/numerical-reasoning",
+  verbal: "/verbal-reasoning",
+  logical: "/logical-reasoning",
+};
+
+/** "numerical-business-data" → "business-data": the test's part of its URL. */
+export const testSubSlug = (t: Test) => t.slug.replace(/^(sjt|numerical|verbal|logical)-/, "");
+
+export const testPath = (t: Test) => `${CATEGORY_PATHS[t.category]}/${testSubSlug(t)}`;
+
+export const testsIn = (category: TestCategory) => TESTS.filter((t) => t.category === category);
+
+export const getTestIn = (category: TestCategory, sub: string) =>
+  testsIn(category).find((t) => testSubSlug(t) === sub) ?? null;

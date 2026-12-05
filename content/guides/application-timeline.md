@@ -19,7 +19,7 @@ Degree apprenticeships don't share one deadline the way UCAS does. Each employer
 Many large employers, especially in finance, consulting, technology and engineering, open applications in the autumn of Year 13.
 
 - **Apply early.** Some schemes review applications as they arrive and close when they're full, sometimes before the advertised date.
-- **Expect online assessments** soon after applying. [Practise the common formats](/tests) before your first one.
+- **Expect online assessments** soon after applying. Practise the common formats, starting with [situational judgement](/situational-judgement) and [numerical reasoning](/numerical-reasoning), before your first one.
 - **Keep a list** of where you've applied, deadlines, logins and what stage you're at. A simple spreadsheet works.
 - **Apply to university as well if you're unsure.** The UCAS deadline for most courses is at the end of January. See [applying to both](/course/applying-to-uni-and-apprenticeships).
 

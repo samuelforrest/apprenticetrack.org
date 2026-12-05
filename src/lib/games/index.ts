@@ -1,4 +1,4 @@
-// Game-based assessment practice on /tests/games. Employers increasingly use short
+// Game-based assessment practice on /games. Employers increasingly use short
 // browser games (Arctic Shores is the best known provider) that infer traits from how
 // you play. Each task here is an original version of a well-known psychology task
 // that those games are built on: same kind of mechanic, our own design and scoring.
@@ -266,7 +266,7 @@ export const GAMES: GameInfo[] = [
     instructions: [],
     tips: [],
     basedOn: "Numerical reasoning tests",
-    href: "/tests/numerical-business-data",
+    href: "/numerical-reasoning/business-data",
   },
 ];
 

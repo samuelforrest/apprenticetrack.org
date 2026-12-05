@@ -260,7 +260,7 @@ export function EmployerPage({ group: g, stats: s, profile }: { group: RoleGroup
               <ol className="space-y-3 text-sm">
                 {[
                   ["Online application", "Your details, grades and often one to three questions such as “Why this apprenticeship?”", "/course/why-this-apprenticeship", "How to answer “why this role?”"],
-                  ["Online tests", "Commonly situational judgement, numerical or verbal reasoning, or game-based assessments.", "/tests", "Practice tests"],
+                  ["Online tests", "Commonly situational judgement, numerical or verbal reasoning, or game-based assessments.", "/situational-judgement", "Situational judgement practice"],
                   ["Video interview", "Recorded answers to motivation, strengths and “tell me about a time” questions.", "/interview", "Video interview practice"],
                   ["Assessment centre or final interview", "Group exercises, a presentation or case study, and a final interview.", "/course/assessment-centres", "Assessment centre guide"],
                 ].map(([stage, detail, href, label], i) => (

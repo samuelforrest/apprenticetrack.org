@@ -1,37 +1,33 @@
 import {
   ArrowRightIcon,
-  GitPullRequestIcon,
   HeartHandshakeIcon,
-  LayersIcon,
   SearchIcon,
-  ShieldCheckIcon,
 } from "lucide-react";
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import { ClosingSoon } from "@/components/roles/closing-soon";
-import { SectorIcon } from "@/components/roles/sector-icon";
+import { ToolCard } from "@/components/tools/tool-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { getRoles, toSummary } from "@/lib/roles";
-import { SECTORS } from "@/lib/taxonomy";
+import { site } from "@/config/site";
+import {
+  getEmployers,
+  getRoles,
+  getUniversities,
+  toSummary,
+} from "@/lib/roles";
+import { ALL_TOOLS } from "@/lib/tools";
 
-const PROMISES = [
-  {
-    icon: ShieldCheckIcon,
-    title: "Free for students, forever",
-    body: "No paywall, no premium tier, no sign-up. We never sell your data.",
+// Page-level `alternates` replaces the layout's, so the RSS link is repeated here.
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+    types: {
+      "application/rss+xml": [{ url: "/feed.xml", title: `New roles on ${site.name}` }],
+    },
   },
-  {
-    icon: LayersIcon,
-    title: "Everything in one place",
-    body: "Every Level 6 and 7 degree apprenticeship in the UK, with salaries, deadlines and entry requirements.",
-  },
-  {
-    icon: GitPullRequestIcon,
-    title: "Open data, checked by people",
-    body: "Every listing links to its official source and shows when it was last verified.",
-  },
-];
+};
 
 export default function HomePage() {
   const roles = getRoles();
@@ -43,13 +39,23 @@ export default function HomePage() {
     .sort((a, b) => a.closes!.localeCompare(b.closes!))
     .slice(0, 50)
     .map(toSummary);
-  // Sectors with listings, biggest first.
-  const sectors = SECTORS.map((name) => ({
-    name,
-    count: roles.filter((o) => o.sectors.includes(name)).length,
-  }))
-    .filter((s) => s.count > 0)
-    .sort((a, b) => b.count - a.count);
+  const open = roles.filter((o) => !o.closes || o.closes >= buildDay);
+  const employers = getEmployers();
+  const salaries = open
+    .map((o) => o.salary)
+    .filter((n): n is number => n !== null)
+    .sort((a, b) => a - b);
+  const medianSalary = salaries.length
+    ? salaries[Math.floor(salaries.length / 2)]
+    : null;
+  const stats = [
+    { value: open.length, label: "open roles" },
+    { value: employers.length, label: "employers" },
+    { value: getUniversities().length, label: "universities" },
+    ...(medianSalary
+      ? [{ value: `£${Math.round(medianSalary / 1000)}k`, label: "typical salary" }]
+      : []),
+  ];
 
   return (
     <div className="space-y-16">
@@ -60,12 +66,16 @@ export default function HomePage() {
             className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-[13px] text-muted-foreground transition-colors hover:border-foreground/15 hover:text-foreground"
           >
             <HeartHandshakeIcon className="size-3.5 text-primary" aria-hidden />
-            Open source &amp; free
+            Free, open source, no sign-up
             <ArrowRightIcon className="size-3.5" aria-hidden />
           </Link>
           <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-5xl">
-            The most complete and reliable degree apprenticeship site
+            Free degree apprenticeship platform
           </h1>
+          <p className="mx-auto max-w-xl text-lg text-balance text-muted-foreground">
+            Every Level 6 and 7 degree apprenticeship in the UK, with
+            salaries, closing dates and entry requirements in one place.
+          </p>
         </div>
 
         <div className="space-y-4">
@@ -96,32 +106,30 @@ export default function HomePage() {
               <span className="hidden sm:inline">Search</span>
             </Button>
           </form>
-        </div>
-      </section>
-
-      <section aria-labelledby="sectors" className="space-y-4">
-        <h2 id="sectors" className="text-xl font-semibold tracking-tight">
-          Browse by sector
-        </h2>
-        <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-3">
-          {sectors.map((s) => (
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
             <Link
-              key={s.name}
-              href={`/roles?sector=${encodeURIComponent(s.name)}`}
-              className="group flex min-w-0 items-center gap-2.5 rounded-xl border bg-card px-3 py-3 transition-colors hover:border-foreground/15 hover:bg-muted/40 sm:gap-3 sm:px-4 sm:py-3.5"
+              href="/roles"
+              className="flex items-center gap-1 font-medium text-primary hover:underline"
             >
-              <span className="hidden size-8 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-primary min-[400px]:flex">
-                <SectorIcon sector={s.name} className="size-4" />
-              </span>
-              <span className="min-w-0 flex-1 text-sm leading-tight font-medium transition-colors group-hover:text-primary sm:text-base">
-                {s.name}
-              </span>
-              <span className="text-sm text-muted-foreground tabular-nums">
-                {s.count}
-              </span>
+              Browse all {open.length} roles
+              <ArrowRightIcon className="size-4" aria-hidden />
             </Link>
-          ))}
+          </div>
         </div>
+
+        <dl className="mx-auto grid max-w-2xl grid-cols-2 gap-y-4 pt-2 sm:grid-cols-4">
+          {stats.map((s) => (
+            <div key={s.label} className="space-y-0.5">
+              <dt className="sr-only">{s.label}</dt>
+              <dd className="text-2xl font-semibold tracking-tight tabular-nums">
+                {s.value}
+              </dd>
+              <dd className="text-sm text-muted-foreground" aria-hidden>
+                {s.label}
+              </dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section aria-labelledby="closing" className="space-y-4">
@@ -139,58 +147,17 @@ export default function HomePage() {
         <ClosingSoon roles={upcoming} />
       </section>
 
-      <Link
-        href="/tools"
-        className="group flex flex-col gap-3 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40 sm:flex-row sm:items-center sm:justify-between"
-      >
-        <span className="space-y-1">
-          <span className="block font-semibold tracking-tight transition-colors group-hover:text-primary">
-            Free tools to help you apply
-          </span>
-          <span className="block text-sm text-muted-foreground">
-            Company and university hubs, CV and cover letter builders,
-            practice tests, interview practice and more. No account needed.
-          </span>
-        </span>
-        <span className="flex shrink-0 items-center gap-1 text-sm font-medium text-primary">
-          See all tools <ArrowRightIcon className="size-4" aria-hidden />
-        </span>
-      </Link>
-
-      <section className="grid gap-6 rounded-xl border bg-card p-6 md:grid-cols-3 md:p-10">
-        {PROMISES.map(({ icon: Icon, title, body }) => (
-          <div key={title} className="space-y-2">
-            <Icon className="size-5 text-primary" aria-hidden />
-            <h3 className="font-semibold">{title}</h3>
-            <p className="text-sm text-muted-foreground">{body}</p>
-          </div>
-        ))}
-      </section>
-
-      <section className="mx-auto max-w-2xl space-y-4 text-center">
-        <h2 className="text-2xl font-semibold tracking-tight">
-          Know a role we&apos;re missing?
+      <section id="tools" aria-labelledby="tools-title" className="scroll-mt-16 space-y-4">
+        <h2 id="tools-title" className="text-xl font-semibold tracking-tight">
+          Free tools
         </h2>
-        <p className="text-muted-foreground">
-          Anyone can add or correct a listing, with no coding needed.
-          That&apos;s how the directory stays complete and accurate.
-        </p>
-        <div className="flex flex-wrap justify-center gap-2">
-          <Button
-            nativeButton={false}
-            render={<Link href="/about#contribute" />}
-          >
-            Add a role
-          </Button>
-          <Button
-            variant="outline"
-            nativeButton={false}
-            render={<Link href="/roles" />}
-          >
-            Browse roles
-          </Button>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {ALL_TOOLS.map((tool) => (
+            <ToolCard key={tool.href} {...tool} />
+          ))}
         </div>
       </section>
+
     </div>
   );
 }

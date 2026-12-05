@@ -4,7 +4,7 @@ import { site } from "@/config/site";
 import { getGuides } from "@/lib/guides";
 import { getEmployers, getRoles, getUniversities } from "@/lib/roles";
 import { PLAYABLE } from "@/lib/games";
-import { TESTS } from "@/lib/tests";
+import { CATEGORY_PATHS, TESTS, testPath } from "@/lib/tests";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${site.url}${path}`;
@@ -32,16 +32,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/insights"), changeFrequency: "weekly", priority: 0.7 },
     { url: url("/ai"), changeFrequency: "monthly", priority: 0.5 },
     { url: url("/cv"), changeFrequency: "monthly", priority: 0.7 },
-    ...["/tools", "/cover-letter", "/interview", "/coach", "/tests/personality"].map((p) => ({
+    ...["/cover-letter", "/interview", "/coach", "/personality"].map((p) => ({
       url: url(p),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
-    { url: url("/tests"), changeFrequency: "monthly", priority: 0.8 },
-    ...TESTS.map((t) => ({ url: url(`/tests/${t.slug}`), changeFrequency: "monthly" as const, priority: 0.6 })),
-    { url: url("/tests/games"), changeFrequency: "monthly", priority: 0.7 },
-    { url: url("/tests/games/full"), changeFrequency: "monthly", priority: 0.5 },
-    ...PLAYABLE.map((g) => ({ url: url(`/tests/games/${g.slug}`), changeFrequency: "monthly" as const, priority: 0.5 })),
+    ...Object.values(CATEGORY_PATHS).map((p) => ({ url: url(p), changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...TESTS.map((t) => ({ url: url(testPath(t)), changeFrequency: "monthly" as const, priority: 0.6 })),
+    { url: url("/arctic-shores"), changeFrequency: "monthly", priority: 0.7 },
+    { url: url("/arctic-shores/full"), changeFrequency: "monthly", priority: 0.5 },
+    ...PLAYABLE.map((g) => ({ url: url(`/arctic-shores/${g.slug}`), changeFrequency: "monthly" as const, priority: 0.5 })),
     ...["/about"].map((p) => ({ url: url(p), changeFrequency: "monthly" as const, priority: 0.3 })),
   ];
 }

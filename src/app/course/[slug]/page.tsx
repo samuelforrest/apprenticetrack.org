@@ -145,7 +145,8 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
             <h2 id="tools-aside" className="font-semibold">Free tools</h2>
             <ul className="space-y-2">
               {[
-                ["/tests", "Practice tests"],
+                ["/situational-judgement", "Situational judgement tests"],
+                ["/numerical-reasoning", "Numerical reasoning tests"],
                 ["/interview", "Video interview practice"],
                 ["/cv", "CV builder and check"],
                 ["/cover-letter", "Cover letter builder"],

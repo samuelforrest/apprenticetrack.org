@@ -11,7 +11,7 @@ import { getGuide, getGuides } from "@/lib/guides";
 import { getExportedRoles } from "@/lib/export";
 import { getRoles } from "@/lib/roles";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
-import { TESTS } from "@/lib/tests";
+import { TESTS, testPath } from "@/lib/tests";
 import type { Role } from "@/lib/types";
 
 const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's), plus a free course and practice tests for applicants.
@@ -156,7 +156,7 @@ export function createServer() {
     async () =>
       json({
         guides: getGuides().map((g) => ({ slug: g.slug, title: g.title, description: g.description, type: g.type, url: `${site.url}/course/${g.slug}` })),
-        practiceTests: TESTS.map((t) => ({ title: t.title, category: t.category, questions: t.questions.length, url: `${site.url}/tests/${t.slug}` })),
+        practiceTests: TESTS.map((t) => ({ title: t.title, category: t.category, questions: t.questions.length, url: `${site.url}${testPath(t)}` })),
         cvBuilder: `${site.url}/cv`,
       }),
   );

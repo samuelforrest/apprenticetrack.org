@@ -8,10 +8,10 @@ import { Button } from "@/components/ui/button";
 import { FULL_RUN, GAMES, progressKey, type GameKind } from "@/lib/games";
 
 export const metadata: Metadata = {
-  title: "Game-based assessment practice",
+  title: "Arctic Shores practice: free game-based assessment practice",
   description:
     "Free practice for game-based assessments like Arctic Shores: balloon risk, arrows, tile sequence, faces, code lock, tickets and more. No sign-up.",
-  alternates: { canonical: "/tests/games" },
+  alternates: { canonical: "/arctic-shores" },
 };
 
 const GROUPS: { kind: GameKind; label: string; description: string }[] = [
@@ -31,10 +31,10 @@ export default function GamesPage() {
   return (
     <PageShell>
       <PageHeader
-        title="Game-based assessments"
+        title="Arctic Shores practice"
         description="Some employers send short browser games instead of (or as well as) traditional tests. Arctic Shores is the best-known provider. Practise every common task type here, one at a time or as a full run."
         actions={
-          <Button size="lg" nativeButton={false} render={<Link href="/tests/games/full" />}>
+          <Button size="lg" nativeButton={false} render={<Link href="/arctic-shores/full" />}>
             <PlayIcon data-icon="inline-start" /> Full assessment ({FULL_RUN.length} tasks)
           </Button>
         }
@@ -53,7 +53,7 @@ export default function GamesPage() {
               {GAMES.filter((g) => g.kind === group.kind).map((g) => (
                 <li key={g.slug}>
                   <Link
-                    href={g.href ?? `/tests/games/${g.slug}`}
+                    href={g.href ?? `/arctic-shores/${g.slug}`}
                     className="group flex items-center gap-3 rounded-lg px-2 py-3 transition-colors hover:bg-muted/50"
                   >
                     <div className="min-w-0 flex-1">

@@ -40,9 +40,10 @@ export const MODULES: Module[] = [
     summary: "Reasoning tests, situational judgement, games and personality questionnaires.",
     lessons: [{ slug: "online-assessments" }, { slug: "personality-questionnaires" }],
     practice: [
-      { href: "/tests", label: "Take a practice test" },
-      { href: "/tests/personality", label: "Try the personality questionnaire" },
-      { href: "/tests/games", label: "Play the assessment games" },
+      { href: "/situational-judgement", label: "Take a situational judgement test" },
+      { href: "/numerical-reasoning", label: "Try numerical reasoning" },
+      { href: "/personality", label: "Try the personality questionnaire" },
+      { href: "/arctic-shores", label: "Play the assessment games" },
     ],
   },
   {

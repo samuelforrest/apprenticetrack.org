@@ -11,17 +11,17 @@ export function generateStaticParams() {
   return PLAYABLE.map((g) => ({ slug: g.slug }));
 }
 
-export async function generateMetadata({ params }: PageProps<"/tests/games/[slug]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/arctic-shores/[slug]">): Promise<Metadata> {
   const game = getGame((await params).slug);
   if (!game) return {};
   return {
     title: `${game.title}: free game-based assessment practice`,
     description: `${game.description} Practise for game-based assessments like Arctic Shores. Measures: ${game.measures.toLowerCase()}.`,
-    alternates: { canonical: `/tests/games/${game.slug}` },
+    alternates: { canonical: `/arctic-shores/${game.slug}` },
   };
 }
 
-export default async function GamePage({ params }: PageProps<"/tests/games/[slug]">) {
+export default async function GamePage({ params }: PageProps<"/arctic-shores/[slug]">) {
   const { slug } = await params;
   if (!getGame(slug)) notFound();
   return <GameShell slug={slug} />;
