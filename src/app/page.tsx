@@ -6,7 +6,6 @@ import {
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { ClosingSoon } from "@/components/roles/closing-soon";
 import { ToolCard } from "@/components/tools/tool-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -15,7 +14,6 @@ import {
   getEmployers,
   getRoles,
   getUniversities,
-  toSummary,
 } from "@/lib/roles";
 import { ALL_TOOLS } from "@/lib/tools";
 
@@ -31,14 +29,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const roles = getRoles();
-  // Send the browser only the next 50 deadlines as of this build; it then picks
-  // the ones still open today. Keeps the home page small as listings grow.
   const buildDay = new Date().toISOString().slice(0, 10);
-  const upcoming = roles
-    .filter((o) => o.closes && o.closes >= buildDay)
-    .sort((a, b) => a.closes!.localeCompare(b.closes!))
-    .slice(0, 50)
-    .map(toSummary);
   const open = roles.filter((o) => !o.closes || o.closes >= buildDay);
   const employers = getEmployers();
   const salaries = open
@@ -130,21 +121,6 @@ export default function HomePage() {
             </div>
           ))}
         </dl>
-      </section>
-
-      <section aria-labelledby="closing" className="space-y-4">
-        <div className="flex items-end justify-between gap-4">
-          <h2 id="closing" className="text-xl font-semibold tracking-tight">
-            Closing soon
-          </h2>
-          <Link
-            href="/roles"
-            className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
-          >
-            View all <ArrowRightIcon className="size-4" />
-          </Link>
-        </div>
-        <ClosingSoon roles={upcoming} />
       </section>
 
       <section id="tools" aria-labelledby="tools-title" className="scroll-mt-16 space-y-4">

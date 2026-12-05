@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/insights"), changeFrequency: "weekly", priority: 0.7 },
     { url: url("/ai"), changeFrequency: "monthly", priority: 0.5 },
     { url: url("/cv"), changeFrequency: "monthly", priority: 0.7 },
-    ...["/cover-letter", "/interview", "/coach", "/personality"].map((p) => ({
+    ...["/deadline-calendar", "/open-data", "/cover-letter", "/interview", "/coach", "/personality"].map((p) => ({
       url: url(p),
       changeFrequency: "monthly" as const,
       priority: 0.7,
