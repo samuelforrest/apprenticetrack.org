@@ -1,3 +1,5 @@
+import type { LayoutId } from "@/lib/cv/layouts";
+
 // The CV builder's data. It only exists while the page is open; nothing is saved or sent to a server.
 
 export type CvEntry = {
@@ -26,6 +28,8 @@ export type CvSection =
 
 export type Cv = {
   version: 1;
+  /** Defaults to "classic". */
+  layout?: LayoutId;
   name: string;
   headline: string;
   email: string;

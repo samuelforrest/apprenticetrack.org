@@ -1,4 +1,4 @@
-import { ArrowRightIcon, ExternalLinkIcon, FlagIcon, PencilIcon } from "lucide-react";
+import { ArrowRightIcon, ExternalLinkIcon, FlagIcon, MailIcon, MessageCircleIcon, PencilIcon, VideoIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -189,6 +189,22 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         </div>
 
         <aside className="space-y-4">
+          <div className="space-y-3 rounded-2xl border p-5 text-sm">
+            <h2 className="font-semibold">Prepare your application</h2>
+            <Link href={`/cover-letter?role=${o.id}`} className="flex items-center gap-1.5 text-primary">
+              <MailIcon className="size-4" /> Write a cover letter for this role
+            </Link>
+            <Link href={`/coach?role=${o.id}`} className="flex items-center gap-1.5 text-primary">
+              <MessageCircleIcon className="size-4" /> Mock interview with an AI coach
+            </Link>
+            <Link href="/interview" className="flex items-center gap-1.5 text-primary">
+              <VideoIcon className="size-4" /> Practise a video interview
+            </Link>
+            <p className="text-muted-foreground">
+              Save the role to track your application, or follow{" "}
+              <Link href="/course" className="text-primary">the free course</Link>.
+            </p>
+          </div>
           <div className="space-y-3 rounded-2xl border p-5 text-sm">
             <h2 className="font-semibold">Source and accuracy</h2>
             <p className="text-muted-foreground">

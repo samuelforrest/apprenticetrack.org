@@ -13,12 +13,15 @@ import {
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
+import { CvInsight } from "@/components/cv/cv-insight";
 import { CvPreview } from "@/components/cv/cv-preview";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { exampleCv, newEntry, SECTION_PRESETS } from "@/lib/cv/template";
+import type { Rewrite } from "@/lib/cv/insight";
+import { LAYOUTS } from "@/lib/cv/layouts";
+import { EXAMPLES, exampleCv, newEntry, SECTION_PRESETS } from "@/lib/cv/template";
 import type { Cv, CvEntry, CvSection } from "@/lib/cv/types";
 import { cn } from "@/lib/utils";
 
@@ -35,7 +38,7 @@ export function CvBuilder() {
 
   // Edits are lost on reload, so ask before leaving once the CV has been changed.
   useEffect(() => {
-    if (cv === exampleCv) return;
+    if (EXAMPLES.some((e) => e.cv === cv)) return;
     const warn = (e: BeforeUnloadEvent) => e.preventDefault();
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
@@ -44,6 +47,27 @@ export function CvBuilder() {
   const onPagesChange = useCallback((n: number) => setPages(n), []);
 
   const set = (patch: Partial<Cv>) => setCv((prev) => ({ ...prev, ...patch }));
+  const startFrom = (example: Cv) => {
+    const edited = !EXAMPLES.some((e) => e.cv === cv);
+    if (edited && !window.confirm("Replace your CV with this starting point? Your changes will be lost.")) return;
+    setCv({ ...example, layout: cv.layout });
+  };
+  const applyRewrite = (r: Rewrite) =>
+    setCv((prev) => ({
+      ...prev,
+      sections: prev.sections.map((s) =>
+        s.id === r.sectionId && s.kind === "entries"
+          ? {
+              ...s,
+              entries: s.entries.map((e) =>
+                e.id === r.entryId
+                  ? { ...e, bullets: e.bullets.split("\n").map((l) => (l.trim() === r.original ? r.suggestion! : l)).join("\n") }
+                  : e,
+              ),
+            }
+          : s,
+      ),
+    }));
   const updateSection = (id: string, patch: Partial<CvSection>) =>
     setCv((prev) => ({ ...prev, sections: prev.sections.map((s) => (s.id === id ? ({ ...s, ...patch } as CvSection) : s)) }));
   const moveSection = (index: number, by: -1 | 1) =>
@@ -73,7 +97,7 @@ export function CvBuilder() {
       <div className="space-y-4">
         <PageHeader
           title="CV builder"
-          description="Start from our example of a strong school-leaver CV and make it yours, then download it as a PDF. Nothing is saved or uploaded, so download before you leave the page."
+          description="Start from an example of a strong school-leaver CV for your route, pick a layout and make it yours. The CV check scores it out of 100 and suggests rewrites as you type. Nothing is saved or uploaded, so download before you leave the page."
           actions={
             <Button size="lg" onClick={downloadPdf} disabled={downloading}>
               {downloading ? <LoaderCircleIcon className="animate-spin" data-icon="inline-start" /> : <DownloadIcon data-icon="inline-start" />}
@@ -108,6 +132,44 @@ export function CvBuilder() {
 
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
           <div className={cn("space-y-4", view === "preview" && "hidden lg:block")}>
+            <Panel title="Starting point and layout" hint="Examples are written for the most common degree apprenticeship routes. Every layout is a single column that applicant tracking systems can read.">
+              <div className="space-y-3">
+                <div className="flex flex-wrap gap-2" role="group" aria-label="Start from an example">
+                  {EXAMPLES.map((e) => (
+                    <Button
+                      key={e.id}
+                      size="sm"
+                      variant={cv.name === e.cv.name && cv.headline === e.cv.headline ? "secondary" : "outline"}
+                      onClick={() => startFrom(e.cv)}
+                    >
+                      {e.label}
+                    </Button>
+                  ))}
+                </div>
+                <div className="grid gap-2 sm:grid-cols-3" role="radiogroup" aria-label="Layout">
+                  {LAYOUTS.map((l) => {
+                    const active = (cv.layout ?? "classic") === l.id;
+                    return (
+                      <button
+                        key={l.id}
+                        type="button"
+                        role="radio"
+                        aria-checked={active}
+                        onClick={() => set({ layout: l.id })}
+                        className={cn(
+                          "rounded-lg border p-3 text-left text-sm transition-colors hover:border-primary/50",
+                          active && "border-primary bg-primary/10",
+                        )}
+                      >
+                        <span className="font-medium">{l.label}</span>
+                        <span className="block text-xs text-muted-foreground">{l.description}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </Panel>
+
             <Panel title="Your details" hint="Name, phone, email and town are enough. Leave out your photo, date of birth and full address.">
               <div className="grid gap-3 sm:grid-cols-2">
                 <Field label="Full name" value={cv.name} onChange={(v) => set({ name: v })} className="sm:col-span-2" />
@@ -155,6 +217,7 @@ export function CvBuilder() {
           </div>
 
           <div className={cn("space-y-3 lg:sticky lg:top-16", view === "edit" && "hidden lg:block")}>
+            <CvInsight cv={cv} pages={pages} onApply={applyRewrite} />
             <div className="flex items-center justify-between gap-3 text-sm">
               <span className="font-medium">Preview</span>
               <span className={cn("tabular-nums", pages > 1 ? "text-destructive" : "text-muted-foreground")}>

@@ -32,7 +32,12 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 - [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
 - [Practice tests](${url("/tests")})
 - [Game-based assessment practice](${url("/tests/games")})
-- [CV builder](${url("/cv")})
+- [CV builder and CV check](${url("/cv")})
+- [Cover letter builder](${url("/cover-letter")})
+- [Video interview practice](${url("/interview")})
+- [Personality questionnaire practice](${url("/tests/personality")})
+- [Career coach prompts for AI assistants](${url("/coach")})
+- [Free course: every stage of applying](${url("/course")})
 - [Guides](${url("/guides")})
 - [Salaries and trends](${url("/insights")}): salary, sector, location and closing-date statistics from every listing, with cited national figures
 - [About](${url("/about")})

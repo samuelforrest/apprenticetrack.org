@@ -18,5 +18,7 @@ Order matters: each step should be pulling its weight before the next starts.
 ## Later: only once students are coming back
 
 - [ ] Employer profiles and clearly labelled featured listings (the revenue model; see About)
-- [ ] CV and cover letter feedback, rate-limited, with a cost model worked out first
-- [ ] Application tracker (accounts optional; the first build was removed to keep v1 focused)
+- [x] CV check (rule-based, in the browser) and cover letter builder with checks
+- [ ] AI-written CV and interview feedback, rate-limited, with a cost model worked out first (today the career coach hands off to the user's own assistant)
+- [x] Application tracker, kept in the browser (no accounts)
+- [ ] Email alerts for saved searches (needs a mailing service and a privacy review)

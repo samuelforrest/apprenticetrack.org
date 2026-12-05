@@ -1,12 +1,15 @@
-import { ArrowLeftIcon, PencilIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowRightIcon, GraduationCapIcon, PencilIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { MarkComplete } from "@/components/course/progress";
 import { GuideCard } from "@/components/guides/guide-card";
 import { Markdown } from "@/components/markdown";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { githubEditUrl, site } from "@/config/site";
+import { COURSE_SLUGS, MODULES, nextLesson } from "@/lib/course";
 import { formatDate } from "@/lib/format";
 import { GUIDE_TYPES, getGuide, getGuides } from "@/lib/guides";
 
@@ -37,6 +40,12 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
     .filter((g) => g.slug !== guide.slug)
     .sort((a, b) => Number(b.type === guide.type) - Number(a.type === guide.type))
     .slice(0, 3);
+
+  // Guides that are lessons in the course get "Mark as complete" and a link to the next lesson.
+  const inCourse = COURSE_SLUGS.includes(guide.slug);
+  const lessonModule = MODULES.find((m) => m.lessons.some((l) => l.slug === guide.slug));
+  const nextSlug = nextLesson(guide.slug);
+  const next = nextSlug ? getGuide(nextSlug) : null;
 
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -75,6 +84,44 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
         >
           {guide.body}
         </Markdown>
+
+        {inCourse && lessonModule && (
+          <section aria-label="Course" className="space-y-4 rounded-xl border bg-card p-5">
+            <p className="flex items-center gap-2 text-sm text-muted-foreground">
+              <GraduationCapIcon className="size-4" aria-hidden />
+              <Link href="/course" className="hover:text-foreground">
+                Course
+              </Link>
+              <span aria-hidden>·</span>
+              {lessonModule.title}
+            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <MarkComplete slug={guide.slug} />
+              {next ? (
+                <Button variant="outline" nativeButton={false} render={<Link href={`/guides/${next.slug}`} />}>
+                  Next: {next.title} <ArrowRightIcon />
+                </Button>
+              ) : (
+                <Button variant="outline" nativeButton={false} render={<Link href="/course" />}>
+                  Back to the course <ArrowRightIcon />
+                </Button>
+              )}
+            </div>
+            {lessonModule.practice.length > 0 && (
+              <p className="text-sm text-muted-foreground">
+                Practise:{" "}
+                {lessonModule.practice.map((p, i) => (
+                  <span key={p.href}>
+                    {i > 0 && " · "}
+                    <Link href={p.href} className="text-primary">
+                      {p.label}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
+          </section>
+        )}
 
         <footer className="flex flex-wrap items-center justify-between gap-3 border-t pt-6 text-sm text-muted-foreground">
           <span>Spotted something out of date or wrong?</span>

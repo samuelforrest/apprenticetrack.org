@@ -21,10 +21,10 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { href: "/roles", label: "Roles" },
+  { href: "/course", label: "Course" },
   { href: "/tests", label: "Tests" },
+  { href: "/tools", label: "Tools" },
   { href: "/guides", label: "Guides" },
-  { href: "/insights", label: "Insights" },
-  { href: "/cv", label: "CV" },
   { href: "/ai", label: "AI" },
   { href: "/about", label: "About" },
 ];

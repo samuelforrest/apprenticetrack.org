@@ -14,6 +14,8 @@ export function Footer() {
           <Link href="/employers" className="hover:text-foreground">Employers</Link>
           <Link href="/universities" className="hover:text-foreground">Universities</Link>
           <Link href="/recent" className="hover:text-foreground">Recently added</Link>
+          <Link href="/insights" className="hover:text-foreground">Insights</Link>
+          <Link href="/cv" className="hover:text-foreground">CV builder</Link>
           <a href="/feed.xml" className="hover:text-foreground">RSS</a>
           <Link href="/about" className="hover:text-foreground">About</Link>
           <a href={site.repoUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">

@@ -7,11 +7,13 @@ import { useMemo, useState } from "react";
 
 import { copyText } from "@/components/ai/copy-button";
 import { RoleCard } from "@/components/roles/role-card";
+import { Tracker } from "@/components/roles/tracker";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { site } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { plural } from "@/lib/format";
+import { cn } from "@/lib/utils";
 import { hasCalendarDates, rolesCalendar } from "@/lib/ics";
 import { addSaved, clearSaved, useSaved } from "@/lib/saved";
 import type { RoleSummary } from "@/lib/types";
@@ -46,6 +48,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
   const today = useToday();
   const params = useSearchParams();
   const [copied, setCopied] = useState(false);
+  const [view, setView] = useState<"cards" | "tracker">("cards");
 
   const byId = useMemo(() => new Map(roles.map((o) => [o.id, o])), [roles]);
   const sharedIds = useMemo(
@@ -138,7 +141,23 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
             </Button>
           </div>
         ) : (
-          <Grid roles={mine} />
+          <>
+            <div className="inline-grid grid-cols-2 gap-1 rounded-lg border bg-card p-1" role="tablist" aria-label="View">
+              {(["cards", "tracker"] as const).map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  role="tab"
+                  aria-selected={view === v}
+                  onClick={() => setView(v)}
+                  className={cn("rounded-md px-4 py-1.5 text-sm text-muted-foreground", view === v && "bg-muted font-medium text-foreground")}
+                >
+                  {v === "cards" ? "Roles" : "Track applications"}
+                </button>
+              ))}
+            </div>
+            {view === "cards" ? <Grid roles={mine} /> : <Tracker roles={mine} />}
+          </>
         )}
       </section>
     </div>

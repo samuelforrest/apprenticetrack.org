@@ -3,38 +3,46 @@
 // tracking systems can read it. Keep the layout in step with cv-preview.tsx.
 import { Document, Font, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
 
+import { getLayout, type Layout } from "@/lib/cv/layouts";
 import { contactLine, lines, visibleSections, type Cv } from "@/lib/cv/types";
 
 // Never split words with hyphens at line ends.
 Font.registerHyphenationCallback((word) => [word]);
 
-const styles = StyleSheet.create({
-  page: { paddingVertical: 36, paddingHorizontal: 42, fontFamily: "Helvetica", fontSize: 9.5, lineHeight: 1.35, color: "#111" },
-  name: { fontFamily: "Helvetica-Bold", fontSize: 20, lineHeight: 1.1 },
-  headline: { fontSize: 10.5, marginTop: 3, color: "#333" },
-  contact: { fontSize: 9, marginTop: 4, color: "#444" },
-  section: { marginTop: 12 },
-  heading: {
-    fontFamily: "Helvetica-Bold",
-    fontSize: 10.5,
-    textTransform: "uppercase",
-    letterSpacing: 0.6,
-    paddingBottom: 2,
-    marginBottom: 5,
-    borderBottomWidth: 0.75,
-    borderBottomColor: "#999",
-  },
-  entry: { marginBottom: 6 },
-  entryTop: { flexDirection: "row", justifyContent: "space-between", gap: 8 },
-  entryTitle: { fontFamily: "Helvetica-Bold", flex: 1 },
-  dates: { color: "#444" },
-  organisation: { fontFamily: "Helvetica-Oblique", color: "#333" },
-  bullet: { flexDirection: "row", marginTop: 1.5 },
-  bulletDot: { width: 10 },
-  bulletText: { flex: 1 },
-});
+function makeStyles(l: Layout) {
+  return StyleSheet.create({
+    page: { paddingVertical: l.paddingY, paddingHorizontal: l.paddingX, fontFamily: "Helvetica", fontSize: l.base, lineHeight: 1.35, color: "#111" },
+    name: { fontFamily: "Helvetica-Bold", fontSize: l.name, lineHeight: 1.1, color: l.accent },
+    headline: { fontSize: l.headline, marginTop: 3, color: "#333" },
+    contact: { fontSize: l.contact, marginTop: 4, color: "#444" },
+    section: { marginTop: l.sectionGap },
+    heading:
+      l.headingStyle === "rule"
+        ? {
+            fontFamily: "Helvetica-Bold",
+            fontSize: l.heading,
+            textTransform: "uppercase",
+            letterSpacing: 0.6,
+            paddingBottom: 2,
+            marginBottom: 5,
+            borderBottomWidth: 0.75,
+            borderBottomColor: "#999",
+          }
+        : { fontFamily: "Helvetica-Bold", fontSize: l.heading, color: l.accent, marginBottom: 4 },
+    entry: { marginBottom: l.entryGap },
+    entryTop: { flexDirection: "row", justifyContent: "space-between", gap: 8 },
+    entryTitle: { fontFamily: "Helvetica-Bold", flex: 1 },
+    dates: { color: "#444" },
+    organisation: { fontFamily: "Helvetica-Oblique", color: "#333" },
+    bullet: { flexDirection: "row", marginTop: 1.5 },
+    bulletDot: { width: 10 },
+    bulletText: { flex: 1 },
+  });
+}
 
-function Bullets({ items }: { items: string[] }) {
+type Styles = ReturnType<typeof makeStyles>;
+
+function Bullets({ items, styles }: { items: string[]; styles: Styles }) {
   return items.map((item, i) => (
     <View key={i} style={styles.bullet} wrap={false}>
       <Text style={styles.bulletDot}>•</Text>
@@ -44,6 +52,7 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 export function CvDocument({ cv }: { cv: Cv }) {
+  const styles = makeStyles(getLayout(cv.layout));
   return (
     <Document title={cv.name ? `${cv.name} CV` : "CV"} author={cv.name} creator="ApprenticeTrack CV builder">
       <Page size="A4" style={styles.page}>
@@ -57,7 +66,7 @@ export function CvDocument({ cv }: { cv: Cv }) {
               {section.title}
             </Text>
             {section.kind === "text" && <Text>{section.body}</Text>}
-            {section.kind === "list" && <Bullets items={lines(section.items)} />}
+            {section.kind === "list" && <Bullets items={lines(section.items)} styles={styles} />}
             {section.kind === "entries" &&
               section.entries.map((e) => (
                 <View key={e.id} style={styles.entry} wrap={false}>
@@ -68,7 +77,7 @@ export function CvDocument({ cv }: { cv: Cv }) {
                   {(e.organisation.trim() || e.location.trim()) && (
                     <Text style={styles.organisation}>{[e.organisation, e.location].filter((s) => s.trim()).join(", ")}</Text>
                   )}
-                  <Bullets items={lines(e.bullets)} />
+                  <Bullets items={lines(e.bullets)} styles={styles} />
                 </View>
               ))}
           </View>
