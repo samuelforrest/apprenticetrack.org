@@ -72,6 +72,7 @@ export function BarList({
             <span className="flex items-center gap-2">
               <span
                 tabIndex={0}
+                role="img"
                 aria-label={`${r.label}: ${r.display}${r.detail ? `, ${r.detail}` : ""}`}
                 className="group relative block h-5 max-h-6 rounded-r-[4px] outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 style={{ width: `${Math.max(1.5, ((r.value - min) / (max - min)) * 100) * 0.85}%` }}
@@ -120,6 +121,7 @@ export function Columns({
               {i === peak && <span className="mb-1 text-xs font-medium whitespace-nowrap tabular-nums">{b.display}</span>}
               <span
                 tabIndex={0}
+                role="img"
                 aria-label={`${b.label}: ${b.display}`}
                 className="group relative block w-full max-w-6 rounded-t-[4px] bg-primary outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 style={{ height: `${(b.value / max) * 80}%`, minHeight: b.value ? 2 : 0 }}

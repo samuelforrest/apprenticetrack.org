@@ -104,7 +104,7 @@ export function PersonalityQuestionnaire() {
           </span>
           <span className="text-muted-foreground">Keys 1 to 5 answer</span>
         </div>
-        <div className="h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+        <div className="h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Questionnaire progress" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
           <div className="h-full bg-primary transition-[width]" style={{ width: `${progress}%` }} />
         </div>
       </div>

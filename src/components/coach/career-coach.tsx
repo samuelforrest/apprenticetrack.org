@@ -92,7 +92,7 @@ export function CareerCoach({ roles }: { roles: CoachRole[] }) {
 
         <div className="space-y-3 lg:sticky lg:top-16">
           <p className="font-medium">4. Open it in your assistant</p>
-          <pre className="max-h-80 overflow-y-auto rounded-xl border bg-muted/40 p-4 text-xs whitespace-pre-wrap">{prompt}</pre>
+          <pre tabIndex={0} aria-label="Your prompt" className="max-h-80 overflow-y-auto rounded-xl border bg-muted/40 p-4 text-xs whitespace-pre-wrap">{prompt}</pre>
           {missingRole && <p className="text-sm text-amber-500">Choose a role first: this kind of coaching is about a specific application.</p>}
           <div className="flex flex-wrap gap-2">
             {ASSISTANTS.map((a) => (

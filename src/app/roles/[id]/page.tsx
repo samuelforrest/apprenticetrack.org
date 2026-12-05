@@ -32,9 +32,12 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
     o.locations.length ? o.locations.slice(0, 3).join(", ") : null,
     o.closes ? `closes ${formatDate(o.closes)}` : null,
   ].filter(Boolean);
+  // Some employers list the same role in several cities: add the city so each page's title is unique.
+  const sameTitle = getRoles().filter((r) => r.company === o.company && r.title === o.title).length > 1;
+  const place = sameTitle && o.locations.length ? `, ${o.locations[0]}` : "";
   return {
-    title: `${o.title} at ${o.company}`,
-    description: `Level ${o.level} degree apprenticeship at ${o.company}${bits.length ? `: ${bits.join(" · ")}` : ""}. Free on ${site.name}.`,
+    title: `${o.title} at ${o.company}${place}`,
+    description: `${o.title}: Level ${o.level} degree apprenticeship at ${o.company}${bits.length ? `: ${bits.join(" · ")}` : ""}. Free on ${site.name}.`,
     alternates: { canonical: `/roles/${o.id}` },
   };
 }

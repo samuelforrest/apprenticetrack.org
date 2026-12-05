@@ -1,6 +1,6 @@
 "use client";
 
-import { BookmarkIcon, SearchIcon, XIcon } from "lucide-react";
+import { BookmarkIcon, ChevronDownIcon, SearchIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
@@ -10,7 +10,6 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { matchesFilters, parseFilters } from "@/lib/filter";
@@ -28,6 +27,8 @@ const SORTS = [
 
 type Option = { value: string; label: string };
 
+// A real <select>, so phones show their own picker (the iOS wheel, Android's sheet) and
+// desktops their own menu. Styled to match the other inputs; the menu itself is the system's.
 function FilterSelect({
   label,
   value,
@@ -40,18 +41,25 @@ function FilterSelect({
   onChange: (value: string) => void;
 }) {
   return (
-    <Select items={options} value={value} onValueChange={(v) => onChange((v as string | null) ?? options[0].value)}>
-      <SelectTrigger className="w-full min-w-0" aria-label={label}>
-        <SelectValue className="block min-w-0 truncate" />
-      </SelectTrigger>
-      <SelectContent>
+    <div className="relative min-w-0">
+      <select
+        aria-label={label}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        // text-base on phones stops iOS zooming in when the picker opens.
+        className="h-9 w-full min-w-0 cursor-pointer appearance-none truncate rounded-lg border border-input bg-transparent py-1 pr-8 pl-2.5 text-base transition-colors outline-none hover:bg-input/50 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:h-8 md:text-sm dark:bg-input/30"
+      >
         {options.map((o) => (
-          <SelectItem key={o.value} value={o.value}>
+          <option key={o.value} value={o.value}>
             {o.label}
-          </SelectItem>
+          </option>
         ))}
-      </SelectContent>
-    </Select>
+      </select>
+      <ChevronDownIcon
+        className="pointer-events-none absolute top-1/2 right-2.5 size-4 -translate-y-1/2 text-muted-foreground"
+        aria-hidden
+      />
+    </div>
   );
 }
 
@@ -248,11 +256,14 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
           </div>
         </div>
       ) : (
+        <section aria-labelledby="results-heading">
+        <h2 id="results-heading" className="sr-only">Results</h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
           {results.map((o) => (
             <RoleCard key={o.id} role={o} date={sort === "opened" ? "opens" : "closes"} />
           ))}
         </div>
+        </section>
       )}
     </div>
   );

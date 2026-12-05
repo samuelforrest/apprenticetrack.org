@@ -40,7 +40,7 @@ export function CourseProgress({ total }: { total: string[] }) {
         </span>
         <span className="text-muted-foreground tabular-nums">{pct}%</span>
       </div>
-      <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+      <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Course progress" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
         <div className="h-full bg-primary transition-[width]" style={{ width: `${pct}%` }} />
       </div>
     </div>

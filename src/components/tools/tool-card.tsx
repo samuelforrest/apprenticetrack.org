@@ -1,9 +1,10 @@
 import { ChevronRightIcon } from "lucide-react";
 import Link from "next/link";
 
+import { Badge } from "@/components/ui/badge";
 import type { Tool } from "@/lib/tools";
 
-export function ToolCard({ href, title, description, icon: Icon, external }: Tool) {
+export function ToolCard({ href, title, description, icon: Icon, external, beta }: Tool) {
   const className =
     "group flex items-center gap-3 rounded-xl border bg-card p-4 transition-colors hover:bg-muted/50";
   const body = (
@@ -12,6 +13,11 @@ export function ToolCard({ href, title, description, icon: Icon, external }: Too
         <Icon className="size-[18px]" aria-hidden />
       </span>
       <span className="min-w-0 flex-1 font-semibold tracking-tight group-hover:text-primary">{title}</span>
+      {beta && (
+        <Badge variant="outline" className="shrink-0 border-amber-400/30 bg-amber-400/10 text-amber-300">
+          Beta
+        </Badge>
+      )}
       <ChevronRightIcon className="size-4 shrink-0 text-muted-foreground group-hover:text-primary" aria-hidden />
     </>
   );
