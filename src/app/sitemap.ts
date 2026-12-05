@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { site } from "@/config/site";
 import { getGuides } from "@/lib/guides";
-import { getEmployers, getRoles } from "@/lib/roles";
+import { getRoles } from "@/lib/roles";
 import { PLAYABLE } from "@/lib/games";
 import { QUESTIONNAIRES } from "@/lib/personality";
 import { CATEGORY_PATHS, TESTS, testPath } from "@/lib/tests";
@@ -19,8 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     { url: url("/recent"), changeFrequency: "daily", priority: 0.8 },
-    { url: url("/employers"), changeFrequency: "weekly", priority: 0.8 },
-    ...getEmployers().map((g) => ({ url: url(`/employers/${g.slug}`), changeFrequency: "weekly" as const, priority: 0.6 })),
     { url: url("/course"), changeFrequency: "weekly", priority: 0.8 },
     ...getGuides().map((g) => ({
       url: url(`/course/${g.slug}`),

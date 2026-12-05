@@ -35,8 +35,11 @@ const nextConfig: NextConfig = {
       { source: "/universities/:slug*", destination: "/roles", permanent: true },
       // Tools are listed on the home page.
       { source: "/tools", destination: "/#tools", permanent: false },
-      { source: "/contribute", destination: "/about#contribute", permanent: true },
+      { source: "/contribute", destination: "https://github.com/samuelforrest/apprenticetrack.org/blob/main/CONTRIBUTING.md", permanent: false },
       { source: "/apprenticeships", destination: "/roles", permanent: true },
+      // The employer pages (Company Hub) were removed.
+      { source: "/employers", destination: "/roles", permanent: true },
+      { source: "/employers/:slug*", destination: "/roles", permanent: true },
       { source: "/apprenticeships/:id", destination: "/roles/:id", permanent: true },
       // Guides became lessons in the course.
       { source: "/guides", destination: "/course", permanent: true },

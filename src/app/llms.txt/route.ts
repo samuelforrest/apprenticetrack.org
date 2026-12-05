@@ -27,7 +27,6 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 
 - [Search roles](${url("/roles")})
 - [Recently added](${url("/recent")})
-- [Employers](${url("/employers")}): every employer, each with a page of their roles
 - [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
 - [Situational judgement tests](${url("/situational-judgement")})
 - [Numerical reasoning tests](${url("/numerical-reasoning")})

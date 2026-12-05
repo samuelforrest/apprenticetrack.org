@@ -14,7 +14,6 @@ import { Button } from "@/components/ui/button";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles, getRole, toSummary } from "@/lib/roles";
-import { employerPath } from "@/lib/slug";
 import type { Role } from "@/lib/types";
 
 // Anything not pre-rendered is a real 404, not a soft one.
@@ -108,9 +107,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         <div className="min-w-0 flex-1 space-y-2">
           <h1 className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">{o.title}</h1>
           <p className="text-muted-foreground">
-            <Link href={employerPath(o.company)} className="hover:text-foreground hover:underline">
-              {o.company}
-            </Link>
+            {o.company}
           </p>
           <div className="flex flex-wrap gap-1.5">
             <Badge variant="secondary">Level {o.level}</Badge>
@@ -239,7 +236,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           <div className="flex items-end justify-between gap-4">
             <h2 id="more" className="text-lg font-semibold">More from {o.company}</h2>
             <Link
-              href={employerPath(o.company)}
+              href={`/roles?q=${encodeURIComponent(o.company)}`}
               className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
             >
               All {o.company} roles <ArrowRightIcon className="size-4" />

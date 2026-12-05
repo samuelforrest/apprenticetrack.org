@@ -3,7 +3,6 @@ import {
   BarChart3Icon,
   BotIcon,
   BrainIcon,
-  Building2Icon,
   CalendarIcon,
   BookOpenTextIcon,
   ChartColumnIcon,
@@ -34,7 +33,6 @@ export type Tool = {
 /** The free tools on the home page, in display order. */
 export const ALL_TOOLS: Tool[] = [
   { href: "/roles", title: "Search Roles", description: "Every degree apprenticeship, with filters for sector, level and location.", icon: SearchIcon },
-  { href: "/employers", title: "Company Hub", description: "Every employer, with fact files and roles.", icon: Building2Icon },
   { href: "/insights", title: "Salary Insights", description: "Pay by sector and level, and where the roles are.", icon: BarChart3Icon },
   { href: "/cv", title: "CV Builder", description: "Build your CV and get it scored out of 100.", icon: FileTextIcon },
   { href: "/cover-letter", title: "Cover Letter Builder", description: "Write a tailored cover letter with live checks.", icon: MailIcon },

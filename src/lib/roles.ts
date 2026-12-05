@@ -94,7 +94,7 @@ export function getRecentRoles(): Role[] {
   );
 }
 
-/** A group of listings sharing an employer, for /employers. */
+/** A group of listings sharing an employer. */
 export type RoleGroup = {
   slug: string;
   name: string;
@@ -138,4 +138,3 @@ export function getEmployers(): RoleGroup[] {
   return employers;
 }
 
-export const getEmployer = (slug: string) => getEmployers().find((g) => g.slug === slug) ?? null;
