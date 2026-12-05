@@ -43,10 +43,6 @@ tips:
 sources:
   - title: "Lloyds Banking Group 2025 results (RNS)"
     url: "https://www.investegate.co.uk/announcement/rns/lloyds-banking-group--lloy/2025-results-/9392603"
-  - title: "Scottish Widows 2025 results"
-    url: "https://www.scottishwidows.co.uk/about-us/media-centre/press-releases/scottish-widows-powers-up-profit.html"
-  - title: "Apprenticeships: the application process"
-    url: "https://lloydsbankinggrouptalent.com/our-opportunities/apprenticeships/the-application-process/"
   - title: "Apprenticeships FAQs"
     url: "https://www.lloydsbankinggrouptalent.com/our-opportunities/apprenticeships/apprenticeships-faqs/"
 last_verified: 2026-12-05
