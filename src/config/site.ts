@@ -1,6 +1,6 @@
 // The one place the brand lives. Rename the project here (and in package.json).
 export const site = {
-  name: "apprenticetrack.org",
+  name: "ApprenticeTrack",
   description:
     "A free, open-source directory of every UK degree apprenticeship, with salaries, closing dates and entry requirements. No paywalls, no ads, no sign-up.",
   // Set NEXT_PUBLIC_SITE_URL to override, e.g. once a custom domain is live.
