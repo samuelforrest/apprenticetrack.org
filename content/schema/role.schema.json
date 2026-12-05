@@ -192,6 +192,14 @@
       "pattern": "^https://",
       "description": "Official page the details were taken from."
     },
+    "added": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "When the listing was first added to the directory. Drives \"Recently added\" and the RSS feed."
+    },
     "last_verified": {
       "type": [
         "string",

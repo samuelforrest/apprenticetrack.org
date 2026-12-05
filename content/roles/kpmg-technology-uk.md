@@ -17,6 +17,7 @@ closes: null
 starts: null
 apply_url: "https://www.kpmgcareers.co.uk/apprentice/technology-engineering/technology-apprenticeship/"
 source_url: "https://www.kpmgcareers.co.uk/apprentice/technology-engineering/technology-apprenticeship/"
+added: 2026-11-20
 last_verified: 2026-11-20
 ---
 

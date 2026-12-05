@@ -1,4 +1,4 @@
-import { ExternalLinkIcon, FlagIcon, PencilIcon } from "lucide-react";
+import { ArrowRightIcon, ExternalLinkIcon, FlagIcon, PencilIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -8,11 +8,13 @@ import { AddToCalendar } from "@/components/roles/add-to-calendar";
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
 import { RoleCard } from "@/components/roles/role-card";
+import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles, getRole, toSummary } from "@/lib/roles";
+import { employerPath, universityPath } from "@/lib/slug";
 import type { Role } from "@/lib/types";
 
 // Anything not pre-rendered is a real 404, not a soft one.
@@ -103,7 +105,9 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         <div className="min-w-0 flex-1 space-y-2">
           <h1 className="text-2xl font-semibold tracking-tight text-balance md:text-3xl">{o.title}</h1>
           <p className="text-muted-foreground">
-            {o.company}
+            <Link href={employerPath(o.company)} className="hover:text-foreground hover:underline">
+              {o.company}
+            </Link>
           </p>
           <div className="flex flex-wrap gap-1.5">
             <Badge variant="secondary">Level {o.level}</Badge>
@@ -114,6 +118,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
+          <SaveButton id={o.id} title={`${o.title} at ${o.company}`} />
           <AddToCalendar id={o.id} opens={o.opens} closes={o.closes} />
           <Button nativeButton={false} render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}>
             Apply on {o.company}&apos;s site
@@ -142,7 +147,13 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             <Fact label="Duration">{o.duration ?? "Not published"}</Fact>
             {o.eligibility && <Fact label="Who can apply">{o.eligibility}</Fact>}
             {o.qualification && <Fact label="Qualification">{o.qualification}</Fact>}
-            {o.trainingProvider && <Fact label="Training provider">{o.trainingProvider}</Fact>}
+            {o.trainingProvider && (
+              <Fact label="Training provider">
+                <Link href={universityPath(o.trainingProvider)} className="text-primary hover:underline">
+                  {o.trainingProvider}
+                </Link>
+              </Fact>
+            )}
             {o.visaSponsorship !== null && (
               <Fact label="Visa sponsorship">{o.visaSponsorship ? "Available" : "Not available"}</Fact>
             )}
@@ -195,7 +206,15 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
       {moreFromCompany.length > 0 && (
         <section aria-labelledby="more" className="space-y-4">
-          <h2 id="more" className="text-lg font-semibold">More from {o.company}</h2>
+          <div className="flex items-end justify-between gap-4">
+            <h2 id="more" className="text-lg font-semibold">More from {o.company}</h2>
+            <Link
+              href={employerPath(o.company)}
+              className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
+            >
+              All {o.company} roles <ArrowRightIcon className="size-4" />
+            </Link>
+          </div>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
             {moreFromCompany.map((x) => (
               <RoleCard key={x.id} role={x} />

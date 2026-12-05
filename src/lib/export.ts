@@ -21,7 +21,7 @@ export function getExportedRoles(): ExportedRole[] {
 const CSV_COLUMNS = [
   "id", "title", "company", "level", "sectors", "locations", "workPattern", "salary", "salaryMax", "salaryNote",
   "duration", "eligibility", "qualification", "trainingProvider", "visaSponsorship", "opens", "closes", "rolling",
-  "starts", "applyUrl", "sourceUrl", "companyWebsite", "lastVerified", "url",
+  "starts", "applyUrl", "sourceUrl", "companyWebsite", "added", "lastVerified", "url",
 ] as const satisfies readonly (keyof ExportedRole)[];
 
 function csvCell(value: unknown): string {

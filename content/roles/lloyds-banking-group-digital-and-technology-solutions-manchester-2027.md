@@ -18,6 +18,7 @@ closes: 2026-12-15
 starts: null
 apply_url: "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Manchester/Digital---Technology-Solutions-Degree-Apprenticeship---Manchester_164903"
 source_url: "https://www.lloydsbankinggrouptalent.com/our-opportunities/apprenticeships/digital-technology-solutions-degree-apprenticeship-england/"
+added: 2026-11-20
 last_verified: 2026-11-20
 ---
 

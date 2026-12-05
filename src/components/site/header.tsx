@@ -1,10 +1,11 @@
 "use client";
 
-import { MenuIcon } from "lucide-react";
+import { BookmarkIcon, MenuIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
+import { SavedCount } from "@/components/roles/save-button";
 import { ShareMenu } from "@/components/site/share-menu";
 import { Button } from "@/components/ui/button";
 import {
@@ -54,6 +55,18 @@ export function Header() {
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-1">
+          <Button
+            variant="ghost"
+            size="sm"
+            className={cn("text-[13px] text-muted-foreground", isActive("/saved") && "bg-muted text-foreground")}
+            aria-label="Saved roles"
+            nativeButton={false}
+            render={<Link href="/saved" />}
+          >
+            <BookmarkIcon data-icon="inline-start" />
+            <span className="hidden sm:inline">Saved</span>
+            <SavedCount />
+          </Button>
           <ShareMenu />
           <Button
             variant="ghost"

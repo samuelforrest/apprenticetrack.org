@@ -39,11 +39,12 @@ const alarm = (trigger: string, text: string) => [
   "END:VALARM",
 ];
 
+type CalendarRole = Pick<Role, "id" | "title" | "company" | "opens" | "closes" | "rolling" | "applyUrl">;
+
 export const hasCalendarDates = (o: Pick<Role, "opens" | "closes">) => Boolean(o.opens || o.closes);
 
-export function roleCalendar(o: Role) {
+function roleEvents(o: CalendarRole, stamp: string) {
   const url = `${site.url}/roles/${o.id}`;
-  const stamp = `${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`;
   const name = `${o.company}: ${o.title}`;
 
   const event = (kind: "opens" | "closes", date: string, summary: string, detail: string, alarms: string[][]) => [
@@ -60,12 +61,7 @@ export function roleCalendar(o: Role) {
     "END:VEVENT",
   ];
 
-  const lines = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    `PRODID:-//${site.name}//Application deadlines//EN`,
-    "CALSCALE:GREGORIAN",
-    "METHOD:PUBLISH",
+  return [
     ...(o.opens
       ? event("opens", o.opens, `Applications open: ${name}`, `Applications open for ${o.title} at ${o.company}.`, [
           alarm("-PT15H", `Applications open tomorrow: ${name}`),
@@ -83,8 +79,28 @@ export function roleCalendar(o: Role) {
           ],
         )
       : []),
+  ];
+}
+
+/**
+ * One calendar holding the opening and closing dates of every role given. `name` labels the
+ * calendar when it's subscribed to (a feed) rather than imported once.
+ */
+export function rolesCalendar(roles: CalendarRole[], name?: string) {
+  const stamp = `${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`;
+  const lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    `PRODID:-//${site.name}//Application deadlines//EN`,
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+    ...(name
+      ? [`X-WR-CALNAME:${escape(name)}`, "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
+      : []),
+    ...roles.filter(hasCalendarDates).flatMap((o) => roleEvents(o, stamp)),
     "END:VCALENDAR",
   ];
-
   return `${lines.map(fold).join("\r\n")}\r\n`;
 }
+
+export const roleCalendar = (o: CalendarRole) => rolesCalendar([o]);

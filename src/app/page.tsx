@@ -1,6 +1,7 @@
 import {
   ArrowRightIcon,
   GitPullRequestIcon,
+  GraduationCapIcon,
   HeartHandshakeIcon,
   LayersIcon,
   SearchIcon,
@@ -9,10 +10,13 @@ import {
 import Link from "next/link";
 
 import { ClosingSoon } from "@/components/roles/closing-soon";
+import { CompanyLogo } from "@/components/roles/company-logo";
+import { RoleCard } from "@/components/roles/role-card";
 import { SectorIcon } from "@/components/roles/sector-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { getRoles, toSummary } from "@/lib/roles";
+import { getEmployers, getRecentRoles, getRoles, getUniversities, toSummary } from "@/lib/roles";
+import { employerPath, universityPath } from "@/lib/slug";
 import { SECTORS } from "@/lib/taxonomy";
 
 const PROMISES = [
@@ -43,6 +47,12 @@ export default function HomePage() {
     .sort((a, b) => a.closes!.localeCompare(b.closes!))
     .slice(0, 50)
     .map(toSummary);
+  const recent = getRecentRoles()
+    .filter((o) => !o.closes || o.closes >= buildDay)
+    .slice(0, 3)
+    .map(toSummary);
+  const employers = getEmployers().slice(0, 6);
+  const universities = getUniversities().slice(0, 6);
   // Sectors with listings, biggest first.
   const sectors = SECTORS.map((name) => ({
     name,
@@ -123,6 +133,68 @@ export default function HomePage() {
           </Link>
         </div>
         <ClosingSoon roles={upcoming} />
+      </section>
+
+      {recent.length > 0 && (
+        <section aria-labelledby="recent" className="space-y-4">
+          <div className="flex items-end justify-between gap-4">
+            <h2 id="recent" className="text-xl font-semibold tracking-tight">
+              Recently added
+            </h2>
+            <Link
+              href="/recent"
+              className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
+            >
+              See what&apos;s new <ArrowRightIcon className="size-4" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {recent.map((o) => (
+              <RoleCard key={o.id} role={o} />
+            ))}
+          </div>
+        </section>
+      )}
+      <section aria-labelledby="browse-more" className="space-y-4">
+        <h2 id="browse-more" className="sr-only">Browse by employer or university</h2>
+        <div className="grid gap-6 lg:grid-cols-2">
+          {(
+            [
+              { title: "Top employers", href: "/employers", all: "All employers", items: employers, kind: "employer" },
+              { title: "Top universities", href: "/universities", all: "All universities", items: universities, kind: "university" },
+            ] as const
+          ).map((col) => (
+            <div key={col.href} className="space-y-3">
+              <div className="flex items-end justify-between gap-4">
+                <h3 className="text-xl font-semibold tracking-tight">{col.title}</h3>
+                <Link href={col.href} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+                  {col.all} <ArrowRightIcon className="size-4" />
+                </Link>
+              </div>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {col.items.map((g) => (
+                  <Link
+                    key={g.slug}
+                    href={col.kind === "employer" ? employerPath(g.name) : universityPath(g.name)}
+                    className="group flex items-center gap-3 rounded-xl border bg-card px-3 py-2.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+                  >
+                    {col.kind === "employer" ? (
+                      <CompanyLogo src={g.logoUrl} name={g.name} size="sm" />
+                    ) : (
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-primary">
+                        <GraduationCapIcon className="size-4" aria-hidden />
+                      </span>
+                    )}
+                    <span className="min-w-0 flex-1 truncate text-sm font-medium transition-colors group-hover:text-primary">
+                      {g.name}
+                    </span>
+                    <span className="text-sm text-muted-foreground tabular-nums">{g.roles.length}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="grid gap-6 rounded-xl border bg-card p-6 md:grid-cols-3 md:p-10">

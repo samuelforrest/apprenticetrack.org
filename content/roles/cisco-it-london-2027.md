@@ -17,6 +17,7 @@ closes: 2027-01-24
 starts: 2027-09-07
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161"
+added: 2026-11-20
 last_verified: 2026-11-20
 ---
 

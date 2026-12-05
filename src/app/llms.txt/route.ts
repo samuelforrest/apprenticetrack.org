@@ -19,11 +19,17 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 
 - [All listings as JSON](${url("/roles.json")}): every field, including descriptions
 - [All listings as CSV](${url("/roles.csv")}): spreadsheet-friendly, without descriptions
+- [RSS feed of new roles](${url("/feed.xml")}): accepts the same filters as the directory, e.g. ${url("/feed.xml?sector=Technology&location=London")}
+- [Calendar feed of deadlines](${url("/calendar.ics")}): subscribable iCalendar with the same filters (level, sector, location, q)
 - MCP server: ${url("/mcp")} (Streamable HTTP, read-only, no sign-in). Tools: search_roles, get_role, list_filters, list_guides, get_guide. Setup: ${url("/ai")}
 
 ## Pages
 
 - [Search roles](${url("/roles")})
+- [Recently added](${url("/recent")})
+- [Employers](${url("/employers")}): every employer, each with a page of their roles
+- [Universities and training providers](${url("/universities")}): roles by where you'd study
+- [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
 - [Practice tests](${url("/tests")})
 - [Game-based assessment practice](${url("/tests/games")})
 - [CV builder](${url("/cv")})

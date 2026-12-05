@@ -33,6 +33,7 @@ rolling: true
 starts: 2027-09-06
 apply_url: "https://careers.rolls-royce.com/..."
 source_url: "https://careers.rolls-royce.com/..."
+added: 2026-11-20
 last_verified: 2026-11-20
 ---
 
@@ -100,6 +101,7 @@ Only `title`, `company`, `level`, `sectors`, `apply_url` and `source_url` are re
 | `opens`, `closes`, `starts` | `YYYY-MM-DD` |
 | `rolling` | `true` if the employer says it may close early once places are filled |
 | `apply_url` / `source_url` | `https://` links to the employer's own site (or their official applicant system) |
+| `added` | The date you add the listing (today). Leave it alone when updating a listing: it puts the role in "Recently added" and the RSS feed |
 | `last_verified` | The date you checked the details against `source_url` |
 
 ## Update a listing

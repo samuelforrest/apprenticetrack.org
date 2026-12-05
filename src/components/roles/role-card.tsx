@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
+import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
 import { formatDate, formatLocations, formatSalary } from "@/lib/format";
 import type { RoleSummary } from "@/lib/types";
@@ -22,6 +23,7 @@ export function RoleCard({ role: o }: { role: RoleSummary }) {
           </h3>
           <p className="text-sm text-muted-foreground">{o.company}</p>
         </div>
+        <SaveButton id={o.id} title={`${o.title} at ${o.company}`} icon />
       </div>
 
       <div className="flex flex-wrap gap-1.5">

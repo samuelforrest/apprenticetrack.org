@@ -25,6 +25,7 @@ export type Role = {
   starts: string | null;
   applyUrl: string;
   sourceUrl: string;
+  added: string | null;
   lastVerified: string | null;
   description: string | null;
 };

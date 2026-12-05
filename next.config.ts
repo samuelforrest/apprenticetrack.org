@@ -3,8 +3,12 @@ import type { NextConfig } from "next";
 // Every listing page is pre-rendered from content/roles at build time.
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // The /mcp endpoint reads listings and guides from disk at request time.
-  outputFileTracingIncludes: { "/mcp": ["./content/**/*"] },
+  // These endpoints read listings (and, for /mcp, guides) from disk at request time.
+  outputFileTracingIncludes: {
+    "/mcp": ["./content/**/*"],
+    "/feed.xml": ["./content/roles/**/*"],
+    "/calendar.ics": ["./content/roles/**/*"],
+  },
   turbopack: {
     rules: {
       "*.css": {

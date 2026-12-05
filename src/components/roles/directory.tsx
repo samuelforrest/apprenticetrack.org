@@ -4,6 +4,7 @@ import { SearchIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
+import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -12,6 +13,7 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
+import { matchesFilters, parseFilters } from "@/lib/filter";
 import { plural } from "@/lib/format";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import type { RoleSummary } from "@/lib/types";
@@ -61,9 +63,9 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
   const params = useSearchParams();
   const today = useToday();
 
-  const level = params.get("level") ?? "all";
-  const sector = params.get("sector") ?? "all";
-  const location = params.get("location") ?? "all";
+  // Validated filters from the URL; these also drive the alert feeds.
+  const filters = parseFilters(params);
+  const { level, sector, location } = filters;
   const sort = params.get("sort") ?? "deadline";
   const includeClosed = params.get("closed") === "1";
 
@@ -98,16 +100,11 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
   }, [roles]);
 
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const terms = q ? q.split(/\s+/) : [];
+    // The search box is ahead of the URL while typing, so match on its live value.
+    const live = { q: query.trim(), level, sector, location };
     const items = roles.filter((o) => {
-      if (level !== "all" && String(o.level) !== level) return false;
-      if (sector !== "all" && !o.sectors.includes(sector as never)) return false;
-      if (location !== "all" && !o.locations.includes(location)) return false;
       if (!includeClosed && today && o.closes && o.closes < today) return false;
-      if (terms.length === 0) return true;
-      const haystack = [o.title, o.company, o.qualification ?? "", ...o.sectors, ...o.locations].join(" ").toLowerCase();
-      return terms.every((t) => haystack.includes(t));
+      return matchesFilters(o, live);
     });
 
     const byCompany = (a: RoleSummary, b: RoleSummary) =>
@@ -124,7 +121,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
         return items.sort((a, b) => key(a).localeCompare(key(b)) || byCompany(a, b));
       }
     }
-  }, [roles, query, level, sector, location, includeClosed, sort, today]);
+    }, [roles, query, level, sector, location, includeClosed, sort, today]);
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
@@ -177,9 +174,12 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
               Show closed
             </Label>
           </div>
-          <p className="text-sm text-muted-foreground" aria-live="polite">
-            {plural(results.length, "role", "roles")}
-          </p>
+          <div className="flex items-center gap-3">
+            <p className="text-sm text-muted-foreground" aria-live="polite">
+              {plural(results.length, "role", "roles")}
+            </p>
+            <AlertsMenu filters={filters} />
+          </div>
         </div>
       </div>
 

@@ -16,6 +16,7 @@ closes: null
 starts: null
 apply_url: "https://careers.baesystems.com/locations/uk/apprentices/degree"
 source_url: "https://careers.baesystems.com/locations/uk/apprentices/degree"
+added: 2026-11-20
 last_verified: 2026-11-20
 ---
 

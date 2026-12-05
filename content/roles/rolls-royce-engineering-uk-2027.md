@@ -13,6 +13,7 @@ closes: null
 starts: null
 apply_url: "https://careers.rolls-royce.com/students-and-graduates/apprenticeships-and-school-leavers/"
 source_url: "https://careers.rolls-royce.com/students-and-graduates/apprenticeships-and-school-leavers/"
+added: 2026-11-20
 last_verified: null
 ---
 

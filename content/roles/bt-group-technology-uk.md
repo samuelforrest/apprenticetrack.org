@@ -13,6 +13,7 @@ closes: null
 starts: null
 apply_url: "https://jobs.bt.com"
 source_url: "https://jobs.bt.com"
+added: 2026-11-20
 last_verified: null
 ---
 

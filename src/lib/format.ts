@@ -23,3 +23,10 @@ export function formatLocations(locations: string[], max = 2, fallback = "Not pu
 }
 
 export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+/** "£24k" or "£24k–£32k", for tight spaces like share images. */
+export function formatSalaryShort(min: number | null, max?: number | null, fallback = "Not published") {
+  if (min === null) return fallback;
+  const k = (n: number) => `£${Math.round(n / 100) / 10}k`.replace(".0k", "k");
+  return max && max > min ? `${k(min)}–${k(max)}` : k(min);
+}
