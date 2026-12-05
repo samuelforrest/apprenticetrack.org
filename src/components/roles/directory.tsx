@@ -1,6 +1,6 @@
 "use client";
 
-import { SearchIcon, XIcon } from "lucide-react";
+import { BookmarkIcon, SearchIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
@@ -15,6 +15,7 @@ import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { matchesFilters, parseFilters } from "@/lib/filter";
 import { plural } from "@/lib/format";
+import { useSaved } from "@/lib/saved";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import type { RoleSummary } from "@/lib/types";
 
@@ -69,6 +70,9 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
   const { level, sector, location } = filters;
   const sort = params.get("sort") ?? "deadline";
   const includeClosed = params.get("closed") === "1";
+  // Saved only: the shortlist kept in this browser, closed roles included so nothing goes missing.
+  const savedOnly = params.get("saved") === "1";
+  const saved = useSaved();
 
   // The search box updates instantly; the URL catches up after a short pause.
   const [query, setQuery] = useState(params.get("q") ?? "");
@@ -103,7 +107,9 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
   const results = useMemo(() => {
     // The search box is ahead of the URL while typing, so match on its live value.
     const live = { q: query.trim(), level, sector, location };
+    const savedIds = new Set(saved ?? []);
     const items = roles.filter((o) => {
+      if (savedOnly) return savedIds.has(o.id) && matchesFilters(o, live);
       if (!includeClosed && today && o.closes && o.closes < today) return false;
       return matchesFilters(o, live);
     });
@@ -134,7 +140,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
         return items.sort((a, b) => key(a).localeCompare(key(b)) || byCompany(a, b));
       }
     }
-    }, [roles, query, level, sector, location, includeClosed, sort, today]);
+    }, [roles, query, level, sector, location, includeClosed, savedOnly, saved, sort, today]);
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
@@ -191,12 +197,33 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
             <p className="text-sm text-muted-foreground" aria-live="polite">
               {plural(results.length, "role", "roles")}
             </p>
+            <Button
+              variant={savedOnly ? "default" : "outline"}
+              size="sm"
+              aria-pressed={savedOnly}
+              onClick={() => setParam("saved", savedOnly ? null : "1")}
+            >
+              <BookmarkIcon data-icon="inline-start" className={savedOnly ? "fill-current" : undefined} />
+              Saved{saved && saved.length > 0 ? ` (${saved.length})` : ""}
+            </Button>
             <AlertsMenu filters={filters} />
           </div>
         </div>
       </div>
 
-      {results.length === 0 ? (
+      {results.length === 0 && savedOnly ? (
+        <div className="rounded-2xl border border-dashed p-10 text-center">
+          <p className="font-medium">{saved && saved.length > 0 ? "None of your saved roles match" : "No saved roles yet"}</p>
+          <p className="mt-1 text-sm text-muted-foreground">
+            {saved && saved.length > 0
+              ? "Try clearing the search or filters."
+              : "Tap the bookmark on any role to save it here. Saved roles stay in this browser."}
+          </p>
+          <Button variant="outline" className="mt-4" onClick={() => setParam("saved", null)}>
+            Show all roles
+          </Button>
+        </div>
+      ) : results.length === 0 ? (
         <div className="rounded-2xl border border-dashed p-10 text-center">
           <p className="font-medium">Nothing matches yet</p>
           <p className="mt-1 text-sm text-muted-foreground">
