@@ -100,3 +100,21 @@
     @apply font-sans;
   }
 }
+/* Printing (for example an employer's interview fact file): black on white, whatever the screen theme. */
+@media print {
+  :root {
+    color-scheme: light;
+    --background: #fff;
+    --foreground: #111;
+    --card: #fff;
+    --card-foreground: #111;
+    --muted: #f4f4f5;
+    --muted-foreground: #52525b;
+    --border: #d4d4d8;
+    --primary: #3730a3;
+  }
+  body {
+    background: #fff;
+    color: #111;
+  }
+}
