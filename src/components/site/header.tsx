@@ -21,10 +21,7 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { href: "/roles", label: "Roles" },
-  { href: "/course", label: "Course" },
-  { href: "/tests", label: "Tests" },
   { href: "/tools", label: "Tools" },
-  { href: "/ai", label: "AI" },
   { href: "/about", label: "About" },
 ];
 
@@ -37,7 +34,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md print:hidden">
       <div className="mx-auto flex h-12 max-w-6xl items-center gap-6 px-4 lg:px-6">
-        <Link href="/" className="flex items-center gap-2 text-sm font-semibold tracking-tight">
+        <Link
+          href="/"
+          className="flex items-center gap-2 text-sm font-semibold tracking-tight"
+        >
           <LogoMark className="size-6" />
           {site.name}
         </Link>
@@ -59,7 +59,10 @@ export function Header() {
           <Button
             variant="ghost"
             size="sm"
-            className={cn("text-[13px] text-muted-foreground", isActive("/saved") && "bg-muted text-foreground")}
+            className={cn(
+              "text-[13px] text-muted-foreground",
+              isActive("/saved") && "bg-muted text-foreground",
+            )}
             aria-label="Saved roles"
             nativeButton={false}
             render={<Link href="/saved" />}
