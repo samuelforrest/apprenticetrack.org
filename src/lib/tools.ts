@@ -1,33 +1,69 @@
-// The free application tools, shared by the home page and /tools so both list the same things.
+// Everything beyond the role directory lives on /tools; the page and the header both read from here.
 import {
+  BarChart3Icon,
   BookmarkIcon,
+  BotIcon,
   BrainIcon,
+  Building2Icon,
+  CalendarIcon,
   ClipboardCheckIcon,
+  DatabaseIcon,
   FileTextIcon,
   Gamepad2Icon,
   GraduationCapIcon,
+  LandmarkIcon,
   MailIcon,
   MessageCircleIcon,
+  RssIcon,
+  SparklesIcon,
   VideoIcon,
   type LucideIcon,
 } from "lucide-react";
 
-export type Tool = { href: string; title: string; description: string; icon: LucideIcon };
+export type Tool = {
+  href: string;
+  title: string;
+  description: string;
+  icon: LucideIcon;
+  /** Plain <a> instead of a client-side link, for feeds and data files. */
+  external?: boolean;
+};
+
+
+export const HUBS: Tool[] = [
+  { href: "/employers", title: "Company hub", description: "Every employer, with fact files and roles.", icon: Building2Icon },
+  { href: "/universities", title: "University hub", description: "Roles by the university you'd study with.", icon: LandmarkIcon },
+  { href: "/insights", title: "Salaries and trends", description: "Pay by sector and level, and where the roles are.", icon: BarChart3Icon },
+  { href: "/recent", title: "Recently added", description: "The newest listings.", icon: SparklesIcon },
+];
 
 export const TOOLS: Tool[] = [
-  { href: "/cv", title: "CV builder and CV check", description: "Start from an example for your route, choose a layout, and get your CV scored out of 100 with suggested rewrites.", icon: FileTextIcon },
-  { href: "/cover-letter", title: "Cover letter builder", description: "Write a tailored cover letter paragraph by paragraph, with guidance and live checks.", icon: MailIcon },
-  { href: "/tests", title: "Practice tests", description: "Situational judgement, numerical, verbal and logical reasoning, with an explanation for every answer.", icon: ClipboardCheckIcon },
-  { href: "/tests/games", title: "Assessment games", description: "Practise game-based assessments like Arctic Shores: risk, memory, attention and reasoning.", icon: Gamepad2Icon },
-  { href: "/tests/personality", title: "Personality questionnaire", description: "Practise the work-style questionnaires employers use, and see your profile across five traits.", icon: BrainIcon },
-  { href: "/interview", title: "Video interview practice", description: "Answer timed questions on camera, then watch back with a transcript and instant feedback.", icon: VideoIcon },
-  { href: "/coach", title: "AI career coach", description: "Mock interviews, CV feedback and application plans from Claude or ChatGPT, briefed with real listings.", icon: MessageCircleIcon },
-  { href: "/saved", title: "Application tracker", description: "Save roles and track each application from first draft to offer, with notes.", icon: BookmarkIcon },
+  { href: "/cv", title: "CV builder and CV check", description: "Build your CV and get it scored out of 100.", icon: FileTextIcon },
+  { href: "/cover-letter", title: "Cover letter builder", description: "Write a tailored cover letter with live checks.", icon: MailIcon },
+  { href: "/saved", title: "Application tracker", description: "Track each application from draft to offer.", icon: BookmarkIcon },
+  { href: "/coach", title: "AI career coach", description: "Mock interviews and feedback from Claude or ChatGPT.", icon: MessageCircleIcon },
+];
+
+export const PRACTICE: Tool[] = [
+  { href: "/tests", title: "Practice tests", description: "Numerical, verbal, logical and situational judgement.", icon: ClipboardCheckIcon },
+  { href: "/tests/games", title: "Assessment games", description: "Practise game-based assessments like Arctic Shores.", icon: Gamepad2Icon },
+  { href: "/tests/personality", title: "Personality questionnaire", description: "See how you come across on work-style questionnaires.", icon: BrainIcon },
+  { href: "/interview", title: "Video interview practice", description: "Answer timed questions on camera and watch back.", icon: VideoIcon },
 ];
 
 export const COURSE_TOOL: Tool = {
   href: "/course",
   title: "The course",
-  description: "Short lessons on every stage of applying, in order, with your progress saved.",
+  description: "Short lessons on every stage of applying.",
   icon: GraduationCapIcon,
 };
+
+export const DATA: Tool[] = [
+  { href: "/ai", title: "Use with AI (MCP)", description: "Connect Claude or ChatGPT to the listings.", icon: BotIcon },
+  { href: "/feed.xml", title: "RSS feed", description: "New listings in your feed reader.", icon: RssIcon, external: true },
+  { href: "/calendar.ics", title: "Deadline calendar", description: "Every closing date in your calendar.", icon: CalendarIcon, external: true },
+  { href: "/roles.csv", title: "Open data", description: "Download every listing as CSV.", icon: DatabaseIcon, external: true },
+];
+
+/** Everything on /tools, in display order. */
+export const ALL_TOOLS: Tool[] = [...HUBS, ...TOOLS, ...PRACTICE, COURSE_TOOL, ...DATA];

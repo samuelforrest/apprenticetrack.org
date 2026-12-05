@@ -17,19 +17,26 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { site } from "@/config/site";
+import { ALL_TOOLS } from "@/lib/tools";
 import { cn } from "@/lib/utils";
 
+// Two main sections: the role directory, and everything else under Tools.
+const TOOL_PATHS = ALL_TOOLS.filter((t) => !t.external)
+  .map((t) => t.href);
+
 const NAV = [
-  { href: "/roles", label: "Roles" },
-  { href: "/tools", label: "Tools" },
-  { href: "/about", label: "About" },
+  { href: "/roles", label: "Roles", also: [] as string[] },
+  { href: "/tools", label: "Tools", also: TOOL_PATHS },
 ];
 
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const isActive = (href: string) =>
+  const matches = (href: string) =>
     pathname === href || pathname.startsWith(`${href}/`);
+  const isActive = (href: string) =>
+    matches(href) ||
+    (NAV.find((n) => n.href === href)?.also.some(matches) ?? false);
 
   return (
     <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md print:hidden">

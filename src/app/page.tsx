@@ -1,7 +1,6 @@
 import {
   ArrowRightIcon,
   GitPullRequestIcon,
-  GraduationCapIcon,
   HeartHandshakeIcon,
   LayersIcon,
   SearchIcon,
@@ -9,24 +8,12 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
-import { CourseProgress } from "@/components/course/progress";
 import { ClosingSoon } from "@/components/roles/closing-soon";
-import { CompanyLogo } from "@/components/roles/company-logo";
-import { RoleCard } from "@/components/roles/role-card";
 import { SectorIcon } from "@/components/roles/sector-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { COURSE_SLUGS, MODULES } from "@/lib/course";
-import {
-  getEmployers,
-  getRecentRoles,
-  getRoles,
-  getUniversities,
-  toSummary,
-} from "@/lib/roles";
-import { employerPath, universityPath } from "@/lib/slug";
+import { getRoles, toSummary } from "@/lib/roles";
 import { SECTORS } from "@/lib/taxonomy";
-import { TOOLS } from "@/lib/tools";
 
 const PROMISES = [
   {
@@ -56,12 +43,6 @@ export default function HomePage() {
     .sort((a, b) => a.closes!.localeCompare(b.closes!))
     .slice(0, 50)
     .map(toSummary);
-  const recent = getRecentRoles()
-    .filter((o) => !o.closes || o.closes >= buildDay)
-    .slice(0, 3)
-    .map(toSummary);
-  const employers = getEmployers().slice(0, 6);
-  const universities = getUniversities().slice(0, 6);
   // Sectors with listings, biggest first.
   const sectors = SECTORS.map((name) => ({
     name,
@@ -158,46 +139,23 @@ export default function HomePage() {
         <ClosingSoon roles={upcoming} />
       </section>
 
-      <section aria-labelledby="tools" className="space-y-4">
-        <div className="flex items-end justify-between gap-4">
-          <div className="space-y-1">
-            <h2 id="tools" className="text-xl font-semibold tracking-tight">
-              Get ready to apply
-            </h2>
-            <p className="text-sm text-muted-foreground">
-              Free tools for every stage, with no account. Your work stays in
-              your browser.
-            </p>
-          </div>
-          <Link
-            href="/tools"
-            className="flex shrink-0 items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
-          >
-            All tools <ArrowRightIcon className="size-4" />
-          </Link>
-        </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {TOOLS.map(({ href, title, description, icon: Icon }) => (
-            <Link
-              key={href}
-              href={href}
-              className="group flex flex-col gap-3 rounded-xl border bg-card p-4 transition-colors hover:border-foreground/15 hover:bg-muted/40"
-            >
-              <span className="flex size-9 items-center justify-center rounded-lg border bg-muted/50 text-primary">
-                <Icon className="size-[18px]" aria-hidden />
-              </span>
-              <span className="space-y-1">
-                <span className="block font-semibold tracking-tight transition-colors group-hover:text-primary">
-                  {title}
-                </span>
-                <span className="block text-sm text-muted-foreground">
-                  {description}
-                </span>
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <Link
+        href="/tools"
+        className="group flex flex-col gap-3 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <span className="space-y-1">
+          <span className="block font-semibold tracking-tight transition-colors group-hover:text-primary">
+            Free tools to help you apply
+          </span>
+          <span className="block text-sm text-muted-foreground">
+            Company and university hubs, CV and cover letter builders,
+            practice tests, interview practice and more. No account needed.
+          </span>
+        </span>
+        <span className="flex shrink-0 items-center gap-1 text-sm font-medium text-primary">
+          See all tools <ArrowRightIcon className="size-4" aria-hidden />
+        </span>
+      </Link>
 
       <section className="grid gap-6 rounded-xl border bg-card p-6 md:grid-cols-3 md:p-10">
         {PROMISES.map(({ icon: Icon, title, body }) => (
