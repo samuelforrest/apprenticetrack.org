@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles, getRole, toSummary } from "@/lib/roles";
-import { employerPath, universityPath } from "@/lib/slug";
+import { employerPath } from "@/lib/slug";
 import type { Role } from "@/lib/types";
 
 // Anything not pre-rendered is a real 404, not a soft one.
@@ -165,9 +165,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             )}
             {o.trainingProvider && (
               <Fact label="Training provider" wide={o.trainingProvider.length > 30}>
-                <Link href={universityPath(o.trainingProvider)} className="text-primary hover:underline">
-                  {o.trainingProvider}
-                </Link>
+                {o.trainingProvider}
               </Fact>
             )}
             {o.visaSponsorship !== null && (

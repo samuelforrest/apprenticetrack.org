@@ -7,16 +7,42 @@ import { useEffect, useState } from "react";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { createLocalStore, isRecord } from "@/lib/local-store";
-import { band, inconsistencies, SCALE, scorePersonality, STATEMENTS, TRAITS, type TraitId } from "@/lib/personality";
+import {
+  band,
+  inconsistencies,
+  questionnaireMinutes,
+  SCALE,
+  scorePersonality,
+  TRAITS,
+  type Questionnaire,
+  type Statement,
+  type TraitId,
+} from "@/lib/personality";
 import { cn } from "@/lib/utils";
 
 type Saved = { answers: Record<string, number>; at: string };
 
-const store = createLocalStore<Saved | null>("tests:personality:v1", null, (v) =>
-  isRecord(v) && isRecord(v.answers) && typeof v.at === "string" ? (v as Saved) : null,
-);
+const validate = (v: unknown) => (isRecord(v) && isRecord(v.answers) && typeof v.at === "string" ? (v as Saved) : null);
 
-export function PersonalityQuestionnaire() {
+// One saved result per questionnaire. The original keeps its first key so earlier results still show.
+const stores = new Map<string, ReturnType<typeof createLocalStore<Saved | null>>>();
+function storeFor(slug: string) {
+  let store = stores.get(slug);
+  if (!store) {
+    store = createLocalStore<Saved | null>(slug === "work-style" ? "tests:personality:v1" : `tests:personality:${slug}:v1`, null, validate);
+    stores.set(slug, store);
+  }
+  return store;
+}
+
+/** Whether this browser has a saved result for a questionnaire, for the index page. */
+export function useHasResult(slug: string) {
+  return storeFor(slug).useValue() !== null;
+}
+
+export function PersonalityQuestionnaire({ questionnaire }: { questionnaire: Questionnaire }) {
+  const STATEMENTS = questionnaire.statements;
+  const store = storeFor(questionnaire.slug);
   const saved = store.useValue();
   const [phase, setPhase] = useState<"intro" | "running" | "done">("intro");
   const [index, setIndex] = useState(0);
@@ -55,17 +81,17 @@ export function PersonalityQuestionnaire() {
     setPhase("running");
   };
 
-  if (phase === "done") return <Results answers={answers} onRetry={start} />;
+  if (phase === "done") return <Results answers={answers} statements={STATEMENTS} onRetry={start} />;
 
   if (phase === "intro") {
     return (
       <PageShell>
         <PageHeader
-          title="Personality questionnaire"
-          description="Many employers include a work-style or personality questionnaire in their online assessments. Practise the format with 40 statements, then see your profile across five traits and what employers look for."
+          title={questionnaire.title}
+          description={`${questionnaire.description} Then see your profile and what employers look for.`}
           actions={
             <>
-              <Button size="lg" onClick={start}>Start: about 6 minutes</Button>
+              <Button size="lg" onClick={start}>Start: about {questionnaireMinutes(questionnaire)} minutes</Button>
               {saved && (
                 <Button size="lg" variant="outline" onClick={() => { setAnswers(saved.answers); setPhase("done"); }}>
                   See your last result
@@ -142,9 +168,17 @@ export function PersonalityQuestionnaire() {
   );
 }
 
-function Results({ answers, onRetry }: { answers: Record<string, number>; onRetry: () => void }) {
-  const scores = scorePersonality(answers);
-  const clashes = inconsistencies(answers);
+function Results({
+  answers,
+  statements,
+  onRetry,
+}: {
+  answers: Record<string, number>;
+  statements: Statement[];
+  onRetry: () => void;
+}) {
+  const scores = scorePersonality(answers, statements);
+  const clashes = inconsistencies(answers, statements);
 
   return (
     <PageShell>
@@ -163,7 +197,7 @@ function Results({ answers, onRetry }: { answers: Record<string, number>; onRetr
         }
       />
 
-      {clashes >= 6 && (
+      {clashes >= Math.ceil(statements.length * 0.15) && (
         <div className="flex gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm">
           <TriangleAlertIcon className="mt-0.5 size-4 shrink-0 text-amber-500" aria-hidden />
           <p>
@@ -200,4 +234,9 @@ function TraitResult({ id, score }: { id: TraitId; score: number }) {
       <p className="text-sm text-muted-foreground"><span className="font-medium text-foreground">At work: </span>{t.atWork}</p>
     </section>
   );
+}
+
+/** "Taken" on the index card once this browser has a result for the questionnaire. */
+export function PersonalityTaken({ slug }: { slug: string }) {
+  return useHasResult(slug) ? <span className="text-xs font-medium text-primary">Taken</span> : null;
 }

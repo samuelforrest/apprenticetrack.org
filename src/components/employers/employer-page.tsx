@@ -27,7 +27,7 @@ import { ASSESSMENTS, type EmployerProfile } from "@/lib/employer-profiles";
 import { employerFaq, monthName, similarEmployers, type EmployerStats } from "@/lib/employer-stats";
 import { formatDate, formatSalary, plural } from "@/lib/format";
 import { toSummary, type RoleGroup } from "@/lib/roles";
-import { employerPath, universityPath } from "@/lib/slug";
+import { employerPath } from "@/lib/slug";
 
 const WORK_PATTERN = { "on-site": "On-site", hybrid: "Hybrid", remote: "Remote" } as Record<string, string>;
 
@@ -329,7 +329,7 @@ export function EmployerPage({ group: g, stats: s, profile }: { group: RoleGroup
               <ul className="space-y-1.5">
                 {s.providers.slice(0, 8).map(([p, n]) => (
                   <li key={p} className="flex justify-between gap-3">
-                    <Link href={universityPath(p)} className="text-primary hover:underline">{p}</Link>
+                    <span>{p}</span>
                     <span className="shrink-0 text-muted-foreground tabular-nums">{plural(n, "role")}</span>
                   </li>
                 ))}

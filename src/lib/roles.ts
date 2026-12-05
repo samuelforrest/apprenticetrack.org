@@ -94,7 +94,7 @@ export function getRecentRoles(): Role[] {
   );
 }
 
-/** A group of listings sharing an employer or a training provider, for /employers and /universities. */
+/** A group of listings sharing an employer, for /employers. */
 export type RoleGroup = {
   slug: string;
   name: string;
@@ -129,7 +129,6 @@ function groupBy(key: (o: Role) => string | null): RoleGroup[] {
 }
 
 let employers: RoleGroup[] | undefined;
-let universities: RoleGroup[] | undefined;
 
 export function getEmployers(): RoleGroup[] {
   employers ??= groupBy((o) => o.company).map((g) => {
@@ -139,11 +138,4 @@ export function getEmployers(): RoleGroup[] {
   return employers;
 }
 
-/** Training providers: mostly universities, plus some colleges and private providers. */
-export function getUniversities(): RoleGroup[] {
-  universities ??= groupBy((o) => o.trainingProvider);
-  return universities;
-}
-
 export const getEmployer = (slug: string) => getEmployers().find((g) => g.slug === slug) ?? null;
-export const getUniversity = (slug: string) => getUniversities().find((g) => g.slug === slug) ?? null;

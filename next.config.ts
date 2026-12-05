@@ -30,6 +30,9 @@ const nextConfig: NextConfig = {
       { source: "/tests/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
       { source: "/games", destination: "/arctic-shores", permanent: true },
       { source: "/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
+      // The university hub was removed before launch.
+      { source: "/universities", destination: "/roles", permanent: true },
+      { source: "/universities/:slug*", destination: "/roles", permanent: true },
       // Tools are listed on the home page.
       { source: "/tools", destination: "/#tools", permanent: false },
       { source: "/contribute", destination: "/about#contribute", permanent: true },

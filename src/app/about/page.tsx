@@ -6,7 +6,7 @@ import { Markdown } from "@/components/markdown";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { githubNewIssueUrl, site } from "@/config/site";
-import { getEmployers, getRoles, getUniversities } from "@/lib/roles";
+import { getEmployers, getRoles } from "@/lib/roles";
 
 export const metadata: Metadata = {
   title: "About",
@@ -93,7 +93,6 @@ export default function AboutPage() {
   const stats = [
     { value: getRoles().length, label: "degree apprenticeships listed" },
     { value: getEmployers().length, label: "employers" },
-    { value: getUniversities().length, label: "universities and providers" },
     { value: "£0", label: "for students, with no sign-up" },
   ];
 
@@ -117,7 +116,7 @@ export default function AboutPage() {
         </div>
         <dl className="grid grid-cols-2 gap-3">
           {stats.map((s) => (
-            <div key={s.label} className="flex flex-col rounded-xl border bg-background/40 p-4">
+            <div key={s.label} className="flex flex-col rounded-xl border bg-background/40 p-4 first:col-span-2">
               <dt className="order-2 mt-1 text-sm text-muted-foreground">{s.label}</dt>
               <dd className="order-1 text-3xl font-semibold tracking-tight tabular-nums text-primary">{s.value}</dd>
             </div>

@@ -13,7 +13,6 @@ import { site } from "@/config/site";
 import {
   getEmployers,
   getRoles,
-  getUniversities,
 } from "@/lib/roles";
 import { ALL_TOOLS } from "@/lib/tools";
 
@@ -42,7 +41,6 @@ export default function HomePage() {
   const stats = [
     { value: open.length, label: "open roles" },
     { value: employers.length, label: "employers" },
-    { value: getUniversities().length, label: "universities" },
     ...(medianSalary
       ? [{ value: `£${Math.round(medianSalary / 1000)}k`, label: "typical salary" }]
       : []),
@@ -108,7 +106,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <dl className="mx-auto grid max-w-2xl grid-cols-2 gap-y-4 pt-2 sm:grid-cols-4">
+        <dl className="mx-auto grid max-w-xl grid-cols-3 gap-y-4 pt-2">
           {stats.map((s) => (
             <div key={s.label} className="space-y-0.5">
               <dt className="sr-only">{s.label}</dt>

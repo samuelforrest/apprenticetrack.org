@@ -1,7 +1,11 @@
 import { logicalTests } from "@/lib/tests/data/logical";
+import { moreLogicalTests } from "@/lib/tests/data/logical-more";
 import { numericalTests } from "@/lib/tests/data/numerical";
+import { moreNumericalTests } from "@/lib/tests/data/numerical-more";
 import { situationalTests } from "@/lib/tests/data/situational";
+import { moreSituationalTests } from "@/lib/tests/data/situational-more";
 import { verbalTests } from "@/lib/tests/data/verbal";
+import { moreVerbalTests } from "@/lib/tests/data/verbal-more";
 import type { Test, TestCategory } from "@/lib/tests/types";
 
 export const CATEGORIES: { id: TestCategory; label: string; description: string }[] = [
@@ -28,7 +32,16 @@ export const CATEGORIES: { id: TestCategory; label: string; description: string 
   },
 ];
 
-export const TESTS = [...situationalTests, ...numericalTests, ...verbalTests, ...logicalTests];
+export const TESTS = [
+  ...situationalTests,
+  ...moreSituationalTests,
+  ...numericalTests,
+  ...moreNumericalTests,
+  ...verbalTests,
+  ...moreVerbalTests,
+  ...logicalTests,
+  ...moreLogicalTests,
+];
 
 export const getTest = (slug: string) => TESTS.find((t) => t.slug === slug) ?? null;
 

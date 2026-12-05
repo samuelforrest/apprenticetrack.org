@@ -1,10 +1,8 @@
-import { ChevronRightIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { PageHeader, PageShell } from "@/components/site/page-header";
 import { BestScore } from "@/components/tests/best-score";
+import { PracticeIndex } from "@/components/tests/practice-index";
 import { TestRunner } from "@/components/tests/test-runner";
 import { CATEGORIES, CATEGORY_PATHS, getTestIn, shortTitle, testPath, testsIn, testSubSlug } from "@/lib/tests";
 import type { TestCategory } from "@/lib/tests/types";
@@ -21,42 +19,22 @@ export function categoryMetadata(id: TestCategory): Metadata {
   };
 }
 
-/** A test type's page: what the test is, then each practice test in it. */
+/** A test type's page: one grid of every practice test of that type. */
 export function CategoryPage({ id }: { id: TestCategory }) {
   const c = category(id);
   return (
-    <PageShell>
-      <PageHeader
-        title={`${c.label} tests`}
-        description={`${c.description} Free, no sign-up, and your scores stay in your browser.`}
-      />
-      <ul className="mx-auto grid max-w-3xl gap-3">
-        {testsIn(id).map((t) => (
-          <li key={t.slug}>
-            <Link
-              href={testPath(t)}
-              className="group flex items-center gap-4 rounded-xl border bg-card p-5 transition-colors hover:bg-muted/50"
-            >
-              <div className="min-w-0 flex-1 space-y-1">
-                <p className="font-semibold tracking-tight transition-colors group-hover:text-primary">{shortTitle(t.title)}</p>
-                <p className="text-sm text-muted-foreground">{t.description}</p>
-              </div>
-              <div className="flex shrink-0 flex-col items-end gap-0.5 text-xs text-muted-foreground tabular-nums">
-                <span>
-                  {t.questions.length} Qs · {Math.round(t.timeLimit / 60)} min
-                </span>
-                <BestScore slug={t.slug} />
-              </div>
-              <ChevronRightIcon className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" aria-hidden />
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <p className="mx-auto max-w-2xl text-center text-sm text-muted-foreground">
-        All questions are original and written to mirror common assessment formats. They aren&apos;t taken from, or endorsed by,
-        any test publisher or employer. Real tests vary, so check what each employer uses.
-      </p>
-    </PageShell>
+    <PracticeIndex
+      title={`${c.label} tests`}
+      description={c.description}
+      items={testsIn(id).map((t) => ({
+        href: testPath(t),
+        title: shortTitle(t.title),
+        description: t.description,
+        meta: `${t.questions.length} questions · ${Math.round(t.timeLimit / 60)} min`,
+        extra: <BestScore slug={t.slug} />,
+      }))}
+      note="Original practice questions, not taken from or endorsed by any test publisher or employer. Real tests vary."
+    />
   );
 }
 

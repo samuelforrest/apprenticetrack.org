@@ -11,4 +11,3 @@ export const slugify = (s: string) =>
     .replace(/^-|-$/g, "");
 
 export const employerPath = (company: string) => `/employers/${slugify(company)}`;
-export const universityPath = (provider: string) => `/universities/${slugify(provider)}`;
