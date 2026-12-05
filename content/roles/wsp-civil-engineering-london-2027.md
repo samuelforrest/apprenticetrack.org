@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSEs including English, Maths, Science (Level 5 or above)
 qualification: "Civil engineer (Level 6)"
 training_provider: "Kingston University"
 opens: 2026-11-19
-closes: 2027-04-30
+closes: 2026-11-27
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065096"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065096"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 civil engineer apprenticeship with WSP, studying with Kingston University.

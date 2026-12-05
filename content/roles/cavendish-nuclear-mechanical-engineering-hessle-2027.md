@@ -13,12 +13,12 @@ eligibility: "GCSE: Any Subject (C); GCSE: Any Subject (C); GCSE: English (C); G
 qualification: "Electro-mechanical engineer (Level 6)"
 training_provider: "University of Nottingham"
 opens: 2026-10-15
-closes: 2026-12-07
+closes: 2026-12-03
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058714"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058714"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 electro-mechanical engineer apprenticeship with Cavendish Nuclear, studying with University of Nottingham.

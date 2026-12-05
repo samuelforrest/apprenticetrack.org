@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSE's Including Maths and English (9-4 (A-C)); A Level: 3
 qualification: "Electrical and electronic engineer (Level 6)"
 training_provider: "University of Exeter"
 opens: 2026-10-05
-closes: 2027-02-17
+closes: 2026-12-02
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057246"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057246"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 electrical and electronic engineer apprenticeship with Thales, studying with University of Exeter.

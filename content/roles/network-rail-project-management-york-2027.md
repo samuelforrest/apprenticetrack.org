@@ -13,12 +13,12 @@ eligibility: "GCSE: English (4); GCSE: Maths (4); A Level: Any subject (C); A Le
 qualification: "Project manager (Level 6)"
 training_provider: "Network Rail"
 opens: 2026-11-16
-closes: 2026-12-21
+closes: 2026-12-03
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064315"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064315"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 project manager apprenticeship with Network Rail, studying with Network Rail.

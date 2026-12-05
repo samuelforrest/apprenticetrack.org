@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSEs including Maths and English (4-9 (A-C) or above); A 
 qualification: "Control systems engineer (Level 6)"
 training_provider: "Siemens"
 opens: 2026-11-09
-closes: 2027-02-01
+closes: 2026-11-23
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063286"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063286"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 control systems engineer apprenticeship with Amazon, studying with Siemens.

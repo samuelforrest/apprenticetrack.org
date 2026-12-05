@@ -4,7 +4,7 @@ company: "TLT"
 company_website: "https://www.tlt.com"
 level: 7
 sectors: ["Law"]
-locations: ["Birmingham", "Bristol", "London", "Manchester"]
+locations: ["Birmingham", "Bristol", "London", "Salford"]
 salary: null
 salary_max: null
 salary_note: "Competitive"
@@ -15,10 +15,10 @@ training_provider: "BPP University"
 opens: 2026-10-13
 closes: 2027-02-21
 starts: 2027-09-13
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000056706"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000056706"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066260"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066260"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 7 solicitor apprenticeship with TLT, studying with BPP University.

@@ -13,12 +13,12 @@ eligibility: "GCSE: English (4 or above); GCSE: Maths (4 or above)"
 qualification: "Project controls professional (Level 6)"
 training_provider: "University of Cumbria"
 opens: 2026-11-17
-closes: 2027-01-15
+closes: 2026-11-30
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064652"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064652"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 project controls professional apprenticeship with Arcadis, studying with University of Cumbria.

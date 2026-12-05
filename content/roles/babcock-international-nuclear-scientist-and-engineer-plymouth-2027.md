@@ -13,12 +13,12 @@ eligibility: "GCSE: Any Subject (C); GCSE: Any Subject (C); GCSE: English (C); G
 qualification: "Nuclear scientist and nuclear engineer (Level 6)"
 training_provider: "University Centre Somerset College Group"
 opens: 2026-10-15
-closes: 2026-12-07
+closes: 2026-12-03
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058719"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058719"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 nuclear scientist and nuclear engineer apprenticeship with Babcock International, studying with University Centre Somerset College Group.

@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSEs including English, Maths, Science (Level 5 or above)
 qualification: "Project manager (Level 6)"
 training_provider: "University of Cumbria"
 opens: 2026-11-19
-closes: 2027-04-30
+closes: 2026-11-27
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065090"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065090"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 project manager apprenticeship with WSP, studying with University of Cumbria.

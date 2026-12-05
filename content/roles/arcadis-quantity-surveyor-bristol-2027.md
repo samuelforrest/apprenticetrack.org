@@ -13,12 +13,12 @@ eligibility: "GCSE: English (4 or above); GCSE: Maths (4 or above)"
 qualification: "Chartered surveyor (Level 6)"
 training_provider: "University of the West of England, Bristol"
 opens: 2026-11-17
-closes: 2027-01-15
+closes: 2026-11-30
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064590"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064590"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 chartered surveyor apprenticeship with Arcadis, studying with University of the West of England, Bristol.

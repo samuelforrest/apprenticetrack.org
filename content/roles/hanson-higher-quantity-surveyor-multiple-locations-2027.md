@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 subjects including Maths, English and Science (C or above)
 qualification: "Construction quantity surveyor (Level 6)"
 training_provider: "University of Northumbria at Newcastle"
 opens: 2026-10-05
-closes: 2027-02-15
+closes: 2026-12-03
 starts: 2027-09-14
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057225"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057225"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 construction quantity surveyor apprenticeship with Hanson, studying with University of Northumbria at Newcastle.

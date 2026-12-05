@@ -13,12 +13,12 @@ eligibility: "GCSE: x5 including Maths and English (C/4 or above); A Level: 3 A 
 qualification: "Accountancy or taxation professional (Level 7)"
 training_provider: "Kaplan"
 opens: 2026-11-09
-closes: 2027-02-01
+closes: 2026-11-27
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063293"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063293"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 7 accountancy or taxation professional apprenticeship with Amazon, studying with Kaplan.

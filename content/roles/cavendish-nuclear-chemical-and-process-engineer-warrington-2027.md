@@ -13,12 +13,12 @@ eligibility: "GCSE: Any Subject (C); GCSE: Chemistry (C); GCSE: English (C); GCS
 qualification: "Science industry process and plant engineer (Level 6)"
 training_provider: "Teesside University"
 opens: 2026-10-15
-closes: 2026-12-07
+closes: 2026-12-03
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058692"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058692"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 science industry process and plant engineer apprenticeship with Cavendish Nuclear, studying with Teesside University.

@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSEs including Maths and English (C/4 or above); A Level:
 qualification: "Project manager (Level 6)"
 training_provider: "University of Exeter"
 opens: 2026-11-10
-closes: 2027-02-01
+closes: 2026-11-27
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063579"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063579"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-05
 ---
 
 A Level 6 project manager apprenticeship with Amazon, studying with University of Exeter.
