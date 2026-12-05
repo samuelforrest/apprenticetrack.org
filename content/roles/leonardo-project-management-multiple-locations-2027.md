@@ -1,0 +1,38 @@
+---
+title: "Project Management Degree Apprenticeship"
+company: "Leonardo"
+company_website: "https://uk.leonardo.com"
+level: 6
+sectors: ["Business & Management", "Defence & Aerospace"]
+locations: ["Basildon", "Southampton"]
+work_pattern: null
+salary: 23500
+salary_max: null
+salary_note: null
+duration: "4 years"
+eligibility: null
+qualification: "BSc Honours degree in Project Management"
+training_provider: null
+opens: null
+closes: null
+rolling: true
+starts: null
+apply_url: "https://uk.leonardo.com/en/people/apprenticeships"
+source_url: "https://www.gradcracker.com/hub/679/leonardo/degree-apprenticeship/87571/project-management-degree-apprenticeship"
+added: 2026-12-05
+last_verified: 2026-12-05
+---
+
+A Level 6 degree apprenticeship with Leonardo, working towards a BSc Honours degree in Project Management.
+
+Leonardo advertises this programme separately for each location, so check which one suits you before applying.
+
+## Key facts
+
+- **Duration:** 4 years
+- **Qualification:** BSc Honours degree in Project Management
+- **Deadline:** applications are reviewed as they come in, so apply early
+
+## How to apply
+
+Apply on Leonardo's careers site. These details come from Leonardo's adverts on Gradcracker; the careers site has the latest entry requirements and dates.

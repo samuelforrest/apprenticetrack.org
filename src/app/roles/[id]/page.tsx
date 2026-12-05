@@ -69,9 +69,9 @@ function jobPostingJsonLd(o: Role) {
   return JSON.stringify(json).replace(/</g, "\\u003c");
 }
 
-function Fact({ label, children }: { label: string; children: React.ReactNode }) {
+function Fact({ label, children, wide = false }: { label: string; children: React.ReactNode; wide?: boolean }) {
   return (
-    <div className="space-y-0.5">
+    <div className={wide ? "col-span-2 space-y-0.5 sm:col-span-1" : "min-w-0 space-y-0.5"}>
       <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">{label}</dt>
       <dd className="text-sm">{children}</dd>
     </div>
@@ -94,7 +94,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
     <div className="space-y-10">
       {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />}
 
-      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
         <Link href="/roles" className="hover:text-foreground">Roles</Link>
         {" / "}
         <Link href={`/roles?level=${o.level}`} className="hover:text-foreground">Level {o.level}</Link>
@@ -118,9 +118,14 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          <SaveButton id={o.id} title={`${o.title} at ${o.company}`} />
+          {/* On phones, Save and Apply live in the bar pinned to the bottom of the screen instead. */}
+          <SaveButton id={o.id} title={`${o.title} at ${o.company}`} className="hidden md:inline-flex" />
           <AddToCalendar id={o.id} opens={o.opens} closes={o.closes} />
-          <Button nativeButton={false} render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}>
+          <Button
+            className="hidden md:inline-flex"
+            nativeButton={false}
+            render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}
+          >
             Apply on {o.company}&apos;s site
             <ExternalLinkIcon />
           </Button>
@@ -129,12 +134,12 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
       <div className="grid gap-8 lg:grid-cols-[1fr_300px]">
         <div className="space-y-8">
-          <dl className="grid gap-5 rounded-2xl border p-5 sm:grid-cols-2 lg:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-5 rounded-2xl border p-5 lg:grid-cols-3">
             <Fact label="Salary">
               {formatSalary(o.salary, o.salaryMax)}
               {o.salaryNote && <span className="block text-muted-foreground">{o.salaryNote}</span>}
             </Fact>
-            <Fact label="Locations">
+            <Fact label="Locations" wide={o.locations.length > 2}>
               {o.locations.length ? o.locations.join(", ") : "Not published"}
               {o.workPattern && <span className="block text-muted-foreground">{WORK_PATTERN[o.workPattern]}</span>}
             </Fact>
@@ -145,10 +150,18 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             <Fact label="Applications open">{formatDate(o.opens)}</Fact>
             <Fact label="Start date">{formatDate(o.starts)}</Fact>
             <Fact label="Duration">{o.duration ?? "Not published"}</Fact>
-            {o.eligibility && <Fact label="Who can apply">{o.eligibility}</Fact>}
-            {o.qualification && <Fact label="Qualification">{o.qualification}</Fact>}
+            {o.eligibility && (
+              <Fact label="Who can apply" wide>
+                {o.eligibility}
+              </Fact>
+            )}
+            {o.qualification && (
+              <Fact label="Qualification" wide={o.qualification.length > 30}>
+                {o.qualification}
+              </Fact>
+            )}
             {o.trainingProvider && (
-              <Fact label="Training provider">
+              <Fact label="Training provider" wide={o.trainingProvider.length > 30}>
                 <Link href={universityPath(o.trainingProvider)} className="text-primary hover:underline">
                   {o.trainingProvider}
                 </Link>
@@ -222,6 +235,19 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           </div>
         </section>
       )}
+
+      {/* Phones: Apply stays in reach while reading. Sticky (not fixed), so it stops above the footer. */}
+      <div className="sticky bottom-0 z-30 -mx-4 flex gap-2 border-t bg-background/90 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md md:hidden">
+        <SaveButton id={o.id} title={`${o.title} at ${o.company}`} className="h-11" />
+        <Button
+          className="h-11 flex-1"
+          nativeButton={false}
+          render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}
+        >
+          Apply on {o.company}&apos;s site
+          <ExternalLinkIcon />
+        </Button>
+      </div>
     </div>
   );
 }

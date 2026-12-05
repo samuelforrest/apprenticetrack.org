@@ -20,6 +20,7 @@ import type { RoleSummary } from "@/lib/types";
 
 const SORTS = [
   { value: "deadline", label: "Closing soonest" },
+  { value: "opened", label: "Recently opened" },
   { value: "salary", label: "Highest salary" },
   { value: "company", label: "Company A to Z" },
 ];
@@ -39,8 +40,8 @@ function FilterSelect({
 }) {
   return (
     <Select items={options} value={value} onValueChange={(v) => onChange((v as string | null) ?? options[0].value)}>
-      <SelectTrigger className="w-full" aria-label={label}>
-        <SelectValue />
+      <SelectTrigger className="w-full min-w-0" aria-label={label}>
+        <SelectValue className="block min-w-0 truncate" />
       </SelectTrigger>
       <SelectContent>
         {options.map((o) => (
@@ -114,6 +115,18 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
         return items.sort((a, b) => (b.salary ?? -1) - (a.salary ?? -1) || byCompany(a, b));
       case "company":
         return items.sort(byCompany);
+      case "opened": {
+        // Already open, newest first; then opening later, soonest first; then no published date.
+        const rank = (o: RoleSummary) => (!o.opens ? 2 : today && o.opens > today ? 1 : 0);
+        return items.sort((a, b) => {
+          const ra = rank(a);
+          const rb = rank(b);
+          if (ra !== rb) return ra - rb;
+          if (ra === 0) return b.opens!.localeCompare(a.opens!) || byCompany(a, b);
+          if (ra === 1) return a.opens!.localeCompare(b.opens!) || byCompany(a, b);
+          return byCompany(a, b);
+        });
+      }
       default: {
         // Open roles with a known deadline first, soonest first; then everything else.
         const key = (o: RoleSummary) =>
@@ -139,7 +152,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
             className="h-11 pl-9 text-base md:text-sm"
           />
         </div>
-        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
           <FilterSelect
             label="Level"
             value={level}
@@ -210,7 +223,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
       ) : (
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
           {results.map((o) => (
-            <RoleCard key={o.id} role={o} />
+            <RoleCard key={o.id} role={o} date={sort === "opened" ? "opens" : "closes"} />
           ))}
         </div>
       )}

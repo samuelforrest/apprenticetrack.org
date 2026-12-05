@@ -104,7 +104,7 @@ export function FullRun() {
 function Header() {
   return (
     <div className="space-y-3">
-      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
         <Link href="/tests" className="hover:text-foreground">Tests</Link>
         {" / "}
         <Link href="/tests/games" className="hover:text-foreground">Game-based</Link>

@@ -76,6 +76,8 @@ for (const file of files) {
   const d = data as Record<string, string | number | null | undefined>;
 
   const companySlug = String(d.company)
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "") // "AtkinsRéalis" → "atkinsrealis"
     .toLowerCase()
     .replace(/&/g, " and ")
     .replace(/[.'’]/g, "")
@@ -97,14 +99,18 @@ for (const file of files) {
   )
     fail(file, "last_verified is in the future");
 
+  // Several programmes can share an employer's careers page to apply, so a duplicate is the
+  // same apply_url *and* the same source advert.
   const apply = String(d.apply_url).replace(/\/$/, "");
+  const source = String(d.source_url).replace(/\/$/, "");
   const isDeepLink = new URL(apply).pathname.length > 1;
-  if (isDeepLink && applyUrls.has(apply))
+  const listingKey = `${apply} ${source}`;
+  if (isDeepLink && applyUrls.has(listingKey))
     fail(
       file,
-      `same apply_url as ${applyUrls.get(apply)}: is this a duplicate?`,
+      `same apply_url and source_url as ${applyUrls.get(listingKey)}: is this a duplicate?`,
     );
-  applyUrls.set(apply, file);
+  applyUrls.set(listingKey, file);
 
   const key = String(d.company)
     .toLowerCase()

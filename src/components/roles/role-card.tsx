@@ -8,7 +8,8 @@ import { Badge } from "@/components/ui/badge";
 import { formatDate, formatLocations, formatSalary } from "@/lib/format";
 import type { RoleSummary } from "@/lib/types";
 
-export function RoleCard({ role: o }: { role: RoleSummary }) {
+/** `date` picks which date the card leads with: the deadline (default) or when applications open. */
+export function RoleCard({ role: o, date = "closes" }: { role: RoleSummary; date?: "closes" | "opens" }) {
   const href = `/roles/${o.id}`;
   return (
     <article className="group relative flex flex-col gap-4 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40">
@@ -39,8 +40,18 @@ export function RoleCard({ role: o }: { role: RoleSummary }) {
         </div>
         <div className="flex items-center gap-2">
           <CalendarIcon className="size-4 shrink-0" aria-hidden />
-          <dt className="sr-only">Closing date</dt>
-          <dd>{o.closes ? `Closes ${formatDate(o.closes)}` : o.rolling ? "Rolling deadline" : "Deadline not published"}</dd>
+          <dt className="sr-only">{date === "opens" ? "Opening date" : "Closing date"}</dt>
+          <dd>
+            {date === "opens"
+              ? o.opens
+                ? `Open from ${formatDate(o.opens)}`
+                : "Opening date not published"
+              : o.closes
+                ? `Closes ${formatDate(o.closes)}`
+                : o.rolling
+                  ? "Rolling deadline"
+                  : "Deadline not published"}
+          </dd>
         </div>
         <div className="flex items-center gap-2">
           <MapPinIcon className="size-4 shrink-0" aria-hidden />

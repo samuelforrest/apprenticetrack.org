@@ -21,8 +21,13 @@ const MONTH_SHORT = new Intl.DateTimeFormat("en-GB", { month: "short", timeZone:
 function Cite({ id }: { id: SourceId }) {
   const n = SOURCES.findIndex((s) => s.id === id) + 1;
   return (
-    <sup className="ml-0.5 text-[0.7em]">
-      <a href={`#source-${id}`} className="text-primary hover:underline" aria-label={`Source ${n}`}>
+    <sup className="ml-0.5 text-[max(0.7em,11px)]">
+      {/* The pseudo-element widens the tap area on phones without moving the text. */}
+      <a
+        href={`#source-${id}`}
+        className="relative text-primary after:absolute after:-inset-x-1.5 after:-inset-y-2.5 hover:underline"
+        aria-label={`Source ${n}`}
+      >
         [{n}]
       </a>
     </sup>

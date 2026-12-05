@@ -19,7 +19,7 @@ const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const ROLES = path.join(ROOT, "content", "roles");
 const CACHE = path.join(ROOT, ".cache", "gradcracker");
 const SEARCH = "https://www.gradcracker.com/search/all-disciplines/degree-apprenticeships";
-const UA = "Mozilla/5.0 (compatible; degreeship-import; +https://degreeship.org)";
+const UA = "Mozilla/5.0 (compatible; apprenticetrack-import; +https://apprenticetrack.org)";
 
 const args = new Set(process.argv.slice(2));
 const WRITE = args.has("--write");
@@ -152,7 +152,9 @@ function deadline(text: string): string | null {
   return m ? `${m[3]}-${String(MONTHS.indexOf(m[1].toLowerCase()) + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}` : null;
 }
 
-function salary(text: string) {
+type Pay = { salary: number | null; salaryMax: number | null; note: string | null };
+
+function salary(text: string): Pay {
   const nums = [...text.matchAll(/£\s?([\d,]{4,})/g)].map((m) => Number(m[1].replace(/,/g, "")));
   if (!nums.length) return { salary: null, salaryMax: null, note: /competitive/i.test(text) ? "Competitive" : null };
   const simple = /^£[\d,]+( - £[\d,]+)?$/.test(text.trim());
@@ -163,8 +165,15 @@ function salary(text: string) {
   };
 }
 
-const NOT_UK = /\b(ireland|co\. [a-z]+)\b(?!.*northern)/i;
+/** The Republic of Ireland: "Ireland" or "Co. Monaghan", but not Northern Ireland. */
+const notUk = (s: string) => /\bco\. [a-z]+/i.test(s) || (/\bireland\b/i.test(s) && !/northern ireland/i.test(s));
 const REGIONS = new Set(["scotland", "wales", "northern ireland", "england", "greater manchester"]);
+
+const TOWN_NAMES: Record<string, string> = {
+  "Greater Manchester": "Manchester",
+  "Newcastle-upon-Tyne": "Newcastle upon Tyne",
+  Newcastle: "Newcastle upon Tyne",
+};
 
 /** "Rosyth (Dunfermline, Scotland)" → ["Rosyth"]; "Cambridge, Croydon, London and Manchester" → four. */
 function locations(text: string): { towns: string[]; hybrid: boolean } {
@@ -175,7 +184,9 @@ function locations(text: string): { towns: string[]; hybrid: boolean } {
     .split(/,| and | \/ /)
     .map((t) => t.replace(/\(.*?\)/g, "").replace(/\(.*$/, "").trim())
     .filter((t) => t && !REGIONS.has(t.toLowerCase()))
-    .map((t) => (t === "Greater Manchester" ? "Manchester" : t));
+    // Adverts sometimes use non-breaking hyphens ("Newcastle‑upon‑Tyne"); match the directory's spelling.
+    .map((t) => t.replace(/[\u2010\u2011]/g, "-"))
+    .map((t) => TOWN_NAMES[t] ?? t);
   return { towns: [...new Set(towns)], hybrid };
 }
 
@@ -187,21 +198,34 @@ const qualification = (sub: string) =>
 function level(sub: string, title: string, text: string, scotland: boolean): 6 | 7 | null {
   const q = `${sub} ${title}`;
   if (/higher apprenticeship|cipd certificate|level 8/i.test(q)) return null;
+  if (/level 6/i.test(q)) return 6; // "Level 6 Degree, or Level 7 Master's": list at the entry level.
   if (/level 7|solicitor|\bllb\b|\bmacc\b|master'?s|\bmsc\b|\bmeng\b|\bsqe\b/i.test(q)) return 7;
   if (/\bma\b/i.test(q)) return scotland ? 6 : 7; // A Scottish MA is an undergraduate degree.
   if (/level 6|degree|\bbsc\b|\bbeng\b|\bba\b|graduate apprenticeship|pgce|qts/i.test(q)) return 6;
   // Nothing in the title: read the advert. Level 3 to 5 only (HNC, HND, Higher Apprenticeship) is out.
-  if (/level 7|solicitor apprentice/i.test(text)) return 7;
   if (/level 6|degree apprenticeship|\bbsc\b|\bbeng\b|graduate apprenticeship|honours degree/i.test(text)) return 6;
+  if (/level 7|solicitor apprentice/i.test(text)) return 7;
   return null;
 }
+
+// Provider names as existing listings write them (and fixes for typos in adverts).
+const PROVIDER_ALIASES: Record<string, string> = {
+  "Watt University": "Heriot-Watt University",
+  "Heriot Watt University": "Heriot-Watt University",
+  "Robert Gordan University": "Robert Gordon University",
+  "Queen Mary University": "Queen Mary University of London",
+  "Northeastern University": "Northeastern University - London",
+  BPP: "BPP University",
+};
 
 /** The most-mentioned university or provider in the advert, if one clearly stands out. */
 function provider(text: string): string | null {
   const counts = new Map<string, number>();
-  for (const m of text.matchAll(/\b(University of (?:the )?[A-Z][a-z]+(?: [A-Z][a-z]+)?|(?:[A-Z][a-z]+ ){1,2}University|BPP|QA Ltd|Multiverse|University College London)\b/g)) {
-    const name = m[1].replace(/^(The|At|With|And|Our|A|Top|Leading|Partner|Local) /, "");
-    if (/^(Degree|Apprenticeship|Training|Partner|Open|The) University$/.test(name)) continue;
+  for (const m of text.matchAll(/\b(University of (?:the )?[A-Z][a-z]+(?: [A-Z][a-z]+)?|(?:[A-Z][a-z]+(?:-[A-Z][a-z]+)? ){1,2}University|BPP|QA Ltd|Multiverse|University College London)\b/g)) {
+    const bare = m[1].replace(/^(The|At|With|And|Our|A|Top|Leading|Partner|Local) /, "");
+    const name = PROVIDER_ALIASES[bare] ?? bare;
+    if (name === "University") continue;
+    if (/Universities|^(Degree|Apprenticeship|Training|Partner|Open|The|Corporate|Our|Your) University$/.test(name)) continue;
     counts.set(name, (counts.get(name) ?? 0) + 1);
   }
   const ranked = [...counts.entries()].sort((a, b) => b[1] - a[1]);
@@ -220,10 +244,15 @@ const sectorsFor = (course: string, employer: Employer) =>
 const slug = (s: string) =>
   s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
 /** Title without its town, so one programme advertised in several cities becomes one listing. */
 function programmeTitle(title: string, towns: string[]): string {
-  let t = title;
-  for (const town of towns) t = t.replace(new RegExp(`\\s*[-–]?\\s*\\b${town}\\b\\s*[-–]?\\s*`, "i"), " ");
+  let t = title.replace(/[\u2010\u2011]/g, "-");
+  // Also the town's first word: an advert titled "Newcastle" is located in "Newcastle upon Tyne".
+  for (const town of towns.flatMap((x) => [x, x.split(" ")[0]])) {
+    t = t.replace(new RegExp(`\\s*[-–]?\\s*\\b${escapeRe(town)}\\b\\s*[-–]?\\s*`, "i"), " ");
+  }
   return t.replace(/\s+/g, " ").replace(/^[-–\s]+|[-–\s]+$/g, "").trim();
 }
 
@@ -235,7 +264,7 @@ function slugTitle(title: string, company: string): string {
       .replace(/[-–]\s*apprenticeship route/i, " ")
       .replace(/\b20\d\d\b/g, " ")
       .replace(/\b(degree|apprentice(ship)?s?|programme|level \d( & \d)?)\b/gi, " ")
-      .replace(new RegExp(`\\b${company}\\b`, "gi"), " "),
+      .replace(new RegExp(`\\b${escapeRe(company)}\\b`, "gi"), " "),
   );
   return s || "degree-apprenticeship";
 }
@@ -264,7 +293,7 @@ async function main() {
   const all = await cards();
   const unknown = new Map<string, number>();
   const skipped: string[] = [];
-  type Draft = { employer: Employer; title: string; level: 6 | 7; course: string | null; provider: string | null; duration: string | null; towns: string[]; hybrid: boolean; pay: ReturnType<typeof salary>; closes: string | null; rolling: boolean; starting: string; urls: string[] };
+  type Draft = { employer: Employer; title: string; level: 6 | 7; course: string | null; provider: string | null; duration: string | null; towns: string[]; hybrid: boolean; pay: Pay; closes: string | null; rolling: boolean; starting: string; urls: string[] };
   const drafts = new Map<string, Draft>();
 
   for (const c of all) {
@@ -274,7 +303,7 @@ async function main() {
       continue;
     }
     if (listedSources.has(c.url)) continue;
-    if (NOT_UK.test(c.location) || /\bireland\b/i.test(c.title) && !/northern/i.test(c.title)) {
+    if (notUk(c.location) || notUk(c.title)) {
       skipped.push(`${c.employer}: ${c.title} (outside the UK)`);
       continue;
     }
@@ -291,7 +320,12 @@ async function main() {
     if (dup) continue;
 
     const html = await get(c.url, path.join(CACHE, "detail", `${c.id}.html`));
-    const text = toLines(html).join(" ");
+    // The advert body: from the job title's second appearance (the first is the breadcrumb) on,
+    // so the site's navigation ("For Universities", "Company Hubs") isn't read as content.
+    const lines = toLines(html);
+    const firstTitle = lines.indexOf(c.title);
+    const start = lines.indexOf(c.title, firstTitle + 1);
+    const text = lines.slice(start > 0 ? start : firstTitle > 0 ? firstTitle : 0).join(" ");
     const scotland = /scotland|glasgow|edinburgh|aberdeen|dundee|rosyth|livingston/i.test(c.location);
     const lvl = level(c.sub, c.title, text, scotland);
     if (!lvl) {

@@ -32,7 +32,7 @@ export function GameShell({ slug }: { slug: string }) {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="space-y-3">
-        <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+        <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
           <Link href="/tests" className="hover:text-foreground">Tests</Link>
           {" / "}
           <Link href="/tests/games" className="hover:text-foreground">Game-based</Link>
@@ -80,7 +80,9 @@ export function GameIntro({ game, onStart, startLabel = "Start" }: { game: GameI
         <h2 className="font-semibold">How it works</h2>
         <ul className="ml-5 list-disc space-y-1.5 text-[15px] leading-relaxed text-foreground/90">
           {game.instructions.map((line) => (
-            <li key={line}>{line}</li>
+            <li key={line} className={line.startsWith("Keys:") ? "pointer-coarse:hidden" : undefined}>
+              {line}
+            </li>
           ))}
         </ul>
       </div>

@@ -47,7 +47,7 @@ export function GroupIndex({ items, kind }: { items: GroupIndexItem[]; kind: "em
             <Link
               key={i.href}
               href={i.href}
-              className="group flex items-center gap-3 rounded-xl border bg-card px-4 py-3.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+              className="group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-4 py-3.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
             >
               {kind === "employer" ? (
                 <CompanyLogo src={i.logoUrl} name={i.name} size="sm" />

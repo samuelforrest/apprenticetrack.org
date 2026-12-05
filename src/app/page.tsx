@@ -81,18 +81,25 @@ export default function HomePage() {
         <div className="space-y-4">
           <form action="/roles" role="search" className="relative mx-auto max-w-2xl">
             <SearchIcon
-              className="pointer-events-none absolute top-1/2 left-5 size-5 -translate-y-1/2 text-muted-foreground"
+              className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted-foreground sm:left-5"
               aria-hidden
             />
             <Input
               name="q"
               type="search"
-              placeholder="Search roles, companies or cities"
+              placeholder="Role, company or city"
               aria-label="Search roles"
-              className="h-16 rounded-2xl bg-card pr-32 pl-14 text-lg shadow-lg shadow-black/20 md:text-lg"
+              className="h-14 rounded-2xl bg-card pr-16 pl-12 text-base shadow-lg shadow-black/20 sm:h-16 sm:pr-32 sm:pl-14 sm:text-lg md:text-lg"
             />
-            <Button type="submit" size="lg" className="absolute top-1/2 right-3 h-10 -translate-y-1/2 px-5">
-              Search
+            {/* On phones the button shrinks to an icon so the placeholder has room. */}
+            <Button
+              type="submit"
+              size="lg"
+              aria-label="Search"
+              className="absolute top-1/2 right-2 size-10 -translate-y-1/2 px-0 sm:right-3 sm:w-auto sm:px-5"
+            >
+              <ArrowRightIcon className="sm:hidden" aria-hidden />
+              <span className="hidden sm:inline">Search</span>
             </Button>
           </form>
 
@@ -103,17 +110,19 @@ export default function HomePage() {
         <h2 id="sectors" className="text-xl font-semibold tracking-tight">
           Browse by sector
         </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-3">
           {sectors.map((s) => (
             <Link
               key={s.name}
               href={`/roles?sector=${encodeURIComponent(s.name)}`}
-              className="group flex items-center gap-3 rounded-xl border bg-card px-4 py-3.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+              className="group flex min-w-0 items-center gap-2.5 rounded-xl border bg-card px-3 py-3 transition-colors hover:border-foreground/15 hover:bg-muted/40 sm:gap-3 sm:px-4 sm:py-3.5"
             >
-              <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-primary">
+              <span className="hidden size-8 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-primary min-[400px]:flex">
                 <SectorIcon sector={s.name} className="size-4" />
               </span>
-              <span className="flex-1 font-medium transition-colors group-hover:text-primary">{s.name}</span>
+              <span className="min-w-0 flex-1 text-sm leading-tight font-medium transition-colors group-hover:text-primary sm:text-base">
+                {s.name}
+              </span>
               <span className="text-sm text-muted-foreground tabular-nums">{s.count}</span>
             </Link>
           ))}
@@ -176,7 +185,7 @@ export default function HomePage() {
                   <Link
                     key={g.slug}
                     href={col.kind === "employer" ? employerPath(g.name) : universityPath(g.name)}
-                    className="group flex items-center gap-3 rounded-xl border bg-card px-3 py-2.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
+                    className="group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-3 py-2.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
                   >
                     {col.kind === "employer" ? (
                       <CompanyLogo src={g.logoUrl} name={g.name} size="sm" />

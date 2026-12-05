@@ -18,7 +18,7 @@ const ROLES = path.join(ROOT, "content", "roles");
 const CACHE = path.join(ROOT, ".cache", "govuk");
 const BASE = "https://www.findapprenticeship.service.gov.uk";
 const SEARCH = `${BASE}/apprenticeships?sort=AgeAsc&levelIds=6&levelIds=7`;
-const UA = "Mozilla/5.0 (compatible; degreeship-import; +https://degreeship.org)";
+const UA = "Mozilla/5.0 (compatible; apprenticetrack-import; +https://apprenticetrack.org)";
 
 const args = new Set(process.argv.slice(2));
 const WRITE = args.has("--write");
@@ -315,7 +315,7 @@ async function main() {
     const known = EMPLOYERS[key];
     const company = known?.name ?? companyByKey.get(key) ?? titleCase(rawEmployer.replace(/\b(limited|ltd|plc)\b\.?/gi, "").trim());
     if (!known && !companyByKey.has(key)) warnings.push(`${vac}: new employer "${rawEmployer}" → "${company}" (add to EMPLOYERS)`);
-    const employer: Employer = { name: company, ...known };
+    const employer: Employer = { ...known, name: company };
 
     const course = section(lines, "Training course", ["Hours", "Understanding apprenticeship levels (opens in new tab)"])[0] ?? "";
     const level = /level 7/i.test(course) ? 7 : 6;

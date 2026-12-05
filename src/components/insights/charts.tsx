@@ -19,7 +19,7 @@ function Tooltip({ children }: { children: React.ReactNode }) {
 function TableView({ caption, head, rows }: { caption: string; head: [string, string, string?]; rows: (string | number)[][] }) {
   return (
     <details className="text-sm">
-      <summary className="cursor-pointer text-muted-foreground hover:text-foreground">Show as table</summary>
+      <summary className="cursor-pointer py-1.5 text-muted-foreground hover:text-foreground">Show as table</summary>
       <table className="mt-2 w-full text-left">
         <caption className="sr-only">{caption}</caption>
         <thead className="text-xs text-muted-foreground">

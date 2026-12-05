@@ -62,7 +62,7 @@ export function GroupPage({ group: g, kind }: { group: RoleGroup; kind: "employe
 
   return (
     <div className="space-y-10">
-      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
         <Link href={kind === "employer" ? "/employers" : "/universities"} className="hover:text-foreground">
           {kind === "employer" ? "Employers" : "Universities"}
         </Link>
