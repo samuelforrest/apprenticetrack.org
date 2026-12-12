@@ -15,10 +15,10 @@ training_provider: "Yeovil College"
 opens: 2026-12-02
 closes: 2027-01-10
 starts: 2027-08-01
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066204"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066204"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067326"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067326"
 added: 2026-12-05
-last_verified: 2026-12-05
+last_verified: 2026-12-12
 ---
 
 A Level 6 electro-mechanical engineer apprenticeship with ASMPT, studying with Yeovil College.

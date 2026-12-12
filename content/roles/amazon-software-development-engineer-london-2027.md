@@ -13,12 +13,12 @@ eligibility: "GCSE Maths, English & Science/Technology ((4-9 (A-C) or above)); A
 qualification: "Digital and technology solutions professional (Level 6)"
 training_provider: "Queen Mary University of London"
 opens: 2026-11-10
-closes: 2026-12-21
+closes: 2026-12-09
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063426"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063426"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-12
 ---
 
 A Level 6 digital and technology solutions professional apprenticeship with Amazon, studying with Queen Mary University of London.

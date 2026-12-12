@@ -13,12 +13,12 @@ eligibility: "GCSE: English (C); GCSE: Maths (C); GCSE: Science (C)"
 qualification: "Electro-mechanical engineer (Level 6)"
 training_provider: "Weston College"
 opens: 2026-10-14
-closes: 2026-12-07
+closes: 2027-01-07
 starts: 2027-09-01
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058725"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058725"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067682"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067682"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-12
 ---
 
 A Level 6 electro-mechanical engineer apprenticeship with Babcock International, studying with Weston College.

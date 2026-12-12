@@ -67,6 +67,11 @@ const EMPLOYERS: Record<string, Employer> = {
   Thales: { name: "Thales", website: "https://www.thalesgroup.com", careers: "https://www.thalesgroup.com/en/countries/europe/united-kingdom/careers/early-careers", sectors: ["Defence & Aerospace"] },
   "Lloyds Banking Group": { name: "Lloyds Banking Group", website: "https://www.lloydsbankinggroup.com", careers: "https://www.lloydsbankinggroup.com/careers/apprenticeships.html", sectors: ["Banking & Finance"] },
   Morrisons: { name: "Morrisons", website: "https://www.morrisons-corporate.com", careers: "https://www.morrisons.jobs/early-careers/", sectors: ["Consumer & Retail"] },
+  "Turner & Townsend": { name: "Turner & Townsend", website: "https://www.turnerandtownsend.com", careers: "https://www.turnerandtownsend.com/careers/work-with-us/early-careers/united-kingdom-apprenticeship-programme/", sectors: ["Construction & Property", "Consulting"] },
+  Costain: { name: "Costain", website: "https://www.costain.com", careers: "https://www.costain.com/careers/early-careers/apprenticeships/", sectors: ["Construction & Property", "Engineering"] },
+  "PA Consulting Group": { name: "PA Consulting", website: "https://www.paconsulting.com", careers: "https://www.paconsulting.com/careers/early-careers/uk-apprenticeships", sectors: ["Consulting"] },
+  Siemens: { name: "Siemens", website: "https://www.siemens.com", careers: "https://www.siemens.com/en-gb/company/jobs/early-career-programs/apprenticeships-uk/", sectors: ["Engineering"] },
+  "Rolls-Royce": { name: "Rolls-Royce", website: "https://www.rolls-royce.com", careers: "https://careers.rolls-royce.com/en/students-and-graduates/united-kingdom/apprenticeships-and-school-leavers", sectors: ["Engineering", "Defence & Aerospace"] },
 };
 
 // Course or title → the sector the training is for (first match wins).
@@ -118,7 +123,11 @@ type Card = { id: string; employer: string; title: string; sub: string; url: str
 async function cards(): Promise<Card[]> {
   const out: Card[] = [];
   for (let page = 1; page < 50; page++) {
-    const html = await get(page === 1 ? SEARCH : `${SEARCH}?page=${page}`, path.join(CACHE, "search", `${page}.html`));
+    // Past the last page Gradcracker answers 404 (it used to return an empty page).
+    const html = await get(page === 1 ? SEARCH : `${SEARCH}?page=${page}`, path.join(CACHE, "search", `${page}.html`)).catch((e: Error) => {
+      if (page > 1 && e.message.startsWith("404 ")) return "";
+      throw e;
+    });
     const found = [...html.matchAll(/<article\s+wire:key="(\d+)"\s+data-search-result[\s\S]*?<\/article>/g)];
     if (found.length === 0) break;
     for (const [a, id] of found) {

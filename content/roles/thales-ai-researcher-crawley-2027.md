@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSE's including Maths and English (Graduate 4/C or above)
 qualification: "Machine learning engineer (Level 6)"
 training_provider: "Corndel"
 opens: 2026-10-05
-closes: 2027-02-07
+closes: 2027-02-17
 starts: 2027-09-06
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057267"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057267"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067898"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067898"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-12
 ---
 
 A Level 6 machine learning engineer apprenticeship with Thales, studying with Corndel.

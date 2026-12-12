@@ -50,6 +50,20 @@ const EMPLOYERS: Record<string, Employer> = {
   caterpillar: { name: "Caterpillar", website: "https://www.caterpillar.com", sectors: ["Engineering"] },
   capula: { name: "Capula", website: "https://www.capula.co.uk", sectors: ["Engineering", "Energy & Utilities"] },
   "richard jackson": { name: "Richard Jackson", website: "https://www.richardjackson.co.uk", sectors: ["Construction & Property", "Consulting"] },
+  "forestry commission": { name: "Forestry Commission", website: "https://www.gov.uk/government/organisations/forestry-commission", sectors: ["Public Sector"] },
+  jacobs: { name: "Jacobs", website: "https://www.jacobs.com", sectors: ["Engineering", "Consulting"] },
+  "ove arup and partners international": { name: "Arup", sectors: ["Engineering", "Consulting"] },
+  "exley optician": { name: "Exley Optician", sectors: ["Healthcare & Life Sciences", "Consumer & Retail"] },
+  "amazon services": { name: "Amazon", sectors: ["Technology"] },
+  "morgan sindall infrastructure": { name: "Morgan Sindall Infrastructure", website: "https://www.morgansindallinfrastructure.com", sectors: ["Construction & Property"] },
+  "laing o rourke services": { name: "Laing O'Rourke", website: "https://www.laingorourke.com", sectors: ["Construction & Property"] },
+  "watson farley and williams": { name: "Watson Farley & Williams", website: "https://www.wfw.com", sectors: ["Law"] },
+  "smith consult": { name: "Smith Consult", sectors: ["Construction & Property", "Engineering"] },
+  // Devonport Royal Dockyard and Babcock Integrated Technology are Babcock companies.
+  "devonport royal dockyard": { name: "Babcock International", sectors: ["Defence & Aerospace"] },
+  "babcock integrated technology": { name: "Babcock International", sectors: ["Defence & Aerospace"] },
+  "asmpt smt": { name: "ASMPT", website: "https://www.asmpt.com", sectors: ["Engineering", "Technology"] },
+  "allianz global corporate and specialty ag": { name: "Allianz Commercial", website: "https://commercial.allianz.com", sectors: ["Insurance"] },
 };
 
 const PROVIDERS: Record<string, string> = {
@@ -60,6 +74,7 @@ const PROVIDERS: Record<string, string> = {
   "cu apprenticeships better futures": "Cu Apprenticeships (Better Futures)",
   "lincoln bishop university": "Lincoln Bishop University",
   "staffordshire university": "University of Staffordshire",
+  "university of keele": "Keele University",
 };
 
 // Training course → the sector it trains for. Employers add their industry on top (EMPLOYERS).
@@ -76,6 +91,7 @@ const COURSE_SECTORS: [RegExp, string[]][] = [
   [/engineer|manufacturing|electro|electronic|mechanical|systems|product design|process and plant|nuclear/i, ["Engineering"]],
   [/scientist|laboratory|optician|optical|pharma|healthcare|nurs/i, ["Healthcare & Life Sciences"]],
   [/supply chain|logistic|transport|rail/i, ["Transport & Logistics"]],
+  [/environmental practitioner|ecolog/i, ["Consulting"]],
   [/project manag|project control|chartered manager|business|sales|leadership|operations/i, ["Business & Management"]],
   [/retail|food/i, ["Consumer & Retail"]],
 ];
@@ -175,7 +191,8 @@ const nameKey = (s: string) =>
     .replace(/^the /, "");
 
 const slug = (s: string) =>
-  s.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // "AtkinsRéalis" → "atkinsrealis" and "Laing O'Rourke" → "laing-orourke".
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['’]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const COUNTIES = ["west berkshire", "kent", "surrey", "staffordshire", "dorset", "essex", "hampshire", "berkshire", "somerset", "cheshire", "lancashire", "yorkshire", "devon", "cornwall", "norfolk", "suffolk", "wiltshire", "cambridgeshire", "oxfordshire", "gloucestershire", "derbyshire", "nottinghamshire", "leicestershire", "lincolnshire", "cumbria", "durham", "northumberland", "shropshire", "warwickshire", "worcestershire", "herefordshire", "hertfordshire", "bedfordshire", "buckinghamshire", "northamptonshire", "suffolk", "west sussex", "east sussex", "sussex"];
 const isCounty = (s: string) => COUNTIES.includes(s.toLowerCase());

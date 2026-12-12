@@ -13,12 +13,12 @@ eligibility: "Degree: All considered (2:1)"
 qualification: "Accountancy or taxation professional (Level 7)"
 training_provider: "First Intuition Cambridge"
 opens: 2026-10-05
-closes: 2026-12-31
+closes: 2026-12-09
 starts: 2027-01-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057204"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057204"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-12
 ---
 
 A Level 7 accountancy or taxation professional apprenticeship with Hardcastle Burton, studying with First Intuition Cambridge.

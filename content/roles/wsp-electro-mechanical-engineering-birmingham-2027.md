@@ -13,12 +13,12 @@ eligibility: "GCSE: 5 GCSEs including English, Maths, Science (Level 5 or above)
 qualification: "Electro-mechanical engineer (Level 6)"
 training_provider: "University of Nottingham"
 opens: 2026-11-19
-closes: 2027-04-30
+closes: 2026-12-10
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064344"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064344"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-12
 ---
 
 A Level 6 electro-mechanical engineer apprenticeship with WSP, studying with University of Nottingham.

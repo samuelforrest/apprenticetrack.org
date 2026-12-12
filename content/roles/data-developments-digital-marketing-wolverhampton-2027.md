@@ -13,12 +13,12 @@ eligibility: "A Level: Any (Pass); A Level: Any (Pass); A Level: Relevant to app
 qualification: "Digital marketer (integrated degree) (Level 6)"
 training_provider: "The Development Manager"
 opens: 2026-11-23
-closes: 2026-12-08
+closes: 2026-12-16
 starts: 2027-01-05
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064603"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064603"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067809"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067809"
 added: 2026-12-05
-last_verified: 2026-12-05
+last_verified: 2026-12-12
 ---
 
 A Level 6 digital marketer (integrated degree) apprenticeship with Data Developments, studying with The Development Manager.
