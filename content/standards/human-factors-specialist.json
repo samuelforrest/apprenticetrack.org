@@ -1,0 +1,305 @@
+{
+  "reference": "ST0785",
+  "slug": "human-factors-specialist",
+  "title": "Human factors specialist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "To make systems, products, tasks, jobs, organisations and work environments better for their intended users.",
+  "summary": "This occupation is found in the defence and security, transportation, manufacturing, energy, and healthcare sectors.\n\nThe broad purpose of the occupation is to make systems, products, tasks, jobs, organisations and work environments better for their intended users. The occupation is also referred to as Ergonomics and it is broadly accepted that the terms 'ergonomics' and 'human factors' can be used interchangeably. The role involves the application of scientific information about the capabilities of human beings to the design of equipment, working practices, organisations and working environments in order to make people’s jobs safer, more efficient and more productive. Human Factors Specialists are found in a broad range of occupational sectors. For example, they may contribute to the design of power plant control rooms in the energy sector in order to minimise the risk of human error. In the defence sector they might contribute to the design of a fast jet cockpit ensuring that the pilot can use all the information, control the systems and make optimal decisions under high pressure. In the transportation sector they may support the design of a railway carriage layout; ensuring the comfort and safe accommodation of passengers. In a manufacturing context, a Human Factors Specialist may be involved in the design of production line processes, including the definition of line workers’ tasks and the physical layout of the equipment. Similarly, in the healthcare sector a Human Factors Specialist may be involved in the design of human computer interfaces (HCI) on medical devices such as scanners and X-ray machines. Across all sectors the common aim is to ensure that users of a system or process can perform their tasks safely and effectively, often in demanding and stressful environments.\n\nIn their daily work, an employee in this occupation interacts with End Users of systems (e.g. military personnel, pilots, plant operators, radiographers etc.) in order to understand their goals and performance objectives and accommodate features into the design to enable them to achieve these aims. They may also advise experts in specialist fields (such as safety) on the characteristics of Human Performance in given situations. They are also likely to interact with programme managers, customer representatives, suppliers, colleagues in other business functions (e.g. engineering, legal), researchers and academics, Government agencies and regulators. Their daily work is mainly office based with occasional laboratory or field based trials and offsite visits to industrial sites and offices.\n\nAn employee in this occupation will be responsible for leading human factors elements of projects or programmes to create optimum products or processes that meet the needs of the users and ensure the required operational performance. They will be responsible for the application of specialist methodologies, tools and techniques across the full lifecycle of the system (i.e. from initial concepts, through manufacture and in-service phases to disposal). They may work autonomously but are more likely to be part of wider multidisciplinary teams, typically reporting to project or programme leaders or to a head of human factors. They will typically have responsibility for the human factors team budget for each project. The size of the role is project dependent and may vary from providing a short period of expert consultancy to leading a team of human factors professionals on a large development project over a number of years..",
+  "durationMonths": 36,
+  "maxFunding": 19000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Ergonomist",
+    "Human factors consultant",
+    "Human factors engineer",
+    "Human factors practitioner",
+    "Human factors specialist"
+  ],
+  "keywords": [
+    "human",
+    "factors",
+    "specialist",
+    "environments",
+    "systems"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Graduate Member",
+      "level": "Chartered Institute of Ergonomics and Human Factors (CIEHF)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Plan, control and deliver human factors activities (e.g. analysis, design and assessment) to meet requirements and achieve goals in terms of performance, quality and in accordance with budgets and timescales.",
+      "options": []
+    },
+    {
+      "text": "Conduct bid and tendering activities for human factors work ensuring bids meet customer needs and are in alignment with business and commercial criteria.",
+      "options": []
+    },
+    {
+      "text": "Lead and manage human factors related interactions and communications with end users, other technical disciplines, internal business functions and external agencies (e.g. design workshops and reviews).",
+      "options": []
+    },
+    {
+      "text": "Identify and manage human factors considerations (e.g. personnel capability, equipment suitability, human performance influencers) in order to determine the appropriate methodologies, tools and standards required to address any human-related risks, issues or opportunities identified with systems, products, tasks, jobs, organisations or environments.",
+      "options": []
+    },
+    {
+      "text": "Analyse human roles (e.g. aircraft pilot, control room operator, vehicle maintainer) in order to establish current and future expectations of the end user and demands they may create for the systems, products, jobs, organisations and environments.",
+      "options": []
+    },
+    {
+      "text": "Support the development of safety systems and processes to ensure adequate protection of people, infrastructure and the environment.",
+      "options": []
+    },
+    {
+      "text": "Specify and manage human factors requirements for equipment, systems, products, tasks, jobs, organisations and environments in accordance with human factors principles, best practice and applicable regulations and standards.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the design of equipment, systems, products, tasks, jobs, organisations and environments (e.g. power plant control room, an armoured fighting vehicle, an aircraft cockpit or a medical device) in accordance with requirements, human factors principles, best practice and applicable regulations and standards.",
+      "options": []
+    },
+    {
+      "text": "Assess the performance and integration of humans in systems, products, tasks, jobs, organisations and environments (e.g. how an aircraft pilot performs in an aircraft simulator representing a new design) to verify and validate the design against human factors requirements.",
+      "options": []
+    },
+    {
+      "text": "Provide human factors evidence to support the assurance and acceptance of new or updated systems, products, tasks, jobs, organisations and environments.",
+      "options": []
+    },
+    {
+      "text": "Plan, conduct and apply research to support better understanding of human factors related risks (e.g. managing operator cognitive load) and issues throughout the system (product, task, job, organisational structure or environment) lifecycle (from concept to disposal).",
+      "options": []
+    },
+    {
+      "text": "Maintain an ongoing continuous professional development programme.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The theoretical application of human sciences to the engineering and design of products, processes, and systems based on relevant parts of psychology, physiology, human biology, biomechanics and cognitive science.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Numerical, analytical and critical analysis techniques for Human-System Analysis & Assessment. The limitations of these techniques.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Qualitative and quantitative approaches and techniques for user engagement.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Design principles, methods and limitations for systems design and sociotechnical system design.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Human factors principles for Human Machine Interface (HMI) design.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Capability and limitations in the design and evaluation of physical ergonomics.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Robotic Intelligent and Autonomous Systems (RIAS) and their Human Factors considerations.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Principles of Human Factors Integration and Human System Integration.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "National and international human factors standards and supporting guidance.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Legal requirements: statutory and national, international and sector specific legislation and regulation.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Research design; ethical and environmental practice in research and qualitative and quantitative approaches to research.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The principles and processes of Human Centred Design.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Product, service and system lifecycles: planning, developing, preparing, utilising and retirement.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Project management techniques for project delivery: planning, resource management, cost and budget control, risk, and quality.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Teamwork and leadership: negotiation techniques, conflict management, development techniques, and diversity, equality and inclusivity considerations.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Time management techniques.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Communication techniques: oral, written, and presentations.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The implication of the broader business and engineering context including safety, environmental protection and sustainability, ethics, economic responsibility, social responsibilities, and advances in technology on human factors.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Inclusive and accessible design principles and practice.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Techniques for user trials and experimentation appropriate to human factors design.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Select and apply human factors methodologies to project requirements.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Use computer-based tools to assist in the design, analysis, evaluation and validation of jobs, interfaces, tasks and environments such as: Computer Aided Design, Task Analysis, Anthropometric Modelling, Workload Analysis, HCI/User Interface Design and Prototyping.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Produce Specific-Measurable-Appropriate-Realistic-Timebound (SMART) requirements.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify and comply with legal, statutory and any other relevant legislation and standards to bound and inform design and engineering choices.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Design and execute trials and experimentation involving Users.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Collect, analyse and interpret data using numerical, analytical and critical analysis techniques.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Communicate with colleagues and stakeholders in multidisciplinary teams using different methods including oral, written, and presentation.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Plan, manage and lead projects.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Produce documentation such as assessments, risk registers, plans, specifications and assurance cases.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Plan and undertake research to meet the project requirement.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Technical decision making related to human factors engineering considering the impact on the project and area of delegated authority.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Use human factors design principles when developing solutions.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Integrate human factors programme of work within engineering programmes.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Teamwork and leadership skills including: negotiation techniques, conflict management, development techniques, and diversity, equality and inclusivity considerations.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Adapt and is resilient to challenging or changing situations.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act in a professional and ethical manner.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Lead by example and act as an advocate for human centred and inclusive design practices.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Prioritise quality and continuous improvement practices.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Lead by example to promote innovation and challenge existing practices.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Commit to ongoing professional development.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0785-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0785-v1-0?view=epa",
+  "updated": "2023-05-11"
+}

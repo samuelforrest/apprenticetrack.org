@@ -1,0 +1,874 @@
+{
+  "reference": "ST0482",
+  "slug": "digital-and-technology-solutions-specialist",
+  "title": "Digital and technology solutions specialist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Digital",
+  "overview": "Investigating, identifying and implementing technological strategic solutions.",
+  "summary": "A Digital & Technology Solutions Specialist maintains digital and technology strategies through technology leadership; investigating, identifying and implementing technological strategic solutions. They direct digital technology provision by studying organisation goals, strategies, and practices and delivering and supporting strategic plans for implementing digital technologies. They are confident, competent and capable individuals able to apply leadership and change management skills to operate in a range of digital and technology related specialist roles.",
+  "durationMonths": 18,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Big data analyst",
+    "Data and insight analyst",
+    "Data science specialist",
+    "Data management specialist",
+    "Analytics lead",
+    "Software experience lead",
+    "Software engineering specialist",
+    "Solution developer",
+    "Analyst programmer",
+    "Senior software developer",
+    "Business and enterprise architecture specialist",
+    "Enterprise architect",
+    "Business architect",
+    "Systems architect",
+    "Software assurance engineer",
+    "Software test specialist",
+    "System test analyst",
+    "IT consultancy specialist",
+    "Software consultant",
+    "Business change specialist"
+  ],
+  "keywords": [
+    "Digital and Technology Solution Specialist",
+    "Digital",
+    "Technology",
+    "Technology Solution Specialist",
+    "degree",
+    "ICT"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Software Engineering Specialist",
+    "Data Analytics Specialist",
+    "Digital Business and Enterprise Systems Architecture Specialist",
+    "System Test and Assurance Specialist",
+    "IT Strategy Specialist",
+    "IT Business Analysis Specialist",
+    "Network Engineering Specialist",
+    "IT Operations Management Specialist",
+    "IT Project Management Specialist",
+    "Cyber Security Technical Specialist",
+    "IT / Digital Futures Management Specialist"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The strategic importance of technology enabled business processes, and how they are designed and managed to determine a firm’s ability to compete effectively;",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The principles of business transformation and how organisations integrate different management functions in the context of technological change;",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The role of leadership in contemporary technology based organisations;",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Own employer’s business objectives and strategy, its position in the market and how own employer adds value to its clients through the services and/or products they provide;",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to justify the value of technology investments and apply benefits management and realisation;",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to monitor technology related market trends and research and collect competitive intelligence;",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The personal leadership qualities that are required to establish and maintain an organisations technical reputation.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The role of leaders as change agents and identify contributors to successful implementation;",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Technology road-mapping concepts and methods and how to apply them;",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The role of learning and talent management in successful business operations",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The rationale for software platform and solution development, including the organisational context;",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The various inputs, statements of requirements, security considerations and constraints that guide solution architecture and the development of logical and physical systems' designs;",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The methodologies designed to help create approaches for organizing the software engineering process, the activities that need to be undertaken at different stages in the life-cycle and techniques for managing risks in delivering software solutions;",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The approaches used to modularise the internal structure of an application and describe the structure and behaviour of applications used in a business, with a focus on how they interact with each other and with business users;",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to design, develop and deploy software solutions that are secure and effective in delivering the requirements of stakeholders and the factors that affect the design of a successful code;",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The range of metrics which might be used to evaluate a delivered software product.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How key algorithms and models are applied in developing analytical solutions and how analytical solutions can deliver benefits to organisations;",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The information governance requirements that exist in the UK, and the relevant organisational and legislative data protection and data security standards that exist. The legal, social and ethical concerns involved in data management and analysis;",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The principles of data driven analysis and how to apply these. Including the approach, the selected data, the fitted models and evaluations used to solve data problems;",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The properties of different data storage solutions, and the transmission, processing and analytics of data from an enterprise system perspective. Including the platform choices available for designing and implementing solutions for data storage, processing and analytics in different data scenarios;",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How relevant data hierarchies or taxonomies are identified and properly documented;",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The concepts, tools and techniques for data visualisation, including how this provides a qualitative understanding of the information on which decisions can be based.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The hardware and software platforms relevant to the business context, and the applications hosted by these;",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The relevant standards, tools, approaches and processes for developing and communicating enterprise architectures, optimising architectural solutions and mitigating risks;",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "How to create architecture descriptions and designs, using industry standard tools and techniques to build a coherent representation of an enterprise architecture consisting deployed business services, applications and technology;",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The need for different models, views and representations of enterprise architectures to describe the structure and behaviour of applications, how they interact with each other, the data consumed and produced, and the interactions with business users;",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The relationship between business strategy, business goals, and an enterprise architecture, including the importance of usability, reliability, performance, maintainability, and security in architectural development;",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to assess enterprise architectures for relevance and review their suitability in supporting the enterprise.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The fundamental software testing and assurance concepts and methods; including goals, challenges and limitations of software testing;",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "How to create, configure and maintain multi-server test environments;",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "How to design test cases effectively with various testing strategies including the need for representative test data;",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "How to select and justify appropriate testing techniques for a software testing situation, taking account of their strengths and weaknesses and the software’s domain, requirements and development maturity;",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How to implement standard testing and assurance methodologies and procedures for a range of digital solution platforms including front-and back-office enterprise, mobile apps and web based applications. This includes the tools and techniques that can be used for automated testing, how to apply these and their limitations;",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The need to deliver clear test results, defect reports and associated test documentation.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The role and nature of IT consultancy as a mechanism for creating business improvements and which typical responsibilities and activities are included;",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The contribution of contemporary IT architectures (including cloud deployment) as well as software platforms and applications appropriate to the context of IT consultancy;",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The importance of clearly identifying the client issue, applying a structured approach and selecting appropriate analytical tools and techniques;",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The diversity of IT consultancy interventions and approaches and the importance of scoping interventions effectively and agreeing clear contracts with clients;",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "How to apply a range of simple, recognised data gathering, problem solving and analytical tools and techniques to achieve agreed outcomes, presenting and communicating the results of research in reports and presentations to senior stakeholders;",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The importance of client relationship, methods of establishing engagement with the client and the importance of communication, consultation and negotiation in managing clients.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "How to analyse and deconstruct project briefs, translating them into detailed functional and technical specifications covering complex scenarios and understanding interdependencies;",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "How to deliver system requirements, including the methods and techniques for analysing the business domain and producing business requirements;",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "How to manage and document change with the business and communicate to the development team;",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The role, functions and processes of information systems in achieving business objectives;",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The analytical and computer based tools, techniques and modelling approaches that are required for the thorough analysis and solution of complex decision problems in a business context, together with the advantages and disadvantages in using them;",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The concepts of organisational context, business strategy, stakeholder, business systems and process thinking, and change management for the business requirements analysis.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "How IT networks impact the organisation, business objectives and processes and the application of different approaches to network organisation and management;",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The principles of secure network design, architecture, implementation and assurance, including how to develop and analyse network protocols by using networking simulation;",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "How to build and maintain secure networks, including the types of countermeasures that can be put in place to identify, reduce or prevent problems caused by network attacks or misuse;",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "How to implement quality of services (QoS) of communication networks in terms of throughput, reliability and delay, and the importance of ensuring that performance, security, availability and continuity standards meet required service levels and business needs;",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Current industry standard network architectures and their individual protocol layers, including the algorithms employed, the OSI (Open Standard Interconnection) model, systematic troubleshooting approaches and how to apply them;",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Network industry trends and technical opportunities, assessing their viability for use within different business scenarios.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The principles governing modern approaches to the management of IT enabled operations and the development, management, application and implementation of information systems to support business processes and their impact upon organisations;",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The importance of IT operations within a business for competitiveness and how key aspects of customer service such as quality, cost, delivery and customisation are linked to the type of system adopted;",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The role and function of information technology in supporting operations and supply chain management;",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "How the design and management of a firm’s IT enabled processes interact to determine a firm’s cost structure and its ability to compete effectively in terms of non-cost measures such as quality, variety and speed;",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "The key issues in the design of IT enabled operations (such as process design and analysis) and in the management of those operations (such as planning, scheduling and optimisation);",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "The principles of asset management and support for company IT related hardware and devices.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "The characteristics of IT project management and how it drives change within organisations, through the organisational IT and systems strategy and its links to the business strategy. The importance of delivering business value via IT projects, and how this is achieved;",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "How to select appropriate modern software development methods for a variety of software projects, including the processes, methodologies, tools and standards to improve the cost, speed and quality of solution development;",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "How to analyse and manage the development processes/stages, quality control, delivery and documentation/communication etc. of large scale software systems;",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "How to apply estimation techniques for software solution development activities, and planning/tracking techniques to monitor progress of those activities in software development;",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "How to communicate software solution milestones and progress updates with client stakeholders;",
+      "options": []
+    },
+    {
+      "id": "K64",
+      "text": "How to deliver the roadmap, governance and supporting processes for software solutions.",
+      "options": []
+    },
+    {
+      "id": "K65",
+      "text": "The principles of threat intelligence, modelling and assessment. The range of modern attack techniques and how and where to research emerging attack techniques to inform the development of improved security controls, countermeasures and policies and standards;",
+      "options": []
+    },
+    {
+      "id": "K66",
+      "text": "How to use human factor analysis in the assessment of threats, including the motivations and methods adopted by a wide range of human threat actors;",
+      "options": []
+    },
+    {
+      "id": "K67",
+      "text": "How to select and apply tools and techniques to carry out a variety of security testing strategies including vulnerability scanning, penetration testing and ethical hacking, recognising that security testing itself cannot guarantee security and only reveal gaps in security provisioning;",
+      "options": []
+    },
+    {
+      "id": "K68",
+      "text": "The different approaches and design principles that are used to engineer secure systems, focusing on the importance of building in security, privacy and resilience in the initial design;",
+      "options": []
+    },
+    {
+      "id": "K69",
+      "text": "How to develop and implement security event response programmes, security event handling, and operational security activities;",
+      "options": []
+    },
+    {
+      "id": "K70",
+      "text": "The different types of cyber security controls that can be implemented, the main principles of secure configuration of security components and devices, including firewalls and protective monitoring tools and how to apply them.",
+      "options": []
+    },
+    {
+      "id": "K71",
+      "text": "How to develop strategies for the management and deployment of new and emerging technologies, tools and techniques which deliver business value within the context of a digital workplace in a fast-changing business environment;",
+      "options": []
+    },
+    {
+      "id": "K72",
+      "text": "How to review, evaluate, select and test digital product technologies and enhanced digitally enabled business processes which improve business efficiency through the integrated use of data and management information systems;",
+      "options": []
+    },
+    {
+      "id": "K73",
+      "text": "How to implement digital solutions that improve access to services as they become web-based or web-enabled, which reduce administration costs through the adoption of digital tools and improved communications for stakeholders;",
+      "options": []
+    },
+    {
+      "id": "K74",
+      "text": "The stages through which digital business services are created from discovery, through to live and how those services can be maintained and managed over time until they are retired;",
+      "options": []
+    },
+    {
+      "id": "K75",
+      "text": "Conduct technology foresight activities to review changes to the IT landscape to meet current and future business requirements;",
+      "options": []
+    },
+    {
+      "id": "K76",
+      "text": "Undertake financial modelling relevant to the digital workplace context to justify IT infrastructure investment making a sound business case to support future development.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify, document, review and design complex IT enabled business processes that define a set of activities that will accomplish specific organisational goals and provides a systematic approach to improving those processes;",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Design and develop technology roadmaps, implementation strategies and transformation plans focused on digital technologies to achieve improved productivity, functionality and end user experience in an area of technology specialism;",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Deliver workplace transformations through planning and implementing technology based business change programmes including setting objectives, priorities and responsibilities with others in an area of technology specialism;",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Negotiate and agree digital and technology specialism delivery budgets with those with decision-making responsibility;",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Develop and deliver management level presentations which resonate with senior stakeholders, both business and technical;",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Professionally present digital and technology solution specialism plans and solutions in a well-structured business report;",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Demonstrate self-direction and originality in solving problems, and act autonomously in planning and implementing digital and technology solutions specialist tasks at a professional level;",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Be competent at negotiating and closing techniques in a range of interactions and engagements, both with senior internal and external stakeholders;",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Evaluate the significance of human factors to leadership in the effective implementation and management of technology enabled business processes;",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Develop own leadership style and professional values that contributes to building high performing teams;",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply broader technical knowledge combined with an understanding of the business context, and how it is changing, to deliver to the company’s business strategy;",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Demonstrate effective technology leadership and change management skills for managing technology driven change and continuous improvement;",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Create and implement innovative technological strategies to support the development of new products, processes and services that align with the company’s business strategy, and develop and communicate compelling business proposals to support these.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Architect, build and support leading edge concurrent software platforms that are performant to industry standards and deliver responsive solutions with good test coverage;",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Drive the technology decision-making and development process for projects of varying scales, considering current technologies including DevOps and O3:Cloud Computing, and evaluate different technology design and implementation options making reasoned proposals and recommendations;",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Develop and deliver, distributed or semi-complex software solutions that are scalable and which deliver innovative user experiences and journeys that encompass cross-functional teams, platforms and technologies;",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Update current software products, improving the efficiency and functionality, and build new features to product specifications;",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Accomplish planned software development tasks that deliver the expected features, within specified time constraints, security and quality requirements;",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Be accountable for the quality of deliverables from one or more software development teams (source code quality, automated testing, design quality, documentation etc.) and following company standard processes (code reviews, unit testing, source code management etc.).",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Identify and select the business data that needs to be collected and transitioned from a range of data systems; acquire, manage and process complex data sets, including large-scale and real-time data;",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Undertake analytical investigations of data to understand the nature, utility and quality of data, and developing data quality rule sets and guidelines for database designers;",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Formulate analysis questions and hypotheses which are answerable given the data available and come to statistically sound conclusions;",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Conduct high-quality complex investigations, employing a range of analytical software, statistical modelling & machine learning techniques to make data driven decisions solve live commercial problems;",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Document and describe the data architecture and structures using appropriate data modelling tools, and select appropriate methods to present data and results that support human understanding of complex data sets;",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Scope and deliver data analysis projects, in response to business priorities, create compelling business opportunities reports on outcomes suitable for a variety of stakeholders including senior clients and management.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Design and maintain digital systems architectures for online, cloud or mobile platforms. Evaluate alternative architectural solutions, ensuring the architecture is optimal for the business context in terms of deployment, operation and continuous enhancements;",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Produce logical and physical architectural designs, mapping architectural principles and constraints onto the architectural solution. Evaluate and recommend products and services from software and solution providers in support of the architecture designs;",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Recommend optimal delivery roadmaps and develop system implementation plans for enabling the proposed architecture, maintaining operational stability whilst delivering enterprise architecture-led change initiatives to improve business performance;",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Implement architectural design governance frameworks that include risk mitigation strategies associated with the architecture. Define, develop and maintain operating models, technical design principles and enterprise architecture artefact guidelines;",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Document architectures and roadmaps that enable the logical and physical system to be defined, to the detail appropriate to the audience and communicate the solutions and their importance and value to stakeholders;",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Work with implementation teams to support the delivery of new or improved architectures, managing stakeholder expectations to reconcile conflicting business requirements.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Test Environment: Specify and configure digital system solution test environments to represent the usage context, against which tests can be execute in line with the organisational test strategy;",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Test Planning: Create test plans that specify the digital system solution testing objectives, test deliverables, test schedule, test activity estimates and the required test resources (testers, test software and test hardware) required for digital system solution testing;",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Test Cases: Write clear, intuitive test cases that are used to verify that each element of the digital system solution under test performs as specified. Use industry standard test management tools to define test cases and specify test data;",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Test Execution: Apply appropriate test techniques to execute tests for reach test case using both manual test methods and automated testing tools as appropriate in a commercial environment;",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Test Results: Document, manage and maintain test results and resolutions. Produce defect reports to identify, characterise and prioritise identified defects and aid their resolution. Compile written reports on test activities, outcomes, opportunities and risks, and explain recommendations to stakeholders;",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Test Reviews: Define review and refine test methodologies in line with best practice test strategies and practices. Develop strategies for increased exploitation of reusable automated testing approaches.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Assess an organisation's technology operations and their continued capability to deliver the organisations technology based products and services, through defining, delivering, and supporting strategic plans for implementing digital technologies and revising as required;",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Perform strategic analysis of organisational information systems, their structure and current effectiveness, in order to make systems rationalisation, systems integration and other improvement proposals:",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Engage with business units to produce technical solution proposals for different technology domains such as infrastructure, cloud, application and storage platforms aligned with business demand;",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Develop and implement technology lifecycle roadmaps, assessing different technical options and developing technology strategies aligned with business priorities and agreeing the case for change from senior management;",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Plan and manage technology change delivery and migration programmes, ensuring successful implementation of the chosen technology, smooth delivery of related consultancy services to clients and verifying application results using audits;",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Analyse and assess complex digital business problems through collecting and reviewing business data and formulating technology based design solutions.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Lead the gathering of requirements through elicitation, validation, prioritisation and documentation of high level and detailed system requirements, both functional and non-functional, using appropriate documentation and modelling techniques;",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Lead business process workshops for understanding the client business environment and that analyse, develop and document end-to-end business processes and document product definitions, stakeholder needs, product features, and corresponding functional specifications;",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Manage requirements ensuring that there is traceability through the project lifecycle from initiation to final delivery;",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Map requirements with existing functionality and identify gaps that require additional configuration or customisation;",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Drive the prioritisation, documentation and communication of business requirements throughout the project lifecycle, using a variety of recognised techniques and tools;",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Communicate requirements and other business analysis findings to internal and external team stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Take responsibility for design, build and deployment activities to deliver appropriate secure network infrastructure solutions to meet customer requirements at an enterprise level and within budget, including enhancements and network configuration updates;",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Formulate detailed network and storage specifications for stable and secure computing operations in a dynamic environment identifying new networking services and capabilities;",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Manage the operation, maintenance and support of secure network environments, including diagnosing and troubleshooting wireless, security, switching, phone and other network-related issues for network related incidents;",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Select and apply network monitoring tools to aid planning network upgrades before they become critical. Make recommendations for improvements to security, scalability, manageability, and performance across a network, storage, and related technologies;",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Produce network technology roadmaps to meet evolving business needs for enterprise computing environments, including common network services, cloud services, web application hosting, databases, high-availability services, security and backup/recovery;",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Ensure network infrastructure solutions chosen fit within the overall enterprise infrastructure architecture, security architecture and security standards.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Take responsibility for the availability, performance and resilience of all business IT systems including core admin and business platforms, web applications and related interfaces and support services and the operational maintenance of servers, storage and other technical back-office elements;",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Design and implement short and long-term strategic plans to ensure the IT infrastructure and services capacity and capability meets existing and future requirements;",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Manage the transition and maintenance of new or updated solutions or other changes into the live operations environments, this includes scheduled installation of software updates, backups and patches to development and production systems;",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Review and develop the organisation’s procedures for monitoring and measuring the performance of IT operations and produce and maintain detailed documentation on operational IT systems, processes and procedures;",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Ensure that IT systems are compliant with information governance, regulatory and mandatory requirements and standards including local inventory maintenance and software license management;",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Manage 3rd party IT systems and services and business applications line with the IT strategy, ensuring that their availability and performance meets the firm's current and future requirements including responsibility for IT vendor, contract and outsourcing management.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Take responsibility for the evolution and development of software solutions for web, mobile and fixed platform solutions, leading the scoping, sizing, and estimating efforts for assigned engagements;",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Manage the demand planning, forecasting, budgeting, and supply planning for software solutions development delivery. Identify resources, assign responsibilities and formulate work packages in accordance with organisational standards;",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Manage the work of the software solution development teams to ensure optimal resource utilisation and engagement, ensuring that the evolution and development of software solutions meets the software specification and client’s expectations;",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Ensure all delivery aspects of IT solutions adhere to an appropriate software development methodology (including Agile, and Waterfall);",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Manage the solution roadmap, communicating milestones providing status reports and progress updates of solutions to client stakeholders and managing documentation in accordance with the organisation’s standards;",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Establish close and trusted relationships with clients, business stakeholders and software solutions teams to deliver the roadmap, governance and supporting processes and successfully negotiate with clients on technical matters, and manage client expectations.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Plan and carry out a variety of security testing strategies on IT infrastructures (fixed and wireless), middle-ware and applications, to identify new issues and recommend remediation and enhancements to security policies and information technology procedures;",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Perform cyber threat intelligence analysis to research, analyse and evaluate technical threats by reviewing open source and other information from trusted sources for new vulnerabilities, malware, or other threats that have the potential to impact the organisation;",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Identify, investigate and correlate actionable security events, including performing network traffic analysis using a range of techniques relevant to the security of communication networks to assess security risks and escalating where appropriate;",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Conduct a vulnerability assessment, to identify and report on vulnerability issues and possible solutions arising, including recommending cost-effective mitigations comprising careful combinations of technical, procedural and administrative controls;",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Select and apply cyber security forensic tools and techniques for attack reconstruction, including forensic analysis and volatile data collection and analysis;",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Conduct analysis of attacker tools providing indicators for enterprise defensive measures including classifying and identifying attack patterns.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Design and develop digital architecture and infrastructure roadmaps, implementation strategies and transformation plans focused on digital workplace transformation;",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Develop digital workplace business case proposals that provide return on investment (ROI) and total cost of ownership (TCO) analysis, including preparing reports and delivering presentations to senior management to secure budget;",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Conduct digital technology foresight planning to identify and select new digital technology capabilities to optimise the digital workplace. Including cloud computing, social networking, digital collaboration, virtualisation and mobile & tablet computing etc.;",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Align digital infrastructure strategy and planning with business goals to create engaging, connected and cost effective digital workplace environments. Develop policies, and guidelines that direct the selection and implementation of digital workplace infrastructure;",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Work with solutions architects, providers and systems administrators to provide an enterprise- wide approach to Digital Workplace planning that is resilient, capable, adaptable, scale-able, user-friendly and focussed on meeting business needs;",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Ensure that digital workplace infrastructure solutions focus on achieving stable and robust operational service delivery and high availability for end users.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Inspire and motivate others to deliver excellent technical solutions and outcomes",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Establish high levels of performance in digital and technology solutions activities",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be results and outcomes driven to achieve high key performance outcomes for digital and technology solutions objectives",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Promote a high level of cooperation between own work group and other groups to establish a technology change led culture",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Develop and support others in developing an appropriate balance of leadership and technical skills",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Create strong positive relationships with team members to produce high performing technical teams",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0482-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2zjlmr4p/st0482_digital-technology-solutions-specialist_l7_ap-for-publication_03112025.pdf",
+  "updated": "2022-01-14"
+}

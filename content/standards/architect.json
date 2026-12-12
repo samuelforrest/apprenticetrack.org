@@ -1,0 +1,350 @@
+{
+  "reference": "ST0533",
+  "slug": "architect",
+  "title": "Architect",
+  "level": 7,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Construction and the built environment",
+  "overview": "Working on the design of new buildings and the redesign of existing buildings.",
+  "summary": "Architects are registered professionals, trained to requirements defined by the Architects Registration Board (ARB) and Royal Institute of British Architects (RIBA). Only those who are appropriately qualified and registered with ARB can use the title ‘Architect’ in the UK. The ARB sets the UK standards for entry on to the Register of Architects and prescribes qualifications that lead to registration as an architect. These standards must be met in order to register as an architect. Architects lead on the processes of planning, designing and reviewing the construction of buildings; and are usually the first point of contact on a design team, working with the client and contractor to make final decisions during the design and construction process. Architects use their skills and knowledge to offer creative problem solving and strategic advice related to various types of building, arts and construction projects. This includes developing building designs taking into account multiple constraints, such as structural integrity, the character and location of a site, methods of construction, value for money, design quality and impact on the environment, as well as legal responsibilities. Architects work responsibly to deliver the interests of their clients and the core requirements of cost, time and quality. Architects work on projects of varying scale and type across the construction industry, including but not limited to the design of commercial, residential, community, education and infrastructure buildings and structures. Architects work on the design of new buildings and the redesign of existing buildings. They work closely with design and construction related professionals and often lead a design team or teams assembled to design and/or deliver the project. Architects can work as sole practitioners, in small practices or within large multi-disciplinary organisations. Within larger organisations they may report to a Senior Architect or project leader and can be based at office locations within project design teams, at on-site locations or a combination of both. Because their skills are easily transferable they are able to work for other construction and design related businesses (e.g. property consultants or interior designers).",
+  "durationMonths": 48,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "architect",
+    "design",
+    "redesign",
+    "buildings",
+    "construction"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "A range of advanced processes and techniques (e.g. digital fabrication) to generate, review and speculate on design proposals with multiple constraints, showing evidence of original thinking",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "History of architecture and its impact on architectural practice",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The cultural, social and intellectual histories, theories and technologies that influence the design of buildings",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How the theories, practices and technologies of the arts influence architectural design and their creative application in design projects",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Urban design and town planning strategies and regulations",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Process of obtaining planning permission (e.g. drawings, reports, application)",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The in-depth relationships between users and buildings, between buildings and their environment, and the need to relate buildings and the spaces between them to diverse user needs and scale",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The range of services offered by Architects",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The potential impact of building projects on existing and proposed communities and the related planning legislation",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The context of the Architect and the construction industry, including the Architect’s role in the processes of procurement and building production",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The role of the Architect within the design team and construction industry",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The client and design team briefing process, forms and terms of appointment",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Methods of investigation and preparation of briefs for the design projects (e.g. review of relevant precedent)",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Structural, constructional and engineering considerations within building design, such as physical properties and characteristics of building materials, components and systems",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Principles, systems and strategies for environmental comfort and building services including sustainability principles",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Alternative construction materials, processes and techniques that apply to design and construction, including the impact of materials on the environment",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The role of Building Information Modelling (BIM), computational design and other relevant technologies used in the design process",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Process of controlling building cost",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Approved Documents for building regulations",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Industries, organisations, regulations and procedures involved in translating design concepts into buildings and integrating plans into overall planning",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The nature of professionalism and the responsibilities of Architects to clients, building users, constructors, professionals and the wider society",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The obligations of Architects to clients, stakeholders, warranties and third-parties",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Client needs, appropriate communication methods, programming, coordination and competent delivery",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The statutory legal context within which an Architect must operate and what is required to ensure compliance with legal requirements or standards",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Business priorities, required management processes and risks of running an architecture practice",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "UK construction and contract law, and construction procurement processes",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The relationship between Architects and other built environment professionals",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Contractual relationships and the obligations of an Architect acting as a contract administrator",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Generate architectural design proposals",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Evaluate and apply a comprehensive range of visual, oral and written media to test, analyse, critique and explain design proposals",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Produce drawings and 3D models using relevant software including Computer-Aided Design (CAD)",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply understanding of current architectural debate to produce innovative solutions",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Produce clear, logically argued and original written work relating to architectural culture, theory and design",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply fine art theories in a creative way that acknowledges their conceptualisation and representation",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Comply with relevant town planning policy throughout design and construction phases to obtain planning permission (e.g. submitting planning application)",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Identify end user needs, local and the social context in which the project is developed",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Lead design development in respect of environmental context and sustainability",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Lead projects or parts of projects, taking into consideration business priorities and practice management",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Deliver services in a responsible manner, prioritising the interests of the client and other stakeholders",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Problem-solve and use professional judgment to take initiative and make appropriate decisions in situations with multiple constraints",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Critically review precedents relevant to the function, organisation and technological strategy of a design proposals",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Prepare and develop a project brief (e.g. by referring to RIBA Plan of Work)",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Integrate knowledge of structural principles and construction techniques with building design",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Evaluate materials, processes and techniques that apply to architectural designs with multiple constraints and building construction, and how to integrate these into practicable design proposals",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply various technological methods to building design to provide conditions of comfort and protection against the environment",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Meet client’s brief within the constraints of the imposed budget limitations and building regulations",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Interact with statutory authorities (e.g. planning or building control), private bodies (e.g. developers) or individuals to competently deliver projects in a wide variety of sectors and within diverse legislative frameworks",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Act professionally when working independently and as part of a team, including communicating clearly with all stakeholders",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Offer impartial advice on construction related issues, relevant legislation and risks",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Identify and describe client and end user requirements, priorities and objectives",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Work with an understanding of the relevant statutory and legal requirements during project development so that the risk of harm to those who build, use and maintain buildings is reduced",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Engage in business development and administration including contributing to business strategy development, evaluating resources, planning, implementing and recording projects tasks",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Supervise the work of junior staff including Architectural Assistants",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Coordinate and engage in design team interaction",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Resolve construction related challenges and disputes, where appropriate",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Undertake construction inspection responsibilities, including completing site visits and commenting on contractors and sub-contractors work in relation to architectural drawings",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Code of Conduct:Comply with the relevant professional codes of conduct (e.g. ARB and RIBA)",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Integrity:Be honest and act with integrity, ethics and in a professional manner",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Competence:Work singly, as part of a team or lead teams to provide a competent service",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Independence:Be organised and practice self-management when working independently",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Obligation:Be conscious of the Architect’s obligation to their client, society and the profession",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Reputation:Be aware of individual level of competency and professional experience to ensure they are unlikely to bring profession into disrepute",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "CPD:Commit to identifying their own individual development needs and the obligation for Continued Professional Development (CPD)",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0533-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1cwj5ocx/st0533_architect_l7_epa_v11_nov23.pdf",
+  "updated": "2023-11-09"
+}

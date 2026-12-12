@@ -1,0 +1,159 @@
+{
+  "reference": "ST0369",
+  "slug": "non-destructive-testing-engineer",
+  "title": "Non-destructive testing engineer",
+  "level": 6,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Testing materials used in machinery and structures to find faults like corrosion, cracks, flaws and other imperfections.",
+  "summary": "NDT Engineers exist in large organisations, and very often in SMEs, and they are the lead authority for NDT competence within their organisation. The NDT Engineer works in specific industries, such as nuclear, aerospace, motorsport, power generation and distribution, manufacturing, railways, oil & gas (on- and offshore), marine and construction. Real-life examples could include inspecting airframes and engines, Formula 1 gearboxes and nuclear reactors or other safety-critical components. They are among the most senior NDT staff within an organisation and are often responsible for the oversight of all NDT operations, including the preparation of work plans and NDT procedures for other staff to work in accordance with. NDT Engineers use their acquired knowledge, skills and behaviours to enable NDT systems to operate safely, efficiently and in an environmentally-sustainable way, meeting the requirements set out by the employer and those of the professional body. NDT Engineers maintain and manage applications of current and developing technology and undertake engineering design and development within manufacturing, construction and operations. NDT Engineers demonstrate theoretical knowledge to solve problems in developed technologies using well-proven analytical techniques and successfully apply their knowledge to deliver engineering projects or services using established technologies and methods. NDT Engineers provide financial planning and management, together with taking some responsibility for leading and developing other professional staff. Their knowledge and skills will include cutting-edge NDT techniques, such as corrosion analysis, thermographic testing, vibration analysis and advanced inspection techniques.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Quality Engineer",
+    "Research and Development Engineer",
+    "NDT Expert",
+    "Project Manager",
+    "Technologist",
+    "Specialist Inspector"
+  ],
+  "keywords": [
+    "Non-Destructive Testing Engineer",
+    "NDT",
+    "engineer",
+    "NTD engineer",
+    "non-destructive",
+    "testing engineer",
+    "degree"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Material properties, electronic principles, mathematics and technical project management",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Advanced NDT, condition monitoring, structural health monitoring and quality management",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Commercial awareness and the economics of their industry sector, business improvement and project and business management techniques relevant to the engineering industry",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Regulatory and international standards requirements, technology, safety and the environment",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The interaction between NDT and other engineering functions, the consequences of failure and the contribution of NDT to asset management and life extension",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Applying design processes, including materials selection that meet NDT standards",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Root cause analysis and learning from experience (LFE) processes",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The advantages of collaboration with other industry sectors in order to apply best practice.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Have advanced skills in NDT methods substantiating their lead competency role within their organisation and industry sector. Work in all industry sectors, such as nuclear or aerospace",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Critically apply knowledge of the concepts, principles and theories of developing engineering technology relevant to the interdisciplinary fields of NDT",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Work competently in a technical engineering environment, understanding and promoting personal responsibility for health, safety, radiation protection, environmental protection, quality, security, safeguards and principles of risk management",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Analyse engineering problems, selecting and using mathematical and theoretical data to provide suitable NDT solutions with consideration of the entire inspection cycle",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply their engineering knowledge to the development, operation, maintenance and progression of technologies used for NDT",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Observe, record and draw conclusions from data and experimental evidence, recognising inherent uncertainties and limitations",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop technical reports that meet the requirements of the prevailing verification process",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply the standards and procedures for NDT as required by the industry sector",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop and manage projects and contribute to financial planning, including some responsibility for the management and development of others.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Communicate effectively and appropriately using a full range of skills: technical speaking to a scientific/engineering audience, active listening, professional writing and technical presentation",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrate reliability, integrity and respect for confidentiality on work and personal matters in accordance with professional codes of conduct and ethical principles",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Understand the impact of work on others, especially where related to diversity and equality",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Take responsibility for personal development, demonstrating commitment to learning and self-improvement and be open to feedback",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrate a strong commitment to personal safety behaviours and understanding of the consequences as set out in the industry sector requirements",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Demonstrate compliance by following rules, procedures and principles to ensure work completed is fit for purpose, pay attention to detail and carry out verification checks throughout work activities",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0369-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1fud15eo/st0369-non-destructive-testing-engineer-degree-level-6-ap-for-publication-19112025.pdf",
+  "updated": "2025-12-11"
+}

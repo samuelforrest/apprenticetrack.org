@@ -1,0 +1,388 @@
+{
+  "reference": "ST0197",
+  "slug": "food-industry-technical-professional",
+  "title": "Food industry technical professional",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Ensuring the safety and quality of food and drink products.",
+  "summary": "This occupation is found in a diverse range of sectors within the food and drink industry. For example, food manufacturing, research and development, quality control, and food marketing. \n\nThe size of employers in the food industry is diverse and includes a mix of organisations involved in food production, processing, distribution, and retail. The specific size of employers will depend on the subsector within the food industry and the nature of the business.\n\nThe broad purpose of the occupation is to ensure that food products meet stringent quality standards. Conducting inspections, maintaining documentation, and overseeing quality control measures. They support the implementation and monitoring of food safety protocols, promoting compliance and fostering a strong food safety culture.\n\nA food industry technical professional will drive innovation by developing and improving food products and processes. \n\nThey may lead a team of food professionals and collaborate with cross-functional teams and communicate with customers. \n\nIn their daily work, an employee in this occupation interacts with a diverse range of individuals and groups, collaborating across different departments.\n\nThey interact with internal stakeholders, including research and development teams, quality teams, production and manufacturing, supply chain, procurement, commercial and finance. They may also interact with external stakeholders such as food safety auditors, suppliers, customers and government regulators.\n\nAn employee in this occupation will lead the implementation of food products that are safe to consume and of a consistent appearance, taste and texture to comply with company, customer and industry standards.\n\nThey lead and proactively resolve technical challenges using insight and data from a variety of sources to make recommendations on new ways of working. They may research new trends and opportunities and have responsibility for budgeting and staff management. They inspire and lead a team of food professionals, emphasising technical guidance on food safety and quality.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Assistant food technical manager",
+    "Flavourist",
+    "Food and drink technologist",
+    "Food engineer",
+    "Food hygiene manager",
+    "Food laboratory scientist",
+    "Food process manager",
+    "Food product innovation and development technologist",
+    "Food quality manager",
+    "Food retail technologist",
+    "Food safety auditor",
+    "Food safety manager",
+    "Food technical service manager",
+    "New product development scientist",
+    "Packaging technologist",
+    "Research and development food scientist"
+  ],
+  "keywords": [
+    "food industry",
+    "food preparation",
+    "food production management",
+    "biochemist",
+    "biologist",
+    "biotechnologist",
+    "degree"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Science Council for Registered Scientist (RSci)",
+      "level": "Upon successful completion of the apprenticeship, individuals are eligible to apply for RSci through a shortened application route. Individuals also need to be a member of a professional body that is licensed by the Science Council to be awarded this status. Further information is on the Science Council’s website."
+    },
+    {
+      "body": "Institute of Food and Science Technology (IFST)",
+      "level": "Successful apprentices will be eligible to apply for Registered Scientist status with the Institute of Food and Science Technology (IFST). The duration of the apprenticeship will contribute to years of experience required for membership of the Institute of Food Science and Technology."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Develop and improve food products by conducting experiments, creating new formulations, new product development, existing product development, recipes, and production scaling up processes.",
+      "options": []
+    },
+    {
+      "text": "Engage in research to explore new technologies, and methods and encouraging continuous improvement.",
+      "options": []
+    },
+    {
+      "text": "Conduct inspections, maintain documentation, and oversee quality control measures to ensure that food products meet established quality standards.",
+      "options": []
+    },
+    {
+      "text": "Lead, implement and monitor food safety and food defence protocols, ensuring compliance with regulations and promote a food safety culture.",
+      "options": []
+    },
+    {
+      "text": "Ensure compliance with and keep up to date with food regulations, laws and guidelines and disseminate information to internal and external stakeholders",
+      "options": []
+    },
+    {
+      "text": "Identify opportunities to optimise food processing, manufacturing processes and implement sustainable solutions.",
+      "options": []
+    },
+    {
+      "text": "Ensure food safety and the quality of raw materials and finished goods through the supply chain.",
+      "options": []
+    },
+    {
+      "text": "Collaborate with internal and external stakeholders, including cross-Functional Teams.",
+      "options": []
+    },
+    {
+      "text": "Lead and develop colleagues on quality control procedures, food safety protocols, and other technical aspects.",
+      "options": []
+    },
+    {
+      "text": "Lead the preparation for and execution of internal, external, regulatory audits and inspections, ensuring that site processes and procedures are compliant and strive for continuous improvement.",
+      "options": []
+    },
+    {
+      "text": "Lead and inspire a team of food professionals and provide technical guidance on food safety and quality.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Product and environmental microbiology.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Food allergy and intolerance management, including labelling requirements and management systems for control of allergens in manufacturing.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Food safety and hygiene legislation and regulation.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Food microbiological, chemical and analytical testing techniques and principles including sampling and interpretation of results.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Food hazards and their controls.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Food analysis including fat, moisture, carbohydrate, protein, energy, density and melting point.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Composition of food and its nutritional value and trends; including rheology, fluid dynamics, thermodynamics.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Enhancing nutritional impact of food components, macro and micro-nutrients; preserving and enhancing nutritional values in processing, distribution and sale.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How products can be developed and adapted to meet dietary requirements, habits and consumer trends.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Functionality of ingredient categories including, dairy, fresh and frozen produce, meat, fish, bakery, oils and fats, alternative proteins, flavourings and functional ingredients.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Principles of food processes, including, mixing and blending, batch and continuous processing, baking, thermal processing, canning, pasteurisation, enrobing, chilling and freezing.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Food supply chain management systems and practices to assure the safety, quality and legality of all raw materials, packaging, final product and services.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Food safety management systems including, specifications, traceability systems, food defence and food safety culture.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Food quality management systems such as total quality management including, organoleptic quality assessment panels and various weight control systems.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to plan, manage and review products and processes, monitor costs and measure against technical and operational Key Performance Indicators (KPIs).",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Problem solving and continuous improvement techniques, including root cause analysis and investigation methods.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Methods to collect, interpret and analyse technical data, using digital and mathematical techniques and presenting information, including Statistical Process Control (SPC).",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Identification and selection of appropriate laboratory test methods, the interpretation of results and the appropriate actions to take.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Characteristics of packaging systems taking account of food safety hazards and quality, including processing and filling operations to assure shelf life compliance.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The processes from concept to launch for new and existing products and process development, to include specification definition, scaling-up, hazard identification, technical feasibility and commercial viability.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Factors governing food safety, ethics, integrity and sustainability within the global supply chain including, waste reduction and energy optimisation.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Hygienic design and practices for factories and equipment, including Cleaning In Place (CIP).",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Principles used to lead, develop and manage resources, people and budgets.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Properties of packaging materials that meet product preservation, shelf life and environmental sustainability goals.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Methods used to measure appearance, colour, aroma, taste, texture and overall sensory characteristics of food products.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Audit inspection and preparation requirements for quality and food safety systems.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Leadership and management styles and how to inspire team members.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Contribute to the development, validation and implementation of the Hazard Analysis and Critical Control Point (HACCP) system.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Establish process parameters and control requirements; measure the impact of process on product, set limits and take action to deal with process and product non-conformance.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Interpret laboratory results; identify and analyse trends to diagnose or anticipate issues; define and implement action plans.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Contribute to creating and implementing product specifications to meet customer requirements, identifying the key risk factors in product design.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Contribute to the development of internal audits to ensure compliance with legal, industry and customer standards.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Identify and promote tools to ensure a food safety culture within the organisation.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Utilise tools to support the delivery of consistent quality of products.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Establish and monitor integrated cleaning and hygiene programmes.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Drive external audits including preparation, auditor interaction and corrective actions.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Manage complaint performance through the identification of trends and the design of corrective action programmes.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Design and implement site procedures to ensure legal compliance with current food law.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Manage, influence and negotiate with internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Optimise and control parameters that influence common industry processes, for example: washing, mixing, heating, cooking, cooling and chilling, freezing, drying, freeze drying.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Collaborate with internal and external partners to deliver new or existing product development projects.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply project management tools to deliver projects to time, cost, specification and quality.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Coordinate investigations into product non-conformances and implement incident management procedures.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Review and select scientific techniques considering cost and practicalities and justifying the selection of service providers.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Contribute to monitoring supplier performance and intake controls using supplier risk management processes.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Design, implement and validate traceability systems to be fully compliant with customer and legal requirements.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Lead, inspire and support the development of the team, providing technical guidance on food safety and quality.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify, select and source relevant data and critically evaluate complex information to inform actions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Support and participate in environmental sustainability efforts by ensuring eco-friendly practices, such as waste reduction and energy optimisation.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Committed to the promotion of food safety, health and safety, environment and sustainable working practices.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Proactively takes ownership and responsibility for delivering work and striving towards technical excellence.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Responsive to change, demonstrates flexibility to changing working environment and demands.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Demonstrates integrity and respect including diversity, beliefs, culture, needs and preferences, adapting communication for all.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Committed to developing and leading collaborative working relationships across multi-functional teams.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Inspires others and acts as an ambassador internally and externally.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Fosters new ways of thinking and working; seeks out opportunities to drive forward change and improvements for the business and industry.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0197-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0197-v1-1?view=epa",
+  "updated": "2026-09-03"
+}

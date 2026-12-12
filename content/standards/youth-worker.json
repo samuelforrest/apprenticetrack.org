@@ -1,0 +1,436 @@
+{
+  "reference": "ST0522",
+  "slug": "youth-worker",
+  "title": "Youth worker",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Care services",
+  "overview": "Enable young people to develop and working with young people to facilitate personal, social and educational development.",
+  "summary": "A youth worker is someone who uses rights-based, person-centred relationships to engage with young people to promote their social, emotional, and personal development using informal education approaches.\n\nThis occupation can be found in a range of settings where young people are present, including (but not limited to) youth projects, educational settings, health environments and faith sector. The settings may be informal, such as youth clubs, activity-based or social action projects, or more formal, such as Local Authority Children's Services, hospitals, schools, alternative education provisions or youth custody. In this occupation and context, 'youth' refers to young people aged 11 to 19, or up to the age of 25 for those with additional needs.\n\nThe broad purpose of the occupation is to enable young people to develop holistically, working with young people to facilitate personal, social and educational development. This is to enable them to develop their voice, influence and place in society, and reach their individual and collective potential.\n\nAn employee in this occupation will be responsible for working with young people to plan, deliver and evaluate the youth work curriculum and programmes with individuals and groups. They will receive supervision from their line manager but will also work autonomously and manage other staff, which may include volunteers, youth support/assistants, youth support workers, peer mentors.\n\nThey may be responsible for building management, such as youth clubs and youth project premises or mobile units depending on the size or structure of the organisation. They will be responsible for managing projects (including budgets) and maintaining appropriate financial and other administrative records.\n\nIn their daily work, an employee in this occupation interacts with voluntary, charitable and statutory services, such as youth services, education, health, social and community provisions. They will also engage with a range of other partners and stakeholders, such as funders, families, and allied professionals.",
+  "durationMonths": 36,
+  "maxFunding": 20000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Youth Worker",
+    "Youth Work Manager"
+  ],
+  "keywords": [
+    "children",
+    "youth",
+    "care",
+    "social care",
+    "health",
+    "education",
+    "young people"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Establish relationships with young people, communities and partners",
+      "options": []
+    },
+    {
+      "text": "Establish, manage and develop different youth work provisions.",
+      "options": []
+    },
+    {
+      "text": "Manage and develop staff, projects and facilities.",
+      "options": []
+    },
+    {
+      "text": "Work with other agencies to develop services across a community.",
+      "options": []
+    },
+    {
+      "text": "Design, lead, implement and evaluate a youth work curriculum.",
+      "options": []
+    },
+    {
+      "text": "Lead on rights-based youth work, and voice and influence strategies.",
+      "options": []
+    },
+    {
+      "text": "Lead project development, implementation and evaluation.",
+      "options": []
+    },
+    {
+      "text": "Engage in continuous professional development.",
+      "options": []
+    },
+    {
+      "text": "Demonstrate professional youth work values and ethical practice.",
+      "options": []
+    },
+    {
+      "text": "Manage provision within relevant legislative frameworks",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of building trust and rapport, and methods for achieving this.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Professional relationship boundaries and the implications of these for youth workers.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Communication styles and methods, including barriers to communication and ways to overcome these.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Different models of youth work e.g. Outreach, Detached, Open access, Targeted, Social Action, Digital",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Theories of management and leadership e.g. inter-professional and inter-disciplinary working.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Human resources procedures, e.g. professional development, disciplinary, grievance.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Youth work supervision models.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The importance of staff development.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Resource, financial and facilities management, including relevant legislation and regulations that need to be followed.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "National and local plans and strategies relevant to youth work and young people.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Roles, remit and responsibilities of key stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Strategies to build and manage professional partnerships.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Theories and models of informal and non-formal education and their application in practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Theories and models for programme planning, development, delivery and evaluation.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Policies and strategies related to the national and local youth work curriculum.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Contemporary models for impact and evaluation of youth work.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Models for inclusive and active participation and barriers to participation.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "International, national and local factors impacting on young people’s engagement in decision making, including legislation (e.g. UNCRC) and local and national participation strategies.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Models to undertake appropriate situational needs analysis.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Project management tools and processes, including assessing and managing risk.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Evaluation and impact processes and strategies.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Commissioning and funding processes.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Theories, models and principles for reflective practice.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The importance of critical reflection and continuous professional development for youth work practice",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The relationship between rights, responsibilities and power dynamics in professional youth work relationships and society.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Cultural and community competency in good youth work practice.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Principles of anti-oppressive and anti-discriminatory practice.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Safeguarding legislation, government guidance and national framework regarding record keeping, disclosure management and reporting referrals to a designated safeguarding lead.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Safer recruitment and staff management processes (including for volunteers).",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Boundaries of professional accountability and responsibility for self, staff and project leadership.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Principles of child development and human growth applicable to behaviours likely to be observed in youth activities.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Evaluate and utilise a range of styles of communication suited to the audience, e.g. verbal, non-verbal, written and electronic methods.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Maintain professional boundaries in relationships with young people and colleagues.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Select and use suitable youth work models for the needs of young people they are engaging with.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Work in partnership with young people to develop suitable services.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Utilise appropriate methods and tools for planning, monitoring and evaluating youth work.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Complete, store and retain accurate administrative and financial records.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Carry out regular supervision, staff development and appraisals (where appropriate) with colleagues.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply different leadership styles appropriate to the needs of colleagues.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Utilise a range of sources of information to inform service development.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Identify and work with appropriate partners to add value to work with young people, e.g., Child and Adolescent Mental Health Services (CAMHS), schools, local councillors.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Advocate for young people and youth work in policy and service development.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Select and use appropriate methods and tools when planning youth work programmes and activities.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify and apply differentiated methods and styles when engaging with groups to meet the needs of young people, promoting learning and development",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Facilitate youth work programmes that support the learning and development of young people in line with the youth work curriculum.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Evaluate, demonstrate and report on the impact of youth work.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Provide a safe environment for young people to explore and challenge values, beliefs, ideas and issues.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Create and evaluate effectiveness of inclusive and participatory learning environments.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Support young people to plan, organise and deliver youth-led activities and programmes.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Select and apply appropriate participation models to overcome barriers to participation",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Support young people to make their voice heard to influence change on issues affecting them.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify and challenge oppressive attitudes, behaviours and situations.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Conduct and use information from situational needs analysis to develop projects.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Produce reports, evaluations and summary data in a format appropriate for the intended audience, e.g. commissioners, funders or other stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Use outcomes of evaluation of service delivery to inform, develop and enhance practice and projects.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Monitor own practice and use supervision to identify areas for continuing professional development and improvement.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Apply appropriate supervision models to support the development of colleagues.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Ensure professional ethical standards are developed, promoted and maintained across the youth work environment.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Demonstrate and promote a person-centred approach to youth work.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Implement, identify and report safeguarding referrals, drawing on safeguarding information, in line with safeguarding policies and procedures, to take action when a young person discloses information.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Carry out risk assessments, plan activities, visits, and manage situations to mitigate risks to ensure the safety of all young people, depending on the setting and the environment they are working in.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Work in an anti-oppressive, anti-discriminatory manner",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act as an ambassador for young people and youth work.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Leads and manages by example, demonstrating inclusive and participatory behaviours in their work.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work collaboratively for the benefit of young people by personal example, encouraging and facilitating cooperation, trust and commitment.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be a reflective practitioner.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Respect young people’s rights to make their own decision about involvement with youth work",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Promote the values of justice, fairness and equality",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Take a positive interest in young people’s concerns, ideas and interests",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Promote the development of political and social education for and with young people",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Compliance with relevant policies and procedures",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0522-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/g2cfxwt5/st0522_youth_worker_l6_ap_v11_publish_16062025.pdf",
+  "updated": "2026-09-03"
+}

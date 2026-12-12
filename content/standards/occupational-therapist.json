@@ -1,0 +1,814 @@
+{
+  "reference": "ST0517",
+  "slug": "occupational-therapist",
+  "title": "Occupational therapist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Occupational therapists work with people of all ages and can look at all aspects of daily life in your home, school or workplace.",
+  "summary": "Occupational therapists work across a range of settings, including health, social care, education and other private and voluntary sector organisations. They work with individuals of all ages, including those with physical and mental health conditions, injuries, learning disabilities and palliative care needs, as well as those who are displaced or marginalised from their communities. Occupational therapists also work with families, carers, employers and organisations that support the individual.\n\nAn occupational therapist’s primary goal is to enable individuals to participate in occupations in a meaningful way. In a therapeutic context, the term ‘occupation’ refers to everyday activities that people want, need, or are expected to carry out. Using a holistic person-centred approach, informed by evidence-based practice, occupational therapists support service users to carry out everyday occupations, such as dressing, eating, catching the bus to work, or other activities that are important to them.\n\nOccupational therapists work as autonomous, accountable practitioners, individually or within a team. Through assessment, intervention, critical reflection and applying analytical skills, they reach collaborative solutions to service users’ needs. Occupational therapists are responsible for reflecting on the effectiveness of their actions and ensuring their knowledge and skills are current, with the aim of continually improving the service they provide. They demonstrate leadership and management qualities, and are required, within the professional and regulatory standards, to contribute to the development of the profession by supporting student therapists and supervising those in other roles.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Occupational therapist"
+  ],
+  "keywords": [
+    "occupational therapist",
+    "health",
+    "science",
+    "therappist",
+    "occupational support",
+    "nursing"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Royal College of Occupational therapists",
+      "level": "Occupational therapists"
+    }
+  ],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Work appropriately with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practice and apply the key concepts of the knowledge base relevant to the profession.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "text": "Promote public health and prevent ill health.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding, signs of abuse and relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required of them by the Health and Care Professions Council, including but not limited to the Standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "That relationships with service users, carers and others should be based on mutual respect and trust.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of valid consent.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The scope of a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The effect of legislation on the delivery of care.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary..",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The duty to make reasonable adjustments in practice.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "That regard to equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The principles of information and data governance and the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and recognise how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The need to provide service users or people acting on own behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The values, beliefs, culture, behaviours and interests of service users and carers, through interview and personal discussion.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The principles and practices of other health and care professionals and systems and how they interact with own profession.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "That leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The need to engage service users and carers in planning and evaluating diagnostics, and therapeutic interventions to meet own needs and goals.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The need to work with those who provide services in and across different sectors, in order to best meet service user’s needs.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The need to adopt an approach which centres on the service user and establish appropriate professional relationships in order to motivate and involve the service user in meaningful occupation.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The value of enabling and empowering service users, with the aim of enhancing their access to all services and opportunities available to them.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Group dynamics and roles.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The need to capitalise, where appropriate, on the dynamics within groups and communities in order to harness the motivation and active involvement of participants.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The role(s) of other professions in health and social care and how they may relate to the role of occupational therapist.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The structure and function of health and social care systems and services in the UK.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The occupational nature of human beings and how they function in everyday activities such as self-care, productivity and leisure and their changing needs during the lifecycle.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The inter-relationship between the person, their environment and their chosen occupation, barriers and enablers in this system and how to change each component as part of rehabilitation.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The effect of occupational alienation, dysfunction deprivation and injustice, and the importance of restoring and facilitating opportunities to achieve occupational wellness.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Activity and occupation and their relation to and effect on, health, wellbeing and function as part of occupational formulation, diagnosis and therapeutic use of occupation.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The theoretical basis of, and the variety of approaches to, assessment, planning, intervention and evaluation that focus on occupational outcomes.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The need to identify and assess diverse occupational, physical, psychological, cognitive, cultural and environmental needs and problems of service users and carers.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The use of the current philosophical models for occupational therapy that focuses on service users and holistic person-centred care, and a person’s ability to participate in occupations, taking into account physical, biological, psychological and social factors and the environmental context.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The concept of teaching and learning including teaching self-management strategies to service users and carers.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "A range of research methodologies relevant to own role.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The need to consider the assessment of the health, social care, employment and learning needs of service users including the need for risk assessment and positive risk taking.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The need to agree the goals and priorities of intervention in relation to occupational needs in partnership with service users, basing such decisions on assessment results.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The scientific theories, concepts, principles and professional frameworks underpinning occupational therapy practice.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The need to meet the emotional, social, psychological, cognitive and physical health-based occupational needs of service users across a range of practice areas and how this can vary across a range of practice areas.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The need to maintain the safety of themselves and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "Relevant health and safety legislation and local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "Appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "The role of the profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "How social, economic and environmental factors, wider determinants of health, can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage in safeguarding processes where necessary.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and/or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Exercise a duty of care.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not abused for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Recognise that they are personally responsible for, and must be able to, justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and / or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use research, reasoning and problem solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases, which may be unconscious, on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Make and support reasonable adjustments in owns and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Communicate in English to the required standard for the profession.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Work with service users and/or own carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Use information, communication and digital technologies appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Actively listen to a service user’s occupational narrative and analyse the content in order to plan for the future.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Use digital record keeping tools, where required.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Work in partnership with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Demonstrate leadership behaviours appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Act as a role model for others.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Promote and engage in the learning of others.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Ensure intervention reviews are informed by changes in service user’s circumstances.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Recognise the involvement of public, private and voluntary sector providers in the delivery of health, care and other services which affect occupational performance.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Facilitate group work in order to maximise support, learning and change within groups and communities.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Work in appropriate partnership with service users in order to evaluate the effectiveness of occupational therapy intervention.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Recognise and evaluate the potential of occupational therapy in new and emerging areas of practice.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Engage in evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Demonstrate awareness of the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Apply the theoretical concepts underpinning occupational therapy, including concepts of:- anatomy- physiology- pathology- human development- ergonomics- biomechanics- psychology- sociology- occupational science.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Apply the theoretical concepts underpinning occupational therapy to inform the understanding of physical, emotional and mental health.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Analyse activity and occupation and their relation to and effect on, health, wellbeing and function as part of occupational formulation, diagnosis and therapeutic use of occupation.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Demonstrate awareness of physical, attitudinal, social, economic, educational, environmental and work-related policies and services and their effect on people within a diverse society.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Recognise the value of the diversity and complexity of human behaviour through the exploration of different physical, psychological, cognitive, environmental, social, emotional and spiritual perspectives.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Demonstrate awareness of the origins and development of occupational therapy, including the evolution of the profession towards the current emphasis on autonomy and empowerment of individuals, groups and communities.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Support others with the facilitation of teaching and learning including teaching self-management strategies to service users and carers.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Gather appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Analyse and critically evaluate the information collected.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Select and use appropriate assessment techniques and equipment.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Undertake or arrange investigations as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Critically evaluate research and other evidence to inform own practice.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Engage service users in research as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Select and use relevant standardised and non-standardised assessment techniques and observation to gather information about the service user’s functional and occupational abilities, occupational performance and participation, taking account of the cultural and environmental context.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Formulate specific and appropriate care or case management plans including the setting of timescales.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Select as appropriate, the specific occupations and activities for use as therapeutic media, taking into account the particular needs of service users.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Use the scientific theories, concepts, principles and professional frameworks underpinning occupational therapy practice.",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Demonstrate awareness of the broad range of occupations and activities that can be used in intervention and how these should reflect the individual’s occupational needs and preferences.",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Select or develop therapeutic media and environments, and adapt these as appropriate to meet service user’s needs, build on their abilities and enhance their occupational performance and participation.",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Demonstrate awareness of relevant health and safety legislation and comply with all local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation.",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Select appropriate personal protective equipment and use it correctly.",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Establish safe environments for practice, which appropriately manages risk.",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Apply appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Empower and enable individuals, including service users and colleagues, to play a part in managing own health.",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Engage in occupational health, including being aware of immunisation requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Use a personalised approach to care enabling the people you work with to bring about change in order to achieve their chosen occupational goals.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Enable occupational justice and be an agent for change through actively anti-discriminatory practice with a diverse range of individuals, groups, and communities.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Practice improving the economic, social and environmental sustainability of health and care services recognising the interdependence and ensuring belonging for the people we work with.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be professionally curious and evidence-informed to enable lifelong professional and personal development, including exhibiting leadership behaviours.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0517-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0517-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

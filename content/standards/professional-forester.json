@@ -1,0 +1,327 @@
+{
+  "reference": "ST0923",
+  "slug": "professional-forester",
+  "title": "Professional forester",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Agriculture, environmental and animal care",
+  "overview": "Provide expert advice on the woodlands and forests.",
+  "summary": "This occupation is found in governmental, non-governmental, private, public, charitable and local authority organisations in England, Scotland, Wales and Northern Ireland that have an interest in forestry and woodland creation and management. Landowning organisations, e.g. Local Authorities or private estates, may employ their own Professional Foresters, whereas private landowners, e.g. farmers, may bring one in as a consultant.\n\nThe broad purpose of the occupation is to provide expert technical advice on the planning, creation, management, harvesting and utilisation of woodlands and forests (known as silviculture). Professional Foresters form the link between landowners, contractors and timber-buyers, providing technical expertise to inform and manage delivery of sustainable multi-purpose forest management outcomes in relation to the UK Government’s Forestry Act. Expertise in forest and woodland carbon accounting and land use change are becoming increasingly important for Professional Foresters who will be responsible for writing Woodland Management Plans (WMPs), Forest Design Plans (FDPs) and Woodland Creation Design Plans (WCDPs), using expert knowledge of legislation, regulation and silvicultural good practice, and will be responsible for overseeing the implementation of those plans.\n\nProfessional Foresters will be integral to the achievement of Government targets for delivery of public goods under the 25-Year Plan for the Environment, and Net Zero 2050 targets for carbon reduction. In their daily work, an employee in this occupation interacts with landowners and agents, statutory bodies, local authorities, local & national interest groups, ecologists, engineers and other professional experts, timber buyers, contractors, suppliers, colleagues, volunteers and the public. In many cases Professional Foresters will be required to understand how forestry fits into the wider land-management planning of a given client or organisation and will liaise with other stakeholders to manage conflicting pressures and achieve complementary outcomes. The uniquely long-term nature of forest planning cycles means that many Professional Foresters will have long-term professional relationships with their clients, sometimes spanning decades. In some cases, especially hardwood silviculture, management decisions made by a Professional Forester now may not even come to fruition in their or their clients’ lifetime.\n\nAn employee in this occupation will be responsible for:\n\nAutonomous decision making relating to land use change pertaining to woodland operations\n\nAppropriate decision making within organisational structures (e.g. Woodland Officer reporting to Field Manager)\n\nBudget management, including applying for and/or administering grant funding\n\nAwarding and managing contracts to contractors\n\nProcurement and sales\n\nGathering, analysing, interpreting, implementing and communicating information\n\nRegulatory compliance.",
+  "durationMonths": 36,
+  "maxFunding": 22000,
+  "assessmentMonths": 6,
+  "jobTitles": [],
+  "keywords": [
+    "Forest",
+    "woodlands",
+    "hortifuclture",
+    "forestry",
+    "land",
+    "agricultural",
+    "trees",
+    "environment"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Chartered Foresters",
+      "level": "Professional Membership (MICFor)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Provide technical expertise in relation to all aspects of sustainable forest management from woodland creation to timber harvesting.",
+      "options": []
+    },
+    {
+      "text": "Research survey and collect data on established woodlands and forests, and measure, map and record established forest management units (FMUs) using, for example, on-the-ground mapping, geospatial and UAV technology.",
+      "options": []
+    },
+    {
+      "text": "Survey, collate and interpret silvicultural data on established woodlands and forests for safety, resilience, pests & diseases, tree health, and woodland condition.",
+      "options": []
+    },
+    {
+      "text": "Survey, evaluate and inventory woodland potential for timber production and communicate results to clients, colleagues and others to inform, for example, commercial timber sales contracts and production forecasts.",
+      "options": []
+    },
+    {
+      "text": "Collect, analyse and evaluate landscape and environmental information to write Woodland Creation Design Plans for new woodland planting and afforestation schemes.",
+      "options": []
+    },
+    {
+      "text": "Advise clients / landowners / others on the commercial potential for woodland carbon, for example the Woodland Carbon Guarantee.",
+      "options": []
+    },
+    {
+      "text": "Analyse and evaluate silvicultural and other information, for example archaeological or ecological to develop UKFS-compliant forest / Woodland Management Plans for established woodlands and forests.",
+      "options": []
+    },
+    {
+      "text": "Interpret and implement forest / Woodland Management Plans for the management of established woodlands and forests for timber production.",
+      "options": []
+    },
+    {
+      "text": "Provide expert technical advice to others on the development, interpretation and implementation of forest / woodland design creation and management plans.",
+      "options": []
+    },
+    {
+      "text": "Interpret and implement forest / woodland establishment, maintenance and harvesting operations in accordance with forest / woodland design creation and management plans, and production forecasts.",
+      "options": []
+    },
+    {
+      "text": "Plan, manage and be responsible for onsite operations, including health, safety & welfare, legal and regulatory compliance, silvicultural & environmental good practice, compliance with the UKFS, access and haulage.",
+      "options": []
+    },
+    {
+      "text": "Develop, maintain and manage relationships with clients, timber buyers, colleagues, contractors and volunteers.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Terminology used in forestry and silviculture.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Survey and assessment techniques for information gathering e.g. techniques for constraints and opportunity mapping, use of LIDAR, remote sensing, satellite imagery.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Legislation, industry guidelines and best practice in Health and Safety for Forestry including Health and Safety at Work Act (1974), FISA guidance e.g. Managing Health and Safety in Forestry.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Forestry legislation and governance including principles of the Forestry Act (1967) and relevant amendments, UK Forestry Standard and UK Woodland Assurance standard.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Sources and use of Woodland Management Plan templates and tools.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The factors affecting tree growth and woodland condition including species selection.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Interpretation of silvicultural data to include analysis and predictive models for example, natural capital assessment, climate change impacts.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Silvicultural techniques for woodland management, for example selective thinning, clearfell.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Manual, digital and remote silvicultural mensuration and survey techniques, for example Blue Book, digital reloscope, satellite imagery.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The forest industry business and market requirements and sector intelligence including timber and land markets & values, grant and incentive regimes, investment forestry, production forecasts.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Woodland creation and forest design principles, including regulatory requirements, effects of land use change, forest resilience, species selection, ecology and use of decision support tools.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Strategies and techniques for stakeholder engagement for example consultations, public relations, use of media.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Silvicultural systems in relation to carbon modelling and accounting, sequestration and climate change mitigation.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Carbon markets, the Woodland Guarantee, the Woodland Carbon Code and incentives such as the Woodland Carbon Planning Grant.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Techniques for management of own performance.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Principles of relationship management e.g. volunteers, contractors or staff.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Legislation and regulation relating to wider land use for example Public Rights of Way, Countryside Rights of Way, Town and Country Planning Act, use of UAV’s, Countryside and Wildlife Act, European Protected Species, Statutory Plant Health Notices.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Financial management including grant applications, budgeting, contract management, timber tenders and sales.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Planning, resourcing and procurement of forest works, including seasonal and operational implications for working and impact on the environment, in line with UKFS requirements and guidance.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Responsibilities in relation to risk to people including dynamic site and or operation risk assessment, lone working, safety software (for example what3words), promoting safety culture, public safety.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Factors affecting the planning, management and mitigation of risk on a forest works site (Forest Works Supervisor role), for example biosecurity, pollution control, environmental factors.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Operational management of establishment, maintenance, harvesting and restock sites, including roles and responsibilities of landowner, works supervisor, contractors and sub-contractors (in line with FISA guidance and industry best practice).",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Safe methods for timber handling, storage, haulage and roading.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Navigate to work sites using tools (e.g. maps, compasses, location apps, GPS)",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Create maps to represent forestry / woodland sites using both paper and digital formats.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Identify, classify and prioritise different sources of silvicultural information and data",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use digital technology to conduct desk-based surveys.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply accurate mensuration and survey techniques.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Create Woodland Management / Creation Design Plan",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Produce and manage silvicultural operational assessments / schemes of work / operational and harvesting plans.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Develop complex silviculture modelling scenarios including carbon balance, land use, landowner objectives, timber and/or other income.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Communicate with others using different methods, for example digital, written, verbal, presentational (maps & sketches).",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Establish and manage internal and external relationships, for example contractors, media, stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Select and apply online silvicultural tool or application for task, for example MyForest, Felling Licence Online, Ecological Site Classification Tool, ForestGales",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Select and apply silvicultural systems to achieve management objectives.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Manage risks to the environment including pollution, biosecurity, habitat degradation.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify and manage risks to self, employees, public and others using dynamic site and operational risk assessment according to FISA Guidance.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Collate, analyse and interpret silvicultural data and make recommendations.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Develop and maintain information networks.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Create and manage financial models and budgets.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Prepare and manage financial and contractual documents (e.g. tenders, sales contracts, grant agreements).",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Manage, maintain and record own performance, professional development and currency of silvicultural knowledge.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act with integrity, for example being open and transparent in dealing with clients and respecting their confidentiality. Takes full responsibility for their actions.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Communicates respectfully towards clients and colleagues and takes into account cultural sensitivities and business practices",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act professionally, providing a standard of service based on sound business evidence.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Adopt and promote a safety culture within the organisation and acts with regard to health, safety and wellbeing for self and others.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Embed sustainable working practices.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0923-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0923-v1-2?view=epa",
+  "updated": "2026-09-11"
+}

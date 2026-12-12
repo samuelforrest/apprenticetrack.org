@@ -1,0 +1,338 @@
+{
+  "reference": "ST0748",
+  "slug": "sustainability-business-specialist",
+  "title": "Sustainability business specialist",
+  "level": 7,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Business and administration",
+  "overview": "Help organisations to manage the resources they use and the waste they generate according to environmentally friendly principles.",
+  "summary": "The broad purpose of the occupation is to help organisations, businesses, charities, the public sector and social enterprises to find new and innovative approaches to working and build resilience based on economically sound, socially friendly and environmentally driven principles. They will be responsible for developing and collaborating in the development of organisational sustainability strategies. They will implement and monitor sustainability strategies, influencing behaviour of stakeholders, such as customers, suppliers, colleagues and consumers. The role is highly challenging and multifaceted and will reach across all areas of the organisation.\n\nIn their daily work, an employee in this occupation interacts with numerous colleagues including a specialist subject manager or a senior manager within the organisation at executive or non-executive director level or within smaller organisations they may be at director or board level.\n\nAn employee in this occupation may lead a team or work in a matrix management structure to drive change. They would be required to liaise with external stakeholders on a variety of sustainable issues, for example Non-Governmental Organisations (NGOs), industry and regulatory bodies. An employee in this occupation will have joint or shared responsibility for implementing a sustainability culture throughout the organisation. This will mean they will need to work across functions throughout the organisation and will have a high level of autonomy to do so. In some organisations, they may lead a small team of dedicated experts, however in other organisations, they will work within a management structure with no line management responsibilities. The level of supervision they receive will be down to the size of the company and the individual structures of those companies.",
+  "durationMonths": 24,
+  "maxFunding": 11000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "Business",
+    "sustainable",
+    "Sustainbility Specialist",
+    "retail",
+    "environment",
+    "organisations",
+    "waste",
+    "agriculture"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Institute of Environmental Management and Assessment (IEMA)",
+      "level": "Associate  Membership"
+    },
+    {
+      "body": "The Society for the Environment (SocEnv)",
+      "level": "a shortened application route is available (alongside membership with a licenced professional body) to Registered Environmental Practitioner, recognising that all registration requirements have been met."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Support the business to ensure legal sustainability compliance and embed a management system approach to sustainability performance improvement",
+      "options": []
+    },
+    {
+      "text": "Identify and collaborate in the setting of sustainability KPIs for the wider business/organisation",
+      "options": []
+    },
+    {
+      "text": "Develop and implement a comprehensive auditing programme",
+      "options": []
+    },
+    {
+      "text": "Manage environmental data and monitor the sustainability performance of own business and suppliers",
+      "options": []
+    },
+    {
+      "text": "Review sustainability management information, including incidents, and advise the company on performance, impacts, business risk and appropriate response",
+      "options": []
+    },
+    {
+      "text": "Train staff on sustainability principles, legislation, risks and opportunities",
+      "options": []
+    },
+    {
+      "text": "Maintain regular and effective communication with colleagues throughout the wider business on sustainability best practice",
+      "options": []
+    },
+    {
+      "text": "Act as the business champion to lead on addressing areas such as in work poverty, modern day slavery and inclusiveness",
+      "options": []
+    },
+    {
+      "text": "Reduce waste and, where practical, ensure materials are purchased from sustainable sources in order to reduce the environmental footprint",
+      "options": []
+    },
+    {
+      "text": "Advise the organisation on reduction of harmful emissions",
+      "options": []
+    },
+    {
+      "text": "Promote ethical business standards and practices internally to enable employees to make the right choice",
+      "options": []
+    },
+    {
+      "text": "Act as key business contact and actively engage with Non Governmental Organisations (NGOs), industry and regulatory bodies for sustainability issues",
+      "options": []
+    },
+    {
+      "text": "Lead on business transparency in the area of corporate reporting",
+      "options": []
+    },
+    {
+      "text": "Investigate and implement water, energy and materials reduction initiatives",
+      "options": []
+    },
+    {
+      "text": "Lead, manage and deliver sustainable business projects, such as carbon foot printing, impact assessments, change management, Kaizen and LEAN",
+      "options": []
+    },
+    {
+      "text": "Horizon scan to identify future trends, technologies, innovations and best practice",
+      "options": []
+    },
+    {
+      "text": "Collaborate with wider teams on the corporate social responsibility agenda and managing media outlets",
+      "options": []
+    },
+    {
+      "text": "Coach and mentor individuals in sustainable business process, both internally and externally",
+      "options": []
+    },
+    {
+      "text": "Develop a business case to clearly demonstrate return on investment",
+      "options": []
+    },
+    {
+      "text": "Take responsibility for and manage own professional development, keeping up to date with technical knowledge and skills, and record these through CPD records",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The global social, environmental, economic and ethical pressures affecting business, government and society",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The social, economic, philosophical, political, technological and regulatory environment and potential levers to drive change",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How different cultures, customs and business practices impact on how the organisation works on a global scale",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How life cycles analysis or whole lifestyle costings work, including foot printing",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to build sustainable communities for the future",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Utilising continuous improvement techniques such as Kaizen and LEAN to drive the sustainability agenda  within the organisation such as through the reduction of waste or recycling",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to identify probable sustainability issues at each stage of the end-to-end supply/value chain and how they can be resolved or mitigated",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The principles of being the best \"neighbour\" in the local community taking into account issues such as emissions, engaging with the local community, road access",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to identify sustainability key stakeholders and their roles",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The design of environmental systems to meet ISO 17021 and how to embed them within the business to drive standards in line with ISO 14001 and customer codes of practice",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How external factors can influence consumer behaviour and how they can be overcome",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Sustainable technologies relevant to own sector",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The principles and practices of internal and external audits as specified in ISO 19011",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The macro environmental factors which influence the sector such as climate change, water resource and pollution and their impact on business/organisational practice",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Key principles which identify the \"Ethical Business\" and how to put it into practice",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How the organisation design and structure can drive or hinder sustainability practices",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to communicate sustainability messages effectively internally at all levels of the organisation or externally to key stakeholders",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Transformational leadership and change management in areas such as creating a vision for the future, motivating and inspiring others to engage with the vision and coaching and mentoring others and building a team to achieve the vision",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How to research, critically evaluate and present business information; utilising statistical/analytical skills to interpret primary/complex data",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Conceptualise and resolve ethical, corporate social responsibility and sustainability issues within the business",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Devise and implement achievable and viable sustainability strategies for the organisation",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically evaluate sustainability issues and trends which may impact on business performance",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Analyse sustainability performance data and develop the appropriate business response in line with ISO 14001, legislative and customer codes of practice",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Assemble and drive resource efficiency including auditing in line with ISO 19011 and ISO 17021 and consulting on energy, water, waste, materials, packaging.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Contribute, collaborate and, where appropriate, show leadership on a global procurement Standards and Governance strategy, breakthrough ideas, best-in-class approaches, bringing the outside inside including innovation and sustainability, and managing the sourcing cycle and supplier relationship management system effectively by liaising with the procurement function",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Formulate and co-ordinate a business response on sustainability issues to internal and external stakeholders",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Collaborate on, lead and/or manage organisational sustainability projects, such as life cycle analysis or foot printing to drive change throughout the business",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Identify, influence and manage key stakeholders across different business functions",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Support the organisation at all stages of the internal and external audit process",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Contribute and collaborate in the leadership, coaching and management of a multidisciplinary team, collaborating with and influencing other sustainability colleagues and the wider business to achieve organisational sustainability objectives",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Identify, assess, and prioritise sustainability risks within the organisation and utilise resources to mitigate, control and monitor the probability and/or impact of such events",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Design, implement and evaluate the internal and external environmental audit schedule in line with ISO 19011 and ISO 17021 to drive improvements",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Appraise the impact of current global economic issues to the viability of sustainability projects and its impact on profitability",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Directly influence and input into the corporate social responsibility agenda for the organisation",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Problem solving: take a holistic approach to solving complex problems",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Integrity and respect: listens to others and seeks to build understanding; embraces the diversity of colleagues and makes complex issues easy for others to understand",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Networking: establishes internal and external networks to keep current knowledge of sustainability trends and issues up to date",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Personal effectiveness: demonstrates a high level of self-awareness and is emotionally intelligent;  adapts behaviour easily dependent upon situation and impact to achieve desired result",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Influencing and negotiation: acts as a subject matter expert to inspire others to achieve business goals; adapts language and communication medium to seek agreement; proactively communicates clearly, concisely and on a timely basis; is inventive about win-win options to gain majority consensus",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Ethical: demonstrates, and champions in others, a healthy respect for key moral principles that include honesty, fairness, equality, dignity, diversity and individual rights",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Responsiveness to change: flexible to changing demands; resilient under pressure",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Innovation: demonstrates curiosity to foster new ways of thinking and working; seeks out opportunities to drive forward change and improvements for the business",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0748-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1pjax1s5/st0748-sustainability-business-specialist-integrated-degree-epa.pdf",
+  "updated": "2025-05-14"
+}

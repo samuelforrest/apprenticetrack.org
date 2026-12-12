@@ -1,0 +1,210 @@
+{
+  "reference": "ST0492",
+  "slug": "geospatial-mapping-and-science-specialist",
+  "title": "Geospatial mapping and science specialist",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Analysing geographic data for things like maps, satellite navigation systems (satnav) and global positioning systems (GPS).",
+  "summary": "Geospatial Mapping and Science Specialists interpret and analyse geospatial data (data relating to geographic position on the earth’s surface) and use leading edge digital technology such as laser scanning, Geographic Information Systems, remote sensing and imagery. They provide data analysis and advice for mapping, satellite navigation systems (Satnavs), Global Positioning Systems (GPS), infrastructure, the identification of local, suburban or international boundaries, military, mining and a wide range of other purposes. Specific duties are to interpret, manipulate and analyse geospatial information, data and measurement using a wide range of innovative technologies and to provide strategic advice and recommendations based on this analysis. Geospatial Mapping and Science Specialists can work in either the public or private sector and employers include consultants, contractors, rail operators, government, the military, mapping companies, suppliers of computer based mapping technology, Geographic Information Systems and Building Information Modelling, utilities companies and a range of others. Geospatial Mapping and Science Specialists can specialise in: Geospatial engineering involving the creation of complex layers of interconnected geographic information for urban development including roads, buildings, bridges and offshore construction Hydrography involving the surveying and charting of water, such as seabeds, harbours, lakes and rivers Utilities involving the identification and labelling of underground public utilities such as lines for telecommunication, electricity distribution, natural gas, cable television, fiber optics, traffic lights, street lights, storm drains, water mains, and waste water pipes. Geospatial surveying involving the mapping of land, boundaries and land registration",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "geospatial mapping and science",
+    "geospatial mapping",
+    "science",
+    "degree",
+    "data analysis"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Geospatial Engineering",
+    "Hydrography",
+    "Utilities",
+    "Geospatial Surveying"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Field and office procedures for boundary and/or cadastral surveys.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understand legal and physical land boundaries and legal title",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The principles of geospatial technologies including remote sensing, laser scanning and Geographic Information Systems",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Primary data capture techniques and the importance of accuracy and precision, including the use of electronic distance measurement, automatic levels, lasers and other instrumentation",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to analyse and manage geospatial data. Interpretation of plan and map data and legal documents. Holding, retrieving and security of data.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The principles of geodesy including co-ordinate systems, transformations, projections, datums and their importance",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to ensure safe and secure working environments for self and others and the principles of managing risk.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The law and regulations and the role of legal advisers relating to land and sea",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to embed sustainability into your work and best practice principles including the principles of ‘One Planet Living’, balancing economic, environmental and social objectives, minimising energy use, using sustainableconsumables, use of appropriate equipment to minimise carbon emissions",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understanding client requirements, how to supervise tasks and others, safety and conflict avoidance. How to manage projects and tasks to specified programmes, targets and budgets",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understanding of the principles of setting out, 3 dimensional machine control, deformation monitoring (changes in shape of structures due to stresses from weight), drawings and plans",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understand the principles and limitations of hydrographic survey including methods of collection, analysis, quality control and processing and presentation of hydrographic data",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understanding of the law, regulation and geospatial data requirements to trace, identify and map underground utilities and service routes.Understanding of electrical and electromagnetic theory.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Understand how to specify, plan and undertake surveys using appropriate instrumentation including a theodolite and a total station.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Undertake and manage boundary and/or cadastral surveys adopting appropriate scales and selecting appropriate supporting documentation. Use and interpret aerial photography and digital imagery.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify, assess and source datasets from a range of technologies (including laser scanning, remote sensing and Geographic Information Systems) to meet client requirements and assess quality and fitness for purpose",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use the primary data capture techniques ensuring accuracy and precision, use appropriate co-ordinate systems, datums, transformations and projections.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Analyse and manage geospatial data including plan, map and legal data and ensure security of data. Retrieve and analyse data from manual and electronic sources.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Ensure safe and secure working environments and manage risk appropriately",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply law and regulations relating to land and/or sea and ensure compliance",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Manage activities in a way that contributes positively to sustainability and implements best practice. Apply the principles of ‘One Planet Living’ and appropriately balance social, economic and environmental objectives.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Respond appropriately to client requirements, supervise tasks and others, adopt a strong safety culture and ensure effective conflict avoidance.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Effectively manage projects and tasks to specified programmes, targets and budgets and show independent judgement and responsibility",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Undertake setting out (marking out plans on site) , prepare data for 3 dimensional machine control, deformation monitoring and as built surveys.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Analyse construction drawings and plans to review the structural stability of proposed construction",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Undertake hydrographic surveys including assessment of survey requirements, equipment specifications and suitability. Taking responsibility for the survey of a body of still or running water, related shoreline or underwater features, in accordance with client requirements and the approved specification. Analysing data collected, presenting survey findings and advising clients",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Collect appropriate, accurate, geospatial data to trace, identify and map underground utilities and service routes such as telecommunications, electricity distribution, natural gas, storm drains or water mains. Use of relevant technologies including radio frequency locators and ground penetrating radar",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify the reasons for the survey, the client’s requirements, equipment required, the area to be surveyed, the detail and accuracy required, the grid and datum the survey will relate to and how the data is to be presented.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Undertake surveys using appropriate instrumentation including a theodolite and a total station. Evaluate information to meet client requirements and explain complex survey issues such as 3D modelling and visualisation, boundary issues and the impact of survey findings on construction plans to clients.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Provide the best possible advice, support or performance of agreed terms of engagement with attention to detail. Show commitment to Continuing Professional Development for self and others",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act in a professional and positive manner at all times",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Treat everyone with courtesy, politeness and respect and consider cultural sensitivities and business practices",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Always act with skill, care and diligence and deal with any complaint in an appropriate professional manner.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Always be trustworthy, open and transparent. Respect client confidentiality and provide professional, unbiased advice",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0492-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/sk3lkvph/st0492-geospatial-mapping-science-specialist-dispensation-content-applied-clean-version-11112024-for-publication.pdf",
+  "updated": "2026-12-07"
+}

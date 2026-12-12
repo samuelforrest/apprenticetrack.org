@@ -1,0 +1,247 @@
+{
+  "reference": "ST0409",
+  "slug": "cyber-security-technical-professional",
+  "title": "Cyber security technical professional",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Digital",
+  "overview": "Leading teams which manage cyber security risks.",
+  "summary": "A cyber security technical professional operates in business or technology / engineering functions across a range of sectors of the economy including critical national infrastructure (such as energy, transport, water, finance), public and private, large and small. They will normally operate with a considerable degree of autonomy and will lead teams which research, analyse, model, assess and manage cyber security risks; design, develop, justify, manage and operate secure solutions; and detect and respond to incidents. They work in accordance with applicable laws, regulations, standards and ethics.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Cyber Risk Manager",
+    "Cyber Risk Analyst",
+    "Cyber Research Analyst",
+    "Cyber Incident Manager",
+    "Cyber Security Engineer",
+    "Cyber Security Design Engineer"
+  ],
+  "keywords": [
+    "Cyber Security Technical Professional",
+    "Cyber Security",
+    "Technical Professional",
+    "software",
+    "databases"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "1: N/A\n\nFoundations of cyber security, its significance, concepts, threats, vulnerabilities and assurance.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "2: Design, build, configure, optimise, test and troubleshoot simple and complex networks.\n\nNetwork foundations, connections, internetworking, protocols, standards, performance, security and server virtualisation.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "3: Apply statistical techniques to large data sets. Identify vulnerabilities in big data architectures and deployment.\n\nInformation management, big data concepts, statistical techniques, database concepts and data quality.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "4: Build test and debug a digital system to a specification.\n\nComputer architecture, digital logic, machine level representation of data.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "5: Configure an Operating System in accordance with security policy. Identify threats and features.\n\nOperating System principles, architectures, features, mechanisms, security features and exploits.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "6: Write, test, debug programs in high and low level languages and scripts.\n\nAlgorithm and program design, concepts, compilers and logic. Programming languages.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "7: Design, implement and analyse algorithms.\n\nAlgorithms, complexity and discrete maths.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "8: Construct software to interact with the real world and analyse for security exploits.\n\nHow software interacts with the hardware and real world environment and security issues.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "9: Analyse malware & identify its mechanisms.\n\nMalware, reverse engineering, obfuscation.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "10: Apply secure programming principles and design patterns to address security issues.\n\nDefensive programming, malware resistance, code analysis, formal methods, good practice.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "11: Apply system engineering and software development methodologies and models.\n\nSystem development principles, tools, approaches, complexity, software engineering.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "12: Discover, identify and analyse threats, attack techniques, vulnerabilities and mitigations.\n\nThreats, vulnerabilities, impacts and mitigations in ICT systems and the enterprise environment.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "13: Assess culture & individual responsibilities.\n\nHuman dimensions of cyber security.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "14: Undertake ethical system reconnaissance and intelligence analysis.\n\nStructured and ethical intelligence analysis, methods, techniques.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "15: Undertake risk modelling, analysis and trades.\n\nManagement of cyber security risk, tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "16: Undertake risk assessment to an external standard.\n\nQuantitative & qualitative risk management theory & practice, role of risk stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "17: Apply a management system and develop an information security management plan.\n\nConcepts & benefits of security management systems, governance & international standards.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "18: Configure and use security technology components and key management.\n\nSecurity components: how they are used for security / business benefit. Crypto & key management.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "19: Design & evaluate a system to a security case.\n\nHow to compose a justified security case.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "20: Architect, analyse & justify a secure system.\n\nUnderstand security assurance, how to achieve it and how to apply security principles",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "21: Develop an assurance strategy.\n\nAssurance concepts & approaches.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "22: Security monitoring, analysis and intrusion detection. Recognise anomalies & behaviours.\n\nHow to diagnose cause from observables. Application of SIEM (Security Information and Event Management) tools & techniques.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "23: Manage intrusion response, including with 3rd parties.\n\nCyber incident response, management, escalation, investigation & 3rd party involvement.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "24: N/A\n\nLegal, regulatory, compliance & standards environment.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "25: Organise testing & investigation work in accordance with legal & ethical requirements.\n\nApplicability of laws regulations & ethical standards.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "26: Develop & apply information security policy to implement legal or regulatory requirements.\n\nLegal responsibilities of system owners, users, employers, employees.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Fluent in written communications and able to articulate complex issues.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Makes concise, engaging and well-structured verbal presentations, arguments and explanations.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Able to deal with different, competing interests within and outside the organisation with excellent negotiation skills.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Able to identify the preferences, motivations, strengths and limitations of other people and apply these insights to work more effectively with and to motivate others.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Able to work effectively with others to achieve a common goal.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Competent in active listening and in leading, influencing and persuading others.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Able to give and receive feedback constructively and incorporate it into his/her own development and life-long learning.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Analytical and critical thinking skills for Technology Solutions development and can systematically analyse and apply structured problem solving techniques to complex systems and situations.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Able to put forward, demonstrate value and gain commitment to a moderately complex technology-oriented solution, demonstrating understanding of business need, using open questions and summarising skills and basic negotiating skills.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Can conduct effective research, using literature and other media.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Logical thinking and creative approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Able to demonstrate a ‘security mind-set’ (how to break as well as make).",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Demonstrates business disciplines, ethics and courtesies, demonstrating timeliness and focus when faced with distractions and the ability to complete tasks to a deadline with high quality.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Flexible attitude and ability to perform under pressure.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "A thorough approach to work in the cyber security role.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/6336/st0409-cyber-sercurity-technical-prof-l6-v4.pdf",
+  "updated": "2022-08-26"
+}

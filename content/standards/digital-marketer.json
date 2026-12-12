@@ -1,0 +1,230 @@
+{
+  "reference": "ST0481",
+  "slug": "digital-marketer",
+  "title": "Digital marketer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Sales, marketing and procurement",
+  "overview": "Leading on the creation and execution of a digital marketing strategy.",
+  "summary": "The Digital Marketer will lead on the creation and execution of a digital marketing strategy. They recognise and respond to business opportunities and customer requirements through a range of digital channels (such as Social Media, Websites, email). They actively employ content marketing and campaign management principles, and financial and analytical tools, to deliver successful initiatives that meet the needs and aspirations of their organisation.",
+  "durationMonths": 36,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Digital Marketing Executive/ Officer",
+    "Digital Marketing Account Manager",
+    "Digital and Social Media Executive",
+    "Digital Marketing Analyst",
+    "Digital Marketing Campaign Manager",
+    "On line and Digital Marketing Lead",
+    "On line and E-commerce Marketing Specialist",
+    "Social Media Specialist",
+    "Content Marketing Executive",
+    "Pay Per Click Analyst",
+    "Search Engine Optimisation Executive",
+    "Display Advertising Executive",
+    "Digital Producer",
+    "Programmatic Executive"
+  ],
+  "keywords": [
+    "digital marketer",
+    "digital marketing",
+    "degree",
+    "digital communication",
+    "marketing platforms"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The strategic implications of the disruptive digitalenvironment.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Natural/organic and paid marketing to increase the visibility and promotion of websites.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The leading marketing theorists and practitioners when managing and implementing brand equity, brand awareness and strategic brand management.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Professional bodies and their insights into emerging technologies, trends and themes within the digital marketing environment.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Customer insight, strategic relationships, acquisition and focus of customers, taking into account the customer experience and retention /loyalty.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to foster business-to-business (B2B) marketing relationships through social media to launch products based on price and popularity.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The types of online and offline paid, owned and earned media, and how this works together",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Digital marketing regulatory requirements, data protection, compliance and ethics, both national and international.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The Digital Marketing environment for International marketing and multichannel marketing, for agencies as well as client.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Stakeholder and customer requirements, commercial awareness and business improvement processes that are relevant to campaign management.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Digital graphic design, interface design, and authoring.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The user experience, and how to maximise engagement.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Segmentation, targeting and application of sales funnel, path to purchase, and customer attribution",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "E-commerce and the importance of product descriptions, images, site layout and what makes a good online shopping experience.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Develop and critically apply the concepts, principles and theories of marketing relevant to the interdisciplinary topics of digital marketing",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Apply the 4 marketing principles (product, price, place, promotion) and considerations of the business / marketing campaign.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Write and create content for the different audiences, online channels and create clear “Call to Actions” and user journey’s",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Demonstrate how to promote and apply content marketing effectively through the appropriate media channels, relationship management systems and communication platforms to ensure brand and cultural awareness are maintained throughout marketing strategies.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Select a variety of appropriate research methodologies, platforms and technologies to synthesise information and apply to the organisation’s digital marketing strategies, drivers and customer behaviours",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Manage, plan, specify, lead and report on digital marketing projects.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Manage and optimise key channels and content within a digital marketing plan.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Manage interfaces and the supply network of the organisation and customer by applying the appropriate E-commerce strategies and models available and whenever appropriate taking global engagements into account.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply a marketing mix / digital marketing mix to meet customer expectations.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Accurately observe, record and draw conclusions from all types statistical analysis of campaign performance, recognising inherent uncertainties and limitations with financial and budgetary requirements to demonstrate Return on Investment (ROI).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Engage communities through Email Marketing and Social Media to stimulate and encourage communication through positive discussion and engagement.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply the appropriate tools for a data-led approach to analyse marketing information and platforms, data and social media and recognise what is actually important for insights and optimisation to provide solutions for marketing decisions",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Contribute to business, planning and marketing strategies to recognise and respond quickly to opportunities and customer requirements whilst embracing change.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify, recognise and understand internal and external business intelligence and factors that may impact future operations.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Interpret, communicate and brief internal or external stakeholders on digital business requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ability to communicate and actively listen at all levels.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Ability to work under pressure and unsupervised, and interact effectively within teams",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Consider the impact of work on others, especially where related to culture, diversity and equality.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Demonstrate business disciplines and compliance with procedures and principles to ensure work is of high quality and fit for purpose, with high attention to detail and the ability to work to deadlines.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Show integrity and respect for confidentiality and data security in work and personal situations.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Be enthusiastic and have a thorough and flexible approach to work and to personal development through CPD and life-long learning.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Logical thinking and a creative approach to problem solving to systematically analyse and apply structured techniques to complex systems and situations.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0481-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1671/st0481_digital-marketer_l6_ap-final-for-publishing_feb-2018.pdf",
+  "updated": "2018-06-22"
+}

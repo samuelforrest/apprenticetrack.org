@@ -1,0 +1,453 @@
+{
+  "reference": "ST0413",
+  "slug": "healthcare-science-practitioner",
+  "title": "Healthcare science practitioner",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Supporting the prevention, diagnosis and treatment of medical conditions.",
+  "summary": "Healthcare Science covers a vast range of specialist areas such as cardiology, clinical engineering, nuclear medicine, radiation protection and audiology.\n\nThis occupation is found in many different settings including hospitals, primary care, public health, and private sector hospitals. Employers vary in size from a large national organisation such as the NHS through to a private practice.\n\nHealthcare science practitioners work in, physiological sciences, physical sciences, clinical engineering and clinical bioinformatics. They work in environments such as outpatient departments, hospital wards and engineering workshops.\n\nThe broad purpose of the job is to use expertise to deliver diagnostic or treatment procedures on patients, or quality assured tests or investigations on equipment. This is all underpinned by ‘good scientific practice’.\n\nHealthcare science practitioners are responsible for reviewing tests that contribute to the clinical assessment of patients for the presence of disease. While working to departmental protocols they use judgement plus scientific skills and knowledge, to perform clinical, technological or scientific duties. They supervise the training of trainee practitioners and the healthcare science support workforce.\n\nThey develop and follow standard operating procedures (SOPs). They perform complex procedures to a high degree of safety and accuracy, and record and interpret clinical or technical data.\n\nHealthcare science practitioners are accountable for their own practice and that of others in respect of the outcomes of tests, procedures and analyses. They organise and prioritise work and resources. They perform demanding tasks and achieve objectives against deadlines. They also lead and support teams.\n\nIn their daily work, they may interact with healthcare science professionals, the wider multi-disciplinary team, patients, carers and the public.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": 2,
+  "jobTitles": [
+    "Healthcare scientist practitioner"
+  ],
+  "keywords": [
+    "life sciences",
+    "physiological sciences",
+    "clinical engineering",
+    "medical physics",
+    "medical equipment design",
+    "bioinformatics",
+    "degree"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Academy for Healthcare Science",
+      "level": "Practitioner Register"
+    },
+    {
+      "body": "Institute of Physics and Engineering Medicine",
+      "level": "Register of Clinical Technologists"
+    },
+    {
+      "body": "The Science Council",
+      "level": "Registered Scientist (RSci)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Practice according to the legal, ethical and professional standards and codes of conduct for Healthcare Scientists.",
+      "options": []
+    },
+    {
+      "text": "Provide, plan, monitor, assess and troubleshoot the technical scientific services delivered by yourself and the team.",
+      "options": []
+    },
+    {
+      "text": "Provide clinical care using scientific and professional knowledge and skills to provide or support others to do the same.",
+      "options": []
+    },
+    {
+      "text": "Communicate with others using techniques that facilitate understanding.",
+      "options": []
+    },
+    {
+      "text": "Lead and support colleagues to work in partnership with the wider healthcare team.",
+      "options": []
+    },
+    {
+      "text": "Maintain a healthy, safe and secure workplace, supporting others to do the same.",
+      "options": []
+    },
+    {
+      "text": "Monitor the quality of service, via audit, governance and incident investigation processes and leading service improvement programmes.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the development of services through innovation or research within scope of own role.",
+      "options": []
+    },
+    {
+      "text": "Maintain and develop own competence and that of others using ongoing reflection and continual professional development.",
+      "options": []
+    },
+    {
+      "text": "Manage complex and sensitive information adhering to information governance requirements.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Legislation, standards of proficiency, codes of conduct and ethics, underpinned by the principals of Good Scientific Practice, that apply to the role of healthcare science practitioner.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Equality and diversity legislation, local and national policies and local ways of working.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles of duty of candour, probity, honesty and integrity in professional practice.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Importance of critical reflection and evaluation of the evidence base that underpins clinical technical practice.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Factors impacting on mental health and the importance of promoting mental health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Scientific principles of investigations and therapeutics offered by healthcare science services.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Principles and practice of equipment management, maintenance, repair and safety.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Technical skills teaching frameworks, assessment methods, including the assessment of technical skills.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Standard operating procedures that apply to the role and the procedures for maintaining and reviewing them.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Principles that underpin the delivery of person-centred care.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Principles of a duty of care, safeguarding and protection as they apply to adults and children.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The rights of individuals that apply when giving informed and meaningful consent.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Clinical technical procedures that apply to clinical conditions encountered within own role.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to determine the correct level of language to use when sharing oral or written information with others or when giving feedback, including for those with complex needs.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Support available in difficult situations or when a complaint is made.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Policies and protocols that relate to the right of individuals to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Importance of accurate, up to date and signed record keeping.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Principles relating to confidentiality, including its limitations, and how it applies in relation to own work.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Value and impact of healthcare science in the delivery of healthcare services and on the wider healthcare team.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Advanced concepts of leadership and their application to own practice.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Delegation, reporting and escalation protocols that apply in the workplace and how these support team working.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Conditions that support the delivery of safe and effective work practices carried out by the team.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Health, safety and security legislation, local and national policies, including infection prevention and control that apply in the workplace.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Risk assessment methodologies, including strategies for dissemination of the findings, and approaches to implementing the changes required.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Quality assurance, accreditation and service improvement or innovation processes.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Tools and techniques used to undertake audit, including analysis, interpretation and communication of audit findings to promote quality.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Governance and ethical frameworks applied to service improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Continuous improvement principles for the delivery of quality outcomes.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Importance of identifying opportunities for research, innovation and implementing change.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Process and tools used for contributing to research, innovation, service improvement and grant proposals.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Models of critical reflection and self-reflection to enhance the quality of patient care.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Underpinning theories and benefits to staff of the ongoing appraisal processes.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How to participate in an appraisal or performance review and support the development of an action plan.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Practice in line with the legislation, standards of proficiency, codes of conduct and ethics that apply to healthcare science practitioners.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Promote non-discriminatory, equitable and inclusive practices and ensure that each person is treated with dignity and respect.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Promote the principles of a duty of candour, acting with integrity and in the best interest of individuals.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Recognise and resolve problems and support others to do the same.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Identify ways of promoting own good mental health and wellbeing and that of others.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Independently analyse or interpret accurately clinical technical data.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Be responsible and accountable for the safety and functioning of equipment evaluating and resolving issues.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Analyse, present or explain technical results to others.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop and review standard operating procedures (SOPs) and support others to participate in the process.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Practice or support the provision of person-centred care.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Promote and maintain the principles of a duty of care, safeguarding and protection, working with others to ensure individuals do not come to harm.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Practice and support others to apply policy and protocols that relate to informed consent.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Deliver or support the delivery of high quality clinical technical procedures as applicable to own role.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Share complex technical information and feedback with others.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Manage difficult and complex situations and complaints according to protocols.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Conduct sensitive discussions as required, including obtaining meaningful informed decisions.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Ensure accurate record keeping, producing reliable data, inputting, retrieving or reporting information within required governance processes and supervising others to do the same.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Maintain confidentiality, adhering to the correct procedures for disclosure, and support others to do the same.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Work in partnership with the healthcare science and wider healthcare team.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Demonstrate leadership skills appropriate to own role, coordinating leadership activities and critically reflecting on the contribution that you provide personally and as a team leader.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Delegate work to others in the team, following delegation, reporting and escalation protocols appropriate to own role.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Contribute to a supportive, safe and effective environment in the workplace.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Maintain health, safety and security practices in the workplace, including infection prevention and control, and support others to do the same.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Undertake delegated risk assessments, disseminate findings and suggest changes or improvements.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Participate in clinical and quality management processes.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Undertake delegated clinical technical and quality audits in your area of work.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Manage audit and participate in service improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Share and suggest changes from the outcomes of audit or service improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Apply research innovation, reflection and reasoning skills to support quality care and service improvements in your area of work.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Contribute to research, innovation, service improvement or grant proposal writing as required by own role.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Critically reflect on your technical and non-technical practice, keeping knowledge and skills updated and responding to appraisal or feedback.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Work within your scope of practice as an autonomous practitioner using action plans developed from appraisal processes.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Promote and support professional development and training of others.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show compassion, respect and empathy.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be honest, conscientious and committed.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Champion equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Committed to continuously developing their own professional practice.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Committed to working to the standards of good practice for the Healthcare science professions.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0413-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0413-v1-1?view=epa",
+  "updated": "2026-09-03"
+}

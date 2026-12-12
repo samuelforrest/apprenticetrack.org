@@ -1,0 +1,330 @@
+{
+  "reference": "ST0784",
+  "slug": "nuclear-reactor-desk-engineer",
+  "title": "Nuclear reactor desk engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Operate, monitor and control the nuclear reactor and associated equipment in normal operational mode, as well as abnormal conditions.",
+  "summary": "This occupation is found in the engineering sector, in the commercial nuclear power industry and within the Ministry of Defence Royal Navy submarine fleet. Nuclear power in the United Kingdom (UK) generates around one fifth of the country's electricity. The UK currently has 15 operational commercial nuclear reactors at seven plants, 14 advanced gas-cooled reactors (AGR) and one pressurised water reactor (PWR). Reactor desk engineers are based within the main control room of a nuclear facility or the manoeuvring room in a nuclear submarine environment. The demand for this role is increasing with the advent of new nuclear build and developing technologies.\n\nThe broad purpose of the occupation is to operate, monitor and control the nuclear reactor and associated equipment in normal operational mode, as well as abnormal conditions. They exercise this control during incident scenarios. This includes emergencies, such as system failures, security threats, fire or external events that may impact health & safety. The reactor desk engineer is the human interface between the reactor instrumentation and control systems and all personnel working on or interacting with these associated systems. They start up and shut down the nuclear reactor, observe system trends, control and monitor routine operation and maintenance activities and determine appropriate corrective action. They may take direct action from the control room/manoeuvring room itself or instruct operations and/or maintenance teams to take action. They ensure that all relevant operational parameters are logged and handed over to the incoming shift team, in a concise and easy to understand manner.\n\nTo carry out these duties, they must understand and apply complex engineering operating procedures. The role requires a high level of professionalism, the ability to interact with people at all levels in the organisation and to operate under pressure on their own.\n\nIn their daily work, an employee in this occupation interacts with other members of their shift team. They report directly to the control room/manoeuvring room supervisor and liaise with other members of the operations team such as the technicians and operations engineers outside the control room/manoeuvring room. They interact with the outgoing and incoming shift team as part of the handover activity.\n\nIn a power station environment, they exert control and direct personnel involved with activities on the plant which impact on safety. The reactor desk engineer has overall control over maintenance teams, operations technicians and systems engineers working on the plant in all modes of operation (normal, abnormal and fault modes). In emergency situations, the reactor desk engineer interacts with the emergency services and the on site emergency teams that respond as part of the emergency arrangements for their site, via the control room supervisor.\n\nIn the defence sector this role is more focussed on the system operation/control. In abnormal and fault conditions, the reactor operator will interact with the duty engineer or manoeuvring room supervisor.. An employee in this occupation will be responsible for the operation of a nuclear reactor, as a duly authorised person, in accordance with the nuclear regulatory legislation for the control and supervision of operations. They are ultimately responsible for the safety of individuals, the environment and operational assets. They must achieve and maintain competency in accordance with nuclear regulations.\n\nThe role requires the appropriate level of security clearances/vetting to work within the nuclear industry.",
+  "durationMonths": 30,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Reactor Desk Engineer",
+    "Reactor Panel Operator",
+    "Main Control Desk Operator",
+    "Reactor Operator",
+    "Assistant Engineer Operations"
+  ],
+  "keywords": [
+    "nuclear",
+    "engineering",
+    "manufacturing",
+    "processing engineer",
+    "defence"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Nuclear Institute",
+      "level": "Membership (MNucl)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Monitor and evaluate the nuclear reactor and associated system conditions during start up, steady state at power and following reactor trip.",
+      "options": []
+    },
+    {
+      "text": "Recognise when a plant disturbance will result in abnormal operation and take action to return the plant to a safe known state.",
+      "options": []
+    },
+    {
+      "text": "Log plant condition information throughout a shift, identify any parameters or trends needing investigation and communicate the information contained to the shift team.",
+      "options": []
+    },
+    {
+      "text": "Control plant parameters during reactor start-up.",
+      "options": []
+    },
+    {
+      "text": "Control plant parameters during steady state.",
+      "options": []
+    },
+    {
+      "text": "Control plant parameters following planned and unplanned reactor shutdown.",
+      "options": []
+    },
+    {
+      "text": "Liaise with, and direct other functions to ensure that operations are within specified limits during reactor start up, steady state at power and following planned and unplanned reactor shutdown.",
+      "options": []
+    },
+    {
+      "text": "Manage shift handover and control of operations with due regard for all regulatory requirements and limits of operation.",
+      "options": []
+    },
+    {
+      "text": "Carry out the appropriate actions pertinent to an incident such as loss of grid, security threats, fire etc.",
+      "options": []
+    },
+    {
+      "text": "Undertake reactor control activities relating to periods of routine plant maintenance.",
+      "options": []
+    },
+    {
+      "text": "Identify and make recommended changes to operational processes, systems and procedures.",
+      "options": []
+    },
+    {
+      "text": "Act as an ambassador for nuclear safety culture and promote safety and safe working practices to plant personnel.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Nuclear industry regulatory framework. For example: Nuclear Installations Act 1965 and 1969.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Nuclear reactor failure modes and potential consequences. For example: fuel pin failure and radiological release to atmosphere.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Control panel indications and control loop status for different modes of reactor operation, for example: start up, steady state and shut down.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Hazards affecting reactor control and operation. For example: Loss of automatic control or external factors such as flooding cold weather, loss of grid. The principles ALARP (as low as reasonably practicable) and BAT (best available techniques).",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Principles of deterministic fault analysis and probabilistic risk analysis.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles and application of radiological protection; including time, distance, shielding, effects of exposure on human health, for example non-stochastic effects and the environment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Fundamental engineering mathematics such as scientific notation, unit conversion, graphs and exponential functions and rate concepts applied to radioactive decay and process controls.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Reactor physics, the neutron lifecycle and design of reactor systems.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Nuclear physics and reactor theory principles for power reactors.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Thermal hydraulics and Thermal Dynamics including multiphase heat transfer, feedback coefficients, the coupling between reactor physics and thermal hydraulics.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Reactor materials including properties and selection criteria of reactor materials; the mechanisms of corrosion and degradation and the effects of irradiation on materials including fuel.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Chemistry including key functions of chemistry controls to maintain the integrity of materials on both primary and secondary circuits.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Interdependencies of reactor physics, reactor materials, chemistry and thermal hydraulics on the design and operation of reactor systems.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Key components used in conventional plant and reactor systems, for example valves, pumps, heat exchangers.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The operating principles and application of electrical components. For example: isolators, circuit breakers, motors, generators and protective devices.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Symbols used in engineering drawings, diagrams, schematics and their application in the performance of licensed duties.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The operating principles of basic sensors, instruments, and control systems used in plant systems; ensuring the accuracy of instrumentation, and calibration frequencies.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Design of major plant systems such as feed water, steam systems, reactor support systems, decay heat removal systems, emergency injection systems and long term cooling systems. Fundamental plant operating principles, including start-up of a main steam turbine.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Operating License and Technical Procedures that define the operating parameters for the plant.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Error prevention techniques that support safe, reliable operation, for example Stop, Think, Act Review (STAR) and Peer Checking.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Multi-disciplined team working, conflict management, error likely situations and interactions with other team members of different personality types.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Documentation for example departmental policies and directives, normal and abnormal operating procedures, surveillance procedures and emergency planning procedures.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Fire protection and fire-fighting procedures (systems and techniques).",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Operating experience of key nuclear industry events such as Windscale, Three Mile Island, Chernobyl, Fukishima, and events outside the nuclear industry such as Challenger Space Shuttle, US Airways, Nimrod, Piper Alpha, and relating these to the lessons learnt such as organisational weaknesses and plant design.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Following operational and maintenance procedures; maintaining compliance with technical specifications.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Making recommendations utilising technical knowledge. For example: modifications to system and component design throughout the reactor lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Monitoring and evaluating plant conditions under different modes of operation, for example shut down, start up, abnormal, fault, emergency and critical steady state operations.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Communicating verbally - face to face and via radio. For example: using error prevention techniques such as 3 way communications and use of phonetic alphabet.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Evaluating pre-defined calculations for reactor physics and thermal hydraulics. Taking action to maintain compliance with technical procedures.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Directing people and operations, exercising authority.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Using error prevention techniques, such as STAR and peer checking, procedural use and adherence, briefing, flagging.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Validating plant system information by using multiple sources, such as data processing systems, hard wired indications and feed-back from plant operatives.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Analysing information, such as plant information and trends in data.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Operating the panel controls to transition between manual, start-up and/or automatic modes of operation.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Responding to abnormal events and/or alarms.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Evaluating the effectiveness of corrective actions and their impact.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Using IT applications. For example: word, email, plant computing and control systems.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Communicating – written. For example handover logs, condition reports and email.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Time management. For example planning and scheduling work.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Professional. For example, reliable, integrity, polite and courteous.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Team player. For example takes account of impact of own work on others, helps and supports colleagues.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Committed to personal development, learning and self- improvement. For example: open to feedback and takes responsibility to identifying learning opportunities.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Committed to safety. For example: leads by example, demonstrates visible proactive approach to safety, challenges unsafe behaviours and understanding of the consequences as set out in the nuclear industry requirements.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Takes responsibility for own actions, for example ensuring all rules procedures and principles forsafe reliable operation are complied with.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Committed to sustainability and minimising environmental impact.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Advocate for the nuclear industry. For example, presents positive arguments, challenges misconceptions.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Adaptable. For example changes style or approach dependent on situation, circumstances and environment.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0784-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5268/st0784_nuclear_reactor_desk_engineer_l6_ap_for-publication-adj-july-2021.pdf",
+  "updated": "2021-07-26"
+}

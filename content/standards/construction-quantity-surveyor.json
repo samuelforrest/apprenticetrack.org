@@ -1,0 +1,181 @@
+{
+  "reference": "ST0045",
+  "slug": "construction-quantity-surveyor",
+  "title": "Construction quantity surveyor",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Managing all costs relating to construction projects.",
+  "summary": "The occupation covered by this standard is that of a Construction Quantity Surveyor. Typical job titles can include: Quantity Surveyor, Construction Surveyor, Construction Cost Consultant, Cost Engineer, Cost Analyst, Cost Manager, Project Cost Co-ordinator, Project Cost Controller, Cost Planner or Commercial Manager. Construction Quantity Surveyors are associated with the financial and legal management of construction projects. They are based on sites or in offices.",
+  "durationMonths": 36,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Quantity Surveyor",
+    "Construction Surveyor",
+    "Construction Cost Consultant",
+    "Cost Engineer",
+    "Cost Analyst",
+    "Cost Manager",
+    "Project Cost Co-Ordinator",
+    "Project Cost Controller",
+    "Cost Planner",
+    "Commercial Manager"
+  ],
+  "keywords": [
+    "degree",
+    "construction",
+    "construction quantity surveyor",
+    "surveyor",
+    "quantity surveyor"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Demonstrate understanding of balance sheets, profit and loss accounts and business plans",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understand obligations for Health, Safety and Welfare issues on site, how to identify potential hazards and manage the risks",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understand the principles for the avoidance of conflict and dispute resolution between stakeholders in a project",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understand the environmental impact of construction activities and how to minimise negative impacts during all stages of the project",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understand and evaluate construction  legislation and various forms of contract used in a project",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Demonstrate knowledge and understanding of the construction process and of the materials and technology that comprise best practice",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understand the main types of procurement and the related tendering and negotiating processes required to select specialist contractors",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understand the principles of measurement and costing of construction works and their relationship to the financial control of a project",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand how costs are controlled and reported on and the legal constraints",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understand the nature of risk and its effect on the management of a project",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Demonstrate knowledge and understanding of the principles of the financial and legal management of construction projects during the construction phase",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Describe the principles of the programming and scheduling aspects of projects during the construction phase that ensure completion on time",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Be able to apply and evaluate the principles for the avoidance of conflict and dispute resolution such as adjudication and arbitration between project stakeholders",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Be able to identify and manage risks of health, safety and welfare in line with legislation, hazards and safe systems of work",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Analyse costs and benefits of sustainability initiatives on a project",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Be able to advise on the legal aspects of a project and the most suitable form of contract to be used to ensure fairness and efficiency",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Be able to advise on the most suitable construction solutions that maximise value for clients and enhance the cost effectiveness of the project within the budget constraints",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Be able to advise on the appropriateness of various procurement routes and manage and report on the tendering and negotiation processes to select specialist contractors",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Advise on appropriate methods of measurement of completed works and issue documentation required for payment to specialist contractors and income from client",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Advise construction team and the client on strategies to control predicted expenditure in line with the budget",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Carry out risk assessments and implement strategies to mitigate risk",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Monitor, report and advise construction team on project cashflows and profitability. Evaluate and advise on financial implications of decisions during the construction phase",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Assess, interpret and report on progress and assist in the control of programmes during the construction phase",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Understand and apply the Code of Conduct and conduct regulations, ethics and professional standards relevant to industrys recognised professional bodies",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrate knowledge and ability to manage expectations and identify improvements",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be able to work with others towards common goals and understand different techniques for communication and negotiation",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Identify own development needs and take appropriate action to meet those needs",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0045-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3280/st0045-construction-quantity-surveyor_l6__ap_for_publication_08072019.pdf",
+  "updated": "2022-05-31"
+}

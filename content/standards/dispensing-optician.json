@@ -1,0 +1,561 @@
+{
+  "reference": "ST0774",
+  "slug": "dispensing-optician",
+  "title": "Dispensing optician",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Give advice on vision care, and supply glasses and contact lenses to suit their customers needs.",
+  "summary": "This occupation is found in the healthcare industry. This includes small practices, large multiple practices, manufacturing, or within a person’s home or care facility (domiciliary services).\n\nDispensing optician is a regulated profession. They review spectacle prescriptions and advise on the optical options available, considering the patient’s personal, lifestyle and vocational needs. They present the most suitable option of frames, lenses, filters and coatings to the patient, take measurements, and keep records of the requirements.\n\nDispensing opticians work within the main practice environment where they are often front of house. They are qualified to recognise and advise on common eye conditions, triaging and referring patients. They also deal with complex aspects of vision correction, vulnerable adults and paediatric eyecare. They dispense to children, advise on and dispense low vision aids to people with visual impairment. They may be involved in the use and supply of contact lenses. They must be able to identify potentially serious eye problems and refer patients for furth tests and treatment. They advise on and dispense protective eyewear, including industrial safety glasses and sports goggles.\n\nDispensing opticians ensure their work is compliant with optical, consumer and healthcare regulations. They keep a safe working environment and supervise the work of optical assistants and trainee dispensing opticians.\n\nDispensing opticians act as ambassadors to deliver high standards of service, that are consistent with their employer’s brand values. They provide an aftercare service with advice, possible adjustments and minor repairs.\n\nIn their daily work, dispensing opticians interact with many people. This may include patients, carers, eyecare and healthcare providers, optical laboratory staff, the NHS, suppliers and business service providers. They will have a case load of patients, which may be in the optical practice, external facilities or the patient’s home.\n\nDispensing opticians use a range of specialist equipment to perform duties. They provide advice and guidance to the patient about products, managing their expectations.\n\nThey oversee their own work and that of supervised optical assistants. Line management and supervisory duties will depend on the size of the practice. They may work in a technical advisory role within a range of organisations such as the production of optical products.\n\nDispensing opticians are responsible for their own development. With further study they may progress to practicing in a speciality such as a contact lens optician, or becoming a business owner or manager of a service.",
+  "durationMonths": 36,
+  "maxFunding": 23000,
+  "assessmentMonths": 1,
+  "jobTitles": [
+    "Dispensing optician"
+  ],
+  "keywords": [
+    "Dispensing Optician",
+    "Optician",
+    "Optical",
+    "Healthcare",
+    "Clinical"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "General Optical Council (GOC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practice independently to the legal, ethical and professional standards for dispensing opticians and in line with scope of own practice and limits of competence.",
+      "options": []
+    },
+    {
+      "text": "Interpret and dispense prescriptions using appropriate lenses, frame choices and accurate facial and frame measurements.",
+      "options": []
+    },
+    {
+      "text": "Manage and verify optical appliances and comply with relevant standards, guidelines and evidence.",
+      "options": []
+    },
+    {
+      "text": "Prescribe, advise and dispense appropriate vocational and special optical appliances in accordance with personal eye protection regulations and relevant standards.",
+      "options": []
+    },
+    {
+      "text": "Manage and dispense appropriate spectacles for paediatric patients and patients with complex or additional needs.",
+      "options": []
+    },
+    {
+      "text": "Manage cases where the patient feels their vision is not satisfactory through their spectacle lenses and therefore cannot be tolerated.",
+      "options": []
+    },
+    {
+      "text": "Identify and advise patients who could benefit from simple or complex low-vision aids.",
+      "options": []
+    },
+    {
+      "text": "Conduct low-vision assessments, using the full patient history and evaluation of visual requirements.",
+      "options": []
+    },
+    {
+      "text": "Select appropriate visual aid to meet patient needs and provide appropriate advice.",
+      "options": []
+    },
+    {
+      "text": "Work as part of a multi-disciplinary team to ensure evidence-informed clinical decision making, maintaining knowledge of optical products and advancements in technology, to provide patients with the most appropriate optical appliances, care, advice, and referral to other professionals.",
+      "options": []
+    },
+    {
+      "text": "Recognise potential problems and appraise suitable lens solutions for different types of prescription, modifying the prescription in accordance with legal requirements relative to the visual task analysis for individual patient requirements.",
+      "options": []
+    },
+    {
+      "text": "Use knowledge of facial development to relate anatomical features and material properties to the dispensing of optical appliances.",
+      "options": []
+    },
+    {
+      "text": "Modify, repair, adjust and accurately fit optical appliances.",
+      "options": []
+    },
+    {
+      "text": "Ensures high and or complex prescriptions are managed and dispensed appropriately using knowledge of optical performance and production of the appliance to meet patients’ visual and aesthetic needs.",
+      "options": []
+    },
+    {
+      "text": "Advise on the safe and effective use of contact lenses and removal in an emergency.",
+      "options": []
+    },
+    {
+      "text": "Identify patient conditions that need medical referral in a timely way, including when urgent or emergency attention is required.",
+      "options": []
+    },
+    {
+      "text": "Advise patients on the use of common ophthalmic drugs to safely facilitate optometric examination and the diagnosis and or treatment of ocular disease.",
+      "options": []
+    },
+    {
+      "text": "Use verbal and non-verbal communication methods and techniques to overcome barriers and meet individuals’ preferences, needs and desired outcomes.",
+      "options": []
+    },
+    {
+      "text": "Analyse and interpret the results of diagnostic tests, clinical investigations and assessments of eye health to determine an appropriate optical management plan.",
+      "options": []
+    },
+    {
+      "text": "Maintain and further develop own skills and knowledge and contribute to the development of others by participating in appraisal and Continuing Professional Development (CPD).",
+      "options": []
+    },
+    {
+      "text": "Provide leadership and supervision for others in the multidisciplinary optical team.",
+      "options": []
+    },
+    {
+      "text": "Interpret patient histories and refractive and ocular motor status examination results to inform clinical decision making and care management plans.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Legislation, laws, policies, professional standards, local ways of working and codes of conduct in relation to own role and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Theory of evidence-based practice, research methods, ethics, and governance in order to critically appraise, safely use, share and apply research findings to clinical decision-making and improving practice and patient care.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The importance of basing all management and care plans on patients’ needs and preferences, recognising and addressing any personal and external factors that may unduly influence their professional choices.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Theory of communication including different skills and strategies to maximise understanding where the needs and preferences of each patient are considered keeping patients involved in their care management plans.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Theory of non-discriminatory, person-centred care, ensuring needs and preferences of each patient are taken account of and any need for adjustments applied.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The limits of own competence and when to seek support and refer to others.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Theory of patients' rights, including their right to dignity and privacy, adapting care measures where required.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The professional and legal responsibilities of trainee and student supervision.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Professional and legal responsibilities when supervising unregistered colleagues who are undertaking delegated activities, and how to manage situations that could put people at risk.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Theory of safeguarding.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Theory of record keeping, confidentiality, storing information securely and relevant guidance on disclosing information.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Theory of consent, actions to take if consent cannot be obtained or is withdrawn and the role of carers and the power of attorney.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Methods to assess visual function, examine the refractive and ocular motor status of patients, and the relevance of history taking helping to inform clinical decision-making and care management plans.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Ocular anatomy and associated systems, for recognition and safe management of ocular abnormalities, and the assessment of visual function.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The clinical signs and or presentation of common ocular abnormalities, to identify a patient’s condition and their potential need for medical referral.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "When and how to refer patients safely to other professionals and or services for clinical intervention or support.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Theory of pharmacology to safely facilitate optometric examination and the diagnosis and or treatment of ocular disease and its compatibility with other treatments a patient may be receiving.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Legal requirements for the use and supply of common ophthalmic drugs.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Indications and contraindications of commonly used ophthalmic drugs.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Theory of infection prevention control and risk management.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How adverse ocular reactions to medication may occur and how to manage and refer in line with individual patients’ needs.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The theory of general optics and ophthalmic lenses to the dispensing of all optical appliances.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Optical performance and production of the resultant appliance, particularly for high and or complex prescriptions.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The significance of visual task analysis to achieve an informed clinical assessment of patient needs.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Facial anthropometry in relation to dispensing and advice on the safe use of all ophthalmic appliances.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Material properties of optical appliances, and how to safely and accurately modify, repair, and fit spectacles and optical appliances.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The adaptability of ophthalmic appliances, particularly low vision aids and appliances for paediatric patients, patients with complex or additional needs and patients with craniofacial abnormalities.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to review prescriptions to recognise potential problems and provide relevant optical solutions.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The process for identifying a need to modify a prescription and how to apply the modification in accordance with legal requirements.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Regulations relating to vocational, special optical appliances and with personal eye protection regulations and standards.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Optical products and advancement in technology and sustainability of ophthalmic lenses and frame manufacture to provide patients with optical appliances that meet their needs.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Standards used to accurately measure and verify optical appliances and how they influence the management of cases of non-tolerance.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Ways to recognise a patient who could benefit from simple or complex low-vision aids.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Methods of low vision assessment, evaluation of clinical findings and the relevance of registration for sight impaired or severely sight impaired patients.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Methods for referring and signposting to sight loss and other relevant health services, and when to do so.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Theory of contact lenses to give advice on contact lens options, handling, and aftercare regimes for both soft and rigid contact lenses maintaining ocular health.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Theory of transparency and the professional duty of candour, using knowledge of dispensing practice and different communication methods used to manage complaints, incidents, and errors.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Theory of health and safety legislation and regulations.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Roles, responsibilities, and scope of practice of members of the practice team and wider interdisciplinary teams to work collaboratively when providing care.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Theory of effective leadership and management.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The demands of professional practice and caseload management, to recognise when own performance or the performance of others is putting people at risk and takes action.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Ways to critically reflect on own experience and data from different information sources, identify and address new learning needs to improve future practice and the quality and outcomes of patient care.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Methods of applying technological advances in eye health screening and broader healthcare delivery to improve future practice.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Work in line with legislation, laws, policies, professional standards, local ways of working and codes of conduct that apply to own role.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Safely undertake evidence-based practice, applying evidence and drawing on experience to make evidence informed professional choices.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Be the first point of contact for patients’ eye health needs and takes responsibility for professional choices and actions.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Communicate using different skills and strategies to maximise understanding where the needs and preferences of each patient are considered, keeping patients involved in all of their care management plans.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Provide and promote non-discriminatory, person centred care, taking account of the needs and preferences of each patient, including any need for adjustments.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Recognise and work within the limits of own competence, seeking support and referring to others where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Protect patients’ rights and respect their right to dignity and privacy, adapting care measures where required.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Gain valid consent from all patients or their carer acting on non-verbal cues that could indicate discomfort, a lack of understanding or an inability to give informed consent.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Record all aspects of the consultations, maintaining records that are accurate, legible and securely stored.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Take relevant history from patients or others involved in their care, considering beliefs and or cultural factors in managing outcomes.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Provide information in accessible formats to enable patients to understand and make informed choices about their care and management plans.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Manage and assess vision, refractive error, binocular status, and visual acuity by undertaking safe ocular examinations using the correct techniques and procedures to inform clinical decision-making within own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Investigate, diagnose, and manage patients' functional and developmental visual conditions, including those related to age to formulate a management plan, recognising and acting when a referral to other services is needed.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Recognise the clinical signs and or presentation of common ocular abnormalities, accurately identifying patients' conditions and the need for medical referral in an appropriate way.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Recognise the use of common ophthalmic drugs, to safely facilitate optometric examination and the diagnosis and or treatment of ocular disease and their compatibility with other treatments the patient is receiving.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Detect adverse ocular reactions to medication and advise, manage, and refer in line with individual patients’ needs.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Adhere to legal requirements for the use and supply of common ophthalmic drugs.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Recognise the indications and contraindications of commonly used ophthalmic drugs and acts to uphold patient care and safety.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Complete informed clinical assessments of patients' needs and facial anthropometry to dispense, modify, repair, accurately fit and advise on the safe use of spectacles, low vision aids and other ophthalmic appliances.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Manage and dispense spectacles for paediatric patients and for patients with complex or additional needs.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Examine and interpret different prescriptions recognising potential problems, appraising suitable lens and frame solutions, and modifying prescriptions in accordance with legal requirements.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Prescribe, advise, and dispense vocational and special optical appliances in accordance with personal eye protection regulations and standards.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Complete all facial measurements and modify spectacles where necessary, including frames for children and patients with craniofacial abnormalities.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Evaluate optical products and advancements in technology, and the sustainability of ophthalmic lenses and frame manufacture in providing patients with optical appliances that meet their needs.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Measure and verify optical appliances in line with relevant standards and guidelines, managing cases of non-tolerance.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Identify patients who could benefit from simple or complex low-vision aids.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Conduct low-vision assessments to dispense and advise on simple and complex low-vision aids.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Refers and signposts to sight loss and other relevant health services as necessary.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Advise patients on the safe use of contact lenses, demonstrating removal in an emergency.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Advise and discuss contact lens options and demonstrate handling and importance of an aftercare regime to patients with both soft and rigid contact lenses to maintain ocular health.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Manages complaints, incidents, and or errors.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Recognise and address health and safety concerns that may risk own self, others, public protection, and quality of care, escalating concerns when necessary.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Work collaboratively within healthcare teams, employing skills and behaviours of clinical leadership, team-working and management in line with own role and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Undertakes safe and efficient patient and caseload management.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Evaluates and meets own learning and development needs.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Supports the learning and development of others, including acting as a role model and mentor.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Engage in critical reflection of own development, with a focus on learning from experience and the use of data from different information sources, to improve future practice and the quality and outcomes of patient care.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Embraces equality, diversity and inclusion including treating people with dignity and respect.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Shows discretion and empathy for those they work with.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reliable and committed.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be caring and compassionate.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Shows adaptability and self-awareness.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Show openness and integrity.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Promotes ethical, sustainable and socially responsible practices.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0774-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0774-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

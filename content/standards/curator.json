@@ -1,0 +1,377 @@
+{
+  "reference": "ST0782",
+  "slug": "curator",
+  "title": "Curator",
+  "level": 7,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Research, understand, develop and interpret collections, themes or subjects.",
+  "summary": "This occupation is found in accredited museums, galleries or organisations such as local authorities, universities, historic environments and properties or trusts, with art, natural history or cultural collections which are accessible to the public. They may work with collections, built heritage, or the natural and historic environments.The size of the organisation that a Curator may work in varies from large national organisations employing hundreds of specialised staff to local organisations employing 1 or 2 staff with multiple responsibilities.\n\nThe broad purpose of the occupation is to research, understand, develop and interpret collections, themes or subjects e.g. historic buildings, natural and historic environments, to make these accessible to wide ranging and diverse public or private audiences. This ensures that collections, themes or subjects are kept accessible and safe guards them for future generations.\n\nThe Curator’s activities support the audiences’ development of knowledge by captivating their interest in collections or places. They communicate information to them in a wide variety of ways including developing narratives through displays, exhibitions, public events, digital media methods and publications to bring to life collections both modern and/or ancient across a variety of subjects on a scale from paintings and sculpture to large scale vehicles and taxidermy’. Curators may be subject, collections or cultural asset specialists (such as historic places, folklore or oral history). They use this specialist knowledge and expertise to oversee the care of collections and ensure their long-term preservation. Where further expertise or support is required, they may use their personal networks of other specialists.\n\nIn their daily work, an employee in this occupation interacts with the public. They might also work with:\n\n• Technical colleagues (internal/external) e.g. Conservators, Registrars, Technicians, Project Managers, Designers \n• Internal engagement colleagues e.g. marketers, business development, learning & engagement, visitor experience, security, volunteers \n• External organisations e.g. local authorities, other museums (local/national/international), funding bodies. local and national Government, subject specialist networks, private sector. \n\nAn employee in this occupation will be responsible for researching, understanding, interpreting and developing collections, themes or subjects to make these accessible to wide and diverse public or private audiences. They may manage the projects, including timescales, budgets, deliverables and interfaces associated with these activities which may include internal and external stakeholders. Curators advise and make recommendations to technicians, conservators and operational colleagues such as building managers in order to inform them about collections and provide better care and display. This supports and builds the capability of colleagues to make effective decisions in relation to the care of collections and to ensure the adherence to appropriate standards and accreditation requirements. Depending on the organisation, they would report to the Head of Collections, Chief Curator, Directors of Service/Departments or the organisation’s Chief Executive, Art Directors, Heads of Research, or a private collection owner or Board. Depending on the scale of the organisation, they may manage volunteer and or internal staff and the majority of their work is either working autonomously e.g. collections activities or with project teams e.g. to deliver exhibitions.",
+  "durationMonths": 36,
+  "maxFunding": 12000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Curator",
+    "Assistant Curator"
+  ],
+  "keywords": [
+    "art history",
+    "curator",
+    "research",
+    "creative",
+    "art",
+    "design",
+    "collections",
+    "history",
+    "Museums Assistant",
+    "galleries"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Develop creative interpretation approaches and approaches to content development to make sure that objects/collections will captivate audience interest and increase audience subject knowledge and engagement",
+      "options": []
+    },
+    {
+      "text": "Advise on and manage collections development which may include acquisition, disposals and loans.",
+      "options": []
+    },
+    {
+      "text": "Identifies intended audience requirements by proactively reaching out to them, ensuring access and inclusivity and demonstrating that all developed and delivered activities are relevant to those requirements",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively with and motivate teams which may include direct staff and/or volunteers",
+      "options": []
+    },
+    {
+      "text": "Manage and lead internal/external projects from inception to completion including temporary and permanent Exhibitions",
+      "options": []
+    },
+    {
+      "text": "Undertake research to develop knowledge , and specialist knowledge in relevant fields of study of objects/collections to support all internal/external stakeholders and taking into account audience feedback and indicators",
+      "options": []
+    },
+    {
+      "text": "Advise and make recommendations to technicians, conservators and operational colleagues such as building managers to inform them about collections and help them provide better storage, presentation and authenticity, secure movement and access arrangements",
+      "options": []
+    },
+    {
+      "text": "Respond to public enquiries and/or research requests",
+      "options": []
+    },
+    {
+      "text": "Deliver all activity objectives in-line with resource constraints",
+      "options": []
+    },
+    {
+      "text": "Act as Ambassador for their organisation to raise its profile and communicate the importance of its work to the public through media, attending/speaking at conferences/workshops",
+      "options": []
+    },
+    {
+      "text": "Acquire and share best practice and/or deliver training to internal and external staff to increase their knowledge, competence and latest thinking about the sector",
+      "options": []
+    },
+    {
+      "text": "Supervise safe and secure installations, including handling and movement, of objects, art work and exhibitions.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The Accreditation standards under the Arts Council England’s Museum Accreditation scheme",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The current UK collections management standard, overseen by the Collections Trust",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Organisation’s collections management and documentation policies and procedures",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Museum Association Code of Ethics, including the theory of ethical curating",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Collections care best practice including professional standards for preservation, preventive and remedial conservation",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Research methodology/techniques and knowledge management processes, and up-to-date knowledge on the debates affecting the sector eg. sustainable collections, the future of collecting",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Content development, interpretation and application strategies across a wide variety of internal/external engagement methods e.g. exhibition and display, collections interpretation, digital curation, online and electronic portals, screenings, tours, events and talks",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Business and project planning processes including long, medium and short-term e.g. business continuity, exhibition and display planning and programming",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand how to identify their key stakeholders and how to most effectively engage with and manage them",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Visitor experience processes which may include interpretation/exhibitions/display and audience access",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Partnership building to share knowledge/best practice, internally and/or externally",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Project management processes including an understanding of brokering, commissioning, managing external consultancies, creative, design and build services. This may include both small and/or large-scale projects and could be internally or externally focused.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Fundraising principles, policies and processes in relation to their organisation",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The strategic goals of the organisation and the wider context in which it sits, and where their personal activities support these goals",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Theory and practice of presentation, interpretation and programming, including established and emerging digital skillsets",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Appropriate financial processes which may include budget preparation and management",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "People (staff) management policies and procedures",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Written and verbal communication techniques to engage, in accordance with brand guidelines, with internal and external colleagues and provide appropriate communication content e.g. in reports, making presentations, attending/speaking at conferences and conveying information to others.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Negotiation strategies to achieve a breadth of successful outcomes for the organisation for example delivering an exhibition; budget savings; signing of legal agreements",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Influencing techniques which take in to account others’ views and considerations along with the organisation’s objectives",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The significance and importance of your role to the success of the organisation",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Engagement and relationship building techniques to enable effective communication including developing and delivering audience-appropriate talks and tours to wide ranging and diverse audiences",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Organisation process and procedures, relative to their role e.g. data management, GDPR, health & safety and security",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Lead on the application and/or development of collections management processes including cataloguing whilst ensuring suitable handling,storage provision and audits",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Deliver new exhibitions, projects and collections displays as appropriate and with authenticity, e.g. research, development, organisation, administration, installation",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Refresh and/or re-present permanent, temporary and online displays/ exhibitions, determining and using appropriate interpretation methodologies",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Lead on and/or manage collections development which may include acquisition, disposal and loans, including national/international inter-organisation loans as appropriate. Ability to evaluate the long-term implications of collections development decisions.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Commission, undertake and/or disseminate collections-related research",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Interpret and respond to research, intelligence and analysis of audience feedback and preferences",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Work with subject experts to develop creative interpretation/story telling approaches and content for exhibitions, displays and digital content",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Build subject specialist and sector networks internally and/or externally to keep abreast of emerging trends and developments that may impact medium and long-term plans",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Relate collections to a wider historical or contemporary understanding",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Recruit and select, as required by their organisation, subject experts, internal/external agencies, contractors and other organisations to work with collaboratively",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Work with others to achieve projects from inception to completion meeting agreed outcomes",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop exhibitions and display through internal/external designers as appropriate for their organisation",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Analyse and respond to visitor research when planning exhibitions, displays and digital content",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Manage teams, which may include some/all volunteers as required",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Set/agree milestones, deadlines and workflow for colleagues (in other departments or members of project/programme teams) to ensure delivery, as required by the organisation.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Contribute/signpost to fundraising/income generation through grant applications, sponsorship and charging activities as appropriate for the role",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Interrogate, interpret and evaluate data sets on audience engagement",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Negotiate with stakeholders in order to achieve desired outcomes and to align with institutional objectives",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Communicate, both in writing and verbally, to a range of stakeholders to achieve shared goals, objectives and solve problems",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Write reports, for a range of internal/external audiences, regarding activities",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Act as an Ambassador for the organisation to raise its profile and communicate the importance of its work. This may mean representing the organisation including attending and/or presenting at conferences and workshops as well as developing/contributing to publications for the organisation",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Share best practice and/or deliver training to internal staff and external organisations e.g. Museum Association regarding accession activities.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Deliver talks/tours/presentations/events to continue to engage existing audiences e.g. members and supporters as well as to broaden the participation base",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Contribute to the institution’s on-line and social media presence, and digital content in accordance with the organisation’s objectives",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Passion and commitment: acts with purpose by being enthusiastic and enthusing others",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Trust: acts with integrity and high ethical standards",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Innovation: proactively uses initiative and imagination to develop and identify new ideas where appropriate",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Results focus: achieves tasks in a timely manner",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Problem solvers: has a can do approach",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Expectation management: diplomatically manages the differing expectations of others, both internal and external, regarding what is practically achievable in terms of stipulated requirements e.g. time scales, budgets.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Interpersonal skills: gets along well with others, establishes effective working relationships with co-workers, managers, clients and/or the public.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Team working: by personal example, encourages and facilitates cooperation and collaboration; takes into account inclusion and diversity factors; ensures group identity; fosters commitment and team spirit; identifies and works to others’ strengths",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Work under pressure: works well in an environment where there will be many tasks and situations to deal with at once. There may be constraints outside their control or unforeseen changes or problems to deal with.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Continuous Professional Development: Proactively keeps industry and best practice knowledge and skills up-to-date, having an eye to the future.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0782-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/b14mpgnr/st0782-curator-level-7-ap-for-publication-19112025.pdf",
+  "updated": "2025-12-10"
+}

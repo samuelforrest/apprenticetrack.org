@@ -1,0 +1,722 @@
+{
+  "reference": "ST0668",
+  "slug": "assistant-buyer-and-merchandiser",
+  "title": "Assistant buyer and merchandiser",
+  "level": 6,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Sales, marketing and procurement",
+  "overview": "Sourcing, selecting, maintaining and delivering the right products to meet demand and business objectives.",
+  "summary": "This occupation is primarily found in retail organisations, but also exists across a variety of other sectors that manage the acquisition, planning, and distribution of products, goods, or stock. These may include wholesale, manufacturing, supply chain and logistics, fashion, food and drink, e-commerce, and other industries with structured buying and merchandising operations. These organisations may serve customers and clientele directly (B2C), operate through intermediaries, or supply other businesses (B2B).\n\nThe primary purpose of the role is to understand the organisation’s brand and customer base in order to source, select, maintain, and deliver the right products to meet demand and strategic business objectives. Using data-driven forecasting, risk and opportunity analysis, commercial insight, and creativity, individuals will anticipate and shape customer demand and market trends. This occupation features two pathways:\n\nBuyers focus on identifying and sourcing products or services aligned with the organisation’s strategic goals, ensuring these are positioned effectively to customers.\n\nMerchandisers maximise sales and profitability by ensuring product availability in the right place, at the right time, and in the right quantities.\n\nTogether, they develop and implement buying and merchandising strategies to research, anticipate, and satisfy current and future customer demand, contributing to profitability through efficient, effective, and sustainable operations.\n\nIndividuals in this occupation typically interact with a wide range of internal and external stakeholders, including wider buying and merchandising teams, designers, manufacturers, suppliers, planners, logistics, marketing, finance, and IT departments. The role is typically office-based, but may involve hybrid working and travel to supplier meetings, trade fairs, distribution centres, operational sites, and potentially international travel for supplier or factory engagements.\n\nAt this level, individuals will usually manage a team and be responsible for an assigned product range or 'assortment'. Budget responsibility varies significantly by organisation and department, but can exceed &#163;100m.",
+  "durationMonths": 24,
+  "maxFunding": 10000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Assistant buyer",
+    "Assistant merchandiser",
+    "Buyer",
+    "Category manager",
+    "Junior buyer",
+    "Junior merchandiser",
+    "Merchandiser"
+  ],
+  "keywords": [
+    "Buying and Merchandising",
+    "retail",
+    "sale",
+    "business",
+    "buyer",
+    "merchandiser"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Assistant buyer",
+    "Assistant merchandiser"
+  ],
+  "duties": [
+    {
+      "text": "Creatively manage a portfolio of products and services to ensure that the critical path(s) for the assortment is (are) followed, taking appropriate corrective actions to resolve issues as needed.",
+      "options": []
+    },
+    {
+      "text": "Apply detailed knowledge of UK and / or global markets to select and develop an appropriate product and service range.",
+      "options": []
+    },
+    {
+      "text": "Through effective leadership, develop and contribute to departmental buying and merchandising strategy to ensure overarching organisation objectives are met and that products and services meet the needs of the customer.",
+      "options": []
+    },
+    {
+      "text": "Take account of emerging technological changes in design and delivery as well as new markets to maximise market share and profitability.",
+      "options": []
+    },
+    {
+      "text": "Make informed managerial decisions that manage risk, drive sales and profitability, taking into account the requirements of different customer and delivery channels.",
+      "options": []
+    },
+    {
+      "text": "Drive sales and profitability through effective negotiations with suppliers on key deliverables such as: capacity, cost price and flexibility, re-buys, cancellations, delivery dates, lead times, promotion support etc.",
+      "options": []
+    },
+    {
+      "text": "Manage and collaborate with key internal stakeholder functions to agree appropriate promotional strategies and other activities to maximise the success and profitability of the allocated assortment.",
+      "options": []
+    },
+    {
+      "text": "Deliver robust range building and planning for the assigned assortment, linking it in to the wider operation of the buying and merchandising function.",
+      "options": []
+    },
+    {
+      "text": "Lead, coach, manage, motivate and develop self and team members to achieve personal and business success.",
+      "options": []
+    },
+    {
+      "text": "Ensure all channels to market are considered and the most appropriate channel(s) is/are selected to maximise the sales and profit potential.",
+      "options": []
+    },
+    {
+      "text": "Developing own brand products to meet current trends and customer requirements, linked to strategy and financial targets.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure department is set up to maximise sales and profitability by using techniques such as pricing strategies, product trends, product design and appropriate routes to market.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure they and their team deliver in an ethical, sustainable and legal way in the sourcing of product ranges, aligned to the overall strategy of the business.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Analyse and evaluate overall performance of the Buying function, against the original strategy and business plan, identifying lessons to learn for future business cycles.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure ranges are sourced to comply with relevant safety and quality standards. Oversee the process to identify and rectify any failures in safety and / or quality.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Source and select 3rd party products to meet current trends and customer requirements, linked to strategy and financial targets.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Uses analysis to develop range framework identifying commercial opportunities. Collaborate with the buying team to input into or create a plan to deliver a commercial assortment that maximises sales and margin",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Ensure they and their team work in an ethical and legal way in the supply of product ranges, aligned to the overall strategy of the business.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Trades effectively delivering to sales and profit targets whilst identifying and taking relevant actions, to account for market and performance factors.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Analyse and evaluate overall performance of the merchandising function, against the original strategy and business plan, identifying lessons to learn for future business cycles in order to maximise sales",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Ensure the availability of appropriate product range to meet customer demand and expectations across all delivery channels. This to be achieved, through detailed forecasting, and management of the WSSI, supplier interaction and critical path management",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Understands the overall product portfolio and brand image that the company is promoting to the customer, and can purchase and merchandise the products accordingly.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understands how to identify current and future buying and loyalty behaviours of existing and potential customer groups for core products and third party products.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understands the impact of the buying critical path on the effective operation of the buying function. Understands the concept and impact of new product development.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understands when a product and product range has reached the end of its lifecycle, and acts appropriately to ensure its removal from the product range.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understands the key factors that influence UK and global markets, including economic and political activity.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Understands the impact of emerging technological changes, for example AI, in terms of how product is sourced, how buying and merchandising processes might be improved, and how they might impact on customers.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understands what factors contribute to the strategic development of the buying and merchandising function,and how through their leadership, they can influence the development of the strategy.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understands the key factors that influence the quality of a product and tolerance levels.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understands the strategic implications for product range development, and the appropriate courses of action available.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understands the importance of ensuring that at all stages of the buying and merchandising process, the product is fit for purpose and meets company standards.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understands impact of new and evolving purchasing options across different fulfilment channels.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understands the main influencers on sales and profit growth, and can lead the team to achieve them.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understands the key financial levers and ratios that affect profitability, and can manage the team to ensure that profit is maximised.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Understands the key deliverables associated with the buying and merchandising function, such as cost return rates, re-buys, cancellations, debit agreements, delivery dates, lead times etc.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Understands the importance of effective negotiation and managing an ongoing relationship, including with designers, manufacturers and suppliers.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Understands the importance of effective partnerships with other functions and departments, such as Merchandising, Sales and Finance, and leads the team to ensure that the outcomes from the relationships are maximised.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Knows when to make appropriate refer decisions to senior executives in order to obtain the correct level of authorisation.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understands why effective planning and forecasting are vital to delivering a robust range plan, such as aspects of customer demand and changes in buying patterns.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Understands the importance of, and strategies to, lead, coach, motivate and develop members of the team.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Understands the importance of leadership style and self - development, on the success of the business.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Knows how to identify the customer’s current and future needs and purchasing trends, including ethical and sustainable retailing.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understands how different channels of delivery, buying cycles, trading models and customer groups can affect the buying and merchandising process.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Understands key buying analysis criteria such as, competitor benchmarking, price comparison, and competitor analysis.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "Understands the roles that techniques such as business planning, pricing strategies, product design and product manufacture, often in a global context, have on the overall success of the business.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "Understands the need to develop and implement innovative and responsive processes and systems to customer's digital demands.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "Understands the requirements of delivering to the most appropriate route to market.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "Understands the potential problems that can arise from non-legal and ethical compliance and options for mitigation.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K28",
+      "text": "Understands the concept and impact of new product development.",
+      "options": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "Understands the importance of onboarding new suppliers to ensure full compliance with internal and external standards.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "Understand where additional corporate requirements are needed to enhance compliance practice.",
+      "options": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "Understands the process that is required to ensure the rectification of any failures.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Understands how to effectively utilise data in order to identify commercial opportunities for their organisation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K33",
+      "text": "Understands the importance of working together with other teams (especially buying).",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K34",
+      "text": "Understands the potential problems that can arise in merchandising and how they can be mitigated.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K35",
+      "text": "Understands concepts such as ‘modern slavery’ and how they might impact on the business.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K36",
+      "text": "Understands allocation strategies and ensure effective data inputting.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K37",
+      "text": "Understands how to interrogate data in order to make effective trading decisions.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K38",
+      "text": "Understand merchandising concepts such as ‘fixturisation’, and the effective use of space.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K39",
+      "text": "Understands the impact of effective forecasting on the operation of the merchandising function.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K40",
+      "text": "Understands, in depth, the purpose of the critical path.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K41",
+      "text": "Understands supplier data, such as delivery intakes , packaging requirements etc.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K42",
+      "text": "Understands differing requirements across all methods of delivery (e.g. instore and on line).",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K43",
+      "text": "Understands the principles of having the right stock in the right place at the right time, in order to satisfy customer demand.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K44",
+      "text": "Understands the impact that they have as a leader on the business.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Knows how to effectively build relationships with key external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Understands how to review and revise a system that is not functioning correctly.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K47",
+      "text": "Knows how to utilise different communication techniques.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Methods and approaches for analysing and responding to Buying and Merchandising plans.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply understanding of customer and business operations to inform decisions on product and service portfolio management.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Selects and merchandises products that enhance the company brand image and product portfolio.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Anticipates the need for products and ensures that the buying process enables their effective delivery to the customer.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Delivers and articulates supported recommendations regarding the introduction or withdrawal of a product and product range.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Analyse and react to main influences on Buying and Merchandising plans, taking appropriate actions as a result.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Leads the team to construct the key buying and merchandising objectives and plans for the specific product range to reach or exceed sales at forecasted levels.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Makes appropriate managerial decisions to ensure the departmental approach to selecting products and services balances quality and commerciality.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Uses management-based monitoring procedures throughout the buying and merchandising process, taking account of legal and other requirements to ensuring product compliance is maintained.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Critically evaluate and advocate opportunities presented by new technologies taking account of how they will impact on the product range, fulfilment and consumer behaviour.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Analyses appropriate cost and income influences on buying and merchandising plans to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Through their influence as a leader, looks to use digital opportunities to drive sales and profitability across all channels where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Demonstrates how to negotiate in a manner that obtains the optimum outcome for the business.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Through their leadership and management of the team, demonstrates a strategic approach to the relationship with other departments.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Anticipates potential problems and opportunities through the effective liaison at the appropriate level with other teams and functions.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Critically reviews and revises plans and forecasts for the function, taking into account the latest trend analyses, to produce the range.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Develops and implements a ‘People Plan’, that is effective in ensuring sufficient team capacity and capabilities to deliver on business objectives.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Demonstrates an effective leadership style in achieving the key business objectives.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Ensure continuous personal and team development to enhance delivery.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "By using data, analyse and predict the customer’s current and future needs and purchasing trends, including how the customer journey is impacted.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Using critical research, construct a customer engagement plan identifying the effective and profitable channels to market.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Assesses and implements the relevant approach required from a buying and merchandising strategy, to take account of differing types of delivery channel, product and customer.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "Work in partnership with the customer engagement team to achieve better outcomes for both existing and new customer groups.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "Critically evaluates the current and future methods of digital delivery, and anticipates customer changes in respect of the use of digital and Artificial Intelligence.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Being able to implement techniques such as business planning, pricing strategies, product design and product manufacturing to maximise sales and profitably.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Ensures that the organisation’s ethical and legal policies and procedures are monitored and adhered to by the team and suppliers.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Ensures compliance with company operating standards in the sourcing of range.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Can identify when problems are likely to occur, and manage action required to resolve them.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S28",
+      "text": "Effectively analyses the key buying criteria to help shape the planned product range for third party products.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S29",
+      "text": "Has the ability to ensure that the right product is available at the right time, in the right place.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S30",
+      "text": "Produces and delivers accurate forecasts which demonstrate creative and ambitious suggestions for future strategy.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S31",
+      "text": "Demonstrates customer insight in preparing forecasts.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S32",
+      "text": "Demonstrates the activities needed to ensure that the forecast is underpinned by financial considerations and business strategy.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S33",
+      "text": "Ensures that all team members operate within current legal guidance.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S34",
+      "text": "Makes commercial decisions based on product, category and departmental performance.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S35",
+      "text": "Maximises every trading opportunity in order to deliver sound commercial outcomes for the organisation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S36",
+      "text": "Using IT skills, develop strong spreadsheet and pivot table creation knowledge to enhance and optimize reporting and analysis data, so as to improve sales and profitability.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S37",
+      "text": "Prepare executive level reports on current and forecasted performance, and using advanced presentation skills, ensure the communication of the outcomes is delivered in the most effective and profitable way.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S38",
+      "text": "Effectively liaises with other key stakeholders to ensure a joined-up approach across the business.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S39",
+      "text": "Delivers to the critical path plan in order to ensure that delivery deadlines are met, and that intakes meet stock levels.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S40",
+      "text": "Delivers timely and accurate forecasts to ensure that customer needs are met.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S41",
+      "text": "Communicates directly with suppliers to ensure receipt of stock.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S42",
+      "text": "Demonstrate effective problem solving and time management skills, and an expert written and verbal communication style.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Assess the impact that they have on key external relationships, and adjusts their style to ensure that they achieve maximum benefit for the business.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Acts as an ambassador for the buying and merchandising function and the business.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "As a leader, Is resilient, responsible, commercially aware and takes the initiative.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Seeks opportunities to develop themselves and the team.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Builds relationships across the whole function and beyond.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Is creative in their approach to the role.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0668-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0668-v1-1?view=epa",
+  "updated": "2026-09-10"
+}

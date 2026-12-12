@@ -1,0 +1,184 @@
+{
+  "reference": "ST0289",
+  "slug": "nuclear-scientist-and-nuclear-engineer",
+  "title": "Nuclear scientist and nuclear engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Ensuring nuclear systems and equipment operate safely and efficiently and in an environmentally sustainable way.",
+  "summary": "On completion, a Nuclear Scientist and Nuclear Engineer Degree Apprentice will be able to use the knowledge, skills and behaviours developed to enable systems and equipment to operate safely, efficiently and in an environmentally sustainable way, meeting the requirements set out by the employer and those of the Professional Body Institutions. They will have a fundamental and core knowledge of engineering / science principles and practices and will be able to demonstrate discipline skills commensurate with their employed job role that typically will include design, plant performance enhancements, operational management, project management and maintenance of safety standards utilising analytical thinking to provide innovative solutions. They will also demonstrate good communication and team skills and the ability to communicate in a variety of forms to all levels within an organisation.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Process engineer",
+    "Chemical engineer",
+    "Mechanical engineer",
+    "Electrical engineer",
+    "Control & Instrumentation engineer",
+    "Operations & Management",
+    "Commissioning / Decommissioning",
+    "Physicist",
+    "Research Scientist",
+    "Quality Engineer"
+  ],
+  "keywords": [
+    "quality control",
+    "welding inspection",
+    "Non Destructive Testing techniques",
+    "specifically Liquid Penetrant",
+    "Magnetic Particle",
+    "Radiographic",
+    "Ultrasonic Testing",
+    "degree"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Analyse engineering and scientific problems selecting and using mathematical, engineering and scientific tools to provide suitable solutions to nuclear applications, with considerations of the entire life cycle of a nuclear facility.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Develop and critically apply knowledge of the concepts, principles and theories of engineering science relevant to the interdisciplinary fields of nuclear technology.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Demonstrate an understanding of stakeholder requirements, commercial awareness, business improvement, project and business management techniques relevant to the nuclear industry.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Specify, plan, manage, conduct and report on nuclear projects",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Synthesise information from a variety of sources and apply to the solution of a particular nuclear technology application.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Demonstrate an understanding of Regulatory requirements both national and international.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Develop technical reports that meet requirements of the prevailing verification process.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Demonstrate knowledge of the nuclear industry (past, present and future) and the business, political and community environment in which the company operates including personal role within the organisation, ethical practice and codes of conduct.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Demonstrate an understanding of root cause analysis and learning from experience (LFE) processes",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Demonstrate knowledge of the technology, safety, environmental and economics of nuclear fuels and the nuclear fuel cycle.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Work competently in a technical nuclear environment, understand and promote personal responsibility for Health, Safety, Radiation Protection, Environmental Protection, Quality, Security, Safeguards and principles of Risk Management.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Apply their science or engineering discipline knowledge to the development, operation, maintenance and progression of technologies used for Decommissioning (e.g. remote handling and robotics), Waste Management, Reprocessing, and Nuclear Power Generation.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Accurately observe, record and draw conclusions from data and experimental evidence, recognising inherent uncertainties and limitations.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply design processes including materials selection that meet nuclear industry standards.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply the standards for nuclear professional practice as required by the industry and professional body institutions.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Communicate effectively and appropriately using a full range of skills; technical speaking to a scientific / engineering audience, active listening, professional writing, professional body language, technical presentation.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrate reliability, integrity and respect for confidentiality on work related and personal matters.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Work autonomously and interact effectively within a wide, multi-disciplinary project team.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Understand the impact of work on others, especially where related to diversity and equality.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Manage time effectively, being able to plan and complete work to schedule.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Demonstrate a supportive attitude to change and respond positively to change management processes.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Take responsibility for personal development, demonstrating commitment to learning and self- improvement and be open to feedback.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Demonstrate a strong commitment to personal safety behaviours and understanding of the consequences as set out in the nuclear industry requirements.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Take responsibility to actively challenge unsafe behaviours and conditions in the workplace to help reinforce nuclear, radiological and conventional safety over competing goals to ensure the protection of people and the environment.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Demonstrate compliance by following rules, procedures and principles to ensure work completed is fit for purpose and pay attention to detail and carry out error checks throughout work activities.",
+      "options": []
+    },
+    {
+      "id": "B11",
+      "text": "Demonstrable commitment to sustainability in work design and application.",
+      "options": []
+    },
+    {
+      "id": "B12",
+      "text": "Be an enthusiastic advocate for the nuclear industry with the ability to represent this industry to a variety of audiences.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0289-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5890/st0289_nuclear_scientist_and_nuclear_engineer_integrated_degree_epa-14022022-ma.pdf",
+  "updated": "2022-07-27"
+}

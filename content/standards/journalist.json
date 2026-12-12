@@ -1,0 +1,371 @@
+{
+  "reference": "ST1490",
+  "slug": "journalist",
+  "title": "Journalist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "To inform the public – either through news and current events, or through the creation of authoritative features, opinion or analysis.",
+  "summary": "This occupation is found in media businesses such as TV, audio, digital and print such as newspapers and magazines, public relations and communications. The broad purpose of the occupation is to inform the public – either through news and current events, or through the creation of authoritative features, opinion or analysis. In their daily work, an employee in this occupation interacts with colleagues within the same organisation, representatives of other businesses and or organisations and members of the general public. Typically, work will be completed in an office or varied locations and can involve unsociable hours or shift working.\n\nAn employee in this occupation will be responsible for researching and reporting, creating, as well as commissioning, content. This can include filming, recording and editing audio and video in a deadline driven environment; this could be to inform or entertain on TV, audio, online or in print. This could be across multiple genres – from crime to politics to technology to sport to fashion. An employee may also commission work, source material, speak to contacts and lead assignments. They will engage with the audience and be called upon to make editorial decisions, in what can be unpredictable or changing circumstances and understand the need for audience and or readership engagement and analysis of audience analytics. They will have responsibility for finding, researching and telling stories tailored to employer’s needs and target audience. They will also manage contributions to stories from an array of sources, including freelancers, user generated content, the public and other specialist staff. Throughout, sound editorial judgements must be displayed with a thorough understanding and application of the law, relevant codes of practice and ethical principles.\n\nA journalist often acts alone, making decisions on content and publication, reporting to an editor or similar figure. There is likely to be even more autonomy in smaller organisations.\n\nThe duties and responsibilities of their immediate manager must also be understood to enable them to stand-in for them when or if required.",
+  "durationMonths": 18,
+  "maxFunding": 14000,
+  "assessmentMonths": 2,
+  "jobTitles": [
+    "Broadcast journalist",
+    "Content editor",
+    "Digital editor",
+    "Features editor",
+    "Journalist",
+    "Multimedia reporter",
+    "Producer",
+    "Senior content creator",
+    "Senior journalist",
+    "Senior reporter",
+    "Video journalist"
+  ],
+  "keywords": [],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Analyse and interpret audience data to inform story-telling so as to best serve the audience’s needs, increase engagement and reach new people.",
+      "options": []
+    },
+    {
+      "text": "Ensure all work complies with the legal and ethical regulations that apply to journalism.",
+      "options": []
+    },
+    {
+      "text": "Apply the appropriate methodologies and approaches to build contacts that will help develop current and future stories.",
+      "options": []
+    },
+    {
+      "text": "Evaluate the strengths and weaknesses of any story-telling method prior to publishing to ensure the employer’s desired impact.",
+      "options": []
+    },
+    {
+      "text": "Research and create content tailored to audience and employer's needs.",
+      "options": []
+    },
+    {
+      "text": "Identify, prepare and conduct interviews using techniques and methods to extract information from interviewees.",
+      "options": []
+    },
+    {
+      "text": "Determine appropriate ways to manage user-generated content and those who provide the information.",
+      "options": []
+    },
+    {
+      "text": "Create and deliver multimedia content for multi-platform journalistic use.",
+      "options": []
+    },
+    {
+      "text": "Review, edit and format material produced by others ready for publication or broadcast in line with ethical, legal and regulatory requirements.",
+      "options": []
+    },
+    {
+      "text": "Take responsibility for own assignments ensuring they are authentic and accurate, resulting in the publication or broadcast of material which leads to positive audience engagement.",
+      "options": []
+    },
+    {
+      "text": "Evidence continuous professional development; maintaining knowledge and skills in relation to industry developments that influence their work, including emerging trends, innovations, technologies, tools and techniques, environmental sustainability and sustainable practices.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Employer's target audience, both in terms of demographic and sociographic profile, and understanding audiences’.needs from the media.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The relevant legislation, regulation and ethical issues that affect journalists and confidential material including: defamation; contempt of court; reporting restrictions; privacy, copyright.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Current legal and regulatory changes affecting journalists' work include codes of conduct and compliance with bodies like IPSO, the Ofcom Broadcasting Code, BBC editorial guidelines, and individual employer guidelines.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Tools and techniques used to identify, locate and establish physical and on-line contacts and sources to inform and contribute to content.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The techniques to use audience analytics to drive audience interaction.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Techniques of story-telling concepts, how they work individually, and how they can work in combination",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Methods for generating original and exclusive content, and the contexts within which the content can be used.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The techniques to use to extract compelling stories from (big) data sets, such as financial information from companies or government.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Current and non-standard techniques used to present data stories in a visual way that helps the target audience understand the subject matter.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Techniques, strategies and lines of questioning to extract required information from interviewees.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "When specialist subject knowledge is required, and how to obtain this using appropriate research techniques to ensure accuracy.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The theoretical and practical uses of social media platforms, the issues and risks and how that aligns with the employer’s target audience and protocols.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Technical requirements of equipment and software to create high quality, multi-platform journalism.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Tools and techniques for shooting and editing video and audio to meet standards for publication on different platforms.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Employer’s editing protocols and software.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Methods and techniques used to proofread content and edit as required.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Own role, and responsibilities within the wider team and impact on others.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Current industry trends across the media and how these apply to journalism.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Methods to communicate potential story ideas and present to diverse audiences, adapting communication techniques accordingly.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Why seeking feedback on your work practices and evaluating areas for development and continuous improvement is important.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The professional ethics and practices within the media industry and how these relate to reputational risk.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The capabilities, benefits and risks of AI and digital tools within the role including responsible use and ethical considerations.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The importance of clear, timely communication for productive working relationships.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The importance of environmental sustainability and organisational processes for working on journalistic content.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Employment structures and opportunities in the sector, how freelance and employed roles function, their responsibilities, and the importance of self-promotion.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify and use techniques to extract compelling stories from big data sets, social media and reports to create the most effective story or feature for the target audience.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Undertake research before reporting to ensure that published or broadcast content is accurate, compelling and verifiable.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Identify, select and use multiple sources of information, cross-checking and corroborating when necessary; taking accurate notes when and where needed.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Present data stories in a visual way that helps the target audience understand the subject matter.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Research, evaluate and select a method and the platform or platforms to be used to tell stories which will meet the employer’s strategic goals.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Modify or combine information from multiple sources including people, reports, data and social media.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Produce content in accordance with legal, regulatory and organisational requirements; use different multimedia combinations where needed.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Make decisions and judgements at speed and when under pressure, on the way stories are researched and presented when breaking news.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Assess the legal or regulatory issues and take responsibility for a course of action with regard to publication and decide when professional legal advice is needed or referral to editorial manager.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Interrogate sources of information to establish the demographic and sociographic profile of the employer’s target audience to find where suitable contacts could be located.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Develop relationships with contacts to find exclusive stories which meet the needs of the target audience; verify information from contacts and review its short and long-term implications.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Identify and evaluate contacts to make decisions as to how best to nurture the contact; assessing where legal, regulatory, ethical problems may arise from working with a contact.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Monitor relevant social media on a systematic basis, proactively seek new sources of user- generated content that will help improve targeted content and audience engagement.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Evaluate a wide range of social media platforms, identifying and selecting the appropriate social media for the content, maintaining the correct tone for the platform being used.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Produce content which resonates with the audience as measured by audience analytics, social media interaction and reach, and internal tools used by employers to understand audience sentiment.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Undertake different types of interview to extract information, even from those who are reluctant to speak; identifying and selecting the right interviewing technique to suit the interviewee.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Analyse answers from interviewees to inform questioning and other people to speak to. Probe for detail and inconsistencies in replies from interviewee.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Take responsibility for ensuring that material from outside sources is verified, conforms to all legal, regulatory and ethical issues and is presented to the audience in the correct manner.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Evaluate own work to check this is produced to industry standards and is of a quality to maintain and advance the organisation's reputation in the industry, making changes when needed.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Format and edit other’s work to meet the employer’s audience, following employer’s guides to editing, using approved programs and checking materials taking editorial responsibility to reduce the time and costs of the editing process.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Proactively develop and maintain own professional competence, with the willingness to learn new processes and technical skills, and manage own continuing professional development - CPD.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Produce authentic, accurate and verifiable publication and or broadcast content.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Seek constructive feedback from relevant people about your performance; taking action as required.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Work through editorial situations at speed and when under pressure, demonstrating well-developed editorial judgement in line with their organisation’s editorial values and aims.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Use and develop systems to track contributions from sources, including any agreements made with the people submitting the content.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Use and promote sustainable practices in line with organisational policy.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Proactive and reacts positively to emerging trends; is curious, forward-looking, open to change and looks to find ways which will enhance the overall experience of the audience.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Works tenaciously and on own initiative to produce content and tell stories in the most eye-catching and compelling manner. Takes responsibility for seeing the bigger picture.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Work ethically and with integrity; exercising autonomy when making judgements and offering advice to others. Is empathetic, builds trust and is a good listener while still evaluating the information being received. Encourages diversity and equal opportunity both in their storytelling style and the content agenda.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work in a transparent and open way; making judgements free from bias and taking on responsibility as needed as to what should and should not be changed in the editing process.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrate flexibility and resilience; adapts positively to changing work priorities and patterns, ensuring deadlines continue to be met.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Undertake continuous professional development; maintains, updates and grows knowledge and skills for the role.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1490-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1490-v2-0?view=epa",
+  "updated": "2026-05-22"
+}

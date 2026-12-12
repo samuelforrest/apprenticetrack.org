@@ -1,0 +1,299 @@
+{
+  "reference": "ST0628",
+  "slug": "cultural-heritage-conservator",
+  "title": "Cultural heritage conservator",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Preserving objects that could be housed in archives, art galleries, libraries, museums and private collections.",
+  "summary": "Conservators are specialist practitioners working to protect, preserve and conserve objects or collections of objects housed in archives, art galleries, libraries, museums, private collections, as well as historic and ancient sites. They may also undertake work related to the internal and external features of buildings, such as historic decorative interiors, stained glass windows and sculpture Conservators combine practical skills with knowledge of art history, architecture, science, changing fashions and lifestyles to understand the context of the objects they work with, and to conserve them sensitively and appropriately. There are two principal branches of the profession, however many conservators will work across both. In any case, they will have knowledge of both aspects in their practice even if they do focus on one area. Treatment Conservation, also known as remedial or interventive conservation, relates to the conservator carrying out treatments directly on objects. As a matter of principle, the remedial conservator aims to carry out as little work as possible or necessary to avoid changing the object. In such cases the conservator will aim to leave the object stable and re-treatable. Treatment conservators will often specialise in working with a particular type of object or material, such as paper, stone or wooden objects. Preventive Conservation aims to prevent damage to objects in use or storage. Its purpose is to maintain the condition of an object as well as to manage deterioration risks resulting from handling or adverse environmental conditions. Practically this can include a broad range of tasks including the installation of environmental monitoring equipment and associated data monitoring, pest management, consultation on the design of new galleries and exhibition spaces, storage, and setting standards for the loan of objects. Conservators may work for public institutions, such as national and regional museums or galleries, archives and libraries, or in historic properties either as an employee or freelance, as well as for conservation practices in the private sector. Conservators may also run their own practice. Working Environment: Depending on area of specialism time, may be split between working in a conservation studio or on site. There may be occasional call for long periods away from home, for instance those working on immoveable objects or accompanying objects travelling to an exhibition.",
+  "durationMonths": 54,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Conservator",
+    "Specialist Conservator"
+  ],
+  "keywords": [
+    "cultural",
+    "heritage",
+    "museums",
+    "art",
+    "library",
+    "conservstor"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The agents of deterioration and materials science.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How objects may have been changed or damaged",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The wider cultural and historic significance of objects",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Conservation theory",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Current conservation practice within area of specialism",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The wider contexts in which conservation is carried out, the implications of context for practice, and the implications of treatments and methods within the context",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Impact on decision making of legislation related to area of practice. e.g. CITES, Human Tissues Act, Ancient Monuments and archaeological areas act.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Detailed aspects of conservation techniques within their area of practice",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Materials commonly used in their area of practice.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Techniques commonly used in their area of practice.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Related conservation practices, i.e. the implications of remedial work for preventive practice",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Relevant health & safety legislation including Control of Substances Hazardous to Health (COSHH) and manual handling regulations.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The process of planning, commissioning and managing conservation services.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Project management processes e.g. working towards and exhibition deadline.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The use of new techniques applicable to their area of practice",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The limits of their own understanding and abilities and will practise within them.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Ethical principles and codes of practice relating to area of work.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Relevant legal requirements, e.g. where objects may be made of materials such as ivory.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The wider contexts in which conservation is carried out and the implications of treatments and methods within the context. e.g. when a conservation treatment might impact the reliability of later scientific analysis (wet treatments of paper might alter ink making later identification of authorship impossible)",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Assess the impact of the environment e.g. the temperature and light levels and their potential to cause changes to objects and collections.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Assess the physical nature of materials and collections.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Assess the condition of materials and collections",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Assess the historical and cultural significance of cultural heritage materials.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Undertake risk assessments on cultural heritage material e.g. if preparing an object for exhibition they need to be able to judge the vulnerability of the object and identify possible damages that might occur.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Consult and work with other allied professionals e.g. a wall paintings conservator working within a building may work closely with architects and builders.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identify and evaluate conservation options",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Develop approaches for conservation issues which are non-routine and may be complex",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Advise on any legislation, official guidance or organisational policy that affects areas of conservation practice. e.g. COSHH",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Work effectively with others including conservators, clients and stakeholders (such as owners or curators) to agree course of action",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify when no further action should be undertaken to an object e.g. if the item is too fragile",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Prioritise objects for treatment",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Implement agreed conservation measures. E.g. carry out practical treatments to objects or preventive conservation measures (such as implementation of integrated pest management or the cleaning and reconstruction of a chair) with a high level of skill, judgement and ethical consideration.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Monitor and evaluate the effect of conservation measures. e.g. use environmental monitoring equipment to assess a preservation environment in a display case",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Prepare detailed reports following established guidelines and practices e.g. writing assessment reports, presenting options and documenting conservation measures applied.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Communicate recommendations and advice effectively",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Ensure a safe working environment within the studio or onsite for themselves as well as for other staff and members of the public.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Identify the resources and materials required to support a project.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Supervise projects or volunteers.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Supervise other conservation professionals e.g. freelance conservators",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Plan, commission and conservation work",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Reflect on and learn from current practice",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Keep up to date with current thinking, skills and techniques in their area of practice.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Promote conservation and the care of cultural heritage to lay and expert audiences, including other professionals involved in cultural heritage or the built environment",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Effectively implement ethical principles and guidelines related to areas of practice",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Handle value conflicts and dilemmas e.g. those relating to religious objects",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Identify where additional legal advice and support is required",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Identify the limits of own understanding, and when to work with other practitioners.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "An awareness of the of ethical and legal obligations relating to their area(s) of work",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "The exercise of good judgement and good practice in undertaking conservation work",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Appropriate health and safety behaviours individually and towards others",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Strong work ethic enabling them to work effectively as individuals and as part of a team",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "An openness to communicating with fellow professionals and others from a range of backgrounds, including members of the public.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0628-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1nidjgtl/st0628-cultural-heritage-conservator-degree-level-7-ap-for-publication-19112025.pdf",
+  "updated": "2025-12-10"
+}

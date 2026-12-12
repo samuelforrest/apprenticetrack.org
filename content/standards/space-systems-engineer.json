@@ -1,0 +1,386 @@
+{
+  "reference": "ST0856",
+  "slug": "space-systems-engineer",
+  "title": "Space systems engineer",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "To take a leading role in the design, manufacturing and testing of complex, high value space hardware and ground support equipment.",
+  "summary": "This occupation is found in the space sector, and primarily the 'upstream' manufacturing area. This covers the design and production of spacecraft and the components and subsystems they comprise. It also includes production, operation and maintenance of highly specialised ground support equipment. Ground support equipment is used to support the development and testing of satellites and other equipment flown in space, before launch. Space systems engineers cover a broad range of mechanical, electronic, and thermal engineering disciplines. They usually specialise in one or more specific areas.\n\nThe upstream element of the industry is part of the overall space sector. It is related to but distinct from the 'downstream' part of the sector. The downstream sector is concerned with the exploitation of data from satellites for end-user applications including weather forecasting and telecommunications. Although businesses in the downstream sector work mainly with data and services, many also employ space systems engineers. Income for the whole UK space sector has grown significantly. The upstream segment has been the majority contributor to the overall growth of the sector. Space is a key part of the UK’s Industrial Strategy supporting the development and increases in productivity of other key sectors. For example, Agribusiness, Transport and Health, through improved data provision and communications. Government has committed funding to new developments supporting the upstream sector. Investments include establishing UK space ports, funding of spacecraft technology programmes and a satellite launch capability, and the National Satellite Test Facility.\n\nSpace Systems Engineers work in a variety of businesses. These can be small, medium or large enterprises. For example, specialising in, or involved with, space systems and space technology. They can also work in large national or global aerospace companies and space agencies. They are also found in academic institutions. Institutions include universities, government-funded science and technology research and development laboratories. \n\nThe broad purpose of the occupation is to take a leading role in the design, manufacturing and testing of complex, high value space hardware and ground support equipment at component and sub-system level, using advanced integration skills. Space Systems Engineers receive customer and mission requirements. They use engineering and scientific principles and knowledge of the space environment to identify solutions to requirements. They also assist in research and development, provide technical expertise, support, solutions and leadership. \n\nSpace Systems Engineers typically work to normal business hours. They can be required to work shifts and weekends in particular circumstances. For example, during launch support, or in periods leading up to major project delivery milestones. They typically work in secure and controlled environments, workshops and development areas. These can involve working at ground level, and at high level on gantries and walkways. They also work in regular offices. Some of these environments can be highly specialised (for example, rocket propulsion test facilities). These environments can involve working with very high pressure gas and fluid delivery systems, high vacuum facilities, and cryogenic fluids and delivery systems.\n\nIn their daily work, an employee in this occupation interacts with a range of stakeholders. Within their organisation they interact with the project manager, engineering team members, technical specialists, systems engineers, senior managers. They also interact with other internal teams such as finance, health and safety, and marketing. They may also interact directly with external stakeholders such as the customer or client, as well as suppliers and service providers.\n\nAn employee in this occupation is responsible for the quality and accuracy of the work they undertake within the limits of their personal authority. Space systems engineers adhere to statutory regulations and organisational health and safety requirements. They also identify, and carry out work in compliance with, standards imposed by key customers. For example, space agencies and regulatory bodies such as the International Organization for Standardization (ISO) or the European Cooperation for Space Standardization (ECSS).",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 7,
+  "jobTitles": [
+    "Advanced manufacturing engineer",
+    "Assembly integration and test manager",
+    "Attitude and orbit control system (aocs) engineer",
+    "Control and instrumentation engineer",
+    "Electrical and electronic engineer",
+    "Materials engineer",
+    "Payload systems engineer",
+    "Product and quality assurance engineer",
+    "Satellite manufacturing assembly integration and test (ait) engineer",
+    "Spacecraft mechanical engineer",
+    "Spacecraft power systems engineer",
+    "Spacecraft propulsion engineer",
+    "Spacecraft systems engineer",
+    "Thermal design engineer"
+  ],
+  "keywords": [
+    "Space",
+    "engineering",
+    "systems",
+    "manufacturing",
+    "solar system"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Institute of Engineering & Technology (IET)",
+      "level": "Incorporated Engineer (IEng)"
+    },
+    {
+      "body": "Royal Aeronautical Society",
+      "level": "Incorporated Engineer (IEng)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Identify and define requirements, architecture, design and verification methodologies for spacecraft subsystems. For example, power, propulsion, attitude control, communications or thermal control.",
+      "options": []
+    },
+    {
+      "text": "Select techniques, components and materials appropriate for application in the mission environment. For example, vacuum-compatible materials, or electronic components that can withstand radiation.",
+      "options": []
+    },
+    {
+      "text": "Provide engineering support for mission-specific and research and development projects. For example, providing inputs on vibration test levels and interpreting other test performance data for project teams.",
+      "options": []
+    },
+    {
+      "text": "Provide systems-specific expertise during launch and early operations phases of a mission.",
+      "options": []
+    },
+    {
+      "text": "Provide technical expertise and team leadership in support of integration and testing at subsystem, spacecraft and ground level across a range of projects.",
+      "options": []
+    },
+    {
+      "text": "Perform system level trade-offs, co-ordinating inputs from various disciplines within a team to evaluate optimal solutions or proposed changes to a design. For example, calculating the antenna size required for two different designs of spacecraft communication systems to reach a recommendation for the optimal design. Or estimating the change in power availability when changing the design of solar array.",
+      "options": []
+    },
+    {
+      "text": "Provide technical expertise and support to the project system engineer by contributing to requirements management, ensuring all requirements are closed-out at the relevant project reviews and milestones. Contribute to technology readiness level for component or sub-system maturity status on space programmes.",
+      "options": []
+    },
+    {
+      "text": "Define test plans and procedures and compile test reports, managing test data and results for development and verification of the subsystem and spacecraft design.",
+      "options": []
+    },
+    {
+      "text": "Manage technical and project documentation used for control, monitoring, verification and reporting during a space project.",
+      "options": []
+    },
+    {
+      "text": "Provide engineering expertise to the project manager and lead systems engineer to assist in the formulation of risk assessments, project budgets and schedules.",
+      "options": []
+    },
+    {
+      "text": "Provide oversight of resource budgets and margins within the project. For example, mass, power and volume of a design.",
+      "options": []
+    },
+    {
+      "text": "Identify solutions for technical designs, techniques and processes relevant to a project using appropriate engineering disciplines and techniques. For example, identifying test standards and test procedures for new designs, new materials and new manufacturing processes for specific applications, or bonding techniques for assemblies involving novel combinations of materials.",
+      "options": []
+    },
+    {
+      "text": "Lead technical teams within a project, including line-management of technical staff working within a team.",
+      "options": []
+    },
+    {
+      "text": "Contribute to overall project management by coordinating the allocation of technical staff within a team and working with the project manager and lead systems engineer to ensure delivery of the project on-time and within budget.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Spacecraft dynamics and control techniques: two-body orbital motion and perturbations, sources of disturbance, spacecraft attitude control, manoeuvres, station keeping and rendezvous operations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Architecture of ground and space-based communications subsystems.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Mission concept of operations: mission phasing, operational scenarios and modes, timelines, ground and space segments, communications and data handling architecture.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The role of the ground station in mission operations.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Principles of electric or chemical propulsion systems.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Structural analysis for static and dynamic loads.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Design, analysis and operation of thermal control systems.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Application of finite element analysis and system modelling software for mechanical, electrical and electromechanical sub-systems.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Automation of engineering processes.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Practical and theoretical requirements of electrical, electronic, electromechanical and mechanical equipment and systems in the space context.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Design of mechanisms and deployable structures in a space context.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The space environment: vacuum, thermal, radiation, particulate, atmospheres, vibration and thermal environment during launch.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Purpose of approved processes, components, parts and materials lists.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Properties, handling and application of space qualified materials.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Principles of quality assurance and quality standards in space projects.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Test standards in the space context.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles, processes and techniques for thermal-vacuum, electromagnetic compatibility, shock, vibration and acoustic testing, reporting and post-test procedures and actions.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Configuration and document management control processes: issue control, incorporation of change and end item data pack.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Principles of project management in space projects.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles of systems engineering.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Life cycles of space instrumentation for near earth and deep space missions.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Techniques and strategies used for the manufacture and fabrication of space hardware, and impact of manufacturing processes on material properties.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The upstream space sector, its applications, and the typical characteristics of spacecraft used in different mission types.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The role of software in the function and control of spacecraft and ground facilities.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Legal requirements: Health and Safety at Work, Environmental Protection and Sustainability, General Data Protection Regulation, Space Industry Act (Background, Range control, Licences, Safety, Security, Liabilities, Indemnities and Insurance).",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Application of Factory 4.0: Digital devices, digital technologies and information systems (Automation, Additive Layer Manufacturing, Connected Technologies, Cyber, Industrial Internet of Things, Cyber Security Resilience, Industry and Autonomous Robotics – Cobotics, Virtual Augmented Reality, Artificial Intelligence (AI) and its applications).",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Teamwork and leadership: negotiation techniques, conflict management, mentoring and development techniques, diversity, equality and inclusivity considerations.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Communication and presentation techniques: verbal and written.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Engineering drawing principles: development drawings, qualification drawings and production drawings using computer aided design (CAD) software for creating 3D models and 2D drawings including schematics and circuit diagrams.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Events and activities in the launch and commissioning phases of a mission, for example monitoring diagnostic information from the spacecraft before launch, or interpreting performance data during commissioning phase of the mission.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify and implement technical engineering solutions. For example, by using trade studies.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Communicate with colleagues and stakeholders: verbal and written.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Present information. For example, presenting project progress and key performance information (KPI's) such as cost, quality, time, risk and opportunities, contributing to technical publications, conveying information to technical and non-technical audiences.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Review and interpret customer requirements for the function and performance of their spacecraft or subsystem.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Produce space engineering designs, specifications and drawings. For example, for tender and manufacturing stages.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Contribute to the preparation of technical proposals. For example, by providing the lead engineer with technical input.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Contribute to technical reviews with stakeholders. For example, explaining proposed solutions to the customer.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Perform design and mechanical-structural, thermal and dynamic-vibration analysis, for deployable structures.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Calculate and model the performance of electronic, mechanical and thermal subsystems using approved industry techniques. For example, communications, power, data handling and thermal control.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Use scientific and engineering data. For example, to support decision making during design, build and operations phases of a mission or project.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify and apply test standards and procedures. For example, identify and apply test standards for a specific project or mission.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Prepare and apply technical documentation. For example, schedules, test plans, test reports, quality reports, and the digital tools used for their preparation.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Research technical solutions to problems. For example, use peer-reviewed literature and technical publications to research technical solutions with awareness of patent rules.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Use information technology including digital tools for presentation of data, digital communication, collaboration, design and analysis.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify and comply with legal and statutory requirements. For example, health and safety, Environmental protection, sustainability, space certification requirements and data protection.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Work with and lead others including, negotiation, conflict management, mentoring and developing others; taking account of diversity, equality and inclusivity.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Mission Analysis techniques using numerical analysis and simulation tools such as AGI-Systems Toolkit or NASA-GMAT.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act as a role model and advocate for the environment, and sustainability.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Apply a professional approach.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Adapt to, and resilient in challenging or changing situation.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Commits to their own and supports others' professional development.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Act as an advocate for accessibility, diversity, and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Act as a role model and advocate for health and safety.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0856-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0856-v1-1?view=epa",
+  "updated": "2025-11-14"
+}

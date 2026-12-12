@@ -1,0 +1,171 @@
+{
+  "reference": "ST0536",
+  "slug": "chartered-town-planner",
+  "title": "Chartered town planner",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Shaping the places we live in by balancing the needs of people and business for homes, jobs, local facilities and open spaces with impacts on the wider environment.",
+  "summary": "Chartered Town Planners are professionals who work to achieve sustainable development. This means they shape the towns, cities or villages we live in by balancing the needs of people and business for homes, jobs, local facilities and open spaces with impacts on the wider environment. Chartered Town Planners therefore deal with official regulations, policy documents and masterplans for changing, improving, reusing or conserving buildings and sites and advise their customers and clients on how best to manage the development and use of land. Jobs are available in local and national government, private consultancies, corporate firms, voluntary and non-governmental organisations. Chartered Town Planners can work for one of these organisations or themselves across many sectors including construction, environment, housing, energy, transport, regeneration, coastal, heritage and conservation, and minerals and waste. Typical job titles include Planning Officer, Town Planner, Planner, Development Management Planner and Planning Consultant. Career progression can be to Senior Planner, Principal Planning Officer, or similar and will involve dealing with larger, more complex projects and taking on increasing managerial responsibiliites.\nThey must abide by the Royal Town Planning Institute (RTPI) Code of Professional Conduct and ethical standards because they hold positions of responsibility and make decisions that impact on the built and natural environment and long term well-being of communities. The occupation is regulated by high standards of professionalism assuring clients and employers of the quality of service they will receive. Chartered Town Planners are able to direct instructions to Barristers, without their client having to use a solicitor as an intermediary.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Planning Officer",
+    "Town Planner",
+    "Planner",
+    "Development Management Planner",
+    "Planning Consultant"
+  ],
+  "keywords": [
+    "chartered town planner",
+    "degree",
+    "environmental",
+    "research analysis",
+    "planning"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Royal Town Planning Institute",
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Spatial planning in different contexts and development scales as well as planning policy at national, regional, local and neighbourhood levels.   The plan led system and policy frameworks, local plans and neighbourhood plans. National policy statements for major infrastructure and other published Government guidance and initiatives.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The purpose of planning and the nature and operation of the statutory land use planning system in the UK and the administrative legal and regulatory framework within which it operates related to the built and natural environment. The approaches taken by the different administrations of the UK.  The role of planning law in development  management and the mechanisms used including planning applications, permissions, permitted development, conditions, planning agreements, enforcement and appeals. The regulatory requirements of plan making to ensure compliance with the necessary processes.  Planning for nationally significant infrastructure projects.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The political nature of spatial planning and how planners work within democratic decision making structures including levels of democracy. The role of councillors/politicians, consultees, town and community councils, members of the public, developers, voluntary and single interest groups.  The various means of how interested parties can be involved in the planning process including submitting representations and the implications of challenging decisions and potential consequences.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Sustainable development and how to balance the needs of communities, government and business, and a range of social, economic and environmental objectives in line with environmental legislation. The contribution that planning can make to the built and natural environment and the implications of climate change.  How spatial planning supports efficient management of resources and use of land.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Spatial design and master planning.  Principles and processes for creating high quality places and enhancing the public realm for the benefit of all in society.  The link between placemaking and health and wellbeing. The relationship between development proposals and their physical, cultural and social context, impact on amenity and the wider environment including transport and movement.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Types of stakeholders including communities, consultees and statutory bodies.  Importance of and reasons for engagement, principles of engagement and how to plan for and achieve effective engagement at each stage of the development process.  Role of communication in planning and importance of working in an interdisciplinary context.  Equality of opportunity.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The economics of land and property markets and of the development process. The rationale of government intervention through planning.   The implications for generating added value for the community.  Development appraisal, viability and evaluation of the impact of planning decisions including planning requirements, agreements and/or conditions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The characteristics of a professional planner, the importance of upholding the highest standards of ethical behaviour and commitment to maintaining and developing professional competence. The required standards of practice and ethics for Chartered Town Planners and the core ethical principles.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Undertake research and analysis of information for planning policy formulation and to prepare material for policy, guidelines and advice.  Typically this would include spatial development strategies and statutory development plans, development briefs, design guides, sustainability appraisal, materials for inquiry, advocacy or presentations in public or to councillors or clients.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Implement policies and procedures set out in plans, legislation and related documents.  Typically, this would include statutory development management, the preparation and submission of planning applications, implementation of plans or schemes for matters such as conservation, environmental improvement, economic development or regeneration, infrastructure, minerals or waste.  Site appraisal, feasibility studies and other forms of study preparatory to the submission of a planning application. Planning enforcement, appeals and inquiries.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Produce creative and innovative design strategies, policies and solutions.  Typically, this would include buildings, public realm, landscaping, villages, towns, cities or other parts of the urban and rural environment.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Collect data using appropriate systems and software, undertake investigations and research to inform quantitative and qualitative analysis and appraisal.  Weigh evidence and evaluate alternative planning solutions.  Make clear, integrated responses and evidence based decisions.  Demonstrate sound judgement and the ability to balance varying objectives.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage with and manage stakeholders and customers and build positive, relationships.  Communicate, negotiate, advocate and mediate effectively and respond appropriately to resolve conflict.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Define clear aims and objectives and deliver projects to time and to budget.  Use appropriate information technology.  Lead and manage a process from start to finish and evaluate the outcome identifying actions for improvement and development.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Work in partnership. Network, create and maintain an environment where information is shared.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Communicate clearly in writing and verbally. Negotiate and mediate.  Work independently and as part of a team and lead others.  Manage work and time.  Customer and client care.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "The five core principles of the RTPI’s Code of Professional Conduct",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Honesty and integrity",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Independent professional judgement",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Due care and diligence",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Equality and respect",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Professional behaviour",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Commitment to lifelong learning and reflective professional practice",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Reliability, integrity and respect for confidentiality on work related and personal matters, including appropriate use of social media and information systems.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "A focus on outcomes and a positive attitude",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Curiosity and a desire to improve the built and natural environment",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0536-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3636/st0536_chartered-town-planner_l7_ap_for_publication31102019.pdf",
+  "updated": "2019-03-22"
+}

@@ -1,0 +1,550 @@
+{
+  "reference": "ST0902",
+  "slug": "vfx-artist-or-technical-director",
+  "title": "VFX artist or technical director",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Create content, by producing objects, images or scenes that render together with live footage for the final image.",
+  "summary": "This occupation is found in the British and International visual effects (VFX) industries, providing digital content for film, television, advertising, games, corporate and immersive reality industries. Visual effects (VFX) companies and studios vary in size and they can be small, medium or large companies. They are to be found across England and the UK. The output and remit of a visual effects (VFX) studio is varied, and they will produce work for a range of clients across advertising, film, television and immersive reality. Some studios specialise in one area, particularly feature films which is the largest area of the industry. \nVisual effects (VFX) is the term used to describe any imagery created, altered, or enhanced for moving media. They involve the integration of live-action footage and computer generated imagery to create images, which look realistic but would be dangerous, costly, or simply impossible to capture during live-action shooting. The broad purpose of the occupation is to create content, by producing Computer Generated (CG) objects, images or scenes that are rendered together with live action footage in order to create the final image that appears on the screen. The visual effects (VFX) Artist or Technical Director (TD) create CG renditions of naturalistic, physical and magical phenomena. Typically, a VFX Artist or TD is a combination of an artist and a programmer, responsible for the more technical aspects of VFX production, such as developing character rigs and animation setups, performing complex simulation tasks and setting up the pipeline (how the data is passed from one stage in the film production to the next). \nVFX Artists or TD’s require high level Science, Technology, Engineering, Arts and Maths (STEAM) skills, good computer literacy, coding skills, and to be able to apply these creatively. \nThe VFX created may vary and can include computer graphic models, rigs, environments, special effects (FX), crowds, lighting, hair cloth or fur. These effects can be created using various processes including: Sculpting, simulation, rendering, painting and/or compositing.\n\nIn their daily work, an employee in this occupation interacts with the Animator, VFX Lead, CG or VFX Supervisors, VFX production team and/or clients and team members. The line management and reporting structure of the team will vary according to the size of the employer. \nThey must be able to take direction and feedback from the CG or VFX Supervisor, in order to create the effects required, according to the story and the client’s wishes.\n\nAn employee in this occupation will be responsible for\n\nmanaging their own workload with the VFX production team and/or their lead\n\ngenerating the required work on time and to meet the creative brief from their supervisor/client\n\nattending dailies/review sessions in order to gain feedback on their work and responding appropriately to that feedback\n\nworking within the particular pipeline/toolset of the company that they are working for\n\nresolving technical problems the VFX team encounter and developing custom tools to improve the artists' workflow.\n\nThis role may include out of hours or irregular working patterns when collaborating on international projects. \nThis Standard is a core and options apprenticeship, with four options and the option taken is dependent on the VFX specialism of the employer.\n\nOption 1 – VFX Simulation \nThe VFX Simulation Artists or TD’s are responsible for designing and creating FX animation, procedural simulation, dynamic simulation, particle and fluid systems. This option includes work undertaken in Crowd Effects, FX and Creature Effects/Groom TD roles. \nCrowd effect Artists or TD’s are responsible for producing complex crowd shots and crowd simulations such as those needed to replicate sports and arena events. \nCreature effects Artists or TD’s are responsible for providing a wide variety of dynamic simulations for character based work; including clothing, hair, muscle and skin, as well as any post simulation sculpting and finagling e.g fur or hair for characters such as bears/dinosaurs.\nFX Artists or TD’s are responsible for creating a wide variety of dynamic simulations for physical based work; including rain, fire, explosions, dust, debris and also supernatural phenomena such as magical FX.\n\nOption 2 – VFX Rigging\nThis option includes work undertaken as a Rigging Artist or TD. Rigging TD’s are responsible for designing, creating and maintaining highly accurate and efficient rigs for high end visual effects projects. Riggers work closely with Modellers and Animators to develop and refine rigs that meet the specific requirements of a VFX pipeline. The Rigging Artist or TD is responsible for creating objects in 3D which could be anything from a character to a whole environment. \n\nOption 3 – VFX Lighting, Shading and Look Development \nVFX Lighting Artists or TD’s are responsible for creating CG scene assembly, lighting and rendering for diverse projects. In the real world, lighting determines how we perceive objects and the environment around us, and the same is true of 3D objects and environments. Lighting artists adjust the colour, placement and intensity of CGI lights to create atmosphere and, add realism, tone and depth. Lighting TD's use photographic and aesthetic skill to produce CG images that could be photo-realistic or stylised in nature.\n\nOption 4 – VFX Environments\nVFX Environments Artists or TD’s are responsible for assembling models, digital matte paintings, textures, projections and lights into a CG scene to meet technical and artistic requirements. They work closely with the Lead Environment Artist to create high quality, high resolution 3D environment art, including natural environments and architecture.&#160;",
+  "durationMonths": 18,
+  "maxFunding": 11000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Crowd Technical Director",
+    "Lighting Technical Director",
+    "FX Technical Director",
+    "Environment Technical Director",
+    "Creature FX Technical Director",
+    "Rigging Technical Director",
+    "Texture Artist",
+    "Look Development Artist"
+  ],
+  "keywords": [
+    "VFX",
+    "artist",
+    "design",
+    "creative",
+    "broadcast",
+    "production",
+    "art"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "VFX Simulation",
+    "VFX Rigging",
+    "VFX Lighting, Shading and Look Development",
+    "VFX Environments"
+  ],
+  "duties": [
+    {
+      "text": "Interpret and implement a creative brief or script under the direction of a lead or supervisor, determine the technical resources needed to deliver the visual effects (VFX) content within production parameters.",
+      "options": []
+    },
+    {
+      "text": "Plan, estimate and prioritise time frames for the completion of content and track progress using the designated production tracking tools, working with lead or supervisor and production.",
+      "options": []
+    },
+    {
+      "text": "Build effective working relationships with Artists, VFX Lead, VFX or CG Supervisor, Production Team, clients and own team members to facilitate effective collaboration during the production process to deliver the required VFX content.",
+      "options": []
+    },
+    {
+      "text": "Work within workflow templates and method documentation for the software package/tool being used and suggest improvements/developments where appropriate.",
+      "options": []
+    },
+    {
+      "text": "Receive, evaluate and action feedback on VFX simulations produced, adapting outputs and implementing continuous improvement procedures.",
+      "options": []
+    },
+    {
+      "text": "Analyse, research and resolve technical challenges in collaboration with leads, other departments and the VFX or CG supervisor.",
+      "options": []
+    },
+    {
+      "text": "Apply scripting and coding skills to develop visual effects, using pipeline tools and techniques. Be involved in the development of departmental tools and techniques.",
+      "options": []
+    },
+    {
+      "text": "Ensure that all work carried out meets the defined technical and artistic requirements and that the VFX content and/or assets created fit within the production pipeline.",
+      "options": []
+    },
+    {
+      "text": "Practice continuous self-learning to keep up to date with technological developments to enhance relevant skills and take responsibility for own professional development.",
+      "options": []
+    },
+    {
+      "text": "Design and create crowd effects, physical effects or creature effects to meet the requirements of the production.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Develop one off, bespoke and reusable effects using FX animation, procedural simulation, dynamic simulation, particle and fluid systems.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Develop and create rigging VFX work to meet the requirements of the VFX pipeline, applying knowledge of the mechanics of movement and anatomy to underpin the creation of skeletal and muscle systems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Test, optimise, document and maintain automated, user friendly and optimised rigs and interfaces, collaborating with departments up and down-stream throughout the complete workflow process.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Control the interactions between material properties, surfaces and lighting by utilising custom and standardised shaders to develop the look.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Create high quality CG lighting, shading and rendering to meet the needs of the production, applying knowledge of lighting techniques and colour-space.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Create high quality environment assets that include architecture, nature, and geographical features using high resolution models, digital matte paintings, textures, projections and lights to meet technical and artistic requirements.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "text": "Take the lead on scene assembly and set dressing, collaborating with the art department to establish the aesthetic of an environment.",
+      "options": [
+        4
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Core - How to critically analyse and interpret the technical specifications, client requirements, organisational and industry standards and how this evaluation will affect the delivery of the VFX.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Core - How photogrammetry, texture reference and scanning impact on the VFX produced.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Core - The principles of motion picture photography and the factors that affect the film making process including lenses, composition, light, colour, perspective and scale.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Core - Methods used to assess and evaluate VFX processes, tools and workflows to identify limitations, risks and interdependencies, selecting the option that allows for the completion of content within timescales.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Core - The utilisation of industry production tracking tools to interpret and track interacting factors on the project.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Core - The specialisms and disciplines in the VFX pipeline and how these communicate and interact with each across the VFX development process.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Core - Approaches to communication and strategies that can influence others and achieve the production outcome required.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Core - The industry and organisational standards that apply when selecting software packages and tools.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Core - Approaches used to assess and evaluate potential improvements to packages and tools and how best to collaborate on implementation.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Core - How to present work as part of the \"dailies\" review process, seeking and acting on feedback for the work produced.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Core - The practices used to research, test and critically analyse results when trialling the latest advancements in technical VFX tools, concepts and techniques within your department and organisation.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Core - The iterative nature of the production and how it can be used to continuously improve and meet the client specification.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Core - The formatting requirements of VFX products to enable them to be reviewed effectively and securely. The importance of meeting development timescales and the wider impact this has on the pipeline, business and resources.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Core - Scripting and coding languages (e.g Python, MEL, PyMEL, VEX etc.) and their application in VFX production and pipelines.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Simulation - Practices used to critically evaluate, select and apply the 3D software required for the simulation of, muscle, cloth, particles and Voxel based dynamics e.g Houdini, Maya.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K16",
+      "text": "Simulation - How to apply and interpret mathematical and physical principles (e.g Algebra, Vectors, Matrices, Area, Volume, Density, Speed, Velocity, Acceleration) in the context of CG simulations.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K17",
+      "text": "Simulation - Approaches used to critically analyse and balance real-world physics and the properties of materials against the limitations of the simulation tools or techniques",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "Simulation - How to interpret, convert and apply scale and orientation between different CG software tools.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K19",
+      "text": "Rigging - Practices used to critically evaluate the user interface requirements to meet the animators needs and for technical abstraction of the rig.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K20",
+      "text": "Rigging - Anatomy and skeletal structures (bones/muscles) and mechanical systems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K21",
+      "text": "Rigging - The different deformation systems and how they layer together (blendshapes/lattice/deformers/skinning).",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K22",
+      "text": "Rigging - How the application of modular coding can improve rigs and workflow efficiencies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K23",
+      "text": "Rigging - The application of linear algebra; vectors and matrices, to optimise rigging.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "Lighting, Shading and Look Development -The physics of light and the mathematics and coding principles that enable replication of real world phenomena in digital environments.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "Lighting, Shading and Look Development - The suitability and limitations of different techniques for using light in computer graphics: point, directional, spot, emissive, ambient, diffuse, specular, key light, rim light, fill light etc. in the context of creating the desired mood from the client brief.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "Lighting, Shading and Look Development - The options for optimising render times, without degradation of the quality required to fulfil the agreed brief for a project.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "Lighting, Shading and Look Development - The variety of material maps (e.g. displacement, bump, diffuse, specular, roughness etc.) and how they can be applied to achieve the correct 'look' for an object, character or environment.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K28",
+      "text": "Lighting, Shading and Look Development - The different types of shader (e.g. vertex, pixel, geometry, tessellation, primitive, mesh etc.) and how they can be used to alter the hue, saturation, brightness or contrast of an image; including producing blur, light bloom and volumetric lighting.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "Environments - Practices used to critically evaluate and plan the requirements for 3D modelling, texturing, matte painting, lighting, layout and matchmove to create convincing environments; that are consistent throughout sequences and meet the creative requirements of a project.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "Environments - Principles of photography and the application of technical aspects e.g. exposure and lenses, and how lighting interacts with surfaces to re-create photo-realistic images.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "Environments - The application of cinematography and composition theory to form, colour, texture, volume, scale, proportion and mass. How these interact with historical, geographical or environmental references to create convincing landscapes or architecture.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Environments - The application of camera science, 2.5D projections and 3D lighting to digitally matte painted textures within computer-generated 3D environments, allowing for 3D camera movement.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "K33",
+      "text": "K33: Environments – The application of VFX terminology relating to colour space such as Linear, Log, rec709 and sRGB colour space.",
+      "options": [
+        4
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Core - Interpret the brief and identify tangible assets to meet the specifications. Identify the resources required and any interacting factors, in order to meet the specification.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Core - Critically evaluate the brief, checking for any missing information and clarifying the outcomes.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Core - Assess and evaluate the VFX processes and workflow required to complete the tasks within timescales, developing a plan for VFX deliverables",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Core - Take responsibility for competing priorities, multiple stakeholders or projects simultaneously, adapting approach to achieve the required production outcome without impact on relationships or deliverables.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Core - Apply industry and organisational standards regarding the selection and use of workflows, software packages and tools.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Core - Monitor and evaluate the agreed workflow and methods and make recommendations to improve workflows, packages or tools.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Core - Provide VFX work in progress as part of the dailies review process; evaluate and act on feedback to maintain delivery timelines, technical requirements and outputs.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Core - Provide information and rationale for the development of organisational policies, standards and procedures such as confidentiality, security, asset storage, legal and regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Core - Apply problem solving techniques to determine the root cause of technical challenges, adapt approach whilst recognising the impact this could have on other workflow stages and departments.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Core - Write scripts or code to customise software or pipeline tools, simplify/automate processes or procedurally generate assets. Solve technical or creative problems, improve efficiency and/or reduce errors for the requirements of the project or department.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Core - Research and analyse information to keep-up-to date with the new tools, software, data and other related technology. Critically evaluate how they could impact on personal development and the potential wider impact across the department and organisation.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Core - Present findings and the wider business implications. Adapt communication style to influence and meet the needs of the audience.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Simulation - Analyse and interpret reference or concept art material, to choose the correct simulation technology/technique, and adapting simulations to output art directed motion, that meets client/project requirements.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S14",
+      "text": "Simulation - Develop or adapt simulation setups to achieve required visual quality while working within the time constraints of the production.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S15",
+      "text": "Simulation - Create convincing, naturalistic motion though controlled simulation, tailoring simulation as needed to follow client brief.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S16",
+      "text": "Simulation - Develop programs (shaders) for the purposes of bespoke simulation shading (e.g.VEX / Vops for Mantra).",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S17",
+      "text": "Rigging - Critically analyse and evaluate body shape to select the correct anatomical structure.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S18",
+      "text": "Rigging - Critically assess rigging issues and develop modular scripts to problem solve and automate the rigging process.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S19",
+      "text": "Rigging - Evaluate, select and apply different deformers to create natural deformations in characters and change the positions of vertices in a parent mesh.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S20",
+      "text": "Rigging - Assess the animator’s user interface requirements and collaborate with animators to optimise the rig for speed and control.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S21",
+      "text": "Lighting, Shading and Look Development - Utilise or modify shaders to achieve photorealistic or stylised 'neutral renders' of assets that meet the 'look' outlined in the brief.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "Lighting, Shading and Look Development - Analyse requirements and create lighting templates for scenes or sequences that can be utilised by other artists during shot production.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "Lighting, Shading and Look Development - Deliver lighting shots that work within the given render budget on a particular production.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Lighting, Shading and Look Development - Work with texture and groom artists on the development of the texture maps and/or the hair and fur of an asset; taking responsibility for ensuring that all assets work within the lighting and colour pipeline requirements of a particular production.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Lighting, Shading and Look Development - Evaluate the technical specifications of the production to define and produce the render passes required.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Environments - Apply 3D modelling techniques to layout the scene for camera. Create, refine and correct geometry and integrate assets and textures, ensuring that all assets work within the lighting and colour pipeline requirements of a particular production.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Environments - Assess lighting requirements including position and distance of light, shadows, style of lighting for internal or external scenes, day or night and depth of lighting e.g. directional, ambient, spot or volume.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "S28",
+      "text": "Environments - Analyse, select and create detailed and convincing textures free of artefacts that represent real-world surfaces, traits or imperfections.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "S29",
+      "text": "Environments - Evaluate and apply the artistic techniques and/or the 2D (e.g Nuke & Photoshop) and 3D packages (e.g. Blender, Maya, ZBrush & Houdini) and tools to create and layer images. Embed landscapes and architecture seamlessly into scenes.",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "S30",
+      "text": "Environments - Research, source, evaluate and select images to meet the technical requirements of the scene.",
+      "options": [
+        4
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Teamwork and Partnership – Works collaboratively with stakeholders and colleagues, developing strong working relationships to achieve common goals. Adopt a flexible approach to working with others and promote mutual respect.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Accountability - Acts professionally when carrying out daily work, actively encourages and supports colleagues, setting personal goals and high performance standards for self. Committed to prioritising and completing work within a set timeframe and to industry standards. Adapts positively to changing work priorities and patterns, ensuring deadlines continue to be met.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Quality focus that promotes continuous improvement, innovation and creativity to the VFX development process.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Problem solving - Uses initiative to identify issues quickly; enjoys solving complex problems at the root cause and applying appropriate and/or creative solutions.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Self-development - Overcomes problems through a process of reflection and review and by undertaking continuous professional development (CPD) in order to utilise new technological advances in the sector.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0902-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5223/st0902_vfx_artist_technical_director_l6_for-publication-120721.pdf",
+  "updated": "2021-08-10"
+}

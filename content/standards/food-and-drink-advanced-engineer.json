@@ -1,0 +1,284 @@
+{
+  "reference": "ST0529",
+  "slug": "food-and-drink-advanced-engineer",
+  "title": "Food and drink advanced engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Deliver efficient, effective and high performance food and drink production processes and systems.",
+  "summary": "Food and Drink Advanced Engineers deliver efficient, effective and high performance food and drink production processes and systems, many of which are specific to the industry. Combining engineering competence with an understanding of the principles of food safety, science and technology their focus is on developing and designing improved production systems, which are safe to operate and environmentally sustainable. They use advanced production and processing techniques and project management skills to deliver new projects on time, to budget and at the required quality. Food and Drink Advanced Engineers have roles across food and drink organisations, from infrastructure, asset care, production management and process development and work closely with a range of other engineers, functions and managers in their own company and interact with external equipment and ingredient providers. They contribute to business strategy and performance as leaders of teams. Food and Drink Advanced Engineers have core knowledge, skills and behaviours and specialist knowledge and skills in one discipline: mechanical, automation or production engineering.",
+  "durationMonths": 60,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Food and Drink Factory Engineering Manager",
+    "Food and Drink Process Engineering Manager",
+    "Food and Drink Manufacturing Engineering Manager",
+    "Food and Drink Group Engineering Manager",
+    "Food and Drink Reliability Manager",
+    "Food and Drink Project Engineering Manager"
+  ],
+  "keywords": [
+    "Food and Drink",
+    "Food and Drink Advanced Engineer",
+    "Advanced Engineer",
+    "Degree",
+    "process",
+    "systems",
+    "food",
+    "drink"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Mechanical Engineers",
+    "Automation Engineers",
+    "Production Engineers"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How future product and process design and commissioning is impacted by legislative, regulatory and ethical requirements, including hygiene and food safety, employee health & safety law and environmental considerations",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to lead and nurture others to articulate reliability optimisation strategies, prevent failures through effective maintenance techniques and develop life cycle plans for key assets",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Systems approach adopted, both in equipment design and optimisation",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Techniques and tools to research, analyse, interpret and evaluate information and concepts; how to utilise ideas from existing systems and new applications to improve or change processes",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Principles and practices of hygienic design and cleaning systems appropriate to a food and drink environment",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The role and impact of food and drink engineering within the wider business context, needs of internal and external stakeholders and the wider legal, environmental, technical and economic environment",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Financial aspects required to justify, develop and commission new process or equipment",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Strategic leadership, project management techniques, theory and practice required to deliver change processes within a food and drink environment",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Inter-relationships between food ingredients, product and packaging materials and their effects on food safety, quality and performance of food processing and packaging design and improvement",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The range of mechanical principles that underpin the design and operation of mechanical engineering systems",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Tribology and its application to food processing equipment",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The use of computer modeling and simulation techniques to predict the behavior of engineering-based technologies",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Computer aided design (Finite Element Analysis)",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The range of electrical principles, control engineering that underpins the design and operation of electrical engineering systems",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Automation techniques, robotics and materials handling",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Manufacturing execution systems",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Process capability and thermodynamic analysis",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Mass and heat balances, including material yield",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "System performance, for example line performance, production efficiency, V-curve and loss analysis",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Production engineering practices and the management challenges related to production",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Demonstrate the ability to evaluate new techniques or technologies, and to recognise if these have value within their own food and drink environment",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Apply appropriate theoretical and practical methods to design, develop and commission engineering solutions within a food and drink environment",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Align engineering developments with wider business considerations including finance, commercial management, product innovation and sustainability",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Define, articulate and justify the business case for food and drink engineering investment",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Implement preventative and condition based maintenance procedures using a range of reliability strategies across engineering, use technical risk assessments to improve reliability, maintainability and availability",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use problem solving techniques and Continuous Improvement techniques to deliver change and improvement programmes in a food and drink process designed to advance business performance",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Drive business environmental objectives through engineering solutions which advance and protect the business and industry reputation",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Effectively research a number of different approaches to identify the right solution",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Network across factories and suppliers to identify best practice",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Lead, motivate and influence people within a project management matrix; articulating organisational purpose and values to create an inclusive, high performance work culture",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Exchange information and provide advice to technical and non-technical colleagues",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Design mechanical systems, analyse the performance of components, mechanisms and systems",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Conduct failure risk investigations and apply Reliability engineering techniques to prevent or reduce the likelihood or frequency of failures",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Control the operation of measuring instruments that are used in design and configuration of automated systems",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Model a diverse range of dynamic systems and design controllers for these systems",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Conduct failure risk investigations and apply Reliability engineering techniques to prevent or reduce the likelihood or frequency of failures",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Design key elements of a production line",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply continuous improvement, problem solving and trouble shooting skills to increase efficiency in food production",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Leadership in safe working: takes a disciplined and responsible approach to avoid risk through application of technical skills, exercises management and mitigation strategies",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Ownership of work: takes responsibility for recommending the implementation of new practices, ensuring integrity of processes and raising site standards",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Pride in work: embraces new ways of thinking and encourages others to do the same, displays a positive mind set demonstrated by willingness to learn, displays proactive approach and ability to act on their own initiative",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Self-development: always gives their best, sets themselves challenging targets, confident decision maker, has ambition to continuously improve self",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Integrity and respect: leads by example, acts as a role model and motivates others through actions and behaviour, shows respect for others and provides time and support",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Leadership: committed to lead, manage and coach others effectively; works well with different functions and operations",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Problem solving: willingness to take on new problems; maintains quality of thinking and creativity under pressure",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Responsiveness to change: flexible to changing working environment and demands; resilient under pressure",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Company/industry perspective: demonstrates curiosity to foster new ways of thinking and working; seeks out opportunities to drive forward change and improvements for the business",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0529-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1551/st0529_food-and-drink-advanced-engineering-integrated-degree_l6_ap-for-publication_january-2018.pdf",
+  "updated": "2018-02-27"
+}

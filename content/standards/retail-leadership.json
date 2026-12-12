@@ -1,0 +1,309 @@
+{
+  "reference": "ST0547",
+  "slug": "retail-leadership",
+  "title": "Retail leadership",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Sales, marketing and procurement",
+  "overview": "Acting as a brand ambassador who will lead, motivate and develop a team of retail-based employees, to deliver sales and profit targets.",
+  "summary": "A Retail Leader is someone who will demonstrate strategic vision and drive to achieve excellence in customer service and profitability. They will act as a brand ambassador and will lead, motivate and develop a team of retail-based employees, to deliver sales and profit targets. They will do this whilst operating within and championing the parameters of the company values and ethos. Retail Leaders work in a variety of environments, increasingly including on-line, in both food and non-food. They will be able to: Demonstrate knowledge of the retail sector, and how to influence the whole retail journey: ‘cotton plant to coat-hanger or farm to fork’ Coach and empower teams to deliver first class retail performance Deliver maximum profit through lowest possible cost delivery Increase spend per head and basket value Identify how to be better than competitors and grow market share Ensure high visual merchandising standards – in-store and / or online. including Inventory Management through effective stock control and merchandising processes Be responsible for a productive retail business – Right Product, Right Place, Right time by the Right People. Identify ways to offer innovative customer service Drive Retail performance – sales and profitability Understand and respond to the needs of customers Review, analyse and make changes to the retail business Drive Retail KPIs including increase spend per head, visitor/traffic conversion and average order value (web-sales)",
+  "durationMonths": 48,
+  "maxFunding": 22000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Area Manager",
+    "Store Manager",
+    "Departmental Manager (large stores)",
+    "Senior On-line Customer Manager",
+    "Senior Digital Manager",
+    "Commercial Managers"
+  ],
+  "keywords": [
+    "retail management",
+    "retail",
+    "degree",
+    "brand",
+    "sales",
+    "wholesaling",
+    "leadership"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Retail landscape - current and Future: The key aspects of the retail sector including stakeholder location and its relevance to UK and Global economies.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Retail landscape - current and Future: Key economic and political drivers, changes that affect the retail landscape and the impact of government legislation on the cost of retail operations.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Retail landscape - current and Future: The overall retail landscape and concepts such as market share, and socio-economic trends, in a way that enables the development of a strategic plan for business growth",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Retail product life cycle: How product ranges are built and balanced between existing products, new products and seasonality.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Retail product life cycle: How buying decisions are made by customers (Push v Pull).",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Retail product life cycle: The attraction of products and brands (e.g. own label vs branded).",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Retail product life cycle: The role played by pricing, merchandising, store layout, and online factors (eg website design) in improving business.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Retail innovation and the digital challenge: Strategic marketing plans, digital responses, and store propositions, as part of the omni-channel model.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Retail innovation and the digital challenge: On-line only and / or store only operations and the impact of new purchasing methods. ‘Bricks and Clicks’.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Retail innovation and the digital challenge: How new AI / digital and IT developments impact on the future of retailing, eg running a delivery / click and collect offer, and the impact of new / diverse revenue streams.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Retail Marketing and the customer: The importance of ‘The Brand’, and how brand reputation is protected, enhanced or destroyed.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Retail Marketing and the customer: Through the use of analytics, the purchasing, buying and loyalty behaviours of existing and potential customer groups, including the communities and customer profiles that are served, and pricing strategies",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Retail Marketing and the customer: How to identify the customer’s current and future needs and purchasing trends, including ethical and sustainable retailing.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Retail Marketing and the customer: The role of contact centres, advertising, promotions and the use of social media (eg social media platforms).",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Retail Supply Chains: How to evaluate suppliers within a global and UK context.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Retail Supply Chains: Relationship between cost efficiency and customer experience, including future delivery methods, eg drones / AI",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Retail Supply Chains: The need to have in place a ‘just in time’ approach to supply.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Retail Finance, Data and Management Information (MI): The key financial levers that affect the overall performance and profit of the business.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Retail Finance, Data and Management Information (MI): How to analyse, interpret and use data.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Retail Finance, Data and Management Information (MI): The role that management information and ‘Big Data’ plays in supporting growth, and its use in a personalised approach to the retail customer.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Impact of change in Retail on our people: How to deliver productivity for retail through different models.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Impact of change in Retail on our people: The impact that 24/7 retailing has on the sector’s employees.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Impact of change in Retail on our people: The importance of recruiting, inducting and developing an effective team to drive the performance of the business across omni-channel streams.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Impact of change in Retail on our people: The impact of having a talent pipeline across the business.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Impact of change in Retail on our people: The concept of having a ‘personal brand’ and leadership approach within the context of the overall organisational brand and values.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Impact of change in Retail on our people: The importance of GDPR legislation and how it will impact on the current and future use of customer data",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Retail Landscape - current and future: Construct the key plans for the business, and demonstrate creatively, clarity of thinking and decision making in delivering them both in-store and online.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Retail Landscape - current and future: Analyse and evaluate key economic and political trends, and how they impact upon the retail landscape, including technology and Artificial Intelligence (AI)",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Retail Landscape - current and future: Consider the impact of different business models and propositions, including the move to on-line retailing",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Retail product life cycle: Construct customer profiles to ensure buying and merchandising impact is maximised, including the impact of on-line retailing",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Retail product life cycle: Implement the link between product quality and customer satisfaction.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Retail product life cycle: Influence the design of an appropriate store / website layout based on current and customer buying patterns",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Retail innovation and the digital challenge: Critically evaluate the most effective methods of digital delivery, and how they will impact on the product range.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Retail innovation and the digital challenge: Evaluate the impact digital channels play and identify the likely impact of changes in digital / AI behaviour by customers.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Retail innovation and the digital challenge: Critically evaluate the impact of new technology on the customer journey and experience",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Retail Marketing and the customer: Create an environment in which the brand and brand values underpin both colleague and customer understanding (internal and external).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Retail Marketing and the customer: Consistently apply the retail brand ethos and values.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Retail Marketing and the customer: Using critical research, construct a customer engagement / pricing strategy",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Retail Marketing and the customer: By using data, analyse and predict the customer’s current and future needs and purchasing trends, including how the customer journey is impacted",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Retail Supply Chain: Appraise the effectiveness of the overall supply strategy and approach of the business, which is ethical, sustainable and profitable.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Retail Supply Chain: Anticipate future requirements for new products.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Retail Supply Chain: Critically review the role of logistics, warehousing and transport operation within the retail business.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Retail Finance, Data and Management Information (MI): Review performance of against key financial and performance data and ratios.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Retail Finance, Data and Management Information (MI): Use consumer trend data, and sales MI to predict the reaction of customers, and respond accordingly.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Retail Finance, Data and Management Information (MI): Articulate the key business decisions (eg pricing strategy), and how they link with overall performance.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Impact of change in Retail on our people: Recognise the impact that the changing nature of retail has on people strategies, eg recruitment, L&D, employee engagement and talent management.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Impact of change in Retail on our people: Allocate appropriate levels of resource to different methods of operation.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Impact of change in Retail on our people: Build teams, and empower and manage others to improve business performance.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Impact of change in Retail on our people: Utilise emotional and social intelligence to build and develop relationships both internally and externally.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Impact of change in Retail on our people: Demonstrate effective problem solving and time management skills, and an expert written and verbal communication style",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "A inspirational Leader: Inspire those around them. Be resilient and willing to lead from the front to drive and implement change.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Challenge and Innovate: Innovative and willing to experiment. Challenges the status quo and makes ‘difficult’ decisions. Is conscious of impact of own style",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Passion for retail sector: Be passionate and energised by the Retail Sector. Be an ambassador for the retail sector. Be customer centric.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0547-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2494/st0547_retail-leadership_l6_ap-for-publication_27112018.pdf",
+  "updated": "2018-11-30"
+}

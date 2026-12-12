@@ -1,0 +1,348 @@
+{
+  "reference": "ST0304",
+  "slug": "police-constable",
+  "title": "Police constable",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Protective services",
+  "overview": "Upholding law and order through the detection, prevention and investigation of crime.",
+  "summary": "Police Constables (PCs) are found in the Home Office police forces and also in some non-Home Office police forces. They predominantly work in, though are not restricted to, the communities within each of their designated force geographical boundaries, to use their authority for the protection of life and property, maintenance or order, prevention of crime and prosecution of offenders. PCs have a unique status, as Crown Servants and/or warranted officers; each sworn constable is an independent legal official with each officer having personal responsibility for their actions or inactions. Police forces differ in regional size, organisational headcount and the population that they each serve.\n\nThe broad purpose of the occupation is to prevent and detect crime in compliance with authorised professional practice (APP), working in partnership on a day-to-day basis with local communities, stakeholders and colleagues in order to promote law and order, reduce the fear of crime, provide reassurance and build confidence to improve the quality of life for citizens. In undertaking their role whilst traditionally working shifts predominantly in the public arena, PCs are required to meet and maintain the highest of professional standards by conducting all actions in a legal, balanced, proportionate and justifiable manner to uphold the law and achieve the best outcomes for society when necessary by bringing offenders to justice across a wide range of situations or incidents.\n\nIn their daily work a PC may interact with colleagues at all levels of seniority within their organisation. Outside of their organisation they will liaise and work with external stakeholders at all levels, within networks and institutions, ranging from those in other police and judicial and social organisations, such as social services, NHS, crown prosecution service, as well as other community-based groups or organisations such as schools, victim and welfare support groups and members of the public, both collectively and individually.\n\nA PC in undertaking their duties either independently or within a small team, will need to maintain an operational level of fitness, use emotional intelligence and appropriate communication skills, use proportionate levels of force, behave in a consistent and ethical manner whilst having the ability to analyse and resolve rapidly evolving events. PCs exercise wide-ranging powers to maintain the peace and uphold the law across complex and diverse communities. They will provide an initial autonomous response to incidents, which can be complex, confrontational and life-threatening, to bring about the best possible outcomes. They must justify and personally account for their actions through differing legal frameworks including courts, while also under the scrutiny of the public.\n\nCompetent PCs gather information and intelligence in order to conduct risk and threat analysis across wide-ranging, multi-faceted situations. These can include investigating incidents and crimes, handling suspects, managing searches, crime scenes and all types of evidence. They will work safely and lawfully, intelligently applying a wide range and depth of general and specialist skills, knowledge and behaviours to many different and increasingly complex policing contexts to confidently deal with modern day policing issues.\n\nIncreasingly PCs are individually responsible for determining, applying and evaluating practice, based on the best available evidence. Known as evidence-based policing, this will at times involve developing localised strategic partnerships to problem-solve, engage with, reassure and support organisations, groups and individuals across diverse communities.\n\nWhilst not typically being responsible for departmental budgets, they need an awareness of resource and demand issues that may be present within policing, as well as looking to use sustainable practices, including IT based ones, to protect themselves, others and their environment.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Intelligence officer",
+    "Local policing/community officer",
+    "Police officer",
+    "Response officer",
+    "Roads policing officer",
+    "Volume and priority investigator"
+  ],
+  "keywords": [
+    "degree",
+    "Police Constable",
+    "Police",
+    "law and order",
+    "crime"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "College of Policing",
+      "level": "Police Constable"
+    }
+  ],
+  "regulatedBody": "College of Policing",
+  "options": [],
+  "duties": [
+    {
+      "text": "Operate in accordance with the law, authorised professional practice and the Code of ethics in line with legal and professional practice requirements.",
+      "options": []
+    },
+    {
+      "text": "Follow appropriate processes for the management of information and intelligence.",
+      "options": []
+    },
+    {
+      "text": "Provide an initial response to policing incidents in line with legal and professional practice requirements.",
+      "options": []
+    },
+    {
+      "text": "Manage conflict in a professional policing context.",
+      "options": []
+    },
+    {
+      "text": "Provide support to vulnerable people, victims and witnesses.",
+      "options": []
+    },
+    {
+      "text": "Use police powers to deal with suspects.",
+      "options": []
+    },
+    {
+      "text": "Conduct safe, lawful and effective police searches of premises, vehicles and outside spaces.",
+      "options": []
+    },
+    {
+      "text": "Conduct police searches of individuals in line with legal and organisational requirements.",
+      "options": []
+    },
+    {
+      "text": "Conduct priority and volume investigations.",
+      "options": []
+    },
+    {
+      "text": "Interview victims, witnesses and suspects.",
+      "options": []
+    },
+    {
+      "text": "Communicate and proactively engage with communities.",
+      "options": []
+    },
+    {
+      "text": "Provide an effective initial response to a critical incident.",
+      "options": []
+    },
+    {
+      "text": "Use roads policing prevention and enforcement methods to reduce driving and vehicle offences.",
+      "options": []
+    },
+    {
+      "text": "Analyse and evaluate information and intelligence to inform policing activities.",
+      "options": []
+    },
+    {
+      "text": "Conduct more complex investigations.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Ethics and values of professional policing, including duty of care, service delivery, employment practice, efficiency, effectiveness and value for money, code of ethics, professional standards, and equality, diversity, inclusion and human rights.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The role of the police constable, key cross-cutting and inter-dependent areas of policing, including roles and responsibilities of multi-agency organisations and the different partners police collaborate with locally and nationally.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Legal and professional requirements of authorised professional practice (APP), to inform policing practice, including specialist interrelated contemporary theories, ideas, and methods to prevent and detect crime in an operational policing context.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to respond to incidents, preserve scenes and secure evidence.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Requirements for managing and resolving conflict safely and lawfully.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Recognise the fundamental responsibility, specialist interrelated contemporary theories, ideas and methods to deal with suspects and offenders, including arresting, detaining, and reporting individuals.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to conduct priority and volume investigations.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The importance of aligning to and acting upon the principles of ethical interviewing of victims, witnesses, and suspects in the criminal justice system.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to systematically gather, submit, store and share information and intelligence to further policing-related outcomes.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The importance of aligning to and acting upon the principles of conducting ethical searches of individuals, vehicles, premises, outside and virtual spaces.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The concepts and practice relating to digital policing, cyber enabled crime, and how to optimise the use of available technology and specialist support including digital forensic investigation to maximise the recovery of digital evidence.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The importance of managing health and safety risks for self and others, including ongoing wellbeing and resilience relating to psychological stress and trauma, and how and where to access organisational and professional support.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to engage independent thinking to interpret and apply all appropriate law, including the use of discretion, where appropriate as it relates to any encountered policing situation, incident, or context.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Social behaviour and society, including their origins, development, organisation, networks, and institutions as related to policing across diverse and increasingly complex communities.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Specialist interrelated contemporary theories, ideas, and methods to support individuals in policing situations including victims, witnesses and the vulnerable.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Established principles and strategies for evidenced based policing and problem-solving to inform decision-making and actions across policing.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Recognise how legislation, policy, and procedure at local, national and international level informs policing practice in relation to response, community, investigation, intelligence and roads policing.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Research methodologies to ensure a systematic evidence-based approach to preventative policing, including how to identify the appropriate research design, critically analyse, interpret, implement, share and evaluate findings to create positive policing outcomes.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Concepts of how policing contributes to environmental, economic and social sustainability goals at individual, force, national and international level.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The use of reflective practice theories to inform policing and the professional development of an individual.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The current political, economic, social, technological, environmental, legal and ethical discussions impacting the day-to-day policing situations police constables face.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Communication techniques to give and receive information, adapting style to audience, using influencing techniques and appropriate terminology, and overcoming barriers to communication including internally, with colleagues, other teams and departments, other police forces, and externally via social media, collaborative organisations and the public, including vulnerable people.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Theories and concepts of leadership across policing, including the limits of their authority and the actions they can take in line with organisational policy, including escalation procedures.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply authorised professional practice (APP) within day-to-day policing contexts in line with local policing policies.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify, organise, engage, and clearly communicate information with a range of stakeholders to manage planned and dynamic situations, which influence and lead others in a policing context.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Gather, handle, store, disclose and analyse information and intelligence from relevant sources, in line with organisational policies and procedures to support law enforcement and to maximise policing effectiveness.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply an open investigative mind-set whilst cognisant of the code of ethics and national decision-making model.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Manage dynamic conflict situations through leadership, taking personal accountability for the use of proportionate and justifiable responses and actions.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Manage ethical searches for evidence and information in differing environments, including searching of people, vehicles and open spaces.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Provide an initial, autonomous and risk assessed response to incidents, including complex and confrontational, to bring about the best possible outcomes.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Provide an initial, autonomous response to crime scenes, that require the management and preservation of evidence and exhibits.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Provide leadership at policing incidents and situations providing empathetic support to protect the public including the most vulnerable.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Manage and conduct priority and volume investigations by identifying, evaluating and acting upon appropriate lines of enquiry including digital evidence, to enable the presenting of permissible evidence to authorities where required.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Use police powers to deal with suspects including arrest, report and alternative disposal options.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Interview victims, witnesses and suspects, inclusive of vulnerable persons in accordance with investigative standards contained within Authorised Professional Practice and use of the PEACE model.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Assess risk and threats demonstrating critical thinking using the national decision-making model, in order to select and apply specialist techniques to support individuals in need of public protection.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Use discretion when applying powers across policing situations ensuring these are proportionate, legal, accountable and necessary.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Engage in self-reflection to improve own professional practice in future operational activities.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Apply reflection strategies to existing policy and practice recommending innovative approaches to policing.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Engage with individuals and collaborate with organisations in the community, to enhance effective teamworking in order to achieve positive outcomes for public reassurance, safety and well-being.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Critically apply problem-solving techniques to prevention interventions to inform decision-making and actions in policing environments.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Apply local organisational sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Embed organisational led good practice requirements for equality, diversity and inclusivity in decision making in policing situations.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be accountable and take ownership for own role and responsibilities inclusive of own development and professional workload, whilst being effective and willing to take appropriate, justifiable risks.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Maintain the highest standards of professionalism and trustworthiness, making sure that values, moral codes and ethical standards are consistently upheld, including challenging others where appropriate.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Recognise and apply techniques to manage emotions in stressful situations, understanding motivations and underlying reasons for own behaviour and that of others, including showing empathy to colleagues, the public and other service users.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be professionally inquisitive and open minded to critically exploring evidence-based research and practice in order to identify creative problem-solving methods.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Role model the police service’s values in day-to-day activities, providing inspiration, trust, confidence and clarity to colleagues and stakeholders across teams.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0304-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/bnrdz4mc/st0304-police-constable-epa_l6_annotated-ap__publication-12_23102024.pdf",
+  "updated": "2025-04-01"
+}

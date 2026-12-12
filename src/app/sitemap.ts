@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
 import { getGuides } from "@/lib/guides";
 import { getRoles } from "@/lib/roles";
+import { getStandards } from "@/lib/standards";
 import { PLAYABLE } from "@/lib/games";
 import { QUESTIONNAIRES } from "@/lib/personality";
 import { CATEGORY_PATHS, TESTS, testPath } from "@/lib/tests";
@@ -19,6 +20,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     { url: url("/recent"), changeFrequency: "daily", priority: 0.8 },
+    { url: url("/courses"), changeFrequency: "weekly", priority: 0.8 },
+    ...getStandards().map((c) => ({
+      url: url(`/courses/${c.slug}`),
+      ...(c.updated && { lastModified: c.updated }),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
     { url: url("/course"), changeFrequency: "weekly", priority: 0.8 },
     ...getGuides().map((g) => ({
       url: url(`/course/${g.slug}`),

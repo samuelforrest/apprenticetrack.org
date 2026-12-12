@@ -1,0 +1,397 @@
+{
+  "reference": "ST0590",
+  "slug": "registrar-creative-and-cultural",
+  "title": "Registrar (creative and cultural)",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Enable access and enjoyment of cultural heritage by public and other audiences now and in the future.",
+  "summary": "A Registrar operates behind the scenes to enable access and enjoyment of cultural heritage by public and other audiences now and in the future. They may work within a museum, art gallery or similar organisation whether public or private which has a stated remit to promote, collect, manage, preserve, interpret and/or display works of art, historic stories, customs, practices, places, artistic expressions, values, specimens and artefacts of unique and often irreplaceable artistic, historic, cultural or scientific importance, commonly referred to as collections or objects. The Registrar is responsible for:Identifying and managing the provision of protection to the organisation from financial and reputational risks and ensuring the protection of objects/collections from physical risks; managing the logistical, legal, practical and technical aspects of caring for, moving, recording and installing the objects/collections in the organisation’s care; safeguarding collections and ensuring that legal and ethical standards are maintained.",
+  "durationMonths": 36,
+  "maxFunding": 16000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "Business",
+    "cultural",
+    "registrar",
+    "creative",
+    "heritage",
+    "art",
+    "customers"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Professional standards and good practice of collections care set by Governing Bodies in the sector (e.g. DCMS, Arts Council England, ICOM, Collections Trust, Museums Association) and the UK Registrars Group including collection management standards including: object entry/exit, acquisition and disposal; inventory, movement and location control; loans in and out; condition reports, conservation and collection care; object handling; loss and damage; valuation control, audit; rights management; cataloguing, use and management of collections; documentation.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Facility reports, security reports, technical drawings (e.g. display cases) and environmental monitoring data required for the lending and borrowing of objects.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Loan and exhibition management best practice which may include design, display, installation and exhibition tour management.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Organisation’s project and program management processes and systems.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Organisation’s financial and budget management processes, including procurement and contract management processes.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Risk management principles to identify and mitigate the risks to the organisation where they work and protects the objects with which they work, the people who work with them and the public.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Time management, setting and managing milestones and deadlines.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Allocation and management of resources e.g. time, money, people.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Legislative and other legal requirements, regulatory and contractual obligations, documentation practices and standards, including but not limited to: import/export licences for cultural objects; CITES endangered species permits; immunity from seizure for cultural objects; aviation security regulations; data protection; intellectual property; international obligations, copyright; other policies in-line with organisation and policy requirements (e.g. treasure, fire arms, human remains).",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "UK Customs Import and Export Procedures, HMRC requirements and overseas Customs Regulations that may affect their shipment activities.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Arts Council England Accreditation and Designation schemes which provide the standards for the sector.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Nature and requirements of the UK and foreign Government Indemnity Schemes and commercial insurance policies as they impact activities e.g. transport, display/exhibitions, storage, collections/loans, events, exclusions, claims",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Ethical principles included in the Museums Association Code of Ethics for Museums and professional judgement including due diligence in relation to the acquisition, disposal or loan of cultural objects/collections.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Spectrum collection management standard which sets the documentation requirement for the sector and PAS197 Code of Practice for Cultural Collections Management which is the strategic requirement for standards of care.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Organisation’s requirements for data management, data protection and information systems.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The requirements of the Organisation’s specialist software and IT systems.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Written and verbal communication techniques to engage with internal and external colleagues, balancing different perspectives, and provide appropriate communication content e.g. in reports, making presentations and conveying information to others.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Negotiation strategies to achieve a breadth of successful outcomes for the organisation for example delivering an exhibition; budget savings; signing of legal agreements.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Influencing techniques which take in to account others’ views and considerations along with the Organisation’s objectives.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Critical analysis techniques to interpret and evaluate complex information/situations and communicate a range practical, conceptual or technical theories that underpin decision making/planning at an organisational level.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The significance and importance of your role to the success of the organisation.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "People management processes as required by the organisation.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Arrange specialist transport of objects/collections, whether undertaken by the organisation or external transport agents.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Arrange for the preparation of objects/collections for activities which may include checking title and any restrictions in place; working with conservators to identify conservation requirements, arrange condition reports and permissions for treatments required; make appropriate packing and display arrangements for unique objects/collections; arranging photography.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Ensure that suitable risk mitigation measures e.g. insurance and indemnity, physical security and monitoring, appropriate environmental conditions are in place to facilitate lending and borrowing.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Arrange and undertake audits of objects/collections and documentation to ensure compliance.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Co-ordinate and review conservation condition reports for activities including liaison with external Conservators where required.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Analyse and complete or collate facilities reports, security reports, display case supplements and environmental information.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Ensure object/collections storage facilities and object/collections movement plans are fit for purpose.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Critically analyse, interpret and evaluate complex situations, devise a suitable course of action for complex problems/projects, manage/solve/coordinate to conclusion.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Provide advice to internal and external colleagues and implement best practice when managing projects or programs; determine project/program parameters and refine/adapt when problems/limitations arise from internal/external factors.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Contribute to budget preparation and management of budgets to ensure collections activities are financially viable.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Agree, manage and deliver the time critical transport and installation schedules for unique objects/collections either entering or exiting the",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Seek quotations for specialist transport and other activities e.g. display cases.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Make arrangements for couriers/personnel accompanying objects/collections in transit and act as a courier if required.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Present proposalso the relevant decision making organisation forum/person and prepares subsequent progress reports.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Undertake procurement management activities for goods and services which may include design and transportation.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Ensure compliance with Organisation’s project management practices and processes.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Write or contribute towards care and conservation policy and plans.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Check that all object/collection activities are compliant with ethical principles, legislative and other legal requirements, regulatory obligations, documentation practices and standards.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Maintain up to date inventories including valuations and location.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Where relevant, ensure that the organisation works to Arts Council England Accredited or Designated status guidelines.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Manage import/export arrangements, cultural export licenses, immunity from seizure cover, customs procedures and security clearance where necessary for objects/collections.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Provide advice on and implement legal and professional requirements e.g. aviation security regulations, due diligence procedures, Government indemnity schemes.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Draw up, negotiate and manage contracts which may include loan agreements, acquisition agreements, exhibition contracts and loan agreements.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage all registrarial procedures including control of operations, audits, loan renewals, reporting and forecasting.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Initiate and lead on projects/programs, polices and procedures and allocate resources (human/fiscal etc.) as required.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Apply data standards for the organisation in-line with PAS197 and Spectrum requirements. Undertake data entry as required",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Ensure the quality of data entered in the collections management system is accurate, complete and meets organisational requirements and other relevant standards.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Maintain and develop policies and procedures relating to collections management activities.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Negotiate with borrowers, lenders and owners the terms and conditions of loans, acquisitions and disposals including security, liability, transport, facilities, environmental requirements, display and costs.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Exercise broad autonomy and judgement throughout day to day work.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Communicate to a range of stakeholders to achieve shared goals, objectives and solve problems.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Write reports, for a range of internal/external audiences, regarding activities.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Act as an Ambassador for the organisation to raise its profile and communicate the importance of its work. This may mean representing the organisation including attending and/or presenting at conferences and workshops.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Share best practice and/or delivering training to internal staff and external organisations e.g. UKRG regarding collections management activities.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Champion ethical, legal or other issues with organisation’s personnel as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Setting milestones, deadlines and workflow for colleagues (in other departments or members of project/program teams) to ensure delivery, as required by the organisation.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Co-ordinate third-party contractors e.g. transport agents and manage them on and off-site to deliver their set brief.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Line manage and/or supervise the work of colleagues and/or volunteers as required.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Results driven: achieves results and makes every effort necessary to achieve agreed goals/objectives including deadlines.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Problem solvers: solves identified problems with sound solutions while foreseeing possible consequences.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Meticulous and methodical in your approach to work: works in a logical manner paying attention to details, procedures and processes as appropriate to the situation.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Expectation management: diplomatically manages the differing expectations of others, both internal and external, regarding what is practically achievable in terms of stipulated requirements e.g. time scales, budgets.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Flexible approach: adapts readily to new situations and changes in the workplace whilst keeping to institutional standards, adapting your approach to meet different requirements.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Diplomatic: sensitive in dealing with others and achieve effective resolutions to problems or issues",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Interpersonal skills: get along well with others, establish effective working relationships with co-workers, managers, clients and/or the public.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Work collaboratively: by personal example, encourages and facilitates cooperation, pride, trust and group identity; fosters commitment and team spirit",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Patience and persistence: deal with situations in a calm and considered manner. Believe that all situations can be resolved satisfactorily.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Decision making: makes decisions based on facts, research/analysis and rationale in order to inform actions and progress the situation.",
+      "options": []
+    },
+    {
+      "id": "B11",
+      "text": "Work under pressure: works well in an environment where there will be many tasks and situations to deal with at once. There may be constraints outside their control or unforeseen changes or problems to deal with.",
+      "options": []
+    },
+    {
+      "id": "B12",
+      "text": "Continuous Professional Development: Proactively keep your industry and best practice knowledge and skills up-to-date, having an eye to the future.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0590-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/r5dlzhqy/st0590_registrar-with-correction.pdf",
+  "updated": "2026-12-07"
+}

@@ -1,0 +1,407 @@
+{
+  "reference": "ST0568",
+  "slug": "psychological-wellbeing-practitioner",
+  "title": "Psychological wellbeing practitioner",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Helping people with mild to moderate anxiety and depression manage their conditions.",
+  "summary": "This occupation is found in NHS Talking Therapies for Anxiety and Depression Services. Psychological Wellbeing Practitioners, commonly referred to as PWPs, deliver services from GP practices, healthcare centre or community venues such as a library, leisure centre or remotely by telephone, video or other digital platforms.\n\nThe broad purpose of the occupation is to provide evidence-based interventions for adults with anxiety disorders and depression. PWPs work within a stepped care service delivery model which operates on the principle of offering effective low intensity CBT based psychological treatment using National Institute for Health and Care Excellence (NICE) guidelines where patients can then be stepped up within a stepped care model or signposted to another service if required.\n\nPWPs conduct patient-centred interviews, helping identify areas where the person wishes to change how they feel, think or behave. They carry out risk assessments and provide phone, online or face-to-face support, liaising with other agencies and signposting patients to useful services, such as housing and employment.\n\nIn their daily work, an employee in this occupation interacts with patients and a wider psychological therapies team which may include other health professionals such as psychologists, cognitive behaviour therapists, counsellors, employment specialists, community nurses and administrative staff. They will liaise across a number of different services including GPs, community physical health teams and charitable organisations that provide related support services.\n\nAn employee in this occupation will be responsible and accountable for safe, compassionate, patient-centred evidence based care. PWPs are autonomous practitioners who work within their scope of practice. A PWP is responsible for managing a high volume caseload of patients with mild to moderate common mental health problems efficiently and safely utilising clinical skills and case management weekly supervision and other forms of supervision identified as appropriate. PWPs take responsibility for their own learning and development using reflection and feedback to analyse their own capabilities, appraise alternatives and plan and implement actions.",
+  "durationMonths": 12,
+  "maxFunding": 9000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Psychological wellbeing practitioner"
+  ],
+  "keywords": [
+    "Psychological wellbeing practitioner",
+    "NHS England",
+    "Psychological Therapies",
+    "health and science",
+    "healthcare"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The British Psychological Society for Associate",
+      "level": "Graduate"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice of a PWP and within the legal and ethical boundaries of the profession to manage a caseload of patients with common mental health problems.",
+      "options": []
+    },
+    {
+      "text": "Provide assessments to identify the common mental health problems of anxiety disorders and depression.",
+      "options": []
+    },
+    {
+      "text": "Manage the assessment of risk and safeguarding issues and appropriate onward referral using psychometric, problem focused assessment and intervention planning.",
+      "options": []
+    },
+    {
+      "text": "Provide evidence based treatments for patients with mild to moderate symptoms of the common mental health problems of anxiety disorders and depression, selecting treatments to aid recovery, promote social inclusion and support appropriate return to work, thereby helping with physical and psychological health.",
+      "options": []
+    },
+    {
+      "text": "Provide guided self-help treatment informed by cognitive-behavioural principles, which are patient-centred psychological treatments with an emphasis on self-management.",
+      "options": []
+    },
+    {
+      "text": "Provide support that enables patients to optimise their use of self-management recovery information, which is delivered through in person or remote contact methods including digital platforms and group workshops.",
+      "options": []
+    },
+    {
+      "text": "Provide information on common medication prescribed for symptoms of anxiety and depression and support patients to optimise their use of such treatments.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively with and signpost to other agencies and services.",
+      "options": []
+    },
+    {
+      "text": "Handle personal and sensitive information and record interviews and questionnaire assessments using paper and electronic record keeping systems in an accurate and timely manner.",
+      "options": []
+    },
+    {
+      "text": "Participate in clinical skills and case management supervision to assist the delivery of low-intensity interventions.",
+      "options": []
+    },
+    {
+      "text": "Routinely collect and store clinical, social and employment outcome data and contribute to local and national outcome monitoring, audit and quality improvement, within a stepped care service delivery model.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Concepts of mental health and mental illness, diagnostic category systems in mental health and a range of social, medical and psychological explanatory models.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Principles, purposes and different types of assessment undertaken with patients with common mental health disorders using in person, telephone and video-based modes of delivery.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Common factors to engage patients, gather information, build a therapeutic alliance with patients with common mental health problems, manage the emotional content of sessions and the impact of this on both themselves and the client and hold boundaries.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Principles of patient-centred information gathering to arrive at a succinct and collaborative definition of the patient’s main mental health difficulties and the impact this has on their daily living.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to assessing the world view of patients, with a focus on the here and now, including cognitive patterns and biases that link to specific conditions and the implications of these to shape low-intensity working.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Patterns of symptoms consistent with diagnostic categories of mental disorders from a patient-centred interview.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Complexity of mental disorders and the tools and techniques used to decide on the primary target problem for intervention in the context of comorbidity of mental and physical health problems.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Importance of accurate risk assessment with patients or others to ensure practitioners can confidently manage this effectively in accordance with National Institute for Health and Care Excellence (NICE) guidance.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Standardised assessment tools, symptom and other psychometric instruments to aid problem recognition and definition and subsequent decision making.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "COM-B behaviour change model and its use in identifying intervention goals and choice of appropriate interventions.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Available evidence-based information about treatment choices and in making shared decisions with patients.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Tools and techniques used to select an appropriate mode of delivery in partnership with patients.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Attitudes that service users may develop to a range of mental health treatments including prescribed medication and evidence-based psychological treatments.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Strategies to develop and maintain a therapeutic alliance with patients during their treatment programme, dealing with issues and events that threaten the alliance.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "NICE guidance and the NHS Talking Therapies Manual and their application in selecting appropriate cases for low-intensity treatment.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Low-intensity, evidence-based guided self-help psychological interventions recommended by NICE for anxiety disorders and depression, behavioural activation, graded exposure, cognitive restructuring, including behavioural experiments, worry management, problem-solving, promoting good sleep, promoting physical activity and medication support.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "COM-B behaviour change model and strategies in the delivery of low-intensity interventions.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Strategies to support patients with medication for common mental health problems to help them optimise their use of pharmacological treatment and minimise any adverse effects.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Tools and techniques used to map core skills into text-based interventions.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles and values that underpin the delivery of non-discriminatory, recovery orientated mental health care.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Strategies needed to respond to people's needs sensitively with regard to all aspects of diversity, working with older people, the use of interpretation services and taking into account any cognitive, physical, or sensory difficulties patients may experience in accessing services.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Power issues in professional-patient relationships.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Voluntary, community and statutory organisations in their community that may be helpful to signpost and refer to.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The importance of using supervision to assist own delivery of low-intensity psychological treatment and medication support programmes for depression or anxiety disorders.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Process of gathering patient-centred information on employment needs, wellbeing and social inclusion and in liaison and how to signpost to other agencies delivering employment, occupational and other advice and services.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Boundaries of competence of the PWP and of own role, and how to work within a team and with other agencies with additional specific roles which cannot be fulfilled by the PWP alone.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The meaning of high-intensity psychological treatment and how this differs from low-intensity work.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Use the principles, purposes and different types of assessment undertaken with patients with common mental health disorders using in person, telephone and video-based modes of delivery.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Use common factors to engage patients, gather information, build a therapeutic alliance with patients with common mental health problems, manage the emotional content of sessions and hold boundaries.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use patient-centred principles to gathering of information to arrive at a succinct and collaborative definition of the person’s main mental health difficulties and the impact this has on their daily living.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Assess the world view of patients, with a focus on the here and now, including cognitive patterns and biases that link to specific conditions and the implications of these to shape low-intensity working.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Recognise patterns of symptoms consistent with diagnostic categories of mental disorders from a patient- centred interview, and correctly identify the correct primary problem descriptor.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Decide on the primary target problem for intervention in the context of comorbidity of mental and physical health problems.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Assess risk with patients or others to ensure practitioners can confidently manage this effectively in accordance with NICE guidance.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Select and use standardised assessment tools including symptom and other psychometric instruments to aid problem recognition and definition and subsequent decision making.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use the COM-B behaviour change model to identify intervention goals and choice of appropriate interventions.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Set agreed goals for treatment which are specific, measurable, achievable, realistic and timely (SMART).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Provide evidence-based information about treatment choices and in making shared decisions with patients.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Select an appropriate mode of delivery in partnership with patients, including assessing a patient's suitability for online interventions, revising this as necessary on an ongoing basis.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Take account of the service user's attitude to a range of mental health treatments including prescribed medication and evidence-based psychological treatments.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Choose the appropriate pathway for a service user after assessment using clinical decision-making tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify patients at assessment who do not fit the criteria for treatment at Step 2 including those with post-traumatic stress disorder (PTSD), social anxiety disorder or severe mental health problems, and facilitate appropriate stepping up or onward referral.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Evaluate a range of evidence-based interventions and strategies to assist patients in managing their emotional distress and disturbance.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Develop and maintain a therapeutic alliance with patients during their treatment programme, including dealing with issues and events that threaten the alliance.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Plan a collaborative low-intensity psychological treatment programme for common mental health problems, including appropriate frequency of contacts, managing the ending of contact and development of relapse prevention strategies.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Select appropriate cases for low- intensity treatment, aligned to NICE guidance and the NHS Talking Therapies Manual.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Select and provide a range of low-intensity, evidence-based guided self-help psychological interventions recommended by NICE for anxiety disorders and depression, in an adequate dose, linked to patient goals including behavioural activation, graded exposure, cognitive restructuring, including behavioural experiments, worry management, problem solving, promoting good sleep, promoting physical activity and medication support.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use the COM-B behaviour change model and strategies in the delivery of low-intensity interventions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Evaluate the role of case management and stepped care approaches to managing common mental health problems in primary care including ongoing risk management appropriate to service protocols and NICE guidance.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Support patients with medication for common mental health problems to help them optimise their use of pharmacological treatment and minimise any adverse effects.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Deliver low-intensity interventions using a range of methods including one-to-one treatment in person, via video consultation, via telephone, interactive text or computerised cognitive behavioural therapy and guided self-help groups in person and via video.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Select and revise modes of delivery, as necessary on an ongoing basis depending on factors including patient choice and suitability.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Map core skills into text-based interventions.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Deliver and lead evidence-based groups and workshops using guided self-help group facilitation skills, involving everyone to generate a useful discussion, managing challenges to engagement and responding flexibly to questions from the audience.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Take succinct and accurate notes.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Manage a large caseload of patients with common mental health problems efficiently and safely.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Use supervision to assist own delivery of low-intensity psychological treatment and medication support programmes for depression or anxiety disorders.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Gather patient-centred information on employment needs, wellbeing and social inclusion and in liaison and signposting to other agencies delivering employment, occupational and other advice and services.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Work within own level of competence and boundaries of competence and role, including working within a team and with other agencies.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be committed to the delivery of non-discriminatory, recovery orientated mental health care.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be committed to equal opportunities for all, encouraging active participation in every aspect of care and treatment.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Show respect for and the value of individual differences in age, sexuality, disability, gender, spirituality, race and culture.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Show empathy and be responsive and sensitive to patient's needs with regard to all aspects of diversity, including working with older people, the use of interpretation services and taking into account any neurodiversity, cognitive, physical, or sensory difficulties patients may experience in accessing services.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Show an awareness of own bias, prejudice and assumptions, making good use of supervision and reflective spaces to examine these.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0568-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0568-v2-0?view=epa",
+  "updated": "2026-04-13"
+}

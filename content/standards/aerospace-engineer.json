@@ -1,0 +1,381 @@
+{
+  "reference": "ST0010",
+  "slug": "aerospace-engineer",
+  "title": "Aerospace engineer",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Creating aircraft components and equipment, specialising in a specific engineering discipline (for example - airframe, design and stress, systems integration, support engineering or manufacturing engineering).",
+  "summary": "This occupation is found in the civil and military aerospace sector. The occupation can be found in large, medium and small employers across the world. Aerospace engineers may work on specific aerospace products and associated integrated aerospace environments and infrastructure. Examples include aerospace manufacturers, aerospace support services, airports, aircraft carriers and air traffic control. \n\nThe broad purpose of the occupation is to design and develop aircraft, aeronautical components and associated systems including operational support. They support customers by aiming to improve flight safety, aircraft efficiency and reduce costs. They review aerospace products and develop design and manufacturing processes or systems. They use project management and continuous improvement techniques. They also address the environmental impact of flight by adopting latest technologies. They are typically office-based. They may be required to work in production facilities and test facilities. They may also work in hangars or outdoors on the aircraft or ground equipment. They may be required to support customers in the UK and worldwide. Depending on the product, they may be required to work in confined spaces and at height. Depending on the nature of the work, they may be required to work shift patterns. \n\nIn their daily work, an employee in this occupation interacts with colleagues across the organisation. For example manufacturing, project management, finance, human resources and procurement. They may also interact with customers, other specialist engineers, technicians, partners and suppliers. They will also work with different levels of engineers across multiple engineering disciplines. Depending on the organisation, they typically report to Senior Engineers, Senior Specialists or Chief Engineers.&#160;\n\nAn employee in this occupation is responsible for working ethically and professionally. Aerospace engineers work to Civil and Military Aviation regulatory requirements. They must meet statutory and company regulations, taking responsibility for health and safety. They also take responsibility for environmental and sustainablity regulations, cost, quality, accuracy and efficiency. They must proactively find solutions to problems and identify areas for business improvement. Aerospace engineers work individually and as part of a team. Depending on the size and structure of the organisation they may manage technicians or teams of engineers.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 9,
+  "jobTitles": [
+    "Aerodynamics engineer",
+    "Aerospace design engineer",
+    "Aerospace manufacturing engineer",
+    "Aerospace materials engineer",
+    "Aerospace research & development engineer",
+    "Aerospace support engineer",
+    "Aerospace test engineer",
+    "Aircraft integration engineer",
+    "Aircraft systems engineer",
+    "Airframe structures engineer",
+    "Airworthiness engineer"
+  ],
+  "keywords": [
+    "plane",
+    "aeroplane",
+    "assembly",
+    "flight",
+    "airframe",
+    "degree"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Royal Aeronautical Society (RAeS)",
+      "level": "Incorporated Engineer (IEng)"
+    },
+    {
+      "body": "Institute of Mechanical Engineers (IMECHE)",
+      "level": "Incorporated Engineer (IEng)"
+    },
+    {
+      "body": "Institution of Engineering and Technology (IET)",
+      "level": "Incorporated Engineer (IEng)"
+    }
+  ],
+  "regulatedBody": "Civil Aviation Authority",
+  "options": [],
+  "duties": [
+    {
+      "text": "Plan, lead and support the delivery of aerospace projects ensuring integration with key stakeholders, company objectives and strategies.",
+      "options": []
+    },
+    {
+      "text": "Communicate key performance indicators, progress, risks and issues at all levels of the business, throughout the product lifecycle and through design reviews and technical reports.",
+      "options": []
+    },
+    {
+      "text": "Identify, evaluate, derive and maintain technical requirements for aerospace projects in line with regulatory and certification requirements.",
+      "options": []
+    },
+    {
+      "text": "Design or redesign aerospace products, systems and services to fulfil defined project requirements.",
+      "options": []
+    },
+    {
+      "text": "Generate, utilise, validate and verify technical analyses models and simulations to predict the performance of aerospace products and systems.",
+      "options": []
+    },
+    {
+      "text": "Oversee and project manage the production of prototype systems and components to validate and verify functionality and performance of aerospace products.",
+      "options": []
+    },
+    {
+      "text": "Develop, define, execute testing of aerospace products or systems for certification and stakeholder acceptance.",
+      "options": []
+    },
+    {
+      "text": "Analyse test and in-service data to review the suitability and performance of aerospace products and systems, utilising data analytics techniques.",
+      "options": []
+    },
+    {
+      "text": "Verify that aerospace processes, products and systems comply with local, national and international regulatory, legislative, customer and company standards throughout the life cycle. For example, quality, environmental, anti-bribery and corruption, Official Secrets Act, export control, health and safety standards.",
+      "options": []
+    },
+    {
+      "text": "Review performance of aerospace products, processes and systems, assess the cause of any faults or problems and propose modifications.",
+      "options": []
+    },
+    {
+      "text": "Implement and coordinate the continuous improvement of aerospace products, processes and systems.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Mathematics: the mathematical techniques and analytical methods required to model mechanical and electrical systems: algebra, calculus, geometry, trigonometry, statistics.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Aeronautical engineering design: the creative design process including defining the problem, creating and evaluating ideas to select the design solution for a given aerospace engineering application and environment.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Testing the engineering solution: the tools to support the process such as root cause analysis; requirements definition; simulation; production drawings; design for manufacture, cost and maintenance.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Systems engineering: the system lifecycle from concept to disposal; requirements validation and verification; architecture definition, sub-system design and testing; integration; design for support and maintenance; functional safety, cyber vulnerability, data acquisition and secure data handling.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Mechanical engineering: theory, design and application of mechanical equipment and systems, and the fundamental laws and theorems that govern them; including force and moment systems, free body diagrams, equilibrium, friction, beam theory, hydrostatics, kinematics, Work-Energy and Impulse-Momentum methods, vector algebra, scalar and graphical approaches.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Aircraft structural engineering: analysis and modelling for the determination of the effects of loads on physical structures, mechanisms, and their associated components: static and fatigue stress, structural failure modes, safe-life and fail-safe design, Finite Element Analysis (FEA).",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Materials: the main classes of engineering materials and their associated mechanical, electrical and environmental properties. Techniques for selecting materials to achieve manufacturing and design requirements.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Thermodynamics: core thermodynamic concepts, system types and the application to engineering systems: basic power cycles and their thermodynamic analysis.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Electrical and electronic engineering: theory, design and application of equipment and systems which use electricity and electromagnetism, and the fundamental laws and theorems that govern electrical and electronic systems; alternating current and direct current (AC/DC), circuit design, transformers, motors, drives, analogue and digital.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Aircraft stability and control: theoretical and practical aspects and principles of aircraft flight and performance.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Aircraft systems: mechanical and electrical flight control systems, sensors, power generation and transmission, flying control surfaces, avionics, fuel, landing systems.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Software engineering: principles of how to create and use computer programming applied to engineering systems, including real-time applications.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Data analytics: data handling considerations (data protection and encryption), introduction to machine learning and Artificial Intelligence.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Manufacturing: techniques for producing finished products efficiently and sustainably; common methods and models for the manufacturing process, Additive Manufacturing, composites and advanced metallic materials.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Industry 4.0: impacts on organisations, integration of automation, digital systems and manufacturing engineering systems.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Project management for aerospace activities: project planning, management of risks, commercial awareness, financial management and resourcing.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles of quality control and quality assurance techniques in an aerospace environment.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Continuous improvement methodologies.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Problem solving tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "National and international safety requirements: statutory, regulatory, organisational and certification principles in an aerospace environment.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Computer-aided design: 2D and 3D CAD using software packages.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Aerodynamics: high and low speed aerodynamic techniques, laminar and turbulent flow, boundary conditions, drag and friction, compressible flow and Computational Fluid Dynamics (CFD).",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Fluid dynamics: different fluid flow types and the application to turbo machinery, hydraulics, pneumatics and liquid fuel: laminar and turbulent flow, boundary conditions, drag and friction, compressible flow and Computational Fluid Dynamics (CFD).",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Environment and sustainability: end to end value chain for sustainable products; Hydrogen, SAF (Sustainable Aviation Fuels) and electrification. Avoidance, use and disposal of harmful materials according to appropriate environmental regulations.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Teamwork and leadership: negotiation techniques, conflict management, people development techniques, performance management, diversity and inclusivity.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Information technology: digital tools for engineering activities, configuration management, research and analysis.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Information technology: digital tools for presentation of data, digital communication and collaboration packages.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Communication techniques: verbal and written.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Report writing techniques and methods.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Presentation techniques.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Time management techniques.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "International standards for engineering representations, drawings, and graphical information.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Communicate with stakeholders: verbal and written.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Write reports: data, technical information, drawings, outcomes and recommendations",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Present information. For example, presenting project progress and key performance information (KPI's) such as cost, quality, time, risk and opportunities. Presenting technical results or trade studies into design reviews.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use information technology: digital tools for presentation of data, digital communication and collaboration packages.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use information technology: digital tools for engineering activities, configuration management, research and analysis. For example, exploiting data analytics, artificial intelligence and machine learning.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use problem solving tools and techniques, for example: Root Cause Analysis (RCA) Process Failure Modes Effects Analysis (PFMEA), Fishbone and Practical Problem Solving (PPS).",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Use continuous improvement methodologies. For example, Kaizen, Lean manufacturing and Kanban.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Produce and review design solutions, drawings, sketches using Computer Aided Design (CAD) and manual systems.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Model real-world systems and products using, for example Computer Aided Modelling (CAM), Finite Element Modelling (FEM), Model Based System Engineering (MBSE).",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Assess different designs to identify solutions for a given aerospace engineering application and environment.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Produce systems solutions considering integrated structural engineering designs.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop and execute test plans to support aerospace product validation and approval.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Design functional aerospace systems and assemblies from component level. For example, designing elements of a landing gear to produce a complete landing system.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Apply project management techniques. For example, estimating, programming, risk, cost and budget control, time management and resource management.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify and comply with legal and statutory requirements. For example, health and safety, environmental protection, sustainability, aerospace certification requirements and data protection.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Work with and lead others including, negotiation, conflict management and developing others.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Lead by example to promote health and safety.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Lead by example and promote environment, ethical and sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adapt to challenging or changing situations and be resilient to the effects.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Lead by example to promote accessibility, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Commits to their own and others' professional development.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0010-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0010-v1-1?view=epa",
+  "updated": "2023-11-09"
+}

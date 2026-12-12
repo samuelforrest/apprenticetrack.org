@@ -1,0 +1,247 @@
+{
+  "reference": "ST0641",
+  "slug": "tool-process-design-engineer",
+  "title": "Tool process design engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "The design of a unique tooling process pathway that enables components to be mass produced in the most economically viable way.",
+  "summary": "This occupation is found in the advanced manufacturing sheet metal/presswork supply chain of automotive and aerospace. The broad purpose of the occupation includes the design of a unique tooling process pathway that enables components to be mass produced in the most economically viable way. The process pathway often includes a sequential series of steps using uniquely designed press tooling procedures such as blanking, drawing, piercing and forming in order to make the completed component.\n\nThe tool process design engineer has to determine from the volume of required components whether to design manually operated or automatic (progression) press tooling. In some designs the components being produced could also be part of an assembly created from different additional sheet metal pressings that have to be welded together.\n\nExamples of a tool process design is the manufacture of complex automotive and aerospace sub-assemblies such as aeroplane and car seat chassis, vehicle doors and bumper beam assemblies that undergo several process steps. Working with clients on unique components that create commercial advantage to the original equipment manufacturer (OEM), and through a process of critical analysis, interpretation and evaluation of complex information a unique innovated tool process pathway is created.\n\nIn their daily work, an employee in this occupation interacts with managing directors, technical/production directors, senior managers in finance and purchasing, management/technical specialists from customers together with technical specialists from suppliers, the production team and operatives on the shop floor. A tool process design engineer will typically spend their time working between the design office, board room and the factory floor.\n\nAn employee in this occupation will be responsible for designing a unique economically viable high-volume process tooling pathway, capable of mass production while meeting customer specification and achieving consistently high tolerances and quality standards. A tool process design engineer will work both autonomously or as part of a team, depending on the project, company size, and will exercise considerable judgement on projects with a high-level personal decision making and influence. \n\nDepending on the size of the organisation a tool process design engineer would typically report to the production or managing director of the company and will have significant leadership and project management responsibility together with budget accountability.",
+  "durationMonths": 48,
+  "maxFunding": 22000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Tool process design engineer",
+    "Tooling process specialist",
+    "Process design engineer",
+    "Senior process specialist",
+    "Press tool designer"
+  ],
+  "keywords": [
+    "tools",
+    "design",
+    "enegineering",
+    "development",
+    "manufacturing",
+    "trade",
+    "technical"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "IMechE",
+      "level": "This Apprenticeship Standard aligns with the current edition of the UK Standard for Professional Engineering Competence (UK-SPEC) at Incorporated Engineering (IEng) level. The experience gained and responsibility held by the apprentice on completion of the apprenticeship will either wholly or partially satisfy the requirements for IEng and reaches the agreed level of professional competence as defined in the Assessment Plan."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Design new unique tooling in line with a developing process route. Using computer aided engineering technology to ensure the full potential of the manufacturing equipment is best utilised against a background of competing existing production demands also applying and promoting Environmental, Health and Safety (EHS) requirements to the process.",
+      "options": []
+    },
+    {
+      "text": "Undertake complex forming simulation trials where the new component is \"formed\" from a series of process steps",
+      "options": []
+    },
+    {
+      "text": "Use bespoke computer aided design (CAD) equipment to create the design of the unique press tools associated equipment necessary to produce the component.",
+      "options": []
+    },
+    {
+      "text": "Interpret customer data in order to develop a tool process route that meets the quality & quantity of parts needed by the client",
+      "options": []
+    },
+    {
+      "text": "Consider manufacturing feasibility issues and offer counter proposals back to the customer offering safety performance to the component including component handling issues (sharp edges and component lifting weight)",
+      "options": []
+    },
+    {
+      "text": "Develop the tool design brief to meet customer requirements in relation to cost quality and delivery including health and safety (H&S) considerations such as tool handling features.",
+      "options": []
+    },
+    {
+      "text": "Design and developing the process brief, while being an implementer of best practice in safety management.",
+      "options": []
+    },
+    {
+      "text": "Applies the companies’ quality standards to create a tool pathway design as specified by the customer in line with internal H&S standards and the customer's needs.",
+      "options": []
+    },
+    {
+      "text": "Interact with the design office, factory floor, suppliers and customers to confirm design parameter",
+      "options": []
+    },
+    {
+      "text": "Use appropriate planning techniques necessary to meet design, technical and budgetary requirements",
+      "options": []
+    },
+    {
+      "text": "Provide technical updates and progress reports to the Managing or Production Director and client using Advanced Product Quality Planning (APQP) Technique reporting",
+      "options": []
+    },
+    {
+      "text": "Controls expenditure and works within specified budgetary constraints, liaise with the finance team and ensure the appropriate level of financial impact on the company",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Strategic tool design including the principles and practices of toolmaking machine capability and the limitations of new press tools",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to design a new tooling process for volume production without inhibiting existing production demand using leadership and management techniques",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Planning and forecasting outcomes of new tooling processes including those where there is limited definition tooling processes",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Applies business improvement processes and techniques, innovative ways of working and failure proofing techniques (for example Poke Yoke) to deliver a feasible and economically viable process",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Collaborative working including relationship management with clients, stakeholders and the supply chain by utilising negotiation, influencing and mutual problem solving techniques.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The scientific, technical, engineering and mathematical principals involved in creating the optimal manufacturing process design, including geometric dimensioning and tolerances allowing conceptualisation and refinement of the design and theoretical fixture behaviour",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Advanced lean manufacturing techniques including programme management, failure mode analysis, problem solving, advanced quality planning and single minute exchange of dies (SMED)",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Properties of materials including the metallurgical properties of various metals, for example, mild steel stainless steel and predicting the effect on the material during the tooling process",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Business planning including project management, planning, forecasting, risk analysis, financial planning, commercial impact and contractual obligations, together with supply chain management, logistics and resource constraints",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Team formation and leadership including motivation, coaching and human resource development, preventing dysfunctional working using techniques such as emotional intelligence, conflict resolution and change management",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "High volume sheet metal forming and cutting techniques in a continuous production environment taking into consideration industry requirements and regulations.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Design and trial volume press tooling processes including blanking, piercing, forming, draw forming, press tool components selection, ganged setup, progression tooling, transfer tooling, clamping, material selection and heat treatment",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Create new tooling solutions using specialist software programmes to produce 3 dimensional (3D) models",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically analyse, interpret and evaluate complex information and ideas to create the new tooling solution, using bespoke software programmes to create 3D models such as car seat chassis assemblies",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Design and develop gap gauges, acceptance gauges including co-ordinate measuring machine (CMM) dimensional checking and 3D laser scanning for analysis and problem resolution",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Undertake advanced forming simulation using computer aided equipment (CAE)",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Confirm feasibility and estimate the cost of volume component production including, gross material cost, labour costs, machine cost overheads, machine utilisation capacity (Takt time) capital expenditure and consumables and contribute to overall budget management.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Design tooling solution to meet customer requirements including external specifications set by clients and original equipment manufacturers (OEMs) while fulfilling ethical and sustainability requirements.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Lead and manage a team to implement new tool process projects from their inception into full production, for example by using planning, organising team control and motivational techniques. Build on the ideas of others to improve outcomes.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Communication and influencing techniques by choosing appropriate communication methods for the audience, ensuring understanding and delivering effective presentations and reports",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Provide timely succinct written reports that explains complex technical issues and potential consequences using language and phrases appropriate to the audience’s knowledge and understanding.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Strong work ethic with a positive attitude, motivated by engineering and business values for example: motivated by externally set challenges, accountable and persistent in completing tasks.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Professionalism - dependable, ethical, responsible and reliable while consistently setting demanding personal targets",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Team player, works effectively within a team and supports others when required. In doing so, applies these behaviours in a respectful and professional manner",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Self-analytical, overcomes problems through a process of reflection and review and by undertaking continuous professional development (CPD) in order to use new technological advances in the sector",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Commits to the beliefs, goals and standards of their own employer and to the wider industry and its professional standards",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Problem solving identifies issues quickly, enjoys solving complex problems at the root cause and applying appropriate solutions",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Quality focus that promotes continuous improvement and consistently applies logic to the design process",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Resourceful and adjusts to different conditions and technologies through market research quickly while continuing to meet the tool process design criteria",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Demonstrates a safety mind-set and promotes Health and Safety leadership to others at all times. This occupation sits within an industry with extensive and rigorous Power Press Regulation (PUWER) requiring a disciplined and responsible approach to manage, mitigate and avoid risk",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0641-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/4246/st0641_tool_process_design_engineer_l6_ap-for-publication_04052020.pdf",
+  "updated": "2024-02-27"
+}

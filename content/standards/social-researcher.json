@@ -1,0 +1,339 @@
+{
+  "reference": "ST1341",
+  "slug": "social-researcher",
+  "title": "Social researcher",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Business and administration",
+  "overview": "Provide robust research and analysis that forms the foundation for social policy development, implementation, and evaluation, impacting important decisions that seek to ensure the best possible investment of public money and outcomes for members of society.",
+  "summary": "This occupation is found in the public, private and third sector organisations, from small through to large employers, including central and local government, research organisations, charities, and academia.\n\nThe broad purpose of the occupation is to provide robust research and analysis that forms the foundation for social policy development, implementation, and evaluation, impacting important decisions that seek to ensure the best possible investment of public money and outcomes for members of society. Social researchers use a range of research and analysis methods, advise on research designs, assess the appropriateness of different methodologies, and evaluate the quality of evidence and apply structured thinking to critically assess problems, drawing on their social research expertise and knowledge to evaluate the strengths and limitations of different research approaches.\n\nIn their daily work, an employee in this occupation interacts with internal teams such as other researchers, economists, statisticians, methodologists, operations, policymakers, procurement, finance, and IT. They also interact with external stakeholders, including customers, collaborators, service providers, research participants and other members of the public. Building and maintaining relationships is critical to the social researcher role; they support and oversee colleagues during all stages of the research process and work with a range of colleagues, customers, and stakeholders.\n\nAn employee in this occupation will be responsible for a variety of duties such as systematic evidence reviews, writing or contributing to proposal development, design, and implementation of qualitative and quantitative research according to ethical principles, developing primary data collection tools (such as surveys, in-depth interviews and focus groups), managing and monitoring fieldwork and controlled trials, data management and quality control, data analysis using specialist software packages, reporting, dissemination, the synthesis of research findings, and the overall project management of research. Evidence from these activities is used to brief policymakers and customers, to provide informative and timely insights to inform decision making. Typically, social researchers work independently leading on some elements of research and as part of the wider research team on other duties. A social researcher reports directly to their line manager, who will be a more senior colleague within their team. They may have staff management and/or budgetary responsibilities.\n\nSocial researchers must comply with the appropriate information security standards, GDPR, ethical standards, legal guidance, and other best practice guidance within their organisation. They may be required to obtain DBS clearance and/or other security clearances to carry out primary data collection or to access sensitive data. Social researchers are expected to have an awareness of the budget and costs of their projects and flag any concerns to the project lead. They may be office-based, work remotely or in a hybrid working environment. They are sometimes required to travel to attend meetings or training, to carry out data collection or to train interviewers.\n\n&#160;",
+  "durationMonths": 42,
+  "maxFunding": 24000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Research executive",
+    "Research officer",
+    "Researcher",
+    "Senior research executive",
+    "Social researcher"
+  ],
+  "keywords": [
+    "Social",
+    "research",
+    "investment",
+    "analysis",
+    "methodologies"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Market Research Society",
+      "level": "Member Level"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Explain the value of social research to potential users to encourage them to make use of it and make sure they use it appropriately.",
+      "options": []
+    },
+    {
+      "text": "Advise stakeholders on the best approaches to meet a research brief, invitation to tender, such as piloting, trialling, or large-scale research; advise on best methods, such as qualitative, quantitative or both.",
+      "options": []
+    },
+    {
+      "text": "Problem formulation with stakeholders to design research and evaluation questions using social research tools, such as logic mapping and theory of change.",
+      "options": []
+    },
+    {
+      "text": "Conduct desk research and, or literature reviews, such as rapid evidence assessments or other systematic approaches, to build the evidence base on a particular subject.",
+      "options": []
+    },
+    {
+      "text": "Develop or respond to the commissioning and subcontracting of social research projects, working within relevant commercial frameworks.",
+      "options": []
+    },
+    {
+      "text": "Design and deliver a social research or evaluation project in line with professional guidance, such as ethical principles, and central government guidance on quality assurance and evaluation.",
+      "options": []
+    },
+    {
+      "text": "Project management of research, including managing progress to ensure quality and meet agreed timescales and budgets.",
+      "options": []
+    },
+    {
+      "text": "Design, conduct and analyse qualitative research such as in-depth interviews, focus groups, participatory and deliberative research, to draw out detailed, thematic insights for customers and stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Design and undertake quantitative research such as surveys, advising on sampling and data collection approaches.",
+      "options": []
+    },
+    {
+      "text": "Prepares data and analysis frameworks, prepares, and cleans data for analysis, leading descriptive and bivariate analysis of quantitative data, including applying appropriate statistical significance tests.",
+      "options": []
+    },
+    {
+      "text": "Deliver research and evaluation projects using a range of digital tools and software.",
+      "options": []
+    },
+    {
+      "text": "Write up and present social research findings, which may include published reports, taking into account the needs and ability of the intended audience.",
+      "options": []
+    },
+    {
+      "text": "Manage and develop others, prioritising, and delegating tasks in line with project objectives.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The UK social and policy context and how this will inform and impact their research.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The role social research plays in providing evidence for social or policy questions.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The advantages and limitations of qualitative and quantitative research and evaluation theories and methods, and how to apply these in research design.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Types of bias in research and how to identify and avoid them.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Quantitative research approaches and techniques, such as sampling, data collection, data cleaning, descriptive and inferential statistics.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Qualitative research approaches and techniques, such as recruiting participants, sampling and analysis.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Social research evaluation approaches and techniques such as theory of change, impact evaluation and process evaluation.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Critical approaches to secondary research, such as how to source information, assess research quality and use research from previously conducted studies.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Commercial frameworks, and how to write, contribute or respond to proposals, such as tender responses or grant proposals.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The organisation’s processes, procedures, and code of conduct.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Data protection regulation and legislation requirements, such as how to store, process and transfer data in line with the Data Protection Act and GDPR.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The key ethical issues and principles in research outlined in professional body guidance, such as informed consent and safeguarding.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Social inclusion, accessibility and how to design research to enable this.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Quality assurance principles and techniques for social research.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Cost estimation techniques and budgetary requirements for research.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Processes for procuring suppliers.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Project management principles and techniques.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Resource management and allocation.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Digital tools and software for fieldwork, analysis, communication, and reporting, and the impact of emerging technologies such as AI on research.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Reporting styles for social research.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Communication, presenting, influencing, and negotiating techniques and strategies, to interact with a range of key stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Tools and principles for training and people development.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Role of technical professionals within a research team and how they impact each stage of a research project.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Taking account of the carbon footprint of each research project and considering how to reduce this.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret research objectives and recommend which research methods are the most appropriate to meet objectives.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Lead on the design of smaller research or evaluation studies and collaborate with others to design larger studies.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Lead and design data collection tools such as topic guides and questionnaires.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Undertake data collection using qualitative and quantitative research techniques.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Design research projects with consideration of sustainability best practice including reducing carbon emissions.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Undertake quality assurance and checks to avoid data errors.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Work with commercial teams and contractors to commission and deliver social research.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Project manage smaller research projects and manage discrete workstreams within larger studies.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Interpret and apply relevant legislation, Regulations, Codes of Practice, and ethical guidance where appropriate to their work.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Clean, analyse, and manipulate qualitative and quantitative data, including descriptive and inferential statistical analysis.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Evaluate and bring together evidence from a range of sources to inform decisions.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Interpret and derive insights from quantitative, qualitative, and secondary analytical and research outputs.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Collaborate with stakeholders and research customers to design research projects.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Use influencing and negotiation skills and techniques to design and deliver research projects.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop and deliver analytical or professional training teach-ins or documents for others.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Report and present on research findings, adapting the approach for different audiences.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Organise and lead meetings, using digital collaboration tools to work with colleagues.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use software to clean, manage, manipulate, and analyse qualitative and quantitative research data and identify solutions to research questions.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Champions ethical behaviour and meets required standards of practice.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Works flexibly and adapts to circumstances.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Seek learning and continuous professional development opportunities for self and wider team.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Takes responsibility, shows initiative, and is organised.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Champions accessibility and diversity by designing inclusive research.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Works collaboratively with others across the organisation and external stakeholders.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1341-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1341-v1-0?view=epa",
+  "updated": "2023-08-30"
+}

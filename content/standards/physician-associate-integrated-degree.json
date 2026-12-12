@@ -1,0 +1,382 @@
+{
+  "reference": "ST0518",
+  "slug": "physician-associate-integrated-degree",
+  "title": "Physician associate - integrated degree",
+  "level": 7,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Working alongside registered doctors providing medical care as an integral part of a wider healthcare team.",
+  "summary": "Physician associates are healthcare professionals who work alongside registered doctors and provide medical care as an integral part of a wider healthcare team. They are dependent practitioners, which means that they must work with a dedicated medical supervisor, but are able to work autonomously with appropriate support. They can be found working in GP surgeries, accident and emergency departments, care homes and hospitals. Physician associates are medically trained to provide all aspects of health care to patients, including: consultation, assessment, treatment and management of their health care. They can take medical histories, perform physical examinations, request and interpret investigations, diagnose and manage patients, and perform an extensive range of specialised procedural skills within their scope of practice. Physician associates ability to practise medicine is enabled by collaboration and supportive working relationships with their medical supervisors, meaning that there is always a registered doctor who can discuss cases, give advice and attend to patients if necessary. In this way, physician associates increase the numbers of the medical workforce and increase access to quality care for patients. They act in an enabling role, helping to reduce the healthcare team’s workload, and bring new talent to the NHS, adding to the skill mix within the teams. Physician associates may work in specialist fields of medicine but always maintain their generalist knowledge and skills. They offer continuity and stability.",
+  "durationMonths": 30,
+  "maxFunding": 17000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Physician associate"
+  ],
+  "keywords": [
+    "healthcare",
+    "medical",
+    "hospital",
+    "patients",
+    "treatment"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The critical principles, methods and requirements of a patient centred and medically based assessment",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The patient presentations specified in the Department of Health Matrix and Competency and Curriculum Framework (www.fparcp.co.uk)",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How to structure and conduct evidence based consultations to obtain patient concerns, expectations and understanding",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to take a patient history and it’s practical application to complex interacting psychological, physiological and social factors",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The range of evidence based examinations and assessments you are required to perform",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to draw on a diverse range of knowledge and critical thinking in your decision-making to determine an individual medical management plan",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The criticality of clinical decision making processes in order to safeguard the delivery of high quality care",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Critical analysis of complex findings from investigations and how to apply this specialised insight to deliver a high quality care outcome for the patient",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to assess and determine follow-up investigations using specialised investigation criteria",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to assess and determine the direction of patient management to address many interacting factors",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The relevant national and local guidelines to apply to the formulation and delivery of a justifiable diagnosis",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How, and when, to consult with your dedicated medical supervisor",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The range of specialised procedural skills and clinical procedures that you are required to perform",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The range of specialised therapeutic interventions relevant to your role",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The therapeutic and prescription medications used in the clinical setting (within medical delegation clauses)",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to confidently and competently write prescriptions and apply British National Formulary (BNF) and local formularies",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Your responsibility for patient concordance for the proposed drug regime as prescribed by the supervising clinician",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "How to critically evaluate and adapt patient management strategies/treatment in response to changing conditions",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The development and implementation of management plans that takes into account complex interacting factors",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Different theoretical and evidence based approaches to building and sustaining the clinician-patient relationship",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Informed patient choice and negotiated care decisions",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Specialised engagement and communication methods that support the clinician-patient relationship",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "How to enable the patient to assess options and make choices within the context of many interacting factors",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The practical and conceptual delivery of patient education and health promotion relevant to the clinical condition and patient needs",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The specialised assessment, observation techniques and medical judgement that are required across the patients’ life span",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "How to apply national and local guidelines, and legal requirements relevant to your area of practice (including challenging and reporting poor practice)",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The guiding principles, evidence based practice and latest developments in the NHS (incl clinical governance) in relation to your area of practice",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The boundaries of clinical competence for the role and when to escalate for senior medical assistance",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Safeguarding and the management of risk",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Your role, responsibility and motivation to manage your own learning; the range of tools and techniques that can be used to direct own learning, set goals and evaluate learning",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The application of teaching and learning theories and models",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "How to evaluate and meet learning needs for health care",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Legal and organisational requirements for record keeping and information governance",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Your responsibility for producing clear, legible and contemporaneous records",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Your responsibility towards fulfilling and maintaining Information governance policy",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret the findings from a patient centred consultation and assess the need for further investigation, patient management and referral",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Formulate a diagnosis based on complex objective and subjective data",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Apply specialised clinical decision making techniques to select a diagnosis based on the available insight",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Critically evaluate and justify clinical decisions in cases with complex needs that involve many interacting factors",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Consult with your dedicated medical supervisor to inform clinical decision making where required",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Perform an extensive range of specialised procedural skills",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Perform specialised clinical procedures using knowledge of the complex indications, contraindications, complications and techniques",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Critically evaluate and assess changes in a patient’s condition and adapt patient management strategies/treatment within a timeframe suitable to the changing conditions",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Determine and implement appropriate specialised therapeutic interventions and/or prescriptions using clinical decision making techniques and medical judgement",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Formulate and implement a management plan with the patient, carers and healthcare professionals that takes into account complex interacting factors",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Build and sustain a clinician-patient relationship to foster informed patient choice and negotiated care decisions",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Communicate and engage effectively with all patients and carers regardless of age, gender, sexuality, ethnicity, social class, disability etc",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Actively involve patients and carers in their care and support them in managing their own health, wellbeing and illness",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Provide health promotion and disease prevention advice to patients and carers",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Design, implement and critically evaluate specialised assessment and observation techniques, and apply medical judgement across the patients’ life span",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Escalate matters to a senior doctor when a clinical situation is outside the boundaries of clinical competence for the role",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Manage the safety of patients, carers and other individuals through safeguarding and management of risk",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Assess own learning needs and engage in self-directed learning to review and improve medical practice within the scope of the role",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Work collaboratively to evaluate and meet the learning and development needs of other health professionals",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Act as a role model and mentor",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Produce clear, legible and contemporaneous records regarding patient consultations and all aspects of clinical and non-clinical work",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Complete patient records and justify the management plan and outcomes of the clinical decision making process(es)",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Adhere to all aspects of information governance requirements",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Perform specialised medically based assessments to inform the development of an individual medical management plan",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Design and deliver patient centred consultations which enable the patient and carers to express their concerns, expectations and understanding",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Take, and critically evaluate, a patient history relevant to the clinical situation and apply this insight to assessing complex interacting psychological and social factors",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Perform the full range of evidence based examinations and assessments tailored to the demands of the clinical situation",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Consistently behave with integrity and sensitivity.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Behave as an ambassador for the role, acting professionally and behaving considerately towards other professionals and patients.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Recognise and work within the limits of your professional competence and scope of practice, and within the scope of practice of your supervising medical practitioner.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Maintain effective relationships with colleagues from other health and social care professions.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Inform patients, carers and others of the nature of your clinical role.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Contribute to the effectiveness of a clinical learning environment.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Maintain confidentiality at all times",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0518-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/aoef2en2/st0518_physician-associate_l7_ap-for-publication-_25102023-1.pdf",
+  "updated": "2026-03-31"
+}

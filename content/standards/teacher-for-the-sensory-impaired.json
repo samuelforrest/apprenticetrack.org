@@ -1,0 +1,376 @@
+{
+  "reference": "ST0966",
+  "slug": "teacher-for-the-sensory-impaired",
+  "title": "Teacher for the sensory impaired",
+  "level": 7,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Education and early years",
+  "overview": "Work with children and young people who have either deafness, vision impairment, or multi-sensory impairment, and their families, teaching staff and other professionals.",
+  "summary": "This occupation is found in the education sector, and working with families. It covers children and young people with sensory impairment (SI), ages 0-25, where special educational needs and disability (SEND) support is needed. Settings for this work include: \n\n• family homes \n\n• state, private and voluntary settings for early years 0-5 \n\n• childminders \n\n• primary and secondary schools \n\n• mainstream and special education schools \n\n• post 16 further and higher education colleges \n\n• local authority funded, trust and free schools \n\n• peripatetic for local authorities in a sensory service \n\n• third sector organisations and health trusts. \n\nThe broad purpose of the occupation is to work with children and young people who have either deafness, vision impairment, or multi-sensory impairment, and their families, teaching staff and other professionals. The children and young people may or may not have additional or complex needs. The teacher of children and young people with SI uses specialist expertise, knowledge and skills to plan and deliver direct specialist teaching. They work to develop the capacity of the wider educational team around the learner, including teachers, families and other professionals, to remove barriers to learning and provide an education which meets the learner's needs. The specialist teacher fosters the meaningful involvement of SI children and young people in their communities, families, and in the wider productive world as independently as possible. They recommend and put in place resources and environmental adaptations that support this access. This occupation has a governmental requirement for a mandatory qualification (MQ) which will be included in the apprenticeship.\n\nIn their daily work, an employee in this occupation interacts with a range of internal stakeholders such as babies and children, young people, families, and staff in a childcare, education or health environment. They also interact with a range of external stakeholders such as local authority officers, ophthalmologists, habilitation specialists, audiologists, ear, nose, and throat surgeons, speech and language therapists, occupational therapists, physiotherapists, voluntary agencies, social workers and other health and social care employees.\n\nAn employee in this occupation will be responsible for completing their own work to specification, with minimal supervision, ensuring they meet set outcomes and deadlines. They are responsible for meeting quality requirements and working in accordance with safeguarding considerations. Teachers of the SI are expected to have knowledge and skills relating to the use of technology such as laptops, mobile phones, iPads, tablets and also specialist technology relating to their work with children with SI such as Braillers, audiometric test boxes, and assistive listening devices.",
+  "durationMonths": 24,
+  "maxFunding": 14000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Qualified teacher of the deaf",
+    "Qualified teacher of the multi-sensory impaired",
+    "Qualified teacher of the vision impaired"
+  ],
+  "keywords": [
+    "teacher",
+    "sensory impaired",
+    "young people",
+    "children",
+    "SEND"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Department for Education",
+      "level": "Qualified Teacher of the Deaf or Qualified Teacher of the Visually Impaired or Qualified Teacher of the Multi-sensory Impaired"
+    }
+  ],
+  "regulatedBody": "Department for Education",
+  "options": [],
+  "duties": [
+    {
+      "text": "Teach, develop and plan challenging, well organised programmes across the age and ability range of SI learners including those with additional needs.",
+      "options": []
+    },
+    {
+      "text": "Maintain their up to date knowledge of national and local legislation, guidance, initiatives and research, to use this in their teaching and other work with SI learners, parents and settings.",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively with SI stakeholders to identify learning needs and advise on, and provide, appropriate support.",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively and train stakeholders to improve the social and emotional development, independence, and well-being of the learner.",
+      "options": []
+    },
+    {
+      "text": "Promote improved physical learning environments using a range of interventions, such as improved room acoustics, lighting or greater access to AT and IT.",
+      "options": []
+    },
+    {
+      "text": "Train and support stakeholders, using evidenced-based strategies, to facilitate the successful inclusion of learners with SI in educational settings.",
+      "options": []
+    },
+    {
+      "text": "Carry out, interpret and report on the outcomes from specialist assessments used with SI learners. Use these outcomes to inform target setting, monitor the efficacy of current provision, teaching delivery, and guide decision making having also drawn on the specialist assessment of others such as orthoptists, audiologists, habilitation specialists, and speech and language therapists.",
+      "options": []
+    },
+    {
+      "text": "Ensure that transition between educational phases is effective across a wide range of ages and contexts. Ensure that appropriate specialist equipment is in place in any new settings and that staff have the necessary training, knowledge and skills to facilitate its use, and inform staff of appropriate teaching methodology.",
+      "options": []
+    },
+    {
+      "text": "Advise on and apply in their teaching reasonable adjustments for children and young people with SI in education, such as in public examinations.",
+      "options": []
+    },
+    {
+      "text": "Work in partnership with parents to develop early intervention and provide advice and promote relevant areas such as the importance of language development either or both spoken or signed, the use of technologies and teaching of habilitation skills.",
+      "options": []
+    },
+    {
+      "text": "Work in partnership with parents, other professionals and learners with SI to develop a clear understanding of the nature of the impairment such as deafness, vision impairment or multi-sensory impairment. Provide a range of evidence based information via written text, face to face, audio or video.",
+      "options": []
+    },
+    {
+      "text": "Develop the self-esteem of children and young people with SI and maximise their independence and use of specific assistive technology, to teach and promote independent learning and self-advocacy skills.",
+      "options": []
+    },
+    {
+      "text": "Provide and modify materials to match needs such as communication and mobility, and supply training and advice on the use and adaptation of materials.",
+      "options": []
+    },
+    {
+      "text": "Provide appropriate curriculum advice and support for learners with SI.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Relevant national legislation and the range of policies and guidelines, including differences in policy and process in different parts of the UK.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "SI and SEND specific terminology related to the education, health, and care of children and young people.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Causes and implications of SI. For example, how the processes of hearing and seeing stems from the anatomy and physiology of the ears and eyes, and from the auditory and visual information being processed by the brain.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The range of additional and complex needs which can co-exist with SI and the impact of these upon development.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Provision (education, training and employment) for learners with SI and their entitlements and knowledge of services and supporting organisations available to them. For example, national and local charities and professional bodies.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Why children, young people, and adults with SI may be more vulnerable to abuse and exploitation including the safeguarding processes and practices to protect them.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Principles for family centred early intervention of SI protocols and the role of the specialist teacher.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Methods for accurate, ethical and comprehensive assessment of the SI learner. Including the wide range of holistic and multidisciplinary assessment tools available and their application.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The range of stakeholders and their expertise in supporting the SI learner and family. For example, orthoptists, audiologists, occupational therapists, habilitation specialists and speech and language therapists.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The rights and expectations of the families of children and young people with SI and the approaches to involving them in raising their children’s achievement and improving their well-being.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The elements of successful transition through stages and school settings including the range of education, training and employment opportunities available to SI learners and the support available to them as they transition into adulthood.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The impact of SI diagnosis on learners and their family, including the impact of cultural diversity, the mental health of the learner, and the range of supporting organisations at a local and national level. For example, charities, voluntary agencies and professional bodies.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The assessment procedures associated with externally validated qualifications and how to arrange access arrangements to enable learners with SI to have their achievements recognised. For example, general qualifications, national curriculum tests and early years assessment.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Approaches to identify and anticipate the barriers to learning and participation that may arise for learners with SI and differentiate/modify teaching approaches and other provision to minimise these taking account of communication and learning needs.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Principles for identifying and setting outcomes to reach the full potential of each individual learner.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Existing and emerging relevant assistive technologies and the opportunities these present for learners with SI.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Communication systems and their use in supporting SI learners.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The challenges of different learning environments and the principles of designing, delivering, evaluating, and advising on teaching that is accessible for SI learners.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Coaching and mentoring principles, evidence-based strategies and techniques.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Approaches to enable cognitive, social and emotional development.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Principles of continuous improvement and evaluation, including the mechanisms for setting priorities, objectives and targets, and translating these into policies and strategies.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Research and innovations in SI and their impact on current practice and critically evaluating current thinking, research, and practice.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Contribute to person-centred planning and statutory review process in line with national legislation and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Support families and professionals in their understanding of the terminology, national legislation, and guidance which relates to children and young people with SI.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Interpret causes and implications of SI. For example, the anatomy and physiology of the ear and central auditory pathways, and eyes and optic nerve pathways and their implications for development and learning.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Provide and modify materials to match sensory, communication and habilitation needs, and teach using, or advise on, the use and adaptation of these materials.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Provide early family-centred intervention and advice.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Advise on and support the implementation and execution of safeguarding procedures.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Provide advice and promote areas of intervention. For example, the importance of language development spoken or signed, and the development of habilitation skills.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Implement strategies to support the development of the learner.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Select, undertake, interpret and report on the specialist assessment of SI learners to inform key areas. For example, teaching, target setting, report writing, and monitoring the efficacy of current provision.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Identify and engage stakeholders who can work together with the family to optimise learning and opportunities for the SI Learner and family.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Support families in making an informed choice on appropriate provision for their child or young person and signpost them to other resources.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Work in partnership with SI learner, and their families to understand and navigate the systems and transitions into and through education, training, and employment.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Support person centred outcomes leading to preparation for adulthood whilst enabling a voice for all stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Work in partnership with families to understand and implement strategies to support the development of the SI learner, considering cultural, linguistic and family differences when working with families and their children.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Support others to understand the impact of SI upon the holistic development of child/young person and advise on appropriate strategies which are informed by research and/or evidence based good practice to support individual needs.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Advise on and apply reasonable adjustments to support SI learners in education. For example, in public examinations.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Identify, anticipate and advise on methods to work towards overcoming the barriers to learning and participation faced by SI Learners. For example, modification of the teaching approach, and the modification and production of learning materials.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Plan and teach challenging, well-organised specialist programmes of intervention across the age and ability range to support progress for SI learners including specialist approaches to communication and information. For example, tactile signing, British Sign Language and Braille.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Devise outcomes and plan and review teaching approaches that promote access to learning/support development that will help the SI learner make progress using the information gained from assessment of support requirements and other sources.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Advise on, and monitor the use of a range of personal and assistive sensory technology.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify and use communication systems to support communication with an SI learner, taking account of their sensory needs, developmental and communication levels.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Assess the environment in relation to SI and adapt this to maximise sensory access, monitoring outcomes in relation to individual needs.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Train and support stakeholders to facilitate the successful inclusion of sensory impaired learners including the knowledge and skills to facilitate the use of personal and assistive sensory technology.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Communicate with stakeholders and tailor language use to the audience via such modes as face-to-face communication, succinct report writing and presentations.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Plan, teach, or advise on interventions. For example, physical, cognitive, communication, emotional and social, that meet the needs of learners with SI, working in partnership with colleagues.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Evaluate and adapt the age-related provision for SI learners to optimise their engagement, attainment and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Optimise their own expertise through continuous professional development in the field of SI to ensure that specialist teaching approaches are current.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ethical, fair, consistent, sensitive and impartial, valuing equality and diversity at all times within professional boundaries.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Values adults, children, and young people, enabling them to have a voice in decisions that impact on them.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act as a reflective practitioner who aims to continually improve their own practice, responding to advice and feedback, and is committed to continuous professional development.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Acts in a flexible and responsive way, with an evidence-informed approach to decision making in complex and ambiguous situations or environments.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Work collaboratively to encourage and facilitate key working attributes. For example, cooperation, pride, trust, group identity, commitment, and team spirit.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Champion accessibility and diversity in order to create inclusive solutions.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0966-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0966-v2-0?view=epa",
+  "updated": "2026-10-23"
+}

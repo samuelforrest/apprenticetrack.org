@@ -1,0 +1,747 @@
+{
+  "reference": "ST0626",
+  "slug": "scientist",
+  "title": "Scientist",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Carrying out technical and scientific activity in laboratories.",
+  "summary": "This occupation is found in a wide range of science, technology, engineering and manufacturing organisations which could include chemical, pharmaceutical, biotechnology, environmental, engineering, formulated products, consumer products, nuclear, defence, analytical services and academic environments.\n\nThe individuals are likely to conduct procedures or experiments in research or laboratory environments. These locations could be wide ranging and could include the completion of field based work. \n\nScientists are employed across a range of employers from micro through to multinational employers. \n\nThe broad purpose of the occupation is to design complex and sustainable scientific investigations and lead on the development of work plans as well as completing scientific procedures using standard and specialist equipment and instrumentation.\n\nScientists interpret, analyse and evaluate data, present conclusions and justify further investigations. \n\nThey apply scientific knowledge, concepts and ideas to address problems and root causes and identify opportunities for continuous improvement. Scientists are likely to be employed in chemical scientist, physicist or biologist related occupations. \n\nChemical scientists may design and carry out complex chemical science based investigations and use analytical instrumentation and equipment to perform measurements. This could include the synthesis of compounds, the analysis of substances to determine their composition and properties, or the testing of materials and substances. \n\nA physicist studies the interactions of matter and energy. They study the extremes of scale, from very small objects (such as molecules, atoms and subatomic particles) to very large objects (such as galaxies). They use the principles of physics and their knowledge of mathematics to conduct research, develop and test theories and solve practical problems. They may develop new, or use existing, technologies and they may collaborate with engineers and other scientists to develop and improve products.\n\nBiological scientists typically design complex biological investigations. They translate a research question into an experimental hypothesis and collect data to identify relationships between dependent and independent variables. Measures can be made in vivo (in living organisms) and in vitro.\n\nIn their daily work, an employee in this occupation interacts with colleagues throughout their working environment. This may typically include technicians, scientists, service engineers, supply chain contacts, technical professionals, business professionals, internal and external customers, other scientists and academics.\n\nAn employee in this occupation is responsible for coordinating and applying knowledge of scientific concepts, techniques and practical methods in laboratory and field-based experimentation, diagnostics or analysis. \n\nThey are likely to work as part of a wider scientific team, which may include laboratory technologist and laboratory technicians. They deliver scientific value to their organisation, whilst contributing to the development of others.\n\nThey are responsible for working safely and ethically and adopting sustainable working practices at all times. \n\nThey monitor risk and compliance with regulatory and non-regulatory compliance requirements and procedures and operate within organisational codes of conduct. \n\nThey are responsible for maintaining their continuous professional development and for providing support to colleagues.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Accelerator physicist",
+    "Acoustic scientist",
+    "Analytical chemist",
+    "Associate scientist",
+    "Astro physicist",
+    "Bio scientist",
+    "Biologist",
+    "Chemist",
+    "Development chemist",
+    "Electron microscope technician",
+    "Environmental assurance officer",
+    "Experimental scientist",
+    "Field biologist",
+    "Formation scientist",
+    "Graduate scientist",
+    "Laboratory analyst",
+    "Laboratory scientist",
+    "Material scientist",
+    "Medicinal chemist",
+    "Molecular biologist",
+    "Noise and vibration scientist",
+    "Optical scientist",
+    "Pharmaceutical scientist",
+    "Physicist",
+    "Process scientist",
+    "Scientist",
+    "Space physicist",
+    "Space scientist",
+    "Translational scientist"
+  ],
+  "keywords": [
+    "science",
+    "laboratory",
+    "laboratory scientist",
+    "Science Council",
+    "scientific activity"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Science Council",
+      "level": "The Science Council for Registered Scientist (RSci). Upon successful completion of the apprenticeship and upon receipt of the apprenticeship certificate, individuals are eligible to apply for RSci through a shortened application route. Individuals also need to be a member of a professional body that is licensed by the Science Council to be awarded this status. Further information is on the Science Council’s website."
+    },
+    {
+      "body": "Royal Society of Chemistry",
+      "level": "Associate Member (AMRSC)"
+    },
+    {
+      "body": "Royal Society of Biology",
+      "level": "Member (MRSB)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [
+    "Chemical scientist",
+    "Physicist",
+    "Biological scientist"
+  ],
+  "duties": [
+    {
+      "text": "Generate and manage workplans collaboratively to achieve scientific project outcomes.",
+      "options": []
+    },
+    {
+      "text": "Evaluate, use, justify and troubleshoot scientific equipment selection.",
+      "options": []
+    },
+    {
+      "text": "Combine, compare and critically evaluate data from diverse and complex sources and draw conclusions.",
+      "options": []
+    },
+    {
+      "text": "Evaluate and select tools to produce, process and interpret analytical results reliably.",
+      "options": []
+    },
+    {
+      "text": "Identify and collaborate with key stakeholders and provide technical support and advice.",
+      "options": []
+    },
+    {
+      "text": "Present and justify the outcome of investigations and procedures to scientific and non-scientific audiences.",
+      "options": []
+    },
+    {
+      "text": "Identify the root cause of problems and implement solutions.",
+      "options": []
+    },
+    {
+      "text": "Apply scientific knowledge to ensure continuous performance improvement within the scientific and technical environment.",
+      "options": []
+    },
+    {
+      "text": "Monitor health and safety risks and regulatory and non-regulatory compliance of scientific procedures.",
+      "options": []
+    },
+    {
+      "text": "Keep up to date with advances in technology and working practices and share learning across the wider business and stakeholder network.",
+      "options": []
+    },
+    {
+      "text": "Select working practices, taking account of environmental and sustainability factors.",
+      "options": []
+    },
+    {
+      "text": "Design or propose sustainable and complex chemical science based investigations and procedures.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Perform and lead chemical scientific tasks, investigations and procedures.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Lead the completion of chemical science based projects.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Design or propose sustainable and complex physics based scientific investigations and procedures.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Perform and lead physics scientific tasks, investigations and procedures.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Lead the completion of physics based scientific projects.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Design or propose sustainable and complex biology based scientific investigations and procedures.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Perform and lead biology scientific tasks, investigations and procedures.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Lead the completion of biology based scientific projects.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The underlying scientific techniques, principles, theories, concepts and terminology applied to scientific investigations and experiments relevant to the role application.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How scientific techniques and research methodologies can be applied to inform the development of science and technology.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Requirements for the development and validation of analytical methodology, including the theoretical basis and limitations, and selection of appropriate equipment used for scientific applications.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Sampling method selection appropriate to the application.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How statistical techniques can be applied to inform experimental design, test hypotheses, evaluate results, and draw evidence based conclusions.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The principles of implementing new processes based on a variety of information and data sources from inside and outside the organisation.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Knowing when, how and why to escalate appropriately and recognising limits of scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Project management principles and stakeholder management.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to identify and recommend appropriate workflow improvements or scientific solutions.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The requirements of internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The internal and external regulatory environment and codes of conduct pertinent to the occupation, including, quality, health and safety, ethics, sustainability and the environment.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The business environment in which the company operates and its impact on the role.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Methods available to evaluate own performance and knowledge, and how to set personal development goals aligned to organisational objectives.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Tools and Information sources available to keep up to date with advances in technology and scientific working practices.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to select communication methods to influence scientific, non-scientific, specialist and technical audiences.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to determine the scope and success criteria for complex scientific investigations and procedures.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Techniques to identify and test the theory of probable root cause of problems, verify functionality and implement solutions.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Calibration techniques and strategies to ensure accuracy, limits of detection, precision, standardisation and repeatability in measurements.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Methods used to assess and prioritise stakeholders affected by your business or project.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Approaches to supporting sustainability by reference to emissions targets, environmental management systems and personal responsibilities.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How other roles in the organisation can contribute to achieving sustainability goals.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The importance of keeping up to date with recent developments and applications of science relevant to the role, and the benefits that can be realised through their adoption across the wider business.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Safe working practices, in terms of managing operational hazards and chemical hazards including reactivity, toxicity, stability and radioactivity.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "Basic principles of classical and statistical thermodynamics, kinetics, quantum mechanics and spectroscopy and their application to the solution of theoretical and practical problems to wider topics in chemistry.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "Likely and potential synthetic products, bond-forming reactions, mechanistic pathways, stereochemistry and reactivity.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "Purification, isolation and characterisation strategies, in the light of physicochemical properties and trends of elements and compounds.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "Periodic trends in chemistry, the consequences of these trends on reactivity, behaviour and physical properties and how these trends can be applied to the solution of theoretical and practical problems.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K28",
+      "text": "Atomic and molecular orbitals and their conceptual applications to structure, bonding and reaction pathways.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "Knowledge of a range of inorganic and organic substances, compounds and materials and their uses.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "Computational techniques and tools, and how they can be used to aid further understanding and insight of chemical structure, bonding and reactivity.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "The principles of scaling up chemical processes to meet the demands of their real-world applications in a reproducible, safe and sustainable manner.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Mathematics methods and theories applied in physics including complex numbers, vector calculus, matrices with eigenvalues and eigenvectors, probability and statistical techniques.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K33",
+      "text": "The fundamental areas of physics including electromagnetism, quantum and classical mechanics, statistical physics and thermodynamics, wave phenomena and the properties of matter.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K34",
+      "text": "The application of the fundamental principles of physics relevant to role. For example atomic physics, environmental physics, fluids, hard and soft condensed matter, materials, medical physics, nuclear and particle physics, optics, and plasmas, as well as the application of physics to other disciplines.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K35",
+      "text": "Safe operational working practices and physics hazards, including electricity and electrical equipment, electrostatic generators, lasers, ionizing and non-ionising radiation, compressed gases, pressurised and vacuum systems, mechanical and thermal, cryogenic hazard, clean room, magnetic fields.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K36",
+      "text": "Use of instruments in physics studies relevant to their role (such as measuring, optical, electrical, heat and thermodynamic equipment, semiconductor devices, gravity, wave and sound related apparatus).",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K37",
+      "text": "How numerical analysis and computational physics can be applied to solve problems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K38",
+      "text": "How to use computer programming to solve physics based problems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K39",
+      "text": "Knowledge of the structure and dynamics of the universe, including composition and behaviour down to subatomic particles.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K40",
+      "text": "The biochemical processes that occur inside cells, and their regulation as well as intra and interspecific interactions, behaviour and stochastic processes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K41",
+      "text": "Concepts and application of the classification of species across all kingdoms of life.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K42",
+      "text": "Application of biotechnologies.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K43",
+      "text": "The processes and mechanisms of life, from molecular to cellular, and from organism to ecosystem including molecular and cellular, physiological processes, health and ageing.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K44",
+      "text": "The structure and function of prokaryotic and eukaryotic cells, including cell division, cell cycle, cell specialisation and cooperation.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K45",
+      "text": "The structure and function of biologically important molecules and the molecular events that govern their function.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Safe working practices, in terms of managing and assessing the risk of operational and biological hazards including handling and disposal of chemicals, lawful handling of living organisms and their entities and safe handling of radioisotopes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K47",
+      "text": "Computational techniques and tools, and how they can be used to aid understanding and insight of biological data sets.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K48",
+      "text": "The use of suitable sampling techniques including sample preparation.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify and apply scientific approaches to solve problems, support investigations and recommend any follow-up experiments.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Evaluate scientific experiments using an appropriate level of qualitative and quantitative numerical analysis.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically analyse data, relevant literature and input from colleagues to inform investigations.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Analyse, interpret and evaluate scientific data and present the results in written and oral form.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Manage record keeping to ensure data integrity, traceability, confidentiality and adherence with appropriate regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote, enact, document, and monitor the application of quality standards, safe working practices and compliance with risk management systems relevant to the role.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identify opportunities to challenge assumptions and apply influencing skills to make improvements, make new proposals and build on existing ideas.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Manage work plan, prioritise tasks and evaluate progress against objectives.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Contribute to the development of technical projects across multi-skilled teams and share best practice across the wider business.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Conduct complex (chemical, or physical, or biological) scientific investigations in accordance with defined company procedures and legislative requirements.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify and implement continuous performance improvement using appropriate techniques.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Ensure work meets environmental, risk management and sustainability requirements and regulations of the business sector.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Evaluate own performance and knowledge, and set personal development goals.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Troubleshoot equipment selection and implement sustainable solutions.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify and collaborate with key stakeholders and provide technical support and advice where required.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Identify how other roles in the organisation can contribute to achieving sustainability goals.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Select and apply equipment, techniques, and methods to ensure reliable and accurate results.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Undertake practical analyses and measurement and communicate the outcomes using appropriate terminology and mathematical and graphical notation.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Use appropriate digital solutions for the collection and analysis of data, and the retrieval of appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Use communication methods suited to objective and audience.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use theoretical models, often involving approximations, to make quantitative predictions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply chemical concepts and theories to investigations.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "Design, develop and carry out chemical science investigations.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Recommend synthetic pathways to target-compounds and design experimental activities to test predictions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Design and deploy purification, isolation and characterisation strategies, taking account of physicochemical properties of elements and compounds.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Design, develop and carry out qualitative and quantitative sample preparation, chemical measurement, and analysis.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Critically compare the results of theoretical or computational modelling with those from experiment and observation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S28",
+      "text": "Apply physics theories to solve problems that cross scientific discipline boundaries.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S29",
+      "text": "Apply computational techniques to analysis and model physical behaviour.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S30",
+      "text": "Apply physics concepts and theories to investigations.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S31",
+      "text": "Design, develop and carry out physics based investigations.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S32",
+      "text": "Use mathematical techniques and theories to solve physics problems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S33",
+      "text": "Use computer programming software to solve physics based problems.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S34",
+      "text": "Critically analyse current and emerging developments in the biosciences and the contribution of Biosciences to the wider industry.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S35",
+      "text": "Apply Biological concepts and theories to investigations.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S36",
+      "text": "Design, develop and carry out biological investigations",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S37",
+      "text": "Perform tasks related to sample preparation and culturing techniques.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S38",
+      "text": "Use of laboratory automation systems.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S39",
+      "text": "Perform sampling with consideration for sample variation.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Takes personal responsibility for sustainable outcomes and encourages others to achieve sustainability goals.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Leads by example and advocates for change.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Embraces equality, diversity and inclusion",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Uses initiative to develop and identify new ideas.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Committed to and encourages collaborative working.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Acts autonomously with self motivation.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Takes responsibility for the critical evaluation of own capabilities and development.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Upholds company and professional values, and demonstrating integrity, and respect for confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Committed to the adoption and promotion of safe working practices.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0626-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0626-v1-2?view=epa",
+  "updated": "2026-09-03"
+}

@@ -1,0 +1,294 @@
+{
+  "reference": "ST0675",
+  "slug": "materials-science-technologist",
+  "title": "Materials science technologist",
+  "level": 6,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Ensuring materials are fit for purpose for a wide range of different industries.",
+  "summary": "The Materials Science Technologist occupation is at the forefront materials innovation in the Petrochemical, Pharmaceutical, Engineering, Construction, and Manufacturing industries across numerous sectors including automotive, aerospace, healthcare, defence, and energy, mechanical, civil and chemical engineering, material failure, rheology, adhesives, polymers, traditional and advanced ceramics. \n\nThe broad purpose of the occupation is to ensure materials used in those industries are fit for purpose in terms of product innovation, performance, failure diagnosis, operational management, process and manufacturing, and the positive advancement of materials science, thus enhancing economic and social value today and in the future.\n\nIn their daily work, materials technologists will engage in high level activities such as materials testing, novel product development, solving manufacturing issues, laboratory management, team leadership, technological sales, and client management, depending on which of the variety of related businesses their employer is in. \n\nWork involves testing materials used by clients through activities such as investigation, gathering physical evidence, critical analyses, drawing conclusions, and recommending courses of action. Depending on context, technologists may be involved in designing new materials or production processes, combining materials, or additive manufacturing. In addition, they may need to provide technical leadership in the design and development of new material products by choosing correct materials and applications through data derived from analysis in the field or lab for: e.g. body armour for defence, materials for engine parts for aerospace, commercial vehicles or high performance cars, materials for new developments in battery design/manufacture, or coatings and additives for healthcare applications such as dental work, or materials for replacement bones or prosthetics.\n\nThis employee will participate in internal/external project teams, provide management and leadership of direct report personnel as well as cross-functional teams in addition to liaising with clients in a sales role or providing technical consultancy, proof of concept, or scale-up initiatives. Work will be on projects in the lab, office, onsite, or in the field in local, regional, national or global contexts.\n\nIn addition they may be expected to acquire and develop new business and manage an existing client base comprising of individuals, SMEs, larger national companies, government agencies, and multinational organisations.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "R&D Technologist",
+    "Graduate Material Scientist",
+    "Development Engineer",
+    "Technical Service Specialist",
+    "Materials Tester",
+    "Quality Assurance/Quality Control",
+    "Graduate Sales Exec"
+  ],
+  "keywords": [
+    "R&D Technologist",
+    "Graduate Material Scientist",
+    "Development Engineer",
+    "Technical Service Specialist",
+    "Materials Tester",
+    "Quality assurance/Quality Control",
+    "Graduate Sales Exec"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Institue of Materials, Minerals, and Mining (IOM3)",
+      "level": "Associate Member with Incorporated Engineer registration (IEng AIMMM)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Provide materials science advice utilising advanced practical, conceptual and technological expertise to key departments such as, but not limited to, innovation, production, and engineering design teams.",
+      "options": []
+    },
+    {
+      "text": "Research, design, and optimise innovative processes to reduce costs and environmental impact as well as iterating novel products for new market opportunities and societal demands and needs.",
+      "options": []
+    },
+    {
+      "text": "Innovate and/or translate materials science R&D into the production of new products and analyse and evaluate suitability of design concepts for production.",
+      "options": []
+    },
+    {
+      "text": "Conduct rigorous analyses and report on materials failure in engineering components from test or in the field.",
+      "options": []
+    },
+    {
+      "text": "Solve internal and external materials production problems utilising experiential or innovative solutions.",
+      "options": []
+    },
+    {
+      "text": "Develop strategic national and international partnerships with key materials supply chains, HEIs, Government Agencies, and commercial clients.",
+      "options": []
+    },
+    {
+      "text": "Utilise detailed product formulations and characterisations in production process and maintain formulation and costing databases.",
+      "options": []
+    },
+    {
+      "text": "Seek out and discourse with customers, acquiring new sales by understanding their requirements and advising on appropriate solutions and products based on technical performance specifications related to material performance.",
+      "options": []
+    },
+    {
+      "text": "Design testing regimes for materials performance evaluations of new and existing products and be responsible for maintaining development of materials, products and manufacturing infrastructures and resources within their area of responsibility.",
+      "options": []
+    },
+    {
+      "text": "Manage and motivate personnel and maintain efficient administration, effective lab practices, and address Health & Safety procedures at all times.",
+      "options": []
+    },
+    {
+      "text": "Analyse and utilise data to create accurate reports whilst maintaining data hygiene, security, and being mindful of GDPR.",
+      "options": []
+    },
+    {
+      "text": "Consistently progress projects to completion on time and on budget.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Contemporary chemical and physical properties of materials including: metals, ceramics, polymers, adhesives, glass, construction materials, composites, and new future materials and their key performance properties.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Up-to-date conceptual and practical chemical and physical properties of materials and how these react to testing and synthesis including the chemical composition of a range of materials such as advanced ceramics, metals, glass, polymers, and their structural manipulation and transformation and problems and advances that may arise during change at a microstructural level.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Systems and processes such as, but not limited to, CRM systems, client handling, profit and loss, and planning, in project management, business improvement, proof of concept, and scale up.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Current design and production of composite materials and additive manufacturing with the ability to engage with and evaluate complex theories and processes.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Bonding technologies utilising, for example, metals, ceramics, polymers, rubbers and glasses and full understanding of positive and negative interactions between materials.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Material component forming methods and how these contribute to effective production methods, problem solving innovations, and novel product development.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Practical, conceptual, and technological knowledge of thermodynamics; structural chemistry; solid state chemistry; rheology; micro structures; analytical chemistry; organic chemistry; inorganic chemistry.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Intellectual property rights issues and the implications and importance of patent, non-disclosure issues, and GDPR regulations.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Contemporary research and developments in the materials science community in terms of understanding different perspectives, methodologies, and schools of thought as well as the theoretical stances that underpin them.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Materials applications including theories, techniques and relevant calculations to understand related disciplines and be able to work in a collaborative or cross-functional environment in more than one materials context.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How engineering materials are manufactured and processed including understanding of UK and international materials standards, procedures and specifications across a range of operations and contexts.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How materials fail in terms of fatigue, wear, impairment, corrosion, stresses, cracking, embrittlement, abrasion and cavitation erosion, including risk and mitigation factors. Understanding and ability to conduct failure testing using, for example, microscopy, macroscopy, and chemical analysis.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Systematic approaches to cost benefit analysis, including contextual financial understanding using industry standard metrics. Awareness of marketplace dynamics.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How IT and emerging digital technologies such as 3D printing can be applied to enhance materials science work practices.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Report writing techniques, including how to synthesise information and write concisely using a formal or neutral language register and vocabulary appropriate to the target reader.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Management techniques and theories, including problem solving methodologies, effective decision making, delegation and planning methods, time management, organisational awareness, motivational techniques, and conflict resolution.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Relevant materials science Health & Safety legislative and regulatory requirements relating to employees and clients in an industrial, laboratory, and/or field setting",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Up-to-date ethical and environmental impact of materials science applications and innovations.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Utilise cognitive and practical skills in conjunction with adaptability and versatility in technical support both in-house and to clients to improve manufacturing processes, problem solving, innovation, and scale up formulations.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Determine and use industry standard and emerging digital technologies and data analysis tools to complete work activities and address problems that are ill defined or involve numerous interacting factors.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically evaluate actions, methodologies, and results and their implications in analysing materials against parameters in product specifications.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Conduct and interpret failure analysis of engineering components using relevant methodologies and systems such as but not limited to, for example, microscopy, macroscopy, and chemical analysis.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Write clear and succinct technical and analytical reports.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Research, adapt and test new technologies through materials characterisation feedback.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Interpret, develop and implement UK and international materials standards, procedures and specifications across a range of operations and contexts.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Maintain a working knowledge of a range of project management and financial management techniques to complete projects relevant to their discipline.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Utilise emotional intelligence and identify a range of supervisory, management, and leadership skills in developing the ability to mentor, direct or lead teams or individuals.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Communicate effectively with colleagues and stakeholders using the appropriate language register both verbally and in writing.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Self-starter committed to continuing professional and personal development, refreshing and expanding knowledge of materials science and technology through a variety of methods.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Clear and concise communicator – influence with integrity and exercise judgement.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Respond to others’ feelings with emotional intelligence and take responsibility for work areas, people, and resources within their remit.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Demonstrate personal and professional commitment to enhance the reputation of employer and the profession through interaction with internal and external customers alike.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Results orientated – thoughtful and methodical planner, delivering successful outcomes utilising results and feedback in future activities.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Anticipate situations and problems, finds appropriate contemporary solutions and grasps opportunities.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Collaborative – team player, and leader when appropriate, who works with a range of stakeholders to achieve goals.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Recognise interdependencies and combine commercial and technical sensibility to assist employer/client in capitalising on opportunities exercising broad autonomy and refined judgement.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Take personal responsibility to initiate and lead tasks, manage time and resources.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Health and safety conscious at all times – strict adherence to regulations, incorporating up-to-date knowledge into planning.",
+      "options": []
+    },
+    {
+      "id": "B11",
+      "text": "Data hygienic and security sensitive when handling employer or client data.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0675-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/irffghvc/st0675-materials-science-technologist-degree-level-6-ap-for-publication-19112025.pdf",
+  "updated": "2025-12-09"
+}

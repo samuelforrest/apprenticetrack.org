@@ -1,0 +1,429 @@
+{
+  "reference": "ST0763",
+  "slug": "artificial-intelligence-ai-data-specialist",
+  "title": "Artificial intelligence (AI) data specialist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Digital",
+  "overview": "Discover new artificial intelligence solutions that use data to improve and automate business processes.",
+  "summary": "This occupation is found in any sector or organisation that analyses high-volume or complex data sets using advanced computational methods, such as Agriculture, Environmental, Business, Leisure, Travel, Hospitality, Education, Public Services, Construction, Creative and Design, Media, Engineering, Technology, Manufacturing, Health, Science, Legal, Finance, Accountancy, Sales, Marketing, Procurement, Transport and Logistics\n\nThe broad purpose of the occupation is to discover and devise new data-driven AI solutions to automate and optimise business processes and to support, augment and enhance human decision-making. AI Data Specialists carry out applied research in order to create innovative data-driven artificial intelligence (AI) solutions to business problems within the constraints of a specific business context. They work with datasets that are too large, too complex, too varied or too fast, that render traditional approaches and techniques unsuitable or unfeasible. \n\nAI Data Specialists champion AI and its applications within their organisation and promote adoption of novel tools and technologies, informed by current data governance frameworks and ethical best practices. \n\nThey deliver better value products and processes to the business by advancing the use of data, machine learning and artificial intelligence; using novel research to increase the quality and value of data within the organisation and across the industry. They communicate, internally and externally, with technology leaders and third parties. \n\nIn their daily work, an employee in this occupation interacts with a broad spectrum of people and collaborates with, and provides technical authority and insight to, a diverse business community of Senior Leaders Data Scientists, Data Engineers, Statisticians, Analysts, Research and Development Scientists and Academics. Their interactions extend to working externally alongside other organisations, such as local and international governments, businesses, policy regulators, academic research scientists and non-technical audiences. They will work independently and collaboratively as required, reporting to Heads of Data, Chief Architects, Company Directors, Product Managers and senior decision makers within any organisation.\n\nAn employee in this occupation will be responsible for initiating new projects in an agile environment, and collaboratively maintaining technical standards within AI solutions applied across the organisation and its customers. They lead research into AI and its potential application within the business. They collaborate with and influence policy and operations teams to identify areas where AI solutions can create new business opportunities and efficiencies.",
+  "durationMonths": 24,
+  "maxFunding": 17000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Machine learning engineer",
+    "Artificial intelligence engineer",
+    "Director AI",
+    "AI strategy manager",
+    "Artificial intelligence specialist",
+    "Machine learning specialist"
+  ],
+  "keywords": [
+    "AI",
+    "data",
+    "digital",
+    "ICT",
+    "business",
+    "Artificial intelligence"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Initiate new projects in an agile environment, and collaboratively maintain technical standards within AI solutions applied across the organisation and its customers.",
+      "options": []
+    },
+    {
+      "text": "Critically evaluate and synthesise research findings in AI and related fields and translate into organisational context.",
+      "options": []
+    },
+    {
+      "text": "Use the conclusions drawn from applied research in order to develop innovative, scalable data-driven AI solutions for business problems",
+      "options": []
+    },
+    {
+      "text": "Contribute to the development and ethical and legal conduct of AI systems and processes, in line with organisational and regulatory requirements.",
+      "options": []
+    },
+    {
+      "text": "Investigate and devise the most efficient and effective architectures, to enable and maximise the use and impact of AI systems and solutions for the organisation.",
+      "options": []
+    },
+    {
+      "text": "Develop innovative approaches to tackle known business problems that previously did not have a feasible solution within the constraints of a specific business context.",
+      "options": []
+    },
+    {
+      "text": "Initiate and design scalable batch/real-time analytical solutions to business problems leveraging AI and related technologies such as, data science, machine learning and statistics and related technologies.",
+      "options": []
+    },
+    {
+      "text": "Enhance awareness of the wider application of AI tools and technologies across the business so that opportunities for its use can be identified",
+      "options": []
+    },
+    {
+      "text": "Develop and architect new robust data sourcing and processing systems to serve the organisation.",
+      "options": []
+    },
+    {
+      "text": "Design technical roadmaps for data life-cycles ensuring appropriate support and business processes are in place.",
+      "options": []
+    },
+    {
+      "text": "Create and optimise efficient mechanisms for accessing and analysing datasets that are too large, too complex, too varied or too fast, that render traditional approaches and techniques unsuitable or unfeasible, in order to deliver business outcomes",
+      "options": []
+    },
+    {
+      "text": "Identify best practice in AI data systems, data structures, data architecture and data warehousing technologies and provide technical oversight in order to meet business objectives.",
+      "options": []
+    },
+    {
+      "text": "Assess risks/limitations and quantify biases associated with applications of AI within given business contexts.",
+      "options": []
+    },
+    {
+      "text": "Provide technical authority for the business regarding emerging opportunities for AI.",
+      "options": []
+    },
+    {
+      "text": "Practice continuous self-learning to keep up to date with technological developments to enhance relevant skills and take responsibility for own professional development",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How to use AI and machine learning methodologies such as data-mining, supervised/unsupervised machine learning, natural language processing, machine vision to meet business objectives",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to apply modern data storage solutions, processing technologies and machine learning methods to maximise the impact to the organisation by drawing conclusions from applied research",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How to apply advanced statistical and mathematical methods to commercial projects",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to extract data from systems and link data from multiple systems to meet business objectives",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to design and deploy effective techniques of data analysis and research to meet the needs of the business and customers",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How data products can be delivered to engage the customer, organise information or solve a business problem using a range of methodologies, including iterative and incremental development and project management approaches",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to solve problems and evaluate software solutions via analysis of test data and results from research, feasibility, acceptance and usability testing",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How to interpret organisational policies, standards and guidelines in relation to AI and data",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The current or future legal, ethical, professional and regulatory frameworks which affect the development, launch and ongoing delivery and iteration of data products and services.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How own role fits with, and supports, organisational strategy and objectives",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The roles and impact of AI, data science and data engineering in industry and society",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The wider social context of AI, data science and related technologies, to assess business impact of current ethical issues such as workplace automation and misuse of data",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to identify the compromises and trade-offs which must be made when translating theory into practice in the workplace",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The business value of a data product that can deliver the solution in line with business needs, quality standards and timescales",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The engineering principles used (general and software) to investigate and manage the design, development and deployment of new data products within the business",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Understand high-performance computer architectures and how to make effective use of these",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to identify current industry trends across AI and data science and how to apply these",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The programming languages and techniques applicable to data engineering",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The principles and properties behind statistical and machine learning methods",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How to collect, store, analyse and visualise data",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How AI and data science techniques support and enhance the work of other members of the team",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The relationship between mathematical principles and core techniques in AI and data science within the organisational context",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The use of different performance and accuracy metrics for model validation in AI projects",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Sources of error and bias, including how they may be affected by choice of dataset and methodologies applied",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Programming languages and modern machine learning libraries for commercially beneficial scientific analysis and simulation",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The scientific method and its application in research and business contexts, including experiment design and hypothesis testing",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The engineering principles used (general and software) to create new instruments and applications for data collection",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to communicate concepts and present in a manner appropriate to diverse audiences, adapting communication techniques accordingly",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The need for accessibility for all users and diversity of user needs",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Use applied research and data modelling to design and refine the database & storage architectures to deliver secure, stable and scalable data products to the business",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Independently analyse test data, interpret results and evaluate the suitability of proposed solutions, considering current and future business requirements",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically evaluate arguments, assumptions, abstract concepts and data (that may be incomplete), to make recommendations and to enable a business solution or range of solutions to be achieved",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Communicate concepts and present in a manner appropriate to diverse audiences, adapting communication techniques accordingly",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Manage expectations and present user research insight, proposed solutions and/or test findings to clients and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Provide direction and technical guidance for the business with regard to AI and data science opportunities",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Work autonomously and interact effectively within wide, multidisciplinary teams",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Coordinate, negotiate with and manage expectations of diverse stakeholders suppliers with conflicting priorities, interests and timescales",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Manipulate, analyse and visualise complex datasets",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Select datasets and methodologies most appropriate to the business problem",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply aspects of advanced maths and statistics relevant to AI and data science that deliver business outcomes",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Consider the associated regulatory, legal, ethical and governance issues when evaluating choices at each stage of the data process",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify appropriate resources and architectures for solving a computational problem within the workplace",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Work collaboratively with software engineers to ensure suitable testing and documentation processes are implemented.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop, build and maintain the services and platforms that deliver AI and data science",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Define requirements for, and supervise implementation of, and use data management infrastructure, including enterprise, private and public cloud resources and services",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Consistently implement data curation and data quality controls",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Develop tools that visualise data systems and structures for monitoring and performance",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Use scalable infrastructures, high performance networks, infrastructure and services management and operation to generate effective business solutions.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Design efficient algorithms for accessing and analysing large amounts of data, including Application Programming Interfaces (API) to different databases and data sets",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify and quantify different kinds of uncertainty in the outputs of data collection, experiments and analyses",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply scientific methods in a systematic process through experimental design, exploratory data analysis and hypothesis testing to facilitate business decision making",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Disseminate AI and data science practices across departments and in industry, promoting professional development and use of best practice",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Apply research methodology and project management techniques appropriate to the organisation and products",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Select and use programming languages and tools, and follow appropriate software development practices",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Select and apply the most effective/appropriate AI and data science techniques to solve complex business problems",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Analyse information, frame questions and conduct discussions with subject matter experts and assess existing data to scope new AI and data science requirements",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Undertakes independent, impartial decision-making respecting the opinions and views of others in complex, unpredictable and changing circumstances",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "A strong work ethic and commitment in order to meet the standards required.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Reliable, objective and capable of independent and team working",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Acts with integrity with respect to ethical, legal and regulatory ensuring the protection of personal data, safety and security",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Initiative and personal responsibility to overcome challenges and take ownership for business solutions",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Commitment to continuous professional development; maintaining their knowledge and skills in relation to AI developments that influence their work",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Is comfortable and confident interacting with people from technical and non-technical backgrounds. Presents data and conclusions in a truthful and appropriate manner",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Participates and shares best practice in their organisation, and the wider community around all aspects of AI data science",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Maintains awareness of trends and innovations in the subject area, utilising a range of academic literature, online sources, community interaction, conference attendance and other methods which can deliver business value",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0763-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3685/st0763_artificial-intelligence-ai-data-specialist_l7_ap-for-publication_qm.pdf",
+  "updated": "2026-10-09"
+}

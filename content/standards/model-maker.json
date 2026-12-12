@@ -1,0 +1,394 @@
+{
+  "reference": "ST1371",
+  "slug": "model-maker",
+  "title": "Model maker",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Creative and design",
+  "overview": "Design, fabricate and assemble models of all scales, styles and complexities – from prototypes to finished products, for use across a range of industries including architectural and building, product design, engineering, museums and exhibitions, film, TV, video games and digital media, props and costumes, advertising and sculpture",
+  "summary": "This occupation is found in the creative and design sector, across a range of industries including architectural and building, product design, engineering, museums and exhibitions, film, TV, video games and digital media, props and costumes, advertising and sculpture. Employers vary in size from micro to large. The broad purpose of the occupation is to design, fabricate and assemble models of all scales, styles and complexities – from prototypes to finished products. \n\nThe broad purpose of the occupation is to design, fabricate and assemble models of all scales, styles and complexities and to manage these processes. This can entail working in workshops, studios, film sets and on location, in dedicated workshops or integrated within design office environments. Model makers will be working with machinery according to health and safety procedures. \n\nIn their daily work, an employee in this occupation interacts with stakeholders such as clients, project managers, designers, workshop managers, suppliers, external contractors, team leaders and supervisors, colleagues and other members of the team. They also may be working autonomously depending upon the business and project involved. Model makers may also interact with external contractors (e.g. metal fabrication, 3D printing) and industry suppliers (e.g. materials, electronics, adhesives). \n\nAn employee in this occupation will be responsible for working to briefs and specifications and meeting agreed quality within defined budgets in accordance with professional industry standards. Model makers will often need to be versatile and demonstrate curiosity in meeting the brief, adapting to changing objectives throughout the process. They may also be responsible for various workshop duties. They will also be responsible for maintaining a tidy workspace and other various workshop duties (e.g. maintenance, stocktaking, ordering). Responsibilities include safe use of associated machinery, to be able to design and draw in suitable CAD programmes, to acquire craftsmanship skills in producing professional models for reviews, client presentations and exhibitions. This position is responsible for producing high-quality models, prototypes and mock-ups and being involved in the preparation of exhibitions, presentation material and, where applicable, mass production. There will be a requirement to be able to work independently and as a part of an effective team. The position requires a high degree of responsibility, discretion and confidentiality.",
+  "durationMonths": 36,
+  "maxFunding": 26000,
+  "assessmentMonths": 2,
+  "jobTitles": [
+    "3d model maker",
+    "Architectural model maker",
+    "Maker",
+    "Model maker",
+    "Product designer"
+  ],
+  "keywords": [
+    "model maker",
+    "architectural models",
+    "props",
+    "design",
+    "digital media",
+    "prototypes"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Analyse and quickly decipher information required to contribute to the design and fabrication of models across projects to deadline.",
+      "options": []
+    },
+    {
+      "text": "Undertake designs for physical models, defining appropriate resources and methods for relevant stages of the model-making process.",
+      "options": []
+    },
+    {
+      "text": "Fabricate models to a high level of quality and accuracy.",
+      "options": []
+    },
+    {
+      "text": "Select and use the necessary workshop tools, machinery and power equipment for the management and completion of projects.",
+      "options": []
+    },
+    {
+      "text": "Contribute to and facilitate the efficient handling of models, machinery and materials in compliance with workplace health and safety requirements.",
+      "options": []
+    },
+    {
+      "text": "Manage small- to medium-sized projects to meet competing deadlines in a creative environment.",
+      "options": []
+    },
+    {
+      "text": "Undertake relevant administrative tasks to manage projects in the workplace and ensure confidentiality.",
+      "options": []
+    },
+    {
+      "text": "Target engagement to influence, collaborate and communicate with colleagues and external stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Maintain up-to-date knowledge and understanding about model making as a creative craft through continuous improvement to meet industry and client needs.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Scale, proportion, level of detail and how these relate to the model’s purpose.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Research, analysis and evaluation approaches and methods.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Paints, adhesives, finishes, materials and processes used throughout the model making lifecycle, their tolerances, industry standard sizes and their possible alternatives (for example, moulding, casting, laser cutting).",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The impacts of paints, adhesives, finishes, materials and processes on sustainability.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Techniques and processes for the application of materials and how different materials react when being machined, heated, glued and painted.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Methods of model design for all stages of the model making process including prototypes, working models and presentation models.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The various types, formats and uses of technical drawings and plans (including digital, hand, 2D, 3D, sketches), their version status (for example provisional, issued, superseded) and their application.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Types, formats and uses of colour charts and swatches (for example, RAL, Pantone) and sample books for materials (for example, acrylic, laminates, veneers).",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Uses and processes for 2D and 3D digital systems (for example, Rhino, AutoCAD, Adobe CS, CorelDRAW, Revit, SOLIDWORKS).",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Design and construction strategies and methods including hand-, machine-, and computer-controlled fabrication and finishing.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Capabilities, limitations and uses for hand tools (for example, chisels and planes, hammers and screwdrivers, hand saw, sanding and abrasive tools).",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Capabilities, limitations and uses of power tools (for example, drills, jigsaw, router, circular saw).",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Capabilities, limitations and uses of workshop machinery (for example, table saw, band saw, pillar drill, disc sander, sewing machine, moulding and casting facilities).",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Capabilities, limitations and uses of digital tools (for example, 3D printer, CNC, laser cutters).",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Capabilities, limitations and uses of support equipment (for example, scale rule, measuring instruments, jigs and clamps).",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Controls and techniques for creating various finishes, including colour mixing.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Workshop and production safety policies, equipment operation and safety control measures including PPE, manual handling, safe systems of work, risk assessments and COSSH assessments.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Substances that are hazardous to health in the workplace (for example, chemicals, dust and correct handling procedures for them).",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Project and budget management techniques: planning and prioritising tasks, monitoring, organising resources, managing stakeholders and risk management.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Organisational sources and processes for sourcing, gathering, sharing and recording information.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Methods and tools for resource planning and cost management.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Methods, tools and organisational requirements for managing data, protecting data and using information systems.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Methods, tools, sources and organisational requirements for ordering and transporting models and materials.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Team working principles and techniques.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Communication strategies for engaging with and presenting to technical and non-technical stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Equity, diversity and inclusion. Social inclusion practices. Reasonable adjustments to support accessibility (for example, impact on unconscious bias).",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Tools and methods for continuous professional development (for example, attending events and exhibitions for practitioners).",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify which model types, construction methods and tools will be needed for tasks throughout the building process, taking into consideration resources, time, type of materials, and the desired appearance and functionality of the model.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify paints, glues, materials and processes to fabricate models, utilising industry standard sizes and sustainable options where appropriate (for example, moulding, casting, laser cutting).",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Select materials taking into account whether they have already been or will eventually be painted, tinted, stained or left in their natural state.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Undertake designs for relevant stages of the model making process (for example, prototypes, working models and presentation models).",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Produce design drawings to scale, using colour and material references when appropriate, to convey overall design concept and finishes of a model.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Create and experiment with model samples to influence the final design of a built model.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Analyse technical drawings considering the varying scales, details and tolerances and costs needed for a physical model.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Select and use appropriate digital systems to develop designs (for example, Rhino, AutoCAD, Adobe CS, CorelDRAW, Revit, SOLIDWORKS).",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use paints, glues, materials and processes to fabricate models, utilising industry standard sizes and sustainable options where appropriate. (for example, moulding, casting, laser cutting)",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Cut, shape, mould, join, combine, sand and finish various materials, maintaining their form throughout the process, appropriate temperature and technique.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Assemble models and their components.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Select and use hand tools and machinery (for example, chisels and planes, hammers and screwdrivers, hand saw, sanding and abrasive tools).",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Select and use power tools (for example, drills, jigsaw, router, circular saw).",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Select and use workshop machinery (for example, table saw, band saw, pillar drill, disc sander, sewing machine, moulding and casting facilities).",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Select and use digital tools (for example, 3D printer, CNC, laser cutters).",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Select and use support equipment (for example, scale rule, measuring instruments, jigs and clamps).",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Produce finishes (for example, spray or painted finishes).",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Demonstrate compliance with workshop and production safety policies, equipment operation and safety control measures.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Work safely with chemicals and hazardous substances, using the correct controls (for example, dust or fume extraction), PPE, and storage (for example, the chemicals cupboard).",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Move, lift, unload and store equipment, models and materials safely.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Planning and prioritising tasks, monitoring and organising resources.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Prepare reports, drawings, specifications and other documentation to manage projects, undertaking version control as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Present and discuss project proposals, justifications, and conclusions to technical and non-technical stakeholders, using colour and material references.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Update and input project time and resource information on digital resource planning software.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Handle sensitive and confidential information.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Assess suitability and availability or materials through communication with colleagues, identifying possible alternatives for products that aren’t available if necessary.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Source the necessary approval from relevant parties (for example, internal stakeholders, photographic models, copyright holders) to facilitate appropriate information exchange throughout workflow.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Apply team working techniques to build effective working relationships with colleagues and internal and external stakeholders and to promote accessibility, diversity, and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Apply equity, diversity and inclusion principles in the workplace to model and promote good practice.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Critically reflect on their own work in relation to model making as a creative craft, undertaking research to maintain up-to-date industry knowledge (for example, attending industry events).",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Undertake reviews of personal and professional development needs. Plan development activity to meet personal and organisational objectives. Carry out and record planned and unplanned CPD activities.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Attention to detail and diligence at all stages of the design and fabrication processes.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Responsibility, tidiness, and conscientiousness, demonstrating respect for the proper use of tools and machinery in accordance with workplace ethics and culture, health and safety and sustainability objectives.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Flexibility, resilience, and self-awareness in prioritising tasks to ensure efficient task and time management.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Curiosity, intellectual enquiry and creativity, with an enthusiasm for problem-solving and innovative industry practice.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Honesty, respect and reliability when working with others.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1371-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1371-v1-0?view=epa",
+  "updated": "2024-07-23"
+}

@@ -1,0 +1,535 @@
+{
+  "reference": "ST0637",
+  "slug": "packaging-professional",
+  "title": "Packaging professional",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "",
+  "summary": "Packaging professionals are employed across industry in a range of sectors including automotive, food and drink, medical supplies, pet care, pharmaceutical, and retail. They also work in companies supplying packaging related services. This includes packaging converters, material manufacturers and design agencies. \n\nPackaging encloses or protects products for transport, storage, sale, and use. Packaging professionals work covers the packaging life cycle from concept design, prototyping and testing, through to production management, performance monitoring, and continuous improvement. Key to the role is identifying solutions that improve sustainable practice. They may work on projects by themselves or as part of a team.\n\nIn their daily work, an employee in this occupation interacts with a range of different teams, functions, and stakeholders. This includes consumer insights, customers, engineering, finance, legal, logistics, marketing, material and equipment suppliers, procurement, product development, production, quality, and sales. They also have contact with external regulators and organisations such as WRAP (Waste and Resources Action Programme).\n\nThey must deliver functional and feasible packaging solutions to meet the brief. They must take account of technical, operational, and practical limitations including timescales and budgets. Solutions must be regulatory compliant, accessible, inclusive and in line with company policy, procedures, and requirements. They must adhere to ethical principles and the UN sustainability development goals.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Packaging technologist",
+    "Packaging designer",
+    "Packaging development manager",
+    "Packaging innovation technologist",
+    "Packaging manufacturing lead or manager",
+    "Packaging operations manager",
+    "Packaging professional",
+    "Packaging project manager",
+    "Packaging specialist",
+    "Packaging technical sales",
+    "Senior packaging technologist"
+  ],
+  "keywords": [
+    "Packaging professional",
+    "Degree Apprenticeship",
+    "packaging operations",
+    "manufacturing",
+    "operational"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Materials, Minerals and Mining",
+      "level": "Accredited Packaging Professional"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Conceptualise and develop new packaging products and features in response to briefs, requirements, and trends.",
+      "options": []
+    },
+    {
+      "text": "Produce and assess prototypes for materials, formats, designs, functionality, and cost.",
+      "options": []
+    },
+    {
+      "text": "Design and run or support trials to check packaging for suitability and performance under various conditions.",
+      "options": []
+    },
+    {
+      "text": "Develop and manage packaging specifications.",
+      "options": []
+    },
+    {
+      "text": "Conduct or support supplier technical evaluation, selection, and negotiation.",
+      "options": []
+    },
+    {
+      "text": "Monitor and review on-going packaging performance through the product life cycle.",
+      "options": []
+    },
+    {
+      "text": "Identify opportunities for continuous improvement or innovation to stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Identify solutions that improve sustainability.",
+      "options": []
+    },
+    {
+      "text": "Manage relationships with stakeholders, functions, and teams.",
+      "options": []
+    },
+    {
+      "text": "Manage projects.",
+      "options": []
+    },
+    {
+      "text": "Manage or lead packaging development or packaging manufacturing teams.",
+      "options": []
+    },
+    {
+      "text": "Provide packaging technical support to others. For example, internal colleagues, customers, and suppliers.",
+      "options": []
+    },
+    {
+      "text": "Maintain expert knowledge through continuous professional development.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Packaging, purpose and function: information, containment, protection, product promotion and preservation.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Legislative and regulatory requirements of packaging: environmental, social, and economical sustainability.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Packaging materials: wood, fibreboard, glass, plastics, polymer, metals, composite, and composite materials; their properties and application.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Material performance testing requirements and methods.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Finished pack performance testing requirements and methods.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Customer and consumer requirements through the packaging lifecycle.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Consumer testing requirements and methods.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The interactions between machine, process, materials, and product.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "New and emerging materials and their potential applications at scale.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Conversion technologies: processing raw materials to end packaging, manufacturing challenges and their solutions - moulding, forming, printing, cutting, laminating, folding, and gluing.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Filling, packing and labelling processes and systems: form, fill, seal, and collate.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Project management tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Financial considerations: budgeting, costing, profit and loss.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Supplier management: specifications, contractual agreements, procurement, standards for approving suppliers (ethical, quality and compliance certifications), methods of ensuring operational compliance (key performance indicators, scorecards).",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The role of quality assurance and control in packaging; the types of quality checks undertaken throughout the lifecycle.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Packaging legislation and standards: security and anti-tampering, packaging essential requirements, dangerous goods, packaging waste, good manufacturing practice, and logistic standards. Impact of product specific legislation. Labelling requirements.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Health and safety considerations. Health and safety regulations: Health and safety management and Health and safety at work. Risk assessment and safe systems of work.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Research and enquiry techniques: primary and secondary research, quantitative and qualitative, validity and bias.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Principles of marketing as it relates to packaging: 4 P’s: place, price, product, and promotion.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Written communication styles and techniques.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Verbal communication styles and techniques.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Digital systems, software, and tools used by packaging professionals, GDPR and cyber security.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Packaging documentation: specifications, technical drawings, protocols, and reports.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Digital connectivity and smart packaging. Impact of artificial intelligence (AI) on packaging.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Packaging categories: primary, secondary, and tertiary.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The principles of packaging design: functional and inclusive design.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Graphics in packaging: artwork creation and reprographics, and colour management.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Printing and decorative technologies and their applications.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Ethical principles and the UN sustainability development goals: environmental, social, and governance (ESG).",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The potential impact of packaging on sustainable development and strategies to reduce its impact: reduce, reuse, recycle, recover, resource consumption, and carbon emissions.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Environmental impact measurement techniques.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Design for sustainability; design for recycle and recovery, cradle to grave principles.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Levers for influencing packaging sustainability; life cycle assessment, customer strategies, and impact of non-government and industry organisations.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Packaging environmental compliance requirements, trends, and impact on practice.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Principles of equity, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Packing development and emerging technologies.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Value chain analysis and the principles of continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Fault finding and problem-solving techniques.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The innovation process. Innovation development techniques. Innovation funding and incentives. Legal implications.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Characteristics of effective teams. Coaching and mentoring techniques.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The principles of interpersonal skills: influencing, negotiation and dealing with difficult situations.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The principles of knowledge sharing, coaching and mentoring.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Planned and unplanned CPD and recording methods.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Packaging supply chain requirements: logistics, storage, transportation, and conditions required for packaging components and finished goods.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Packaging line design and the concept of production efficiency.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Material waste management though the product and supply chain life cycle.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The principles of a circular economy and use of circular economy models.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Generate packaging concepts and ideas.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Collect, analyse and use technical packaging data.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Apply procedures for physical measurement and testing of materials and packaging.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Plan and lead on selecting procedures, and methods for packaging tasks. For example, line trials.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply project management tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identify costs and create a draft budget for sign-off.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Identify and apply quality and performance standards. For example, internal, product quality, transit safety, and food safety.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply safe systems of work.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Carry out risk identification, assessment, and management.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify and manage factors affecting project implementation.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Use techniques and tools for prototyping, for example process or product development.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply principles of marketing to evaluate and select ideas.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Apply research an enquiry techniques. For example, market research, consumer testing, desktop research, academic and literature research.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Communicate written content and prepare technical information. For example, draft and final specifications, purchase agreements, contracts, and technical reports.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Apply communication techniques to inform technical and non-technical colleagues and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Prepare and deliver presentations.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use digital systems, software and tools. For example, computer aided engineering, business management systems, and palletisation software.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Assess environmental, social, and economical sustainability factors. For example, life-cycle analysis.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Identify and apply environmental sustainability regulations, standards, and guidance.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Apply and promote policies and practices to support equity, diversity, and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply critical thinking and problem-solving techniques.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply continuous improvement techniques.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Monitor and evaluate individual and team performance.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Provide advice and guidance to others.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Agree objectives with individuals and teams.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Apply knowledge sharing, coaching and mentoring techniques.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Build and maintain collaborative working relationships.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Use negotiation and influencing techniques with colleagues or stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Share and evaluate feedback on individual and team performance.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Develop and extend professional knowledge.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Take responsibility for own and others health, safety, and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Positive role model for the packaging profession.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Prioritise and promote environmental, social, and economically sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Contributes to equity, diversity, and inclusivity in the workplace.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Adaptable, flexible, and resilient in challenging or changing environments.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Collaborate with others for example, within teams, across disciplines, and external stakeholders, promoting inclusion.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Take responsibility for the quality of work and enable others to work to high standards. For example, proactive, decisive, self-reliant, and motivated.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Committed to self-development, decisive, self-reliant, and motivated.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0637-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0637-v1-1?view=epa",
+  "updated": "2025-06-20"
+}

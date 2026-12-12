@@ -1,0 +1,433 @@
+{
+  "reference": "ST1398",
+  "slug": "machine-learning-engineer",
+  "title": "Machine learning engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Digital",
+  "overview": "The ML Engineer gathers data from different sources to design, build, deploy and validate machine learning and or artificial intelligence solutions.",
+  "summary": "This occupation is found in a wide range of public and private sector organisations who increasingly work with machine learning (ML) systems and AI automation that can serve all industries and sectors such as agriculture, environmental and animal care, business and administration, care services, catering and hospitality, construction and the built environment, creative & design, digital, education, engineering & manufacturing, health and science, legal, finance and accounting, protective services, sales, marketing and procurement, transport and logistics.\n\nML Engineers gather data from different sources to design, build, deploy and validate machine learning and or artificial intelligence solutions. They ensure that data is sourced responsibly and analysed to a high standard, aligning the use of ML solutions with the organisations business goals. They build ML models in an innovative, safe and sustainable way, selecting features that will help the model learn effectively by using the right algorithm for the task. Once the ML model is trained, they evaluate its performance and deploy it into the live environment. They streamline the process of taking ML models into production, and then maintain and monitor them. Continuous monitoring is essential to maintain the ML models accuracy. They manage the lifecycle of ML systems & models from initial deployment, to testing and updating of the next iteration, using industry best practice and frameworks to ensure fast, simple and reliable ML pipelines. They would identify as AI professionals, conversant in operating in settings of technical complexity and uncertainty. They can interface effectively across the organisation to communicate the correctness of their engineered technical solutions.\n\nA ML engineer will work with a variety of professionals who work together to facilitate the successful development, deployment and adoption of ML systems and models, working with minimal supervision, ensuring they are meeting deadlines and interacting with Data Scientists for analytical guidance, Data Engineers for data preparation, Software Engineers for integration, Product Managers for product strategy, QA Engineers for testing, DevOps Engineers for deployment, UI/UX Designers for user interface design, Business Analysts for requirement analysis and stakeholders or clients for feedback and updates. They typically report to either the Senior ML Operations Engineer, Product Manager ML, AI Specialist, AI Engineering Manager or Client. \n\nA ML engineer will provide clear technical support communicating complex information to stakeholders and across the organisation inputting into systems documentation, with details around risks and potential mitigation actions in line with the correct organisational standards. They are responsible for meeting quality requirements and working in accordance with health and safety and environmental considerations. They will work according to organisational procedures and policies, to maintain security and compliance and be responsible for ensuring compliance with data governance, ethics, environmental, sustainability and security policies.",
+  "durationMonths": 24,
+  "maxFunding": 22000,
+  "assessmentMonths": 4,
+  "jobTitles": [
+    "AI engineer",
+    "Big data engineer",
+    "Machine learning engineer",
+    "Machine learning operations engineer"
+  ],
+  "keywords": [
+    "digital",
+    "machine learning",
+    "artificial intelligence",
+    "data",
+    "design",
+    "analysis"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "BCS, The Chartered Institute for IT",
+      "level": "Advanced RITTech"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Ensure that machine learning and artificial intelligence engineered solutions are implemented in a safe, trusted and responsible manner.",
+      "options": []
+    },
+    {
+      "text": "Plan the engineering development of machine learning applications and frameworks.",
+      "options": []
+    },
+    {
+      "text": "Develop, test, stage and build in a pre-production environment, prototyping machine learning products and solutions including experiment and tracking.",
+      "options": []
+    },
+    {
+      "text": "Monitor and support machine learning models through operational deployment in the live environment.",
+      "options": []
+    },
+    {
+      "text": "Monitor the operating resource implications of machine learning systems within the agreed parameters for the service. Develop scalable and environmentally sustainable systems.",
+      "options": []
+    },
+    {
+      "text": "Deliver responsive technical engineering support services; to mitigate operational impact whilst ensuring business continuity.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain collaborative stakeholder relationships to ensure buy-in; and provide development updates and auditable records of project and stakeholder expectations at each decision point. Stakeholders can include clients, senior members of staff, Senior ML Operations Engineer, Product Manager, ML and or AI Specialist or AI Engineering Manager.",
+      "options": []
+    },
+    {
+      "text": "Ensure compliance with data governance, ethics and cyber security.",
+      "options": []
+    },
+    {
+      "text": "Keep up to date with technological engineering developments in machine learning data science, data engineering and artificial intelligence to advance own skills and knowledge.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The purpose, methodologies and applications for ML AI solutions such as Machine Learning, Computer (Machine) Vision, batched learning systems, Robotics, Generative Transformer Models and Natural & Large Language Processing (NLP and LLMs) Models.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The stages of the machine learning lifecycle. Including establishing the model objectives, data preparation, building and training the model, ML problem framing, testing and evaluating the model using the preferred framework, deploying the modelling and monitoring, maintaining and updating the model using process frameworks such as Quality Assurance and either online, continuous (CLS) or batched learning systems.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Vulnerabilities related to confidentiality, authentication, non-repudiation, service integrity, network security, planned or unplanned adversarial danger, threat or attack, host OS security, physical security and the implications and preventative mitigations for these at all stages of the machine learning lifecycle.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Project Management methodologies and techniques for machine learning activities such as CRISP-ML Cross Industry Standard Process.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Differences and applications of machine learning methods, and models such as: supervised learning; semi supervised learning; unsupervised learning; natural language processing ; reinforcement learning; ensemble learning; predictive using tools for experiment tracking, orchestration, versioning, deployment and monitoring.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The risks that might occur for example bias, security, quality or over fitting in the product lifecycle during building, testing and through to deployment of ML models in the live environment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to identify and select the performance metrics of the proposed model in the context of the business need.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The processes used to identify variables and features that can impact stability of model performance during testing and when applying changes to existing models in the live environment.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of feature engineering, selection and pre-processing in effective machine learning.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Machine learning implementation principles for data engineering solutions including quality, security, efficiency, validity, training, testing and tuning.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How machine learning methods are applied to maximise the impact to the organisation.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Deployment approaches for new data pipelines and automated processes.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Data and information security standards, ethical practices, policies and procedures relevant to data management activities such as data lineage, data retention and metadata management.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Change management processes for ML solutions; recording and logging change using appropriate tools and documentation.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The implications of data types ( for example variety, quality, formats) on security, scalability, governance for ML and or AI infrastructure, and cost of local, remote or distributed solutions such as cloud and other SaaS and PasS ML/AI providers.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to use programming languages, integrated development environments and modern machine learning libraries.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles for engineering environmentally sustainable ML solutions, that support organisational strategies and objectives for environmental sustainability.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The relationship between mathematical principles and core techniques in machine learning and data science within the organisational context.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How to solve problems and evaluate software solutions via analysis of test data including synthetic data and results from research, feasibility, acceptance and usability testing.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Sources of error and algorithmic bias, including how they may be affected by choice of dataset and methodologies applied using practices such as Explicability and Explainable AI (XAI).",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The methods and techniques used to communicate concepts and messages to meet the needs of the audience, adapting communication techniques accordingly.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Approaches and strategies to stakeholder engagement including engagement with the end user",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "How machine learning and data science techniques support and enhance the work of other members of the team.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Concepts of data governance, including regulatory requirements, data privacy, security, trustworthiness and quality control.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Legislation, regulation, governance and guidance assurance frameworks for example AREA or SAFE D and their application to the safe interoperable use of data, machine learning and artificial intelligence.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The ethical aspects associated with the use and collation of data and machine learning models.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "What the cyber security culture in an organisation is, and how it may contribute to security risk.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to identify trends and emerging technologies to ensure knowledge is up to date with new developments in machine learning and AI such as AI embedded within tooling.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "How own role supports ML solutions in accordance with organisational strategies, business requirements, Corporate Governance Principles, Social Corporate Responsibilities, legal regulations and Ethical Practices.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "AI based approaches, including those provided by third-party vendors’ (Application Programming Interfaces), into existing and new processes.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Software development best practices; for example, software testing, version control, continuous integration and continuous delivery.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Assess vulnerabilities of the proposed design, to ensure that security considerations are built in from inception and throughout the development process.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Translate business needs and technical problems to scope machine learning engineering solutions.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Select and engineer data sets, algorithms and modelling techniques required to develop the machine learning solution.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply methodologies and project management techniques for the machine learning activities.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Create and deploy models to produce machine learning solutions.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Document the creation, operation and lifecycle management of assets during the model lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Apply techniques for output model testing and tuning to assess accuracy, fit, validity and robustness.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Assess system vulnerabilities and mitigate the threats or risks to assets, data and cyber security.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Refine or re-engineer the model to improve solution performance.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Apply techniques for monitoring models in the live environment to check they remain fit for purpose and stable.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Consider the associated regulatory, legal, ethical and governance issues when evaluating choices at each stage of the data process.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply machine learning and data science techniques to solve complex business problems.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Track and test continual learning models.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Analyse test data, interpret results and evaluate the suitability of proposed solutions both new and inherited models, considering current and future business requirements.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify, consider and advocate for ML solutions to deliver an environmental and operational sustainable outcome.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Transition prototypes into the live environment.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Complete audit activities in compliance with policies, governance, industry regulation and standards.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Consider the risks with using digital and physical supply chains.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Ensure the model capacity is scaled in proportion to the operating requirements.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Support the evaluation and validation of machine learning models and statistical evidence to minimise algorithmic bias being introduced.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Monitor data curation and data quality controls including for synthetic data.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Identify and select the machine learning or artificial intelligence platform architecture and specific hardware, to contribute to solving a computational problem using allocated resources.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Identify and embed changes in work to deliver sustainable outcomes.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Monitor model data drift, using performance metrics to ensure systems are robust when moving outside of their domain of applicability.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Develop a process to decommission assets in line with policy and procedures. Manage current and legacy models in line with industry approaches.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Undertake independent, impartial decision-making respecting the opinions and views of others in complex, unpredictable and changing circumstances.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Coordinate, negotiate with and manage expectations of diverse stakeholders suppliers and multi-disciplinary teams with conflicting priorities, interests and timescales.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Produce and maintain technical documentation explaining the data product, that meets organisational, technical and non-technical user requirements, retaining critical information.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Create and disseminate reports, presentations and other documentation that details the model development to confirm stakeholder approval for handover to implementation.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Comply with equality, diversity, and inclusion policies and procedures in the workplace.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Horizon scan to identify new technological developments that offer increased performance of data products.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Apply Machine Learning principles and standards such as, organisational policies, procedures or professional body requirements.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Integrate AI-based approaches, including those provided by third-party vendors’ Application Programming Interfaces, into existing and new processes.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Proactive identification of the potential for automation for example through AI solutions embedded within tooling.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Uses initiative and innovation concerning new and emerging technologies through self directed learning and horizon scanning.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Takes personal responsibility and prioritises sustainable outcomes in how they carry out the duties of their role.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Acts inclusively when collaborating with people from technical and non-technical backgrounds. Contributing to knowledge sharing, management and empowerment across the broader team.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Acts with integrity, giving due regard to legal, ethical and regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Operates in settings of technical complexity and uncertainty.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-v1-0?view=epa",
+  "updated": "2026-06-09"
+}

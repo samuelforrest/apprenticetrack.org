@@ -1,0 +1,237 @@
+{
+  "reference": "ST0556",
+  "slug": "improvement-leader",
+  "title": "Improvement leader",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "Developing improvement strategies and providing leadership in improvement for a business.",
+  "summary": "Improvement Leaders are responsible for developing improvement strategy, providing leadership in improvement for the business and for coaching and supporting Improvement Specialists in advanced analysis. The Improvement Leader typically reports to Board members or Heads of Department and manages (directly and/or matrix) a team of Improvement Specialists, who deploy the strategy, and lead improvement projects. They work closely with all functions of the business to support the setting and achievement of business goals, often accountable for Improvement activities within the largest-scale and highest priority programmes of work. For example, they may develop top-level Value Stream Maps to identify improvement opportunities that are then scoped into projects to be delivered by Improvement Specialists or they may design new products/processes/services. The role is typically office-based but involves working wherever their improvement activities are focussed for example they could be working on the shop floor or at customer/supplier premises.",
+  "durationMonths": 18,
+  "maxFunding": 15000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Lean Master",
+    "Senior Lean Leader",
+    "Senior Navigator",
+    "Lean Six Sigma Master Black Belt",
+    "Senior Consultant",
+    "Environmental Health and Safety Leader",
+    "Logistics / Supply Chain Manager",
+    "Change / Transformation Leader",
+    "Senior improvment consultation",
+    "Senior sustinability improvement consultant",
+    "Logistics / Supply chain manage and change / transformation improvement leader",
+    "Senior improvement consultation",
+    "Senior sustainability improvement consultant"
+  ],
+  "keywords": [
+    "Improvement Leader",
+    "business",
+    "management",
+    "leader",
+    "strategy",
+    "policy",
+    "coaching",
+    "business management"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Strategy development: Policy deployment principles and Hoshin Kanri Porter’s 5 forces, Strengths Weaknesses Opportunities Threats (SWOT)/Political Economic Social Technological Legal Economic (PESTLE), Ansoff’s growth matrix, Boston Consulting Group growth share matrix, GE-McKinsey matrix",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Business benefits: Net present value, activity based costing",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Team formation & leadership: Team types and constraints, dysfunctional teams, emotional intelligence, Neuro-linguistic programming techniques, reinforcement strategies",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Self-development: Latest thinking in Continuous Improvement and Operational Excellence",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Presentation and reporting: Single page reporting – A3 thinking",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Project selection and scoping: Business performance metrics",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Measurement systems: Audit Measurement System",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Data analysis – statistical methods: Regression (multiple & binary logistic), forecasting and queuing theory",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Experimentation and optimisation: Monte Carlo and Discrete Event simulation. Balanced and unbalanced designs, General Linear Model",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Strategic deployment of continuous improvement: Contribute to the business planning cycle and lead the development of improvement strategy. Analyse current state and identify opportunities. Develop deployment plans considering key enablers. Contribute to the development of an improvement culture. Maintain engagement through effective communication",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Business benefits: Identify, quantify and communicate financial and non-financial benefits",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Team formation and leadership: Use appropriate tools and techniques to identify, diagnose and resolve sources of under-performance and conflict within teams",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Capability Development: Design, source and evaluate learning interventions. Facilitate multi-functional workshops. Advise on selection of individuals for different levels of training",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Project management: Plan and manage an improvement programme with appropriate levels of governance. Apply processes for managing a portfolio of improvement projects including reporting, escalation, audit and risk management/mitigation",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Reviewing projects and coaching others: Provide guidance for structured project reviews. Conduct group coaching reviews. Identify, diagnose and resolve project performance issues",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Presentation and reporting: Critique own and others’ improvement reports/presentations",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Change management: Assess the effectiveness of change and identify opportunities to improve outcomes, guiding and supporting others to deliver results",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Principles and methods: Clearly communicate the importance of appropriate method-selection to others, and enable the organisation to make appropriate decisions through learning and tools",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Project selection and scoping: Establish guidelines for project identification and prioritisation. Assess effectiveness of identification and prioritisation processes and implement counter-measures to enhance outcomes. Engage leadership team to identify improvement opportunities",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Problem definition: Promote importance of evidence-driven problem definition in everyday work",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Voice of Customer(VOC): Coach others on the importance of understanding VOC. Identify ways that an organisation can improve customer insight through feedback loops to enable improvement activities to be focused appropriately",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Process mapping and analysis: Apply process thinking to identify opportunities to improve business and process performance and maintain ongoing process control",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Lean concepts and tools: Easily translate and communicate fundamental Lean concepts for application to a wide range of business functions. Assess the effectiveness of a Lean strategy and make recommendations for improving outcomes",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Data acquisition for analysis: Assess data acquisition conducted by others in terms of tool selection and application, conclusions and recommendations",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Statistics and graphical analysis: Assess and guide graphical and statistical analysis conducted by others in terms of tool selection and application, conclusions and recommendations. Communicate opportunities for robust application of basic data analysis methods and engage others to extend/embed the application of data-driven approaches. Investigate and evaluate measurement and analysis approaches which extend the capabilities of the organisation. Establish strategies for gathering and analysing life-cycle data",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Process capability and performance: Make recommendations on how an organisation can drive improvement through the selection of tools and metrics for process capability analysis",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Root cause analysis: Guide and coach others in planning to ensure efficiency of approach",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Experimentation, optimisation and simulation: Support the building of mathematical models and exploitation of these",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Identification & prioritisation: Develop a Creative Thinking strategy to support improvements",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Failure Mode Avoidance: Communicate the business case, aims, methods & key tools. Identify opportunities for application within product and project life cycles including Lean Design",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Data analysis – Statistical Process Control: Make recommendation on how an organisation can drive sustained improvement through the application of Statistical Process Control",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Benchmarking: Develop a benchmarking strategy to support an improvement programme",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Drive for results: Be a primary advocate for Improvement and Operational Excellence acting as a role model for others, focused on improving customer experience and delivering benefits",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Team Working: Actively seeks opportunities for improving team performance and coaches others to resolve under-performance issues",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Professionalism: Demonstrates personal resilience. Challenge, influence & engage seniors",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Strategic Thinking: Drives future thinking for themselves and others. Actively seeks out new ideas, opportunities methods and tools. Build a knowledge and best practice sharing network",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Safe Working: Recognises opportunities to improve safe working practices",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0556-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/6043/st0556_improvement_leader_l6_epa-plan_13042022.pdf",
+  "updated": "2026-09-09"
+}

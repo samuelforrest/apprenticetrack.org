@@ -57,6 +57,8 @@ const nextConfig: NextConfig = {
       ["/course", "/md/course"],
       ["/roles/:id", "/md/roles/:id"],
       ["/course/:slug", "/md/course/:slug"],
+      ["/courses", "/md/courses"],
+      ["/courses/:slug", "/md/courses/:slug"],
     ];
     return {
       beforeFiles: [
@@ -66,6 +68,8 @@ const nextConfig: NextConfig = {
         { source: "/course.md", destination: "/md/course" },
         { source: "/roles/:id.md", destination: "/md/roles/:id" },
         { source: "/course/:slug.md", destination: "/md/course/:slug" },
+        { source: "/courses.md", destination: "/md/courses" },
+        { source: "/courses/:slug.md", destination: "/md/courses/:slug" },
         ...pages.map(([source, destination]) => ({ source, destination, has: wantsMarkdown })),
       ],
       afterFiles: [],

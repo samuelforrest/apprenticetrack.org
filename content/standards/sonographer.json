@@ -1,0 +1,510 @@
+{
+  "reference": "ST0554",
+  "slug": "sonographer",
+  "title": "Sonographer",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Conducting diagnostic and screening ultrasound examinations.",
+  "summary": "This occupation is found in the health sector and includes the NHS and private healthcare providers working in hospitals and clinics.\n\nThe broad purpose of the occupation is to conduct diagnostic and screening ultrasound examinations. Ultrasound is the use of highly specialised scanning equipment to create echoes of high-frequency sound waves that can be bounced off body tissues. The echoes are then converted into an image called a sonogram. Ultrasound imaging allows an inside view of soft tissues and the body, to examine anatomy and identify problems. Sonographers perform and report a wide range of clinical ultrasound examinations within a defined area of practice. They undertake scans which may include but are not limited to cancer detection, women's health and pregnancy, abdominal, vascular and musculoskeletal examinations, although their individual scope of practice can be wide and varied. It requires extremely good hand-eye coordination, spatial awareness and excellent interpersonal skills.\n\nIn their daily work, an employee in this occupation interacts with patients, their carers, members of the public and a range of healthcare professionals, e.g. doctors, midwives, nurses and radiographers. The sonographer will be competent to practice independently in this discipline but will work as part of a wider clinical team. They are independent professional practitioners responsible for managing their own work and for a wide range of specialist ultrasound scanning equipment and resources. They typically report to advanced practitioners, and may supervise healthcare assistants and clinical support workers.",
+  "durationMonths": 36,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Sonographer"
+  ],
+  "keywords": [
+    "Sonographer",
+    "Degree",
+    "ultrasound",
+    "screening",
+    "diagnostic",
+    "nursing",
+    "medicine"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Society and College of Radiographers",
+      "level": "Sonographer"
+    },
+    {
+      "body": "British Medical Ultrasound Society",
+      "level": "Sonographer"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Work independently to plan, organise and prioritise ultrasound patient sessions, including evaluating patient notes and assessing their suitability to undergo the imaging procedure to ensure it is the right test, at the right time for that particular patient.",
+      "options": []
+    },
+    {
+      "text": "Maintain data protection, patient confidentiality, effectively use relevant IT systems and undertake accurate data entry, patient report writing and record keeping with attention to detail.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively with patients, their family and carers and the Multi-Disciplinary team",
+      "options": []
+    },
+    {
+      "text": "Confirm patient consent for a variety of ultrasound procedures as a practitioner and understand limitations of own role within the consent process.",
+      "options": []
+    },
+    {
+      "text": "Comply with statutory and local departmental ultrasound policies including health and safety policies such as infection control, incident reporting, safeguarding, complaint procedures and accurate record keeping of patient information relating to imaging.",
+      "options": []
+    },
+    {
+      "text": "Carry out the range of ultrasound examinations within your scope of practice, to acquire and interpret ultrasound images and produce patient reports.",
+      "options": []
+    },
+    {
+      "text": "Optimise image quality by adjusting ultrasound machine and controls in order to obtain high quality scans and accurate diagnoses.",
+      "options": []
+    },
+    {
+      "text": "Evaluate the quality of images according to the clinical criteria. Recognise normal, normal variants and abnormal image appearances in order to provide a report and to escalate urgent and unexpected findings in a timely manner.",
+      "options": []
+    },
+    {
+      "text": "Recognise and appropriately act upon the emotional and psychological needs of patients, colleagues, team and oneself due to the exposure to distressing and emotional situations.",
+      "options": []
+    },
+    {
+      "text": "Communicate and discuss complex and sensitive information with Sonography patients in an empathetic and professional manner, ensuring their needs are met during the scan.",
+      "options": []
+    },
+    {
+      "text": "Take professional accountability for own practice and adhere to departmental policies relevant to the role of a Sonographer.",
+      "options": []
+    },
+    {
+      "text": "Supervise assistant practitioners, healthcare support worker, students and other learner groups within imaging and non-imaging services, facilitating their development and training, as appropriate.",
+      "options": []
+    },
+    {
+      "text": "Practise autonomously, safely, and effectively within the scope of Sonography practice and within the legal and ethical boundaries of a Sonographer.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory way acting in the best interest of patients at all times and act as an advocate for patients and their families within the Imaging Multi-Disciplinary Team setting.",
+      "options": []
+    },
+    {
+      "text": "Contribute to patient management plan, seeking appropriate onward referral as required when findings are outside their scope of practice",
+      "options": []
+    },
+    {
+      "text": "Reflect on own Sonography practice and learning, and identify areas for personal development to maintain fitness to practice and to satisfy the requirements of relevant professional standards .",
+      "options": []
+    },
+    {
+      "text": "Develop procedures and changes to working practices or procedures for own work area, including research and audit of service delivery.",
+      "options": []
+    },
+    {
+      "text": "Assist in an agreed quality assurance programme including the regular inspection of ultrasound machines and ancillary equipment",
+      "options": []
+    },
+    {
+      "text": "Facilitate learning through delivering public health activities and education for patients and the general public",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Knowledge and understanding of the Society and College of Radiographers and British Medical Ultrasound Society (2017) Guidelines For Professional Ultrasound Practice, and national and local ultrasound policies.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Knowledge and understanding of the legislative and clinical governance frameworks associated with sonography and the political, social, and economic factors impacting on health and social care and ultrasound service delivery in the NHS, private and independent sectors.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Knowledge of the structure and function of the human body and how to relate these to normal, normal variants and abnormal ultrasound appearances and pathophysiology.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Knowledge of the signs and symptoms of disease and trauma that result in referral for ultrasound procedures, and the use of other diagnostic tests.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understanding of the limitations of own scope of practice, knowledge and skills, and when to seek advice or refer to another professional.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Knowledge of the procedure for obtaining consent and the implications of not obtaining consent, including the Society and College of Radiographer consent guidance documentation",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Knowledge and understanding of patient confidentiality, the responsibility to maintain it and understanding of the General Data Protection Regulation, including the need for accurate record keeping, in accordance with relevant legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Knowledge and understanding of how to modify and tailor own communication skills address factors such as age, capacity, learning ability and physical ability whilst performing ultrasound examinations and discussing outcomes to ensure the patient and people acting on their behalf understand the message you are conveying",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Knowledge and understanding of the physics and technology of ultrasound imaging and image generation, including the underlying scientific principles.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Knowledge and understanding of ultrasound equipment and its safe use and function in order to ensure that it is appropriate for purpose",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Knowledge and understanding of how to select, use and apply appropriate scientific and clinical terminology in all aspects of their professional practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Knowledge and understanding of how the risk-benefit philosophy applies to ultrasound safety, to protect both individual service users and the population.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Knowledge and understanding of the concepts and principles involved in the practice of ultrasound and ultrasound reporting, including clinical judgement, clinical decision making and when to escalate.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Knowledge and understanding of the importance of quality assurance, health and safety and patient centred care as they apply to the practice of ultrasound.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Knowledge and understanding of how to critically appraise current literature in order to support evidence based practice and research.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Knowledge and understanding of the impact of culture, equality and diversity on practice in order to practice in a non-discriminatory manner, maintaining patients dignity and rights.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Knowledge and understanding of patient /service user centred care in the context of their professional practice.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understanding of the importance of participation in training, supervision and mentoring.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Knowledge and understanding of appropriate supplementary procedures aligned to mandatory training including manual handling, data protection, confidentiality, infection control and disposal of bodily fluids.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Knowledge and understanding of medical ethics and mental capacity.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Knowledge and understanding of ergonomically sound practice to ensure own wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Knowledge and understanding of the need to monitor and evaluate the quality of practice and the value of contributing to the generation of data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Understand the importance of reflective practice, lifelong learning and continuing professional development within their own ultrasound practice and that of others.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Understand the need to build and sustain professional relationships as both an independent professional and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Understand the need to engage and empower service users and carers in planning and evaluating.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Understanding of the role of the sonographer in the promotion of health and health education in relation to healthy living and health screening for disease detection.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Understanding of the concept of leadership and its application to sonography practice.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Knowledge and understanding of the pharmacology of ultrasound contrast media and drugs used during diagnosis and treatment, the methods of drugs administration, and how to remove and re-apply dressings.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Understand cyber security in relation to ultrasound practice.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret, apply and reflect on professional codes of practice and legislation in order to deliver ultrasound examinations and take responsibility for own actions, exercising a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Receive and justify appropriateness of referrals, and advise other healthcare professionals about the relevance and application of ultrasound examinations to the service user’s needs.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use independent methods to establish and confirm service user identity and confirm patient consent prior to undertaking ultrasound procedures.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Assess patients clinical condition prior to, during and after ultrasound examinations, recognising changing signs, symptoms and progression of disease, and make appropriate decisions relating to ultrasound appearances and the immediate management of the patient",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use effective communication with the patient to determine their suitability for the procedure before and during their examination,.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Assess potential communication barriers and modify communication to ensure inclusivity and form relationships and rapport with all patients.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Acquire, interpret and report on the range of ultrasound examinations within their scope of practice with a high level of skill and accuracy.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Optimise the ultrasound machine and controls to perform a high quality scan.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use spatial awareness and psychomotor skills when manipulating the patient’s body to produce accurate ultrasound images.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Distinguish between normal and abnormal appearances evident during the ultrasound examination and on resultant ultrasound images, and document findings in a written report.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Critically evaluate the quality of ultrasound images for clinical manifestations and technical accuracy in relation to their diagnostic value.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Work both independently and in a multi-professional team.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use physical, graphical, verbal and electronic methods to collect and analyse information from a range of sources including service user’s clinical history, diagnostic images and reports, pathological tests and results.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Operate ultrasound equipment and related accessory equipment safely and accurately, and take appropriate action in the case of faulty functioning and operation.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply the risk-benefit philosophy to ultrasound safety considerations to protect both individual service users and the population.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Select and explain the rationale for examination and treatment techniques and immobilisation procedures appropriate to the service user’s physical and disease management requirements.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Take responsibility for reasoned decisions when performing a broad range of clinical, technical, managerial or scientific procedures and record appropriately.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Recognise verbal and non-verbal cues that indicate the patient may require emotional and psychological support.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Seek clinical supervision to ensure support whilst dealing with possibly distressing and difficult circumstances.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Seek advice from or refer to another professional when findings are outside your scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Initiate resolutions to ultrasound problems using a comprehensive range of cognitive and practical skills associated with ultrasound.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Manage risk and report concerns about safety, and be open when things go wrong.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Keep accurate records of own work and promote and protect the interests of patients, staff, and public.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Maintain and respect patient confidentiality while following local safeguarding policy and national guidelines.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Recognise and respond appropriately to situations where it is necessary to share information to safeguard ultrasound patients or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Provide patients or their advocates with the information necessary to enable them to make informed decisions, with regular reappraisal of their information needs, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Manage own workload and resources effectively and be able to practice accordingly.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Integrate theoretical and practical knowledge in order to solve problems.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Work within the limits of own knowledge and skills, delegate appropriately. Lead and manage in accordance with your level of responsibility.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Maintain and further develop your own skills and knowledge",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Ability to support and facilitate learning for others.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Contribute to the development, design, and implementation of clinical audit and service improvement initiatives and use evidence-based research and clinical trials outcomes to explore and develop own clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Work in partnership with service users, other professionals, support staff and others, and contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Reflect critically on practice and contemporary evidence that underpins ultrasound practice, and apply critical thinking and problem solving to professional decision making.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Apply findings from patient feedback audit and clinical trials to practice.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Apply conflict resolution strategies appropriately.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Keep accurate, comprehensive and comprehensible records and other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Reflect on and learn from clinical incidences and complaints, and share learning with peers.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Signpost patients and their families to the patient complaint process, support them and colleagues during incidences and the reporting process.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Use information and communication technologies appropriate to their practice.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Remove and re-apply dressings and supports appropriately and in a safe, effective and considerate manner.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Use basic life support techniques and be able to deal safely with clinical emergencies",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Behave with dignity, respecting an individual’s diversity, beliefs, culture, needs, and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show respect, empathy and the right to privacy for everyone in their work environment and have the courage to challenge areas of concern.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reliable, and consistent.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Show discretion, resilience and self-awareness.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Act with professionalism, honesty, integrity and respect in all interactions. Maintain good character as outlined in their professional code of conduct and not bring their profession or organisation into disrepute.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Demonstrate emotional intelligence, remaining calm in distressing and adverse situations.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0554-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3421/st0554_sonographer_l6_-assessment-plan-for-publication_160819.pdf",
+  "updated": "2026-09-03"
+}

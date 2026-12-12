@@ -1,0 +1,341 @@
+{
+  "reference": "ST1502",
+  "slug": "teacher-undergraduate",
+  "title": "Teacher - Undergraduate",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Education and early years",
+  "overview": "Educating young people to achieve the highest possible standards.",
+  "summary": "This occupation is found in a variety of settings where teaching is delivered to pupils between the ages of 3-19. This includes maintained schools, academies, specialist schools, faith schools, and private schools.\n\nA teacher’s primary role is to plan and deliver a high-quality curriculum to their pupils to promote good progress and outcomes. Teachers set high expectations which inspire and challenge pupils and manage behaviour effectively to ensure a safe learning environment. Teachers make accurate and productive use of assessment and adapt their teaching to respond to pupils’ needs. They will have strong subject knowledge and keep their teaching practice up to date through regular professional development.\n\nA teacher's day will look different depending on the type of school they work in and the subject they teach. Each school will have its own timetable and different responsibilities outside of teaching hours. In their daily work, a teacher interacts with children, young people, parents and carers. They will work with the senior leadership team in their school, led by a headteacher or head of school. They interact with teaching colleagues and pastoral and curriculum leads. They will also work closely with specialists such as the special educational needs coordinator and designated safeguarding leads.\n\nA teacher will be responsible for upholding the Teachers' Standards, which set the minimum requirements for teachers' practice and conduct. Teachers demonstrate consistently high standards of personal and professional conduct. They are responsible for safeguarding and must follow statutory guidance set out in 'Keeping Children Safe in Education'. This includes safeguarding pupils' wellbeing. Teachers are responsible for the pupils in their care. They typically report to a subject or year group coordinator in the first instance, with the headteacher having overall responsibility. Qualified teacher status (QTS) is a legal requirement to teach in maintained schools and is considered desirable for teachers in the majority of schools in England.",
+  "durationMonths": 45,
+  "maxFunding": 27000,
+  "assessmentMonths": 1,
+  "jobTitles": [
+    "Teacher"
+  ],
+  "keywords": [
+    "teacher",
+    "teaching",
+    "education",
+    "young people",
+    "lecturing",
+    "childcare"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Department for Education",
+      "level": "Qualified Teacher Status"
+    }
+  ],
+  "regulatedBody": "Department for Education",
+  "options": [],
+  "duties": [
+    {
+      "text": "Plan and teach lessons to the classes they are assigned to teach within the context of the school’s plans, curriculum and schemes of work.",
+      "options": []
+    },
+    {
+      "text": "Assess, monitor, record and report on the learning needs, progress and achievements of assigned pupils.",
+      "options": []
+    },
+    {
+      "text": "Participate in arrangements for preparing pupils for external examinations.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the development, implementation and evaluation of the school’s policies, practices and procedures in such a way as to support the school’s values and vision.",
+      "options": []
+    },
+    {
+      "text": "Work with others on curriculum and pupil development to secure co-ordinated outcomes.",
+      "options": []
+    },
+    {
+      "text": "Promote the safety and well-being of pupils.",
+      "options": []
+    },
+    {
+      "text": "Maintain good order and discipline among pupils.",
+      "options": []
+    },
+    {
+      "text": "Direct and supervise support staff assigned to them and, where appropriate, other teachers.",
+      "options": []
+    },
+    {
+      "text": "Deploy resources delegated to them.",
+      "options": []
+    },
+    {
+      "text": "Participate in arrangements for the appraisal and review of their own performance and, where appropriate, that of other teachers and support staff.",
+      "options": []
+    },
+    {
+      "text": "Participate in arrangements for their own further training and professional development and, where appropriate, that of other teachers and support staff including induction.",
+      "options": []
+    },
+    {
+      "text": "Communicate with pupils, parents, and carers.",
+      "options": []
+    },
+    {
+      "text": "Collaborate and work with colleagues and other relevant professionals within and beyond the school.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Have a secure knowledge of the relevant subject(s) and curriculum areas, foster and maintain pupils’ interest in the subject, and address misunderstandings",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Demonstrate knowledge and understanding of how pupils learn and how this impacts on teaching",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Demonstrate good subject and curriculum knowledge",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Demonstrate a critical understanding of developments in the subject and curriculum areas, and promote the value of scholarship",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Demonstrate an understanding of and take responsibility for promoting high standards of literacy, articulacy and the correct use of standard English, whatever the teacher’s specialist subject",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Demonstrate clear understanding of content and teaching methodologies required for relevant curriculum areas and age groups (for example, systematic synthetic phonics if teaching early reading, or appropriate teaching strategies if teaching early maths).",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Know when and how to differentiate appropriately, using approaches which enable pupils to be taught effectively",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Have a secure understanding of how a range of factors can inhibit pupils’ ability to learn, and how best to overcome these",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Demonstrate an awareness of the physical, social and intellectual development of children, and know how to adapt teaching to support pupils’ education at different stages of development",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Have a clear understanding of the needs of all pupils, including those with special educational needs; those of high ability; those with English as an additional language; those with disabilities; and be able to use and evaluate distinctive teaching approaches to engage and support them.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Know and understand how to assess the relevant subject and curriculum areas, including statutory assessment requirements",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Establish a safe and stimulating environment for pupils, rooted in mutual respect",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Set goals that stretch and challenge pupils of all backgrounds, abilities and dispositions",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Demonstrate consistently the positive attitudes, values and behaviour which are expected of pupils.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Be accountable for pupils’ attainment, progress and outcomes",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Promote good progress and outcomes by pupils",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Be aware of pupils’ capabilities and their prior knowledge, and plan teaching to build on these",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Guide pupils to reflect on the progress they have made and their emerging needs",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Encourage pupils to take a responsible and conscientious attitude to their own work and study.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Plan and teach well-structured lessons",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Impart knowledge and develop understanding through effective use of lesson time",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Promote a love of learning and children’s intellectual curiosity",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Set homework and plan other out-of-class activities to consolidate and extend the knowledge and understanding pupils have acquired",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Contribute to the design and provision of an engaging curriculum within the relevant subject area(s).",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Make use of formative and summative assessment to secure pupils’ progress",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use relevant data to monitor progress, set targets, and plan subsequent lessons",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Give pupils regular feedback, both orally and through accurate marking, and encourage pupils to respond to the feedback.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Deploy support staff effectively",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Have clear rules and routines for behaviour in classrooms, and take responsibility for promoting good and courteous behaviour both in classrooms and around the school, in accordance with the school’s behaviour policy",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Have high expectations of behaviour, and establish a framework for discipline with a range of strategies, using praise, sanctions and rewards consistently and fairly",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Manage classes effectively, using approaches which are appropriate to pupils’ needs in order to involve and motivate them maintain good relationships with pupils, exercise appropriate authority, and act decisively when necessary.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Communicate effectively with parents with regard to pupils’ achievements and well-being.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Adapt teaching to respond to the strengths and needs of all pupils",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Make accurate and productive use of assessment",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage behaviour effectively to ensure a good and safe learning environment",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Develop effective professional relationships with colleagues, knowing how and when to draw on advice and specialist support",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Set high expectations which inspire, motivate and challenge pupils",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Reflect systematically on the effectiveness of lessons and approaches to teaching",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Make a positive contribution to the wider life and ethos of the school",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Take responsibility for improving teaching through appropriate professional development, responding to advice and feedback from colleagues",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Fulfil wider professional responsibilities",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Teachers uphold public trust in the profession and maintain high standards of ethics and behaviour, within and outside school.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Treating pupils with dignity, building relationships rooted in mutual respect, and at all times observing proper boundaries appropriate to a teacher’s professional position",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Having regard for the need to safeguard pupils’ well-being, in accordance with statutory provisions",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Showing tolerance of and respect for the rights of others",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Not undermining fundamental British values, including democracy, the rule of law, individual liberty and mutual respect, and tolerance of those with different faiths and beliefs",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Ensuring that personal beliefs are not expressed in ways which exploit pupils’ vulnerability or might lead them to break the law.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Teachers must have proper and professional regard for the ethos, policies and practices of the school in which they teach, and maintain high standards in their own attendance and punctuality.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Teachers must have an understanding of, and always act within, the statutory frameworks which set out their professional duties and responsibilities.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1502-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/jw1psb4s/st1502-teacher-undergraduate_l6_publication_20.pdf",
+  "updated": "2026-08-13"
+}

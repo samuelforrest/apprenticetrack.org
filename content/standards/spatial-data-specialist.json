@@ -1,0 +1,362 @@
+{
+  "reference": "ST0957",
+  "slug": "spatial-data-specialist",
+  "title": "Spatial data specialist",
+  "level": 7,
+  "version": "1.1",
+  "degree": null,
+  "route": "Digital",
+  "overview": "Initiate and lead programmes and projects which use location to link, analyse and gain insight from multiple datasets.",
+  "summary": "This occupation is found in public and private sector organisations working to address complex problems in which understanding location is essential. A Spatial Data Specialist uses Geographic Information Systems and other geographic technologies to capture, manage, represent, measure and analyse location data and monitor their changes over space and time. They use advanced spatial analysis and modelling to produce maps, visualisations and other communications to represent and explain relationships between location and other data. Understanding and analysing location data is a complex and specialised task. Location data analysis, spatial modelling, digital mapping and visualisation have developed through Geography and Geographic Information Science, a field of research and professional practice that stands alone from data science and data analysis. They may help organisations achieve net zero carbon emissions by identifying how location specific factors have an impact. This information can help inform strategies for good management of natural resources and environments. They may inform decision making on major infrastructure projects and provide analysis that helps to address geohazards and other risks. Their interpretation of location information may help businesses plan efficient and sustainable supply chains or provide services to communities. Their insight supports specialists in other fields to make decisions in location-sensitive ways. Depending on the sector a Spatial Data Specialist may work with a range of people. These could include environment and infrastructure managers, engineers, data scientists, planners, architects, IT professionals, insurance and risk managers, sustainability professionals, and policy makers. The Spatial Data Specialist always pays attention to the ethics, risks, limits or biases of their data and analysis when giving their insights. \n\nThe occupation initiates and leads programmes and projects which use location as the ‘golden thread’ to link, analyse and gain insight from multiple datasets. They enable stakeholders to gain greater value, insight and further opportunities from all their data by linking it to the real world. This is especially applicable to the green economy, in addressing the challenges of net zero and climate change, and in addressing inequality. For example such as green building, smart cities, noise mapping, air quality modelling and ecological assessments.\n\nA Spatial Data Specialist differs from a data scientist in how they approach a problem. While a data scientist could identify a link between environment and health, a Spatial Data Specialist will also show you where those links have a large or small impact. \n\nAn employee in this occupation interacts with a broad range of people, often in multi-disciplinary teams. They provide location-based analysis, mapping, visualisation and insight to specialists in other fields across their organisation and sector. They may also work with external partners such as local and international businesses, governments, regulators, and academic research scientists. They are often asked to create maps and visualisations that communicate complex data for non-technical and public audiences. \n\nAn employee in this occupation will be responsible for delivering advanced spatial analysis, mapping, visualisation and insight. They will use accurate, current and well-structured collections of location data, primarily in Geographic Information Systems. They will interpret stakeholder needs and business requirements to select the most appropriate data and, spatial methods. They will produce location information analysis and products that will engage customers or stakeholders, organise and represent complex information and help solve business problems. They will provide technical authority regarding the legal, safe, secure, effective and ethical uses of location data. They will lead the adoption of international and national location data standards, frameworks and best practices at project and organisational levels. Spatial Data Specialists normally report to senior managers and decision-makers.",
+  "durationMonths": 24,
+  "maxFunding": 18000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Geographic data scientist",
+    "Geographic information analyst",
+    "Geospatial analyst",
+    "GIS analyst",
+    "GIS consultant",
+    "Location information specialist",
+    "Location intelligence analyst",
+    "Spatial data analyst"
+  ],
+  "keywords": [
+    "spatial data specialist",
+    "spatial",
+    "datasets",
+    "analysis",
+    "digital mapping"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Royal Geographical Society",
+      "level": "Fellow of Royal Geographical Society"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Initiate, plan, research, collect and collate location data using technologies and approaches that include Geographic Information Systems.",
+      "options": []
+    },
+    {
+      "text": "Manage accurate and current collections of location data and related geographic information to sector specific standards and frameworks. Such collections would include vector and raster location data along with their metadata.",
+      "options": []
+    },
+    {
+      "text": "Evaluate user needs to ensure that the most appropriate data, tools and techniques are selected to meet the needs of the project.",
+      "options": []
+    },
+    {
+      "text": "Manipulate, analyse, model, visualise and interpret location data and related geographic information to achieve project outcomes.",
+      "options": []
+    },
+    {
+      "text": "Create and maintain location data products that convey geographical significance and impact, using appropriate geographical reference systems, standards and symbolisation principles. Such products include: digital and printed maps, interactive dashboards and location data visualisations.",
+      "options": []
+    },
+    {
+      "text": "Produce and maintain project related documentation, technical reports, statistics and geographical information.",
+      "options": []
+    },
+    {
+      "text": "Lead, and or support others in, the uses of current and emerging features of Geographic Information Systems, geographical technologies and location data to create solutions and open up new areas of application.",
+      "options": []
+    },
+    {
+      "text": "Assess and mitigate the risks, limitations, biases and ethical practices associated with the use of location data, in particular its provenance and interoperability. Provide advice and courses of action for senior managers and non-specialists on these.",
+      "options": []
+    },
+    {
+      "text": "Lead and or support others in using automation and scripting tasks to improve delivery of location data tasks and provide technical expertise to geographic digitisation projects, for example through coding, modelling and machine learning.",
+      "options": []
+    },
+    {
+      "text": "Generate collaborative working opportunities to increase understanding of the value and meaning of location data and insights for organisational decision making.",
+      "options": []
+    },
+    {
+      "text": "Present and communicate location data solutions and insight to technical and non-technical stakeholders such as clients and senior managers, to ensure the solutions meet their needs and have a positive impact on their organisation.",
+      "options": []
+    },
+    {
+      "text": "Work within multi-disciplinary teams to provide support and delivery of location information outputs.",
+      "options": []
+    },
+    {
+      "text": "Lead project delivery of location data activities using geographical technologies, to meet business requirements and project constraints.",
+      "options": []
+    },
+    {
+      "text": "Develop business cases and tenders, estimating the cost of activities using location data, describing their value and benefit to the business or client.",
+      "options": []
+    },
+    {
+      "text": "Support the management of Intellectual Property as it relates to the source, use and transformation of location data, and the creation of location data products.",
+      "options": []
+    },
+    {
+      "text": "Provide technical authority to the organisation regarding legal, safe, secure, effective and ethical uses of its location data. Lead the adoption of standards, frameworks and best practices for spatial analysis, mapping and visualisation.",
+      "options": []
+    },
+    {
+      "text": "Lead and coordinate location information teams.",
+      "options": []
+    },
+    {
+      "text": "Participate in Continued Professional Development and knowledge sharing especially keeping location data skills and knowledge up to date",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Location data structures, datums, and standards.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Data classification and symbolisation for visualising and representing location data.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Sources of error, bias, imprecision and uncertainty, and how they may be affected by choice of data set or methodology, and incomplete data.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Implications of data quality including error, bias, imprecision, and uncertainty for decision-making.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The range of data formats available, their appropriate use, and their sources for example raster and vector format, remotely sensed data, and emerging data products.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Techniques to integrate, analyse, visualise, and interpret location data, for both natural or human environments.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Big-data and high-performance computing platforms and operating systems, local and remote High-Performance Computing HPC, and cloud computing.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Common location information software; repositories, programming languages, algorithm design, analysis and testing.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Database design and management, including information security considerations, and big data technologies.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Approaches to establishing the business value of location data analysis to deliver a solution in line with business needs, quality standards and timescales and the importance of location data and analysis to support and enhance multi-disciplinary teams.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Techniques in analysis research, design and deployment of location data used to meet the needs of the business and customers. Including limitations, compromises and trade-offs when translating location information and analytical theory into practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Communication techniques and approaches to interact with technical and non-technical stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The responsibilities of working in professional environments in which location data is managed – including licensing, current and emerging legal, and regulatory frameworks.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The responsibilities of working in professional environments including ethical, standards and professional frameworks.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Operating systems, local and remote High-Performance Computing HPC, and cloud computing.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Project management principles and approaches.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Stakeholder engagement principles and approaches.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Location data curation and quality controls.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How sustainable thinking affects their industry, horizon scanning for potential changes in policy and legislation.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Recognise and evaluate the availability, format, scope and limitations of different types and formats of location data.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Select, acquire, integrate and maintain a variety of location data types and formats - for example raster, vector, attribute data and metadata - in GIS and linked databases.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Select and apply location analysis and modelling techniques to solve complex problems and meet business, time and budget requirements.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Analyse location information using programmatic methods, statistical and other quantitative and data integration approaches and visualise results.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Review project requirements and conduct stakeholder engagement to scope new project requirements, boundaries and approaches.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Assess, and communicate, the implications of incomplete location data on analysis, visualisation and decision making.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Selects communication methods to meet the needs of diverse stakeholders and audiences.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Implement location data curation and quality controls, for example geometric accuracy, thematic accuracy, resolution, precision and fitness for use, and overall meeting the requirements of relevant geospatial standards.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Evaluate, select and apply cartographic design principles and standards to create and edit static and interactive visual representations of location data such as maps, graphs and diagrams for print and digital outputs which meets the needs of different end-users.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Implement computational infrastructure and database solutions, internal or external cloud resources.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Implement automation and or customisation of GIS, location data analysis and visualisation tasks including Application Programming Interfaces APIs, Software Development Kits SDKs, common location data algorithms and scripting languages, for example Python or R.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply regulatory, legal, ethical and governance issues when evaluating choices at each stage of the location data lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply project management principles to ensure delivery of business requirements and solutions.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Select computing platforms and operating systems appropriate to need.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Establish and maintain positive relationships with internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Personal responsibility for Continuous Professional Development.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply appropriate common location software tools to deliver location information outcomes.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply appropriate common location database and management tools to deliver location information outcomes.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Apply appropriate big data and common location computing platforms to deliver location information outcomes.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply appropriate common location operating systems and high performance computing and cloud computing to deliver location information outcomes.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Apply sustainable processes and practices within their role.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Take responsibility for keeping up to date with advances in the geospatial field and the opportunities these present for personal and or organisational development.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act with integrity with respect to ethical, legal and regulatory frameworks and in a way that promotes trust in the profession.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be self-directed in learning and reflection to improve and work towards evidence-based best practice.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Take personal responsibility for work objectives and delivery of outputs.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be adaptable, demonstrating initiative, reliable and consistent, demonstrating discretion, resilience, self-awareness and team working.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Act as a role model to peers.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Treats people with dignity, and respects diversity, beliefs, and culture.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "An advocate for sustainable approaches.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0957-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0957-v1-1?view=epa",
+  "updated": "2024-09-30"
+}

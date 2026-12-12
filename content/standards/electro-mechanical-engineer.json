@@ -1,0 +1,313 @@
+{
+  "reference": "ST0672",
+  "slug": "electro-mechanical-engineer",
+  "title": "Electro-mechanical engineer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Solve real-world problems using a combination of mechanical and electrical engineering expertise.",
+  "summary": "This occupation is found in many engineering sectors involving design, manufacture and research and development, such as aerospace, rail, automotive, defence, electronics, robotics, cybernetics, marine and renewable energy. The occupation serves private and public sectors, and can be found in large and small employers.&#160;\n\nThe broad purpose of the occupation is to solve real-world problems using a combination of mechanical and electrical engineering expertise. This might mean designing a better wind turbine, ensuring a passenger plane can land safely, creating a robotic arm for surgery, developing a self-driving car or producing a drone to deliver parcels. An electro-mechanical engineer can oversee the development of an entire product, by understanding the principles of both electrical and mechanical disciplines. This kind of problem solving requires a mixture of skills in design, testing, analysis, reporting, verification, safety assessment, quality assurance, project management and delivering to time and cost. They provide information, advice and guidance on technical solutions and proposals, including cost/benefit analysis and awareness of commercial realities. They also provide ongoing technical support once design and development items are implemented or deployed. The products an electro-mechanical engineer can work on range from medical monitors, precision measurement tools and hydraulic actuator systems to bespoke industrial machinery and complex remote handling manipulators, and can be found in a variety of challenging environments. The occupation requires an appreciation of programming software, plus the ability to interpret data, use a range of CAD and software tools, and operate mechanical systems via electrical, pneumatic or hydraulic means.\n\nIn their daily work, an employee in this occupation interacts with the many stakeholders in any engineering project, and may be a key figure in integrating different teams. Within their organisation they interact with the project manager, engineering team members, technical specialists, laboratory and site-based technicians, senior managers, plus other internal teams such as customer services, production, finance, health and safety, quality etc. They may also interact directly with external stakeholders such as the customer or client, as well as suppliers and service providers.&#160;&#160;\n\nThis occupation is typically found in an office or laboratory environment, and may be predominantly based in one or the other, depending on the employer. The role is usually carried out within normal office hours, but travel off-site may be required for trials, demonstrations, inspections and customer visits. An employee in this occupation will be responsible for delivery of project elements to time, cost and quality, either on their own or as the leader of a design/test/systems/project team. They typically report to senior project and engineering leaders. Depending on the size and structure of their organisation, they may supervise other engineers or technicians.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": 5,
+  "jobTitles": [
+    "Electro-mechanical engineer",
+    "Mechatronics engineer",
+    "Robotics engineer",
+    "Design engineer",
+    "Mechanical engineer",
+    "Electrical engineer",
+    "Systems engineer",
+    "Manufacturing engineer",
+    "Test engineer",
+    "Instrument engineer"
+  ],
+  "keywords": [
+    "Electro-mechanical engineer",
+    "engineering",
+    "mechnical",
+    "electrical",
+    "design",
+    "development",
+    "manufacturing",
+    "research"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Incorporated Engineer (IEng)",
+      "level": "IMechE"
+    },
+    {
+      "body": "Incorporated Engineer (IEng)",
+      "level": "Royal Aeronautical Society"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Identify and derive technical requirements for electro-mechanical projects or systems. The right requirements will ensure that any compliant final product will provide the desired function and performance, i.e. solve the problem at hand.",
+      "options": []
+    },
+    {
+      "text": "Design or redesign electro-mechanical products or systems to fulfil customer and technical requirements. The design must consider the interface between the mechanical and electrical elements of the product.",
+      "options": []
+    },
+    {
+      "text": "Create and utilise technical analyses models or simulations to predict the performance of products or systems. This includes modelling and analysis of electrical circuit behaviour and of mechanical behaviour (for example structural strength, kinematics, dynamic response).",
+      "options": []
+    },
+    {
+      "text": "Build or oversee the production of prototype systems, components or specimens to test functionality and performance of products.",
+      "options": []
+    },
+    {
+      "text": "Develop, define and execute testing of products or systems including:\r\na) Gathering and use of existing data to establish test needs\r\nb) Development testing of concept solutions and alternative designs\r\nc) Qualification testing of final design, including safety cases",
+      "options": []
+    },
+    {
+      "text": "Analyse test data and in-service data to review the suitability and performance of products or systems, including big data analytics.",
+      "options": []
+    },
+    {
+      "text": "Verify that products/systems comply with legislative and company standards throughout the life cycle, including quality, environmental, health & safety standards.",
+      "options": []
+    },
+    {
+      "text": "Review performance of in-service products/systems, assess the cause of any faults or problems, and propose ways to fix them.",
+      "options": []
+    },
+    {
+      "text": "Plan and lead the delivery of an allocated work stream, ensuring integration with the wider project and company objectives/strategies.",
+      "options": []
+    },
+    {
+      "text": "Communicate information, progress, risks and issues at all levels of the business, including through formal technical reports.",
+      "options": []
+    },
+    {
+      "text": "Contribute to risk identification and risk management processes within the scope of allocated work stream.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Mathematics: the mathematical techniques and methods required to model mechanical and electrical systems: algebra, calculus, geometry, trigonometry, statistics.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Engineering design: the creative design process including defining the problem, creating ideas and testing the solution using tools to support the process such as root cause analysis; requirements definition; research and development; solution generation, prototyping; simulation; benchmarking and testing.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Systems design: the system lifecycle from concept to disposal; requirements validation and verification; architecture definition, sub-system design and testing; integration; design for supportability/maintainability; functional safety, cyber vulnerability and secure data handling.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Mechanics: the fundamental laws of static and dynamic classical mechanics and their application to mechanical systems: force and moment systems, free body diagrams, equilibrium, friction, beam theory, hydrostatics, kinematics, Work-Energy and Impulse-Momentum methods, vector algebra, scalar and graphical approaches.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Structures: analysis and modelling for the determination of the effects of loads on physical structures, mechanisms, and their associated components: static and fatigue stress, structural failure modes, safe-life and fail-safe design, Finite Element Analysis.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Materials: the main classes of engineering materials and their associated mechanical, electrical and environmental properties. How to select appropriate materials to achieve manufacturing and design goals. Thermal treatments and coatings. How to use software to model material properties and behaviour, analysis of experimental results. Avoidance, use and disposal of harmful materials according to appropriate environmental regulations.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Thermodynamics: core thermodynamic concepts, system types and the application to engineering systems: basic power cycles and their thermodynamic analysis (steam, gas turbine and reciprocating internal combustion engine), modern power plants (including refrigeration and heat pump plant).",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Electrical and electronic engineering: theory and design of equipment and systems which use electricity and electromagnetism, and the fundamental laws and theorems that govern electronic circuits:function of common digital and analogue electronic devices, passive circuit behaviour, modelling circuits, active electronic components, transformers, AC/DC, power electronics, motors and drives.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Control & instrumentation: theoretical and practical aspects of analogue and digital control system design and tuning to meet performance objectives: transducer systems and operation; measurement applications and error; principles of closed loop control systems and feedback strategies; block diagrams, root-loci, Bode diagrams, Nyquist plots; methodologies of classical control with applications to Electrical, Mechanical and Mechatronics systems.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Digital and embedded systems: embedded systems and their development, number systems, Boolean algebra, logic gates, logic expressions, combinational logic, A/D and D/A converters, computer/microcomputer systems and architectures.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Sensors, actuators and mechanisms: Linear mechanisms (springs, levers, links, pulleys), rotational mechanisms (universal joints, gears and cams), energy storage and controlled release mechanisms. Sensor types, transfer and environmental characteristics, sensor signal conditioning and processing, digital data acquisition, sensor integration into embedded systems, transmission and receipt of sensor data.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Structured software, coding and automation: how to create and use computer programming applied to engineering systems, including real-time applications and automated control. Data handling considerations (including data protection and encryption), data analytics and introduction to machine learning.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Manufacturing: the considerations when turning raw materials into a finished product in the most efficient way possible: common methods and models for the manufacturing process, design for manufacture, production drawings, quality control.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Project management: project planning, management of risks, commercial awareness (costs, overheads, gross margin, net margin, profit, cash), resourcing and quality assurance.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Safety requirements: statutory, organisational and environmental.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Computer-aided design: 2D and 3D CAD using software packages.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Fluid dynamics: different fluid flow types and the application to turbo machinery and hydraulics: laminar and turbulent flow, boundary conditions, drag and friction, compressible flow.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Communicate technical information with others at all levels, including technical reports and the use of digital tools.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Follow a methodical approach to engineering problem solving.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Establish and report engineering design briefs.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Produce mechanical and electrical designs / drawings / sketches using Computer Aided Design (CAD) and manual systems.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Model real-world mechanical systems efficiently.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Select the design solution for a given electro-mechanical engineering application and environment using data to inform their decisions.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Integrate electrical and mechanical engineering systems, considering new and emerging technologies.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Use appropriate equipment to develop and execute test plans to support electro-mechanical product validation and approval.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Design functional electronic systems and circuits from component level.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Write and document structured programming code for electro-mechanical systems.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Fabricate engineering components and assemblies using specialist manufacturing methods and hand fitting techniques.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Assemble, wire, program and test electrical equipment, motors and control systems.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Plan, manage and lead engineering projects.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Perform risk management for engineering activities.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Comply with statutory and organisational safety requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Hold paramount the health and safety of themselves and others, and model health and safety conscious behaviour.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Self-motivated, work independently and take responsibility for their actions. Set themselves challenging personal targets and make own decisions.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Communicate confidently to create and maintain working relationships. Be respectful.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work collaboratively as a team player. Able to work effectively within a team and interact with / help others when required.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Prioritise quality. Follow rules, procedures and principles in ensuring work completed is fit for purpose, and pay attention to detail / error checks throughout activities.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Adjust to different conditions, technologies, situations and environments and to new and emerging technologies.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Exercise responsibilities in an ethical manner, with openness, fairness and honesty.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Respect the environment and the public good. Consider sustainability and the adverse effects of projects and tasks on the wider world, in the short and longer term.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Commit to personal learning and professional development.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Commit to professional standards (or codes of conduct) of their employer and the wider industry.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0672-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5292/st0672_electro-mechanical-engineer_l6_ap-for-publication_adj-020821.pdf",
+  "updated": "2022-06-14"
+}

@@ -1,0 +1,274 @@
+{
+  "reference": "ST0527",
+  "slug": "church-minister",
+  "title": "Church minister",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Care services",
+  "overview": "Offering leadership to local churches and supporting and supervising other practitioners in areas such as leading worship, preaching, pastoral care, facilitating faith development and community action.",
+  "summary": "This occupation is found in churches derived from the Christian tradition. The broad purpose of the occupation is twofold. First, Church Ministers offer leadership to one or more local churches, as the churches seek to serve God and the wider community. Second, Church Ministers are skilled practitioners in key areas of ministry who can support and supervise other practitioners in these areas. These areas include leading worship, preaching, pastoral care, facilitating faith development. and community action. Through these they seek to promote the wellbeing and flourishing, spiritual, emotional and (where appropriate) physical, of both individuals and communities. In their daily work, a Church Minister interacts with members of their church(es) and of the wider community, with officials and the structures of their denomination and with community institutions (often including schools and local councils). The role typically requires working flexible hours, including evenings and weekends, and in a variety of locations, typically including church / chapel premises, community buildings, the minister’s own home and other people’s homes. Church Ministers have to work effectively and responsibly in roles often offering a high degree of autonomy, with some accountability structures but generally limited day-to-day supervision. They will support and supervise volunteers and may manage employees, with the number of those for whom they are responsible varying according to the size and structure of their church(es). In some denominations Church Ministers may be ordained by the end of the apprenticeship.",
+  "durationMonths": 36,
+  "maxFunding": 22000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "minister in pastoral charge",
+    "degree",
+    "leadership",
+    "minister",
+    "church",
+    "religion",
+    "worship",
+    "preaching",
+    "community"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Exercise leadership in the church through helping it to discern appropriate vision and strategy and to shape its culture",
+      "options": []
+    },
+    {
+      "text": "Contribute to the effective management of the church, including the implementation of its vision and strategy, overseeing this where appropriate",
+      "options": []
+    },
+    {
+      "text": "Make preparation for and lead worship at a wide range of services, both regular and those marking particular occasions (such as Christmas or Easter and events in the local church's life or the community) and services marking life events such as births, marriages and deaths",
+      "options": []
+    },
+    {
+      "text": "Preach at a wide range of services, both regular and those marking particular occasions (such as Christmas or Easter and events in the local church's life or the community) and services marking life events such as births, marriages and deaths",
+      "options": []
+    },
+    {
+      "text": "Supervise, manage and support both volunteers and paid staff",
+      "options": []
+    },
+    {
+      "text": "Participate in meetings within the church and in the community, often chairing or taking a leading role in those meetings - these meetings may relate to any other aspect of the role",
+      "options": []
+    },
+    {
+      "text": "Offer pastoral care within both the church and the local community, for example to those seeking guidance in making life choices or looking for support in times of illness or bereavement or stressful circumstances",
+      "options": []
+    },
+    {
+      "text": "Enable anyone interested in exploring or developing faith to do so, whether or not they are currently members of the church, through offering individual counsel and activities for groups of various sizes, and making use of a range of means to communicate",
+      "options": []
+    },
+    {
+      "text": "Represent their church in interaction with the wider community, including acting to promote the wellbeing of the locality and beyond",
+      "options": []
+    },
+    {
+      "text": "Engage in personal prayer and spiritual practices",
+      "options": []
+    },
+    {
+      "text": "Maintain their own personal and professional development through ongoing training, study and reflective practice. In order to continually enhance their understanding and practice of faith and ministry",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Theories and practices of leadership and management in voluntary organisations and especially in the church, including theological perspectives on this.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Change and conflict and creative approaches to handling them.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The identity, policies and practices of the relevant denomination, with awareness of the character and practices of other denominations.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Principles and practices relating to the safeguarding of all people, especially children and vulnerable adults. This will include the respective roles of the church and other agencies and authorities in responding to issues.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The Bible and ways of engaging with it creatively, critically and responsibly in the practice of faith and ministry.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Theological topics, their relationship to underpinning theological methods, and the implications of these for contemporary faith and practice in different contexts.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "A wide variety of Christian practices (including practices of worship and prayer) and their relevance in relationship to contemporary faiths, cultures and worldviews.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The theory and practice of pastoral care relating to a wide range of people and circumstances, with attention to both psychological and religious understandings of these.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Theological and psychological understandings of human personhood and human development, and how these understandings interact.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Resources for pastoral care from the Christian tradition and beyond.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Models of and strategies for mission and community engagement.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Exercise effective collaborative leadership and management in one or more churches, including in relation to both paid staff and volunteers, deploying and refining a range of strategies as required by the situation and evaluating their results and implications.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Handle appropriately the power and authority resulting from their leadership position in the church.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Effectively participate in and/or lead meetings relating to tasks and governance in the church and, where appropriate, wider community.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Participate in and build teams to sustain existing activities or undertake new activities in the church or wider community.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Promote, enable and encourage the mission and ministry of the whole church.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote the growth of the church and its witness to the gospel.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Interpret complex situations within both church and wider community settings in light of their cultural, historical, economic, social, political and religious characteristics.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Ensure their own practice, and that of other people and activities for which they are responsible, is safe and in accordance with statutory and denominational expectations, working where necessary with other agencies and authorities to ensure issues are reported and investigated appropriately.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Communicate effectively using a variety of media, identifying the appropriate strategy for the intended audience.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Apply advanced theological and pastoral understanding to lead worship appropriately and to preach with creativity and insight at a wide range of services, responding to the needs of different congregations (for example, the size of the congregation, whether or not children are present, whether or not the congregation are regular worshippers).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Provide appropriate pastoral care to anyone who requests it, within or outside the church, in any circumstance.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Identify relevant issues and respond with empathy, integrity and insight, respecting the autonomy of the person.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Effectively employ varied strategies to help both individuals and groups develop their understanding and practice of spirituality and faith.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Assess their needs, plan and implement appropriate responses, deploying knowledge of the Christian tradition and denominational perspectives, and where necessary refining existing approaches.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Evaluate the appropriateness and effectiveness of those responses.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Create and take up opportunities to represent their faith community in a range of public settings (such as schools, civic occasions, community groups, interfaith groups), and work for the common good.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Make personal use of a range of spiritual practices, evaluating their implications.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Engage with the Bible creatively, critically and responsibly in their own prayer and to nurture their own faith.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify their own personal and professional development needs and effective strategies to address them.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply reflective practice skills to develop their faith and ministry, drawing on their biblical and theological understanding to inform their reflection.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Comply with the policies of the relevant denomination, with expectations for good practice and with relevant legal frameworks in all matters, and especially in dealing with children, young people and vulnerable adults, working where necessary in partnership with other agencies and authorities.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Maintain and develop relationships of accountability with openness and integrity.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act as an ambassador for their church, their denomination and the Christian faith in both their professional life and their personal life.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Relate well to a wide range of people in the church and the local community of any faith or none, treating all people with dignity and in such a way as to maintain and build mutual respect, maintaining appropriate boundaries and handling conflict well.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Work effectively and responsibly without close supervision, manage their time appropriately, and take initiatives.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Attend to personal, professional and vocational development, continually developing their ministerial role and competence through advanced skills as a reflective practitioner.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Maintain a healthy and sustaining pattern of spirituality, faith-inspired practice, self-management and self-care.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0527-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3323/st0527_church-minister_l6_ap-for-publication_170719_qm.pdf",
+  "updated": "2023-11-08"
+}

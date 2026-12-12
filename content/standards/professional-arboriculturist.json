@@ -1,0 +1,462 @@
+{
+  "reference": "ST0922",
+  "slug": "professional-arboriculturist",
+  "title": "Professional arboriculturist",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Agriculture, environmental and animal care",
+  "overview": "Managing urban, peri-urban and rural trees for amenity purposes.",
+  "summary": "This occupation is found in local authorities, highway authorities, private arboricultural consultancies, private commercial arboricultural companies, parks, arboretums, charities, housing associations.\n\nThe broad purpose of the occupation is managing urban, peri-urban and rural trees primarily for amenity purposes; including writing and implementing proactive strategic plans to enhance the environment to benefit people, air quality, biodiversity, amenity and the built environment, while mitigating risk to people, buildings and property from trees by coordinating proactive inspections and undertaking tree work operations within an appropriate time-scale.\n\nAn overarching focus of the role is being able to advise tree owners of how to ensure they are adhering to their Duty of Care while complying with relevant legislation, regulations and statute and common law. These include, but are not limited to, the Highways Act, Town and Country Planning Act, Countryside Act, Local Government (Miscellaneous Provisions) Act, Occupier’s Liability Act and Local and National Policy. Developing tree policies and strategies that can be adopted to provide management guidance and plans for individual tree management and can be relevant to a large geographic area which incorporate management of a large number of trees (e.g. highways, parks, estates, housing sites, etc.). Strategies would include emergency planning for extreme weather events and outbreaks of threats to the immediate and wider tree population - such as the identification of a pest, pathogen or disease.\n\nAnother key function of a Professional Arboriculturist is designing and specifying tree planting plans and advising planning policy related to trees on development sites. In their daily work, an employee in this occupation interacts with colleagues, the general public, stakeholders, clients, landowners, lawyers, insurers, contractors, politicians and civil servants. Other professionals that a Professional Arboriculturist will have regular contact with are highways engineers; town planners; utility providers and contractors; landscape architects; ecologists; architects; and street lighting engineers to name but a few.\n\nAn employee in this occupation will be responsible for:\n\nManaging a team of tree professionals\n\n Assessing tree health and risk at a strategic level, focused on tree populations rather than individual trees.\n\nManaging contractors including contract oversight and adherence to contract terms and conditions.\n\nManaging complaints\n\nUnderstanding and applying law relating to trees\n\nManaging tree survey and inspection regimes to ensure work delivery and discharge of legal Duty of Care\n\nCreating and implementing planting programmes in relation to amenity, ecosystem services and replacement for development, managing and writing policy and strategy relating to these issues\n\nFinancial management and resourcing, including income generation.",
+  "durationMonths": 48,
+  "maxFunding": 22000,
+  "assessmentMonths": 6,
+  "jobTitles": [],
+  "keywords": [
+    "Trees",
+    "land",
+    "enviornment",
+    "Arboriculturist",
+    "Horticulture",
+    "Forestry"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Chartered Foresters",
+      "level": "MICFor"
+    },
+    {
+      "body": "Arboricultural Association",
+      "level": "Professional Members"
+    },
+    {
+      "body": "Chartered Institute of Horticulturists",
+      "level": "Membership"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Provide advice and consultancy about trees including tree management, health, the law, risk and the role of trees in development to the public, clients, other professions and colleagues. Advise on amenity, peri-urban and urban tree planting and management; trees with special value (e.g. ancient, historic context, rare, visually important) and the impact of developments and new infrastructure in relation to trees.",
+      "options": []
+    },
+    {
+      "text": "Able to act as an expert witness on amenity, peri-urban and urban tree related matters.",
+      "options": []
+    },
+    {
+      "text": "Advocate for incorporating professional tree expertise in green infrastructure design and peri-urban and urban planning. Contribute to green infrastructure innovations and actively promote the benefits of trees within planning policy including air quality.",
+      "options": []
+    },
+    {
+      "text": "Research, collect and interpret data on trees by recording and capturing data related to site factors, plant health, amenity value, natural capital, ecosystem services, suitability, risk, community perspectives, threats and historical value.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the development and implementation of tree management plans and strategies, where applicable, incorporating reference to legislation, regulation, policy and best practice (e.g. national planning policy, local and regional planning policy) including resilience and emergency planning for extreme weather events.",
+      "options": []
+    },
+    {
+      "text": "Lead on delivering proactive tree management that includes managing quality of tree works (in accordance with 'British Standard 3998 (BS3998): Tree work Recommendations'), community/stakeholder engagement, environmental impact and health and safety. Reference to Duty of Care, Highways Act and New Roads and Street Works Act.",
+      "options": []
+    },
+    {
+      "text": "Manage amenity tree survey and inspection regimes taking into account duty of care and foreseeable risk to people, buildings and property to determine appropriate mitigation options.",
+      "options": []
+    },
+    {
+      "text": "Survey and inspect trees in complex and unusual circumstances for example ancient or veteran trees, those that are rare, those that are of historical or cultural importance or those involved in subsidence.",
+      "options": []
+    },
+    {
+      "text": "Inform the development process by adhering to the Town and Country Planning Act while undertaking surveys and producing detailed 'British Standard 5837 (BS5837): Trees in relation to design, demolition and construction' reports, produce high quality plans and associated guidance for professional planners, architects and engineers in relation to trees, e.g. Tree Surveys, Arboricultural Impact Assessments (AIA), Arboricultural Method Statements (AMS), Tree Preservation Order and Conservation Area advice / guidance.",
+      "options": []
+    },
+    {
+      "text": "Utilise tree data via defined software (Tree Management Databases, Computer Aided Design (CAD), Building Information Modelling (BIM)) and Geographic Information Systems (GIS) to inform strategic amenity tree management and policy to aid with influencing decision makers.",
+      "options": []
+    },
+    {
+      "text": "Evaluate and act in accordance with current legislation (statutory and common law), best practice, relevant case law and regulations related to trees.",
+      "options": []
+    },
+    {
+      "text": "Design and specify amenity, peri-urban and urban tree planting plans by incorporating ‘right tree, right place’ methodologies; identification of suitable sites; appropriate tree species selection; materials; planting and after care; biosecurity; provenance of tree stock; implementing knowledge of current National House Building Council (NHBC) guidance for trees in relation to buildings; and adhering to 'British Standard 8545 (BS8545): Trees: from nursery to independence in the landscape.'",
+      "options": []
+    },
+    {
+      "text": "Manage tree work operations such as felling, aerial pruning and planting; to include planning, resourcing, procurement (contract creation and tendering for contracts in line with UK and EU regulations and legislation) and management of contractors, health and safety, environmental considerations, access and quality enforcement with reference to BS3998, relevant legislation and regulations, Risk Assessment procedures and arboricultural best practice guidance.",
+      "options": []
+    },
+    {
+      "text": "Identify and manage tree pests, pathogens and diseases including prevention, management of spread and regulatory reporting. Identify and evaluate future threats to UK trees. Manage the impact of tree pests, pathogens and diseases on amenity trees, human health, ecosystems and the wider environment.",
+      "options": []
+    },
+    {
+      "text": "Manage the promotion of the organisation and its products and services. Manage relationships with members of the public, other professionals, other professions and key stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Manage directly employed or contract workforce and volunteers, including work culture, workforce planning, motivation, quality, health and safety, skills, recruitment, retention, training and development.",
+      "options": []
+    },
+    {
+      "text": "Financial management to include budgeting, financial reporting and, where applicable, sourcing funding (for example Urban Tree Challenge Fund). Generate income including developing business cases, identifying market / audience, quality, customer service, managing targets and developing opportunities.",
+      "options": []
+    },
+    {
+      "text": "Manage systems and processes, including specialist tree management databases, to drive improvements and utilise relevant information to manage and influence organisational change, enhancing business performance and service delivery.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Techniques for undertaking tree works to industry safety standards, including British Standard 3998 (as updated), relevant to the site and operation including complex, valued and unusual trees.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Principles and regulation for managing trees in the context of design, planning and construction including British Standard 5837 (as updated) for the relevant site and operation, including complex, valued and unusual trees.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Factors for planting and establishing trees to independence in the landscape for example designations, soil type, landscape type, biosecurity, tree population resilience, climate change, ecosystem services and local ecology, safety standards and regulations, (for example British Standards 8545 as updated) and best practice guidance (for example from the Arboricultural Association, the Institute of Chartered Foresters, National Tree Safety Group, Forest Research)",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Tree inspection and assessment methodologies and equipment including up to date available technology",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Legislation, regulation and best practice guidance (for example from Arboricultural Association, Institute of Chartered Foresters, National Tree Safety Group) in relation to trees and their management.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Purpose and components of proactive tree strategy incorporating risk assessment methodologies and emergency planning for extreme weather events.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Tree classification, nomenclature (for natural and cultivated plants), species requirements, vulnerabilities and characteristics.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Benefits of trees for people, air quality, nature, the environment, climate change mitigation and adaptation, ecosystem services and natural capital. The concept of green infrastructure design within planning and the role of trees in planning policy.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Woodland management principles and techniques for supporting amenity and biodiversity.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The role of policy and strategy in local, organisational and national governance.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Tree valuation methodologies, their benefits, weaknesses and use for different purposes.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Sources of funding and income for arboricultural activities (including grant funding) and techniques for writing businesses cases and grant applications.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Functions and value of tree management systems and software. For example: GIS, CAD, MS Products, Building Information Modelling (BIM)",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Legislation, regulation and guidance in relation to Health and Safety for people, machinery, tools and equipment (for example Working at Height, LOLER, PUWER, AFAG, COSSH) to include principles of workplace risk assessment and management, and the production of method statements.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Methods for community and stakeholder engagement, their value and techniques for evaluating results.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Communication techniques (for example written, listening, oral) and tools (for example social media, presentation software).",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The arboricultural profession and how other professions are, or could be, aligned with arboriculture.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Requirements of tendering and procurement processes. For example, rules of financial limits, legal challenge, managing contractors and or clients, and forms of contracts.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Soil science and interaction between trees, biotic factors and soil type.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Interaction of trees with the built environment including direct or indirect damage to infrastructure, SuDS (Sustainable drainage systems), rooting volumes, utilities and subsidence.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Responsibilities and requirements of acting as an expert witness including understanding the role of the expert witness in legal proceedings. For example, their duty to the court and being aware of CPR (Civil procedure rules) Part 35.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Properties of ancient trees, veteran trees and trees of historical or cultural significance and the implications for tree management and planning decisions.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Principles of managing organisational systems and processes.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Principles of managing people.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Principles of relationship management and techniques for managing own performance.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Principles of providing sales and marketing services to clients.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Principles of managing tree pests and diseases.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Principles of tree population management including survey and inspection regimes.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Principles of managing finances and budgets.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Techniques for creating and interpreting maps and plans.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Research, data collection and analysis techniques, including reliable sources of arboricultural information.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Principles of project management.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Tree structure, physiological and metabolic processes and implications for management.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Provide professional advice including on legal frameworks and environmental legislation.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Collect and evaluate arboricultural information and research papers including the identification and analysis of data trends.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Identify trees and their site requirements.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Create and interpret maps and plans.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Communicate technical and non-technical information using various methods and formats. Including verbal, written and electronic (methods) and graphs, tables, images and maps (formats).",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use GIS and CAD software.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Create business cases.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Interpret policy, legislation, regulation and organisational best practice.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Procure arboricultural services through a contract awarding or a tendering process.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Inspect trees in relation to abiotic and biotic tree health, structure, physiological condition and suitability for location.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Specify tree works to achieve defined objectives and which promote long-term tree health, quality standards, biosecurity measures, tree risk management and nuisance management.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Create a tree strategy to include application of tree risk management principles to inform decision making.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply tree valuation methods to inform decision making.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Specify tree planting and aftercare requirements. Including species selection, technical planting guidance and planting plans.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify existing and potential threats of tree pests and diseases; and plan management actions to prevent, treat and mitigate their impact on people, trees and habitats including any relevant legislation.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Choose the appropriate tree health and stability measuring and or monitoring technology (for example structural stability assessment equipment, biological activity monitors).",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Manage own performance, identifying improvements and training requirements. Seek clarification when necessary, know limits of expertise and when specialist input is required.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Engage stakeholders impacted by changes to trees and manages their expectations.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Manage tree survey and inspection regimes for the strategic management of trees.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Find solutions in challenging and complex situations.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Lead and manage projects with multiple stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Promote the organisation, products or services.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Assess and evaluate soil in relation to tree establishment, growth and health.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage employees, contractors or volunteers including compliance with employment legislation, health and safety, inclusion, performance, quality, training, recruitment, development and evaluation of processes to improve the efficiency and productivity of others.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Manage organisational systems. For example recording, monitoring or reporting systems.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Set, monitor and manage budgets",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Manage professional relationships and interactions with others including negotiation, collaboration, advocacy, chairing and participating in meetings.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Advise on the management of trees in the context of design, planning and construction.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Advise on the management of trees in relation to the built environment.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Assess the type, purpose, benefits, condition and quality of woodland.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act with integrity, for example being open and transparent in dealing with clients and stakeholders, including confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Communicate respectfully with clients, stakeholders and colleagues and take into account diversity, inclusivity and equality.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act in a professional manner including taking responsibility for own actions and being respectful of others.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Adopt and promote a safety culture within the organisation and act with regard to health, safety and wellbeing for self and others.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Embed sustainable working practices and systems aligned with carbon reduction targets and other environmental policies",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0922-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0922-v1-1?view=epa",
+  "updated": "2026-11-19"
+}

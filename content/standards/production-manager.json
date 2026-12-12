@@ -1,0 +1,545 @@
+{
+  "reference": "ST1483",
+  "slug": "production-manager",
+  "title": "Production manager",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Takes responsibility for the organisational aspects of production schedule and or budget.",
+  "summary": "A production manager is the person who takes responsibility for all the organisational aspects of production schedule and or budget. They can work across all genres in film, television, commercials, VFX, post-production, animation, audio and live performance and live event production. They may be work in a production office, in a venue, on site, on set or stage, in a studio or on location in the UK or internationally. A production manager may be employed by television or film production companies, VFX or post-production facilities, or theatres, arts organisations and live events organisations. The role varies according to the type of production process they are working on. \n\nTheir role in production is to support the realisation of the creative team’s vision. They have responsibility for the practicalities of running a production; including the preparation of production documentation, managing the productions resources and compliance with legislation and industry standards. \n\nProduction managers need to be fluent in the complexities of the creative process, apply negotiation skills, and to be able to identify and offer solutions to problems as they occur. \n\nDepending on the type of production, the creative team, management structures and reporting line can evolve or differ due to the transient and often freelance nature of the workforce.\n\nThis role may involve out of hours or irregular working or travel. \n\nThis is a core and options apprenticeship standard; all learners will undertake the core duties of the apprenticeship and then will specialise in one of three creative production areas depending on the organisation they are in which are listed below:\n\nOption 1: Junior production manager - screen and audio\n\nThe junior production manager working in screen or audio productions, oversees all operational and logistical elements of the production. They lead the production team and in some cases may manage production co-ordinators and junior production co-ordinators. They plan out the production workflow process from pre-production to delivery of the final content which could be a film, television programme or commercial, radio, podcasts, audio visualisation. \n\nOption 2: Junior post-production manager\n\nThe junior post production manager works closely with the producer and supervisors on a project to create, implement and run the schedule, tracking and managing the workflow through departments and ensuring that the project meets both internal and external deadlines. The junior production manager leads or schedules the post production team on a day-to-day basis and may manage junior line producers, bookings assistants and production co-ordinators. In some facilities the junior production manager may take on budgetary and client facing responsibilities. In post production and VFX, they provide the link between production company and the supplier to deliver people and resources to complete the project.\n\nOption 3: Assistant production manager - live performance\n\nThe assistant production manager working in live performance art or live events production, supports the technical director to ensure the most effective use of resources and systems to realise all the technical elements of designs for productions, within the agreed budget, time and technical parameters. This may include live performance art productions held in theatres, national and international touring venues and non-traditional venues.",
+  "durationMonths": 18,
+  "maxFunding": 14000,
+  "assessmentMonths": 2,
+  "jobTitles": [
+    "Bookings manager",
+    "Junior production manager",
+    "Line producer",
+    "Live events production manager",
+    "Post producer",
+    "Post production manager",
+    "Production coordinator - audio",
+    "Production manager"
+  ],
+  "keywords": [
+    "production manager",
+    "Junior production manager",
+    "Assistant Production Manager",
+    "production schedule",
+    "budget"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Junior production manager - screen and audio",
+    "Junior post production manager",
+    "Assistant production manager - live arts"
+  ],
+  "duties": [
+    {
+      "text": "Determine the resourcing requirements for a production. Apply procedures and processes to procure and contract the resources such as staff, logistics, equipment, catering.",
+      "options": []
+    },
+    {
+      "text": "Manage within the production team, acting as first point of contact. Liaise with the creative team as required; delegate tasks, set goals and accountabilities, provide clear guidance and monitor progress on productions.",
+      "options": []
+    },
+    {
+      "text": "Establish and manage complex relationships with multiple colleagues, customers, suppliers and professional networks. Work collaboratively to build rapport and trust with the production crew to ensure the production is on schedule and on budget.",
+      "options": []
+    },
+    {
+      "text": "Provide financial control and management of budgets on productions, providing regular cost reports, timely and expert advice on budgetary control including potential overspends to the wider production management team.",
+      "options": []
+    },
+    {
+      "text": "Comply with legislation, regulations and codes of practice that apply to production and creation to ensure the health, safety and wellbeing of self and others at all times.",
+      "options": []
+    },
+    {
+      "text": "Work within sustainability and environmental requirements. Report in a timely manner any non-compliance to the appropriate person.",
+      "options": []
+    },
+    {
+      "text": "Practice continuous self-learning to keep up to date with technological developments to enhance relevant skills. Take responsibility for own professional development.",
+      "options": []
+    },
+    {
+      "text": "Monitor and control the progress of productions throughout the stages of a production in line with requirements.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure the delivery of productions or content in line with the deadlines and requirements of the production.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Manage the post-production workflow in line with production requirements for Post-Production, VFX or Animation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Ensure the delivery of post production outputs meet deadlines and requirements of clients.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Monitor and control the progress of productions throughout the stages of a production in line with requirements.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Produce and manage documentation that ensures smooth communication between all departments on a production as required by the production and legislative regulations.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Methods to analyse and interpret a creative concept into a production schedule and budget.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Organisational vision, culture and values and the impact on the production manager’s role.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Structures of production teams and departments, and the interdependencies between these, both internal and external, such as reporting lines and information sharing.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Strategies to build engagement, improve motivation and develop a high performance, collaborative culture both internally and externally; including managing conflict within a production environment.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The legal and ethical policies and practices for different types of employment contracts and the implications of these such as working time directives, pay rates, remote workers, union requirements.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The legal and regulatory requirements which may apply to productions such as copyright, intellectual property rights, use of technology, safeguarding.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Financial governance and legal requirements, and production procurement strategies such as tendering processes.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The risks and issues that may arise for production and the ways in which they may be mitigated or resolved.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of environmental sustainability and departmental processes for working on a production. For example, Albert Carbon Calculator for screen, Theatre Green Book Theatre or the Purple Guide.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The logistical requirements for working in different locations, such as when to work with local authorities, local experts, time zones.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "End-to-end production workflow from pre-production through to distribution, and how the stages of production and departments interact.",
+      "options": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "K12",
+      "text": "Key issues and challenges relating to multiplatform and or media asset management in production management.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K13",
+      "text": "The effects of production activities such as acquisition, studio production, outside broadcasting, location filming, editing, processing and visual special effects .",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K14",
+      "text": "The role of production finance. How to produce greenlight documents and progress reports to include analysis of key cost drivers and the use of forecasting strategies.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K15",
+      "text": "The importance and legal requirements of, production insurance policies and completion financing.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K16",
+      "text": "The post production process for delivering to a variety of broadcasters, and how to produce post production schedules for a variety of series and genres.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K17",
+      "text": "The elements of channel, brand or franchise identity and how they are applied.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "International production requirements such as language versioning and delivery standard conversions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K19",
+      "text": "The moral and ethical issues and recommended best practice when incorporating technology such as AI within productions .",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K20",
+      "text": "Methods to produce and maintain a project plan that delivers client objectives whilst setting internal targets.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K21",
+      "text": "The workflow of both live-action and CG based projects and the functions of relevant departments within that workflow.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K22",
+      "text": "The capabilities and utilisation of project management tools, databases and software such as Shotgun, Filemaker, MS Project, Excel or scheduling systems etc.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K23",
+      "text": "Specialist technology and software used for post production workflows.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "Approaches to vendor, client and internal colleague (including global sites) relationship management including negotiating, influencing and effective networking.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "The importance of client management and the potential impact on reputation and brand.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "The individual challenges posed by different forms of live performance including plays, musicals, dance, opera, festivals, circus, performance art.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "The live arts production process from concept through to delivery of a production or event to an audience.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K28",
+      "text": "The contribution of the technical departments associated with the production and interactions between them during the production process such as lighting, sound, video, stage management, automation and staging.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "The materials used to construct scenery or staging. The opportunities and challenges posed by them such as cost, durability, environmental impact, availability, specialist installers and regulations.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "The processes followed to undertake technical surveys of a venue or performance location, to ensure suitability for a production. Methods to communicate the findings.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "The logistics involved with touring productions including preparing technical riders, carnets and manifests . Methods for liaising with venue staff.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Organisations and industry bodies associated with live arts and the ways in which a junior production manager might interact with them.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Manage the day-to-day running of the production activities ensuring deadlines are met, and putting measures in place for potential issues.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Record, process and monitor financial transactions using organisational tools and procedures.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Ensure Health and Safety legislation and guidelines are adhered to on productions such as documented risk assessments, safety and security policies.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Adapt presentation and communication styles to suit varied audiences,",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use techniques to influence and persuade others to achieve required outcomes for the production.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Operate within agreed organisational policies, standards and procedures such as EDI, recruitment, procurement and GDPR.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Provide reports or updates to stakeholders, flagging any issues with the production as and when they arise and presenting potential solutions.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Review the production or portfolio of work on an iterative basis to ensure continuous improvement such as budget efficiency informed by cost reporting, design process, technology, timelines.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use and promote sustainable practices in line with industry standard recommendations.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Consider the logistical requirements for a production using multiple or different locations such as working with local experts, local authority requirements and time zones implications.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Plan the production workflow. Agree timelines and responsibilities with each department.",
+      "options": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "S12",
+      "text": "Plan and schedule content for projects in areas such as scripted, unscripted or multiplatform programme production.",
+      "options": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "S13",
+      "text": "Ensure that all content is cleared for the relevant and required rights such as music and archive material.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S14",
+      "text": "Monitor and evaluate key issues and risks relating to compliance, delivery standards, rights, finance, budgeting and editorial policy.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S15",
+      "text": "Identify, plan and source production and post production resources such as camera equipment, editing, technical remote working, sound and visual effects in a cost-effective and time-effective manner relative to the nature of the project.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S16",
+      "text": "Ensure the programme deliverables are produced to meet technical standards such as format and quality for domestic or international delivery.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S17",
+      "text": "Make informed and project critical decisions on resource allocations relating to post production.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S18",
+      "text": "Manage the production coordinator(s) and ensure the logistics of the project are well organised.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S19",
+      "text": "Communicate with the edit support team and edit assistants sharing information regarding any faults, ‘work arounds’ or upgrades.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S20",
+      "text": "Liaise with technical support and assist in the resolution of any issues which arise within the technical areas to ensure that a high service level is maintained at all times.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S21",
+      "text": "Actualise work orders to track completed work and prepare cost reports or invoices.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "Ensure the content produced meets industry technical requirements and post production delivery standards such as format and quality.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "Proactively manage the reputation between the project and client by identifying scheduling or budget issues that could harm it, and implementing changes to protect the studio's brand.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Analyse and interpret technical drawings and creative designs, for example, scale models, 3D visualisations and technical specifications.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Apply industry specific health and safety legislation including Construction Design and Management regulations (CDM) and the local authority requirements to secure the licensing of productions.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Liaise with technical, producing and creative departments as well as specialist contractors regarding the production requirements such as design, logistics, staffing and health and safety.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Produce and distribute technical design information to departments and contractors using digital design software such as AutoCAD.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S28",
+      "text": "Schedule, hold and chair meetings throughout the production process such as white cards or initial designs, model box and design sharings, production meetings, CDM and ‘toolbox’ talks, notes sessions and or debriefs.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S29",
+      "text": "Produce, distribute, discuss, maintain and implement the production schedule ensuring all departments are included and all aspects of the production build, fit up and technical rehearsal processes are clearly represented.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S30",
+      "text": "Manage the delivery of physical aspects of the production from concept through to delivery to an audience.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Adapts positively to challenging situations and changing work priorities and patterns, ensuring key production deadlines continue to be met.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Acts inclusively when collaborating with colleagues, clients and customers. Shares best practice and maintains professional conduct.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Promotes and upholds an environment of trust, respect and safeguarding for colleagues, clients and customers.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Acts with integrity, giving due regard to legal, ethical and regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Conceptualises creative ideas and the creative vision for the production. Analyses problems, and uses initiative and innovation to provide creative solutions and opportunities for the production.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Demonstrates a commitment to continuous professional development; maintaining their knowledge and skills in relation to industry developments that influence their work.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Takes personal responsibility to ensure production outcomes are met in a sustainable way.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1483-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1483-v2-0?view=epa",
+  "updated": "2026-07-29"
+}

@@ -1,0 +1,505 @@
+{
+  "reference": "ST1303",
+  "slug": "accounting-finance-manager",
+  "title": "Accounting finance manager",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Manage and implement accounting, finance systems and processes.",
+  "summary": "This occupation is found in organisations of all sizes (small, medium, large, and global), in public, private, and third sectors. They generally work in the accounts/finance department of an organisation or a professional accountancy firm. The broad purpose of the occupation is to manage and implement accounting, finance systems and processes that support decision-making in-line with strategy by applying technical and technological knowledge and skills to all aspects of accounting and finance within an organisation. This may include: managing operations of the accounting/finance function; supporting senior management/other departments by providing timely financial information and reports; ensuring compliance with: internal controls, HMRC, legislation, regulations, ethical and professional codes; monitoring the efficient, effective, and economical, working of all systems using the most appropriate technology; problem-solving, making recommendations, and giving advice to internal or/and external clients. In their daily work, an employee in this occupation interacts with a wide range of internal and external stakeholders, including directors and senior managers, clients and customers, suppliers, lenders, government agencies, auditors, and other professionals. A typical day could include being in an office environment overseeing data entry, control account reconciliations, budgeting and forecasting, trend analysis, monthly, quarterly, yearly reporting, researching and recommending solutions for decision makers. An Accounting and Finance manager will work both independently as well as working in or leading teams. They play a pivotal role in bridging the gap between strategic and operational levels of an organisation by employing a broad range of knowledge and skills: technical, technological, and interpersonal. An employee in this occupation will be responsible for contributing to and implementing business plans and strategy, as decided upon by senior management, as well as managing the systems and operations used to realise them. This involves: overseeing operations, monitoring, analysing, and controlling systems and procedures, ensuring the efficient, economic, and effective use of resources; managing the budgetary process, analysing variances, researching and explaining change, and making recommendations; the monitoring and controlling of cash flows, spotting trends, and forecasting requirements; and will be involved in training and recruiting staff in line with strategy. They will conduct regular and detailed analysis of data and provide regular financial and management information as required by internal and external stakeholders. \nIn a larger organisation the Accounting and finance manager may report to a finance director (a professional accountant), whereas in a smaller organisation they could be the most senior technical specialist, reporting to a (non-technical) senior manager such as a chief executive. In a professional practice environment, they may report to a senior manager, director or partner.\nTypically they will be responsible for the accounting and finance function and oversee the operations thereof. This may mean they lead a team of accounts, finance and tax technicians managing day to day operations as required.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": 4,
+  "jobTitles": [
+    "Accounting and finance manager",
+    "Accounts manager",
+    "Accounts semi-senior",
+    "Accounts senior",
+    "Company accountant",
+    "Credit controller",
+    "Finance manager",
+    "Financial accountant",
+    "Financial controller",
+    "Reporting accountant",
+    "Systems accountant"
+  ],
+  "keywords": [
+    "Accountancy",
+    "finance",
+    "Manager",
+    "legislation",
+    "reporting"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Financial Accountants",
+      "level": "Intermediate Level"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Manage financial accounting, monitoring, and reporting systems, procedures, and internal controls in line with changes in technology including automation, artificial intelligence, cloud-based applications and making tax digital.",
+      "options": []
+    },
+    {
+      "text": "Analyse financial and non-financial data on competitors, stakeholders, and market trends, and make recommendations for future action.",
+      "options": []
+    },
+    {
+      "text": "Manage accounting and financial systems for cyber security and data integrity.",
+      "options": []
+    },
+    {
+      "text": "Ensure that all operations and systems are compliant with all relevant legislation, regulations, and codes of governance and professional ethics. Ensuring understanding of the duties and responsibilities of the Accounting and Finance Manager.",
+      "options": []
+    },
+    {
+      "text": "Conduct periodic accounting and finance reconciliations, reviews and evaluations to ensure records are accurate and resources are used efficiently, effectively and economically.",
+      "options": []
+    },
+    {
+      "text": "Manage the budgetary process, analyse variances, research and explain change, and make recommendations accordingly.",
+      "options": []
+    },
+    {
+      "text": "Proactively monitor, interpret, and control cash flows, spot trends and forecast requirements.",
+      "options": []
+    },
+    {
+      "text": "Collate and produce accurate financial and accounting management reports to specific deadlines and support internal managers or external clients to understand financial information to facilitate decision making.",
+      "options": []
+    },
+    {
+      "text": "Oversee and manage the production of tax computations and returns for HMRC in line with making tax digital (MTD) and advise internal managers and external clients of their obligations.",
+      "options": []
+    },
+    {
+      "text": "Liaise with internal and external auditors to ensure annual monitoring and reporting requirements are satisfied.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the implementation of organisation strategy, business plans, and business planning, by using accounting and finance and system-wide applications to provide robust evidence for effective decision making.",
+      "options": []
+    },
+    {
+      "text": "Analyse and interpret a wide range of financial information for internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Research, analyse, and report on factors influencing business performance, and make recommendations. For example: ways to reduce costs, improve profitability, improve quality, customer satisfaction, efficiency, productivity, and sustainabilty.",
+      "options": []
+    },
+    {
+      "text": "Research and identify sources of finance, demonstrate an awareness of risk, be able to assist in arranging new sources of finance, and maintaining existing lines of credit and credit relationships.",
+      "options": []
+    },
+    {
+      "text": "Manage the credit control function, which involves understanding the legal framework, maintaining receivables (Sales Ledger), cash flow, and customer relationships.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain internal controls that monitor and manage financial risk to safeguard the organisations assets and mitigate liabilities.",
+      "options": []
+    },
+    {
+      "text": "Understand the importance of external relationships to the organisation and be able to maintain them. These relationships could include: clients, customers, suppliers, auditors, solicitors, bankers and statutory organisations such as the HMRC, Companies House and the Financial Conduct Authority.",
+      "options": []
+    },
+    {
+      "text": "Recruit, train, appraise, mentor and be responsible for the day-to-day management of their accounting and finance team.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The regulatory framework of financial accounting that apply to sole traders, partnerships, companies, charities, and public sector organisations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Accounting concepts and standards in UK GAAP and IFRS as applicable to sole traders, partnerships, companies, charities, and public sector organisations.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The technology available for financial accounting, reporting, and internal controls. For example, iXBRL",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Approaches to analysing issues relating to competitors, stakeholders and market trends. For example ratio analysis, trend analysis, stakeholder analysis, competitor analysis.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to data analytics using technology to visualise findings from the analysis of financial and non-financial data from internal and external sources.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The requirements of the data commissioner under GDPR, and other stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Digital technology and protocols to protect data from cyber attacks and data corruption.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The principles of legal, professional, and ethical frameworks including regulations regarding money laundering, criminal finance, data protection, health and safety, computer misuse and cybercrime.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The principles of digital systems management to ensure they are compliant with all relevant legal, professional and ethical frameworks.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The principles and significance of reconciling internal system records with external information sources such as banks and suppliers.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The purpose and techniques of budgeting and forecasting required to manage revenue, expenditure and cash flow.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The use of digital technology to compile, manage and report on budgets",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Approaches to creating cash flow forecasts.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The use of digital technology to forecast, monitor and report on movements in an organisations' cash flows.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Approaches used to analyse the financial and non-financial impact of management decisions.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The use of digital technology to provide management reports to assist decision making.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The importance of taxation in society and its impact on government policy.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The relationship of UK taxation to the accounting and finance function within organisations.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Implications for taxation reporting and obligations of organisational or client decision making.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles of digital technology used to process data and fulfil organisational and HMRC digital taxation reporting requirements.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The importance of the internal and external audit function and the significance of providing information requested from the audit teams to fulfil their duties.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Strategic planning techniques that are used by organisations to analyse, develop, and implement strategy.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Approaches to digital technology used to analyse, communicate, monitor and report on implementing strategy and meeting strategic objectives.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Approaches to identify and evaluate quantitative and qualitative factors that influence business performance.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The use of technology to collect, analyse and communicate quantitative and qualitative data.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The sources of finance that are available to organisations.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Approaches to using technology to identify and apply for finance and maintain credit relationships.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The legal and organisational framework for managing receivables, credit control, and internal and external relationships.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Approaches to using technology that manages credit control for internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The principles and practice of designing, implementing and maintaining internal controls that mitigate risk and prevent issues, such as with quality, accuracy, fraud, cyber-attacks, or other irregularity.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Approaches to internal controls for both manual and digital systems and processes, with consideration for the control environment.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Approaches to managing external relationships that affect the organisation.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Approaches to digital technology to produce relevant information for stakeholder reports such as Integrated Reporting or Environmental Social and Governance (ESG) reports.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Principles of effective staff recruitment, training, appraisal, mentoring and management.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Approaches to use of digital technologies to appraise, monitor and manage staff.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Prepare financial statements, or extracts thereof, in accordance with International Financial Reporting Standards (IFRS) and UK Generally Accepted Accounting Practice (GAAP).",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify and use appropriate digital technology to achieve desired outputs in the context of producing statutory of financial reports.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Analyse financial and non-financial internal data and compare with benchmark data such as from competitors, stakeholders, and market trends.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use data analytics tools, visualise findings, make evidenced-based recommendations for future action and communicate them.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Interpret and implement the latest guidance on secure data management to satisfy the requirements of the Data Commissioner and GDPR.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Implement protocols and technology that minimise risks to data integrity and cyber security.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Evaluate internal and external factors relevant to the operational compliance of the organisation with all necessary legal, professional and ethical frameworks.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply the principles of digital systems management to ensure continued compliance with all relevant frameworks applicable to the organisation.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Analyse and interpret the reasons for differences between internal and external source documentation and produce reconciliations that clearly identify those differences and required actions.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Create budgets and forecasts using the most appropriate tools and techniques.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Interpret budget reports to evaluate the reliability of forecasts and to identify variances which require further action.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Calculate and interpret cash flow forecasts.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Interpret cash flow reports and identify future action required to manage cash balances.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Apply management accounting techniques to assist decision making within the organisation.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Interpret management reports, and utilise a variety of media, including verbal communication, to deliver advice that impacts management decisions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Interpret and apply HMRC rules and guidance to produce tax calculations and statutory returns.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Implement and manage systems and processes that gather the information required by HMRC.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Analyse and summarise organisational or client decision making and the impact on taxation reporting and obligations.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Implement and manage the technology to satisfy HMRC reporting requirements for digital taxation.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Produce the information required by internal and external auditors in a clear format.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Evaluate strategic options, taking into consideration the impact of internal and external factors.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Develop, communicate, and deliver operational plans that meet strategic objectives; being able to set targets and KPIs, manage resources, and monitor and measure outcomes to establish operations effectively, efficiently and economically.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Ability to interpret quantitative and qualitative data in order to assess business performance, and utilise a variety of media, including verbal communication that demonstrates emotional intelligence, to make recommendations.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Analyse and interpret the process of how data is collected, extracted, analysed and reported.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Evaluate the impact of different sources of finance on an organisation, including risk and recommend appropriate finance options.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Advise organisations and implement technology to raise finance and maintain credit relationships.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Design and manage a compliant credit control system that meets strategic objectives regarding customers, insurers, and cash flow.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Implement technology that enables delivery of a credit control system that meets strategic objectives.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Analyse, design, implement, communicate, monitor and review internal control systems and processes that mitigate risk, including error, fraud, and cyber risks.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Document organisational manual and digital internal controls, identify weaknesses, and make practical recommendations for improvement.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Develop and maintain effective relationships with internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Identify relevant information to be included in reports used by stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Identify potential improvements to HR policies and activities such as recruitment, training, appraisal, mentoring or management.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Evaluate the effectiveness of digital technology used to appraise, monitor and manage staff.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Conscientious and diligent attention to detail that strives for completeness and accuracy.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Rigorous and empirical approach to the analysis of data and research the facts and gathering expert opinion before recommending action.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Committed to continuing professional development (CPD) by keeping up to date with the latest legislation, releases from standard setters, the latest advances in, and applications of, digital technology as applicable to accounting and finance and guidance from HMRC.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Objective and capable of independent and team working, committed to a reflective approach and therefore continuous improvement of internal and external relationships, including reviewing their own performance and performance of their team.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Act with professional scepticism including a questioning mind, being alert to conditions which may indicate a possible misstatement due to error or fraud and a critical assessment of evidence.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Act with professional judgment and values. Apply ethical standards in making informed decisions about the courses of action that are appropriate to their business or their client including acting in the public interest.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Creative, innovative and enterprising when seeking solutions to business needs. Positive and adaptable, responding well to feedback and need for change. Open to new ways of working and new management theories.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1303-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1303-v1-0?view=epa",
+  "updated": "2026-09-11"
+}

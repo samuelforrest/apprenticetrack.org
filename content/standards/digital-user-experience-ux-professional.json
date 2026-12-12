@@ -1,0 +1,330 @@
+{
+  "reference": "ST0470",
+  "slug": "digital-user-experience-ux-professional",
+  "title": "Digital user experience (UX) professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Digital",
+  "overview": "Investigate, analyse and design the experience that people have with digital products and services.",
+  "summary": "The occupation is found in the fields of design and technology across every sector, including digital and creative; retail and sales; public service; health innovation; manufacturing; and finance and professional services.\n\nThe broad purpose of the occupation is to investigate, analyse and design the experience that people have with digital products and services, both current and emerging, in order to find ways that these interactions can be implemented, improved and optimised over time. Digital User Experience (UX) Professionals are responsible for the continuous improvement of the experiences that digital products and services offer to their users, and for leading and advocating the use of user-centred design practices within multidisciplinary teams.\n\nIn their daily work, a Digital UX Professional interacts with internal and external parties including stakeholders (to capture organisational requirements and present solutions to UX challenges), users/customers (to understand their needs and validate UX solutions through user testing) and team members from a range of specialist fields including designers, developers, engineers, analysts and project/delivery managers (to ensure the effective implementation of UX solutions). Their work is typically office-based however field-based research and testing may require Digital UX Professionals to spend periods of time working in the environments of the users whose needs they are seeking to meet. \n\nAn employee in this occupation will be responsible for leading the application of user-centred design methodologies, tools and techniques across the full lifecycle of digital product/service design and delivery, from research and development, through continuous improvement, to product/service retirement. They work both autonomously and as part of wider multidisciplinary teams, typically reporting to Product Owner/Creative Director/Head of User Experience roles.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Experience designer",
+    "Interaction designer",
+    "UI (user interface) designer",
+    "User researcher",
+    "UX analyst",
+    "UX consultant",
+    "UX designer/engineer",
+    "UX information architect",
+    "UX lead",
+    "UX product manager",
+    "UX researcher",
+    "UX specialist"
+  ],
+  "keywords": [
+    "ICT",
+    "ux",
+    "user experience",
+    "digital products",
+    "digital",
+    "Software Developer"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Capture, interpret and articulate digital product or service requirements including business, technical and potential user sources and define appropriate measures of success, including goals, objectives and key performance indicators (KPIs).",
+      "options": []
+    },
+    {
+      "text": "Conduct evaluative research activities to assess the usability and effectiveness of existing digital products and services and to identify areas for improvement.",
+      "options": []
+    },
+    {
+      "text": "Take responsibility for selecting and delivering UX activities within given timeframes and budgets, in order to meet business needs and with consideration for dependencies between different disciplines.",
+      "options": []
+    },
+    {
+      "text": "Conduct generative research using a range of methodologies and techniques to understand users, identify opportunities, and inform concepts for new digital products and services.",
+      "options": []
+    },
+    {
+      "text": "Lead on analysis, synthesis and interpretation of research findings to create insights and strategies to share with product teams for digital product / service development.",
+      "options": []
+    },
+    {
+      "text": "Model and articulate user types and their goals, behaviours and pain points using appropriate design artefacts to inform the design process.",
+      "options": []
+    },
+    {
+      "text": "Lead the ideation, production and iterative development and improvement of UX design solutions, working with team members from other disciplines to assess their impact.",
+      "options": []
+    },
+    {
+      "text": "Design and lead user testing to validate and verify proposed UX design solutions using a range of methodologies and techniques against goals, objectives and key performance indicators (KPIs).",
+      "options": []
+    },
+    {
+      "text": "Act as the user voice champion throughout the build process of the digital product or service, liaising with relevant technical teams to ensure the effective application of design recommendations.",
+      "options": []
+    },
+    {
+      "text": "Post deployment, use collected data to critically evaluate and validate solutions against goals, objectives and key performance indicators (KPIs) with a view to continuous improvement of the digital product or service.",
+      "options": []
+    },
+    {
+      "text": "Take responsibility for their own continual personal and professional development, especially related to emerging developments in the field.",
+      "options": []
+    },
+    {
+      "text": "Manage relationships and facilitate effective teamwork and collaboration with stakeholders, users/customers and multidisciplinary team members, throughout the digital product or service life-cycle.",
+      "options": []
+    },
+    {
+      "text": "Lead teams and individuals in the field of UX and coach them to achieve their own personal and professional development ambitions.",
+      "options": []
+    },
+    {
+      "text": "Monitor changes in the wider contexts (social, political, cultural, industrial, technical, economic, international, environmental) affecting the discipline of UX.",
+      "options": []
+    },
+    {
+      "text": "Communicate insight, ideas and results in order to inform, inspire and influence others to adopt user centered strategies.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The full scope of the discipline of UX, including definitions, principles and ontologies, as well as the different perspectives, approaches or schools of thought and the theories that underpin them. Advanced methods and techniques to review, consolidate, extend and synthesise their knowledge and understanding, and to initiate and carry out projects.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Key schools of thought and specialist areas of practice, including Human Computer Interaction (HCI) and sociological, psychological and design approaches to UX, including User Centred Design (UCD), data-led design and experimental testing.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The essential concepts of digital product design, service design and User Interface (UI) design, and how these fundamental concepts can be applied to new and emerging forms of user interaction.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The broad and evolving digital landscape, including the interaction between online and offline, and the various channels that direct users to products and services (search engines, direct traffic, referrals etc.), including how to critically analyse and interpret analytics data.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The non-functional aspects of digital product/service development and improvement and the relationship they have with user experience (e.g. performance, cyber security, interoperability).",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The changing role of digital in human experiences and the impact of technology in social, commercial, environmental and cultural contexts and how to operate within ambiguous and uncertain situations.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to achieve an ethical balance when applying psychological and persuasive techniques (e.g. scarcity, reciprocity and social proofing) to encourage users to carry out desired actions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How UX principles adapt to accommodate different forms of interaction across multiple touchpoints (physical and/or digital), and to formulate and apply these principles in complex contexts.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to initiate and deploy accurately established techniques of UX practices to new and emerging technologies and interfaces (e.g. conversational UI, wearable UI, multimodal UI, and augmented, virtual and mixed reality (AR, VR and MR) interfaces).",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How UX practices and design recommendations can be effectively applied throughout development, improvement and continuous delivery life cycles using a range of methodologies, including iterative, agile and lean approaches.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to solve problems through testing and evaluating solutions via analysis of test data and results from feasibility, acceptance and usability testing.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How to interpret organisational policies, standards and guidelines in relation to their impact on UX, and anticipate any potential conflicts between organisational and user needs.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The legal, ethical, professional and regulatory frameworks which affect digital products and services.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The benefits and constraints of creating inclusive user experiences, including how to critically analyse and evaluate designs against accessibility guidelines, policies and regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Awareness and understanding of the core tools and technologies involved in digital product and service design and development, including a basic level of knowledge of the advantages of certain tools and technologies for specific applications and purposes.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply creative, analytical and critical thinking skills to the design, development and improvement of UX solutions and systematically analyse and apply structured problem-solving techniques to complex UX challenges.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Use design thinking and/or service design methods to determine the design and implementation of new value propositions, products and services, and improve existing ones.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Select, formulate and apply from a range of user research methods including those from the fields of Human Computer Interaction (HCI), sociology, psychology and ethnography, including qualitative and quantitative approaches.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Compose, construct and use multiple user research approaches to form an understanding of user populations, including surveys, field based research, contextual inquiry, user interviews, focus groups, stakeholder interviews/workshops, formative lab-based and direct user testing sessions (e.g. acceptance and usability testing).",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Critically analyse and evaluate assumptions and findings to understand user and stakeholder needs (including behaviours, emotions, beliefs and preferences), and define the solutions’ functional, non-functional, structural and content requirements.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Critically evaluate arguments, assumptions, abstract concepts and data (that may be incomplete), to make judgements, and to frame appropriate questions to achieve a solution - or identify a range of solutions - to a problem.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Analyse, interpret, synthesise and apply insights, to inform the development of personas, user journeys and system workflows, to ensure user and organisational needs are met.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Design, facilitate and evaluate experimental tests using tools such as A/B and multivariate testing to enable a data-led approach to the development and continual improvement of UX solutions.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Design, facilitate and evaluate requirements gathering, ideation and co-design activities, involving stakeholders and/or users.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Creatively explore and devise a range of design solutions, including the production of system and user flows, static wireframes and prototypes of varying degree of fidelity, from paper prototypes to interactive prototypes.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Adapt and evaluate design solutions according to the context of intended use, including responsive, mobile, online, offline, personal, public and enterprise, working with multidisciplinary product teams to assess the impact of implementing specific design recommendations.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Design and refine clear, logical information architectures for content and data.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Independently analyse test data, interpret results and evaluate the suitability of proposed solutions, considering current and future contexts of use, including in consultation with team members from other disciplines to ascertain a holistic view on the applicability of design recommendations.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Articulate and communicate complex information, concepts and ideas effectively and concisely, through written, visual and verbal means.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Communicate concepts in a manner appropriate to the audience, adapting communication techniques accordingly between user research participants, stakeholders or varying degrees of seniority and team members from a broad spectrum of specialist fields.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Manage expectations and present user research insight, proposed solutions and/or test findings to clients and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use advanced cognitive skills to deal with competing interests within and outside the organisation, through well-reasoned arguments and excellent negotiation skills.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Work autonomously and interact effectively within wide, multidisciplinary teams, including designers, developers, engineers, analysts, project managers etc.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify the preferences, motivations, strengths and limitations of other people and apply these insights in order to work more effectively with and to motivate others.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Demonstrate competence in customer service, in active listening and in leading, influencing and persuading others.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Balance and trade-off competing quality, time and budget criteria, demonstrating understanding of business need, managing time effectively and being able to plan and complete UX activities to schedule.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Is passionate about creating effective, efficient, delightful and innovative solutions that enhance user experience through the appropriate balance of form and function.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Has a strong work ethic and commitment in order to meet the standards required.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Is reliable, objective and capable of independent and team working, and acts with integrity with respect to confidentiality, the protection of personal data and online safety.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Champions accessibility and diversity in order to create inclusive solutions.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Is driven to keep up to date with the latest UX trends, tools, techniques and practices to support the ongoing development of their own skills and knowledge and the sharing of that knowledge to develop the skills of others.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Exercises initiative and personal responsibility and has the ability to continuously develop professionally.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Undertakes independent decision-making in complex, unpredictable and changing circumstances.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Is comfortable and confident interacting with people from different backgrounds and demographics and in delivering excellent customer service.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0470-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/q25bznxj/st0470-digital-user-experience-ux-professional_l6_ap-for-publication_061219_qm.pdf",
+  "updated": "2026-11-25"
+}

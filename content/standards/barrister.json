@@ -1,0 +1,479 @@
+{
+  "reference": "ST1389",
+  "slug": "barrister",
+  "title": "Barrister",
+  "level": 7,
+  "version": "2.0",
+  "degree": null,
+  "route": "Legal, finance and accounting",
+  "overview": "Applying principles and procedures of the law to advise or represent clients or employers in court",
+  "summary": "This occupation is found in all courts and tribunals including Magistrates, Crown Court, County Court, High Court, Court of Appeal and Supreme Court. Some barristers are employed in local authorities, government departments, public bodies like the Crown Prosecution service, organisations and corporate entities. Most barristers are self-employed and regulated as an individual. They usually work in a set of Chambers where they share resources like office space, IT, administration and staff support services like fee collection and clerking.\n\nThe broad purpose of the occupation is to apply the principles and procedures of the law to advise and, or, represent in court for their client or employer on how the law applies to their specific situation or case helping the client or employer to understand, pursue and protect their legal rights. A barrister is usually instructed by a solicitor for a client, for example a criminal case. Barristers will generally specialise in at least one ‘practice area’ with the most common areas being crime, family, chancery (probate, business and financial disputes), human rights, immigration, environmental and employment.\n\nIn their daily work, an employee in this occupation interacts with solicitors, paralegals, legal executives, clients, court officials, judges, witnesses, jury members, victims and their families and Chambers support staff and managers. \n\nAn employee in this occupation will be responsible for representing their client in court, tribunal or other formal setting making sure they apply their legal knowledge and skills to represent for them and apply the professional duties to the threshold level required by the Bar Standards Board, the regulator. The barrister will support their client to understand the legal advice being provided and the consequences of that advice so the client can make an informed decision about how the barrister is going to represent for them in court.",
+  "durationMonths": 72,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Barrister"
+  ],
+  "keywords": [
+    "barrister",
+    "law",
+    "court",
+    "tribunal",
+    "crown prosecution service",
+    "chambers"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Bar Standards Board",
+      "level": "Barrister"
+    }
+  ],
+  "regulatedBody": "Bar Standards Board",
+  "options": [],
+  "duties": [
+    {
+      "text": "Take instructions from clients, gather an understanding of client need, and explain the risks and benefits of options available and proposed next steps.",
+      "options": []
+    },
+    {
+      "text": "Provide legal services, taking account of the client’s specific needs.",
+      "options": []
+    },
+    {
+      "text": "Provide ethical legal services, ensuring high standards of client care and they are acting in the best interests of the client.",
+      "options": []
+    },
+    {
+      "text": "Act in accordance with their duty to the court, and place this above their duty to their client. This means, for example, a barrister cannot lie on a client’s behalf.",
+      "options": []
+    },
+    {
+      "text": "Keep the affairs of each client confidential and do not share information without a client’s informed consent, or permitted by law.",
+      "options": []
+    },
+    {
+      "text": "Observe their duty to the court in the administration of justice. This means not misleading a court or a judge, or wasting a court’s time. They need to make sure the court has all the relevant information.",
+      "options": []
+    },
+    {
+      "text": "Source, handle, and store confidential and sensitive information and digital data safely and securely.",
+      "options": []
+    },
+    {
+      "text": "Keep accurate records and manage day-to-day administration.",
+      "options": []
+    },
+    {
+      "text": "Set out legal research strategies, conduct legal research using a range of approaches and sources, and provide analysis of outcomes to stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Review and analyse documents and data to identify key facts and evidence, and form judgements on the quality of evidence and any gaps or contradictions.",
+      "options": []
+    },
+    {
+      "text": "Apply findings from legal research to inform casework and decision-making strategies.",
+      "options": []
+    },
+    {
+      "text": "Analyse and evaluate data and information to inform strategies and decision-making in legal casework.",
+      "options": []
+    },
+    {
+      "text": "Present visualisations of data and information to communicate solutions to clients and stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Draft and produce legal documents both within a template format and bespoke.",
+      "options": []
+    },
+    {
+      "text": "Make decisions in legal matters based on legal principles or the rule of law and within all legal and regulatory requirements.",
+      "options": []
+    },
+    {
+      "text": "Provide ethical legal advice to clients appropriate to their circumstances and objectives.",
+      "options": []
+    },
+    {
+      "text": "Exercise judgement to develop an effective case theory.",
+      "options": []
+    },
+    {
+      "text": "Prepare a coherent submission to the court based upon relevant facts, general principles, and legal authorities in a structured, concise, and persuasive manner.",
+      "options": []
+    },
+    {
+      "text": "Represent clients in court using relevant communication skills and techniques used by an advocate.",
+      "options": []
+    },
+    {
+      "text": "Present a coherent submission to the court, deal appropriately with witnesses, and respond effectively to opponents and questions from the court.",
+      "options": []
+    },
+    {
+      "text": "Represent and negotiate for clients in legal matters.",
+      "options": []
+    },
+    {
+      "text": "Deliver legal services using digital technology safely and securely to protect the organisation from cyber security risks and reputational harm, with an awareness of benefits and risks to the organisation and clients.",
+      "options": []
+    },
+    {
+      "text": "Comply with the fundamental duties to the court, the administration of justice, other advocates, and the appropriate ethics, etiquette, and conventions of advocacy.",
+      "options": []
+    },
+    {
+      "text": "Manage personal and professional continuous development, including regulatory requirements for practice.",
+      "options": []
+    },
+    {
+      "text": "Provide legal services in line with regulatory requirements regarding ethics, conduct, and professionalism, including working with regard to equality, diversity, and inclusion.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The regulatory requirements set down by the Bar Standards Board, including the Code of Conduct.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The Bar Standards Board Professional Statement for Barristers.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Key concepts and principles of public and private law in alignment with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The general principles of law underpinning the legal system of England and Wales, including the implications of EU law in alignment with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The law and procedure relevant to their area or areas of practice, including the core law and rules of procedure and practice in alignment with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of law and rules of procedure and practice specified by the Bar Standards Board.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Legal texts, journals, materials, documents, and research tools relevant to their area of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Situations where alternative forms of dispute resolution may be appropriate to given circumstances, including arbitration and mediation.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Organisations supporting the administration of justice and their respective roles.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Alternative sources of advice and funding available to clients.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The implications for the conduct of the case and the additional responsibilities owed in circumstances where the client is publicly funded or otherwise not self-funded.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Principles of legal research in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Principles of drafting legal documents in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Principles of advocacy and representation in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Rules and Practice Directions and other protocols relevant to their area of practice which relate to the drafting of skeleton arguments.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The role of different types of witness and use appropriate techniques for witness handling, having particular regard to vulnerable witnesses.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Potential conflicts of interest and risks to integrity.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Principles of fee charging in the provision of legal services.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Approaches to identifying the client’s best interests in accordance with the client’s lawful instructions, the Code of Conduct, and other applicable rules and regulations in line with the requirements of the Bar Standards Board.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles of teamwork, and the benefits of team working in alignment with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Principles of equality, diversity, and inclusion in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The professional duties to the litigant in person, the court and their own client, which arise when appearing against the litigant in person, and the potential effect on the handling of the matter.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Aspects of being a self-employed barrister and employed barrister in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The organisational systems or structures within which they work and which support their delivery of a professional service.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The basis on which legal services are provided, contractual or otherwise, including how to calculate and manage costs, bill clients, and the operation of internal budgets for legal advice.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Principles of data management and data security.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Principles of cybersecurity.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Approaches to analysis and evaluation of evidence.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Approaches to negotiation.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Principles of strategic planning, financial planning, and business development in the context in which they work.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Principles of business continuity, risk assessment, and risk management in contexts such as client facing matters, organisational challenges, work management, financial matters, and activities of chambers.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Comply with the regulatory requirements set down by the Bar Standards Board, including the Code of Conduct.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recall, comprehend, and accurately apply to factual situations the principles of law and rules of procedure and practice specified by the Bar Standards Board.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Apply the law and rules of procedure and practice relevant to their area of practice to the matters they are dealing with.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify and advise clients of situations where alternative forms of dispute resolution may be appropriate to their given circumstances.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Identify and advise clients of alternative sources of advice and funding available to them, according to their circumstances.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply effective analytical and evaluative approaches to legal matters in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Provide clear, concise, and accurate advice in writing and orally, and take responsibility for it in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Negotiate a client's case in line with the Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Exercise good communication skills with an effective command of the English language in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Ensure they are fully prepared, familiar with the facts and law applicable to any matter on which they are working, as well as their client’s circumstances and goals, so as to be able to supply their client with a good standard of work in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Draft court and other legal documents which are clear, concise, accurate, and written so as to reflect fairly the arguments advanced by both sides in alignment with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Draft skeleton arguments which comply with Rules and Practice Directions and protocols relevant to their area of practice in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use persuasive oral advocacy skills to communicate their client’s case effectively in line with the requirements of the Bar Standards Board.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Only accept work which they believe they are competent to undertake. Assess the level of their own knowledge, skills, and attributes, to enable them to make an informed judgement on the acceptance of work in line with the Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Ensure work does not incur unnecessary fees or costs in line with the Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Exercise their duty to act in the best interests of their client in line with the Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Respond appropriately to those from diverse backgrounds and to the needs and sensitivities created by individual circumstances in line with the Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Keep clients, whether lay or professional, informed of case progress in a clear and timely manner and manage their expectations. Identify situations where keeping the client informed is their responsibility, and in those circumstances, establish with their clients a suitable structure, including timescales, for communicating significant developments in their case, and communicate those effectively in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Meet additional responsibilities in cases involving direct access and litigants in person in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Use time and project management approaches to plan and record work in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Plan personal workload and absences so as to ensure delivery on all work commitments they have made in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Maintain the confidentiality of clients' affairs in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Keep accurate records (including financial records and time-recording) and files, electronic or hard copy, in line with Bar Standards Board requirements.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Allocate time efficiently, prioritising, diarising, and observing deadlines in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Use resources, including IT systems, effectively and in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Plan and put in place resources to accomplish the goal or target in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Identify, evaluate, and measure the probability and severity of risks to their practice, proactively decide what to do about risks and act appropriately.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Conducts themselves appropriately in court in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Independent and acts with integrity in the interests of justice, representing clients with courage, perseverance, and fearlessness in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Honest, ensuring that they do not communicate in any way anything that they know or ought to know is untrue, incomplete, inaccurate, or likely to be misleading in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Fair, being aware and active in the pursuit of equality and respect for diversity, not tolerating unlawful discrimination, in themselves or others, taking positive steps to confront and tackle discrimination, whether in themselves, in others or in the structures of that workplace in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Reflective and corrects errors and admits if they have made mistakes. Continually assess weaknesses, limitations, or knowledge gaps, analysing them accurately and honestly. Acknowledge these to others if appropriate, and learn from the reflective process in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Adaptable and flexible to maintain professionalism - being self-aware and self-directed, recognising and acting upon the continual need to maintain and develop their knowledge and skills in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Applies principles of team working to work collaboratively with others towards a common goal in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Treats all people with respect and courtesy, regardless of their background or circumstances. Aware of the diversity of people they may encounter, and uses that awareness to modify their behaviour where necessary so as to demonstrate respect and convey courtesy to all. Knows how and where to demonstrate empathy, and acts accordingly in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Punctual, showing good time-keeping in line with the Bar Standards Board Professional Statement.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1389-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1389-v2-0?view=epa",
+  "updated": "2026-05-01"
+}

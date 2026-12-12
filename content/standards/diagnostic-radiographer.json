@@ -1,0 +1,985 @@
+{
+  "reference": "ST0619",
+  "slug": "diagnostic-radiographer",
+  "title": "Diagnostic radiographer",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Obtaining images of a high diagnostic quality using a range of complex imaging equipment.",
+  "summary": "This occupation is found in the health and care sector and includes the NHS and private healthcare providers.\n\nThe occupation’s broad purpose is to provide excellent care by obtaining images of a high diagnostic quality, using a range of high-cost and complex imaging equipment. This includes imaging using X-rays and cross-sectional imaging methods (Computed Tomography or CT), fluoroscopy and Interventional Radiology, and assisting in other imaging modalities, such as Ultrasound, Magnetic Resonance Imaging (MRI), Breast Imaging and Nuclear Medicine. Diagnostic Radiographers work with a broad range of service users, including those with learning/cognitive and /or physical limitations, those in distress, children and the terminally ill. They work independently to assess, authorise, obtain consent and undertake individual examination requests for diagnostic radiography procedures. They evaluate images and determine appropriate actions. The work is physically and mentally demanding and involves direct contact with service users, which can be of a sensitive nature.\n\nIn their daily work, a diagnostic radiographer interacts with service users, their carers, members of the public and other healthcare staff e.g. porters, nurses, other allied health professionals, doctors, external contractors, engineers and medical physicists etc. They primarily work in diagnostic imaging departments in hospitals, but also provide mobile imaging on wards, including the intensive care unit, neonatal unit, emergency department and operating theatres. Diagnostic radiographers may also provide imaging in stand-alone satellite units.\n\nDiagnostic radiographers are responsible for safely using imaging equipment and conducting examinations, including protecting service users, themselves, staff and visitors from radiation. As registered autonomous practitioners, they are professionally and legally accountable for their own actions, and for those operating under their supervision, as they deliver safe and compassionate care. They may work independently or as part of a team, and they may refer to another healthcare professional for advice; however, this may not always be available at night in smaller organisations or in satellite departments. They are expected to contribute to a 24-hour, 7-day week imaging service, with varying shift patterns and on-call service and, on occasion, may be the sole provider of imaging services for the organisation.",
+  "durationMonths": 36,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Diagnostic radiographer"
+  ],
+  "keywords": [
+    "Diagnostic Radiographer",
+    "imaging",
+    "equipment",
+    "diagnostic",
+    "nursing",
+    "medicine",
+    "nure"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Work appropriately with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practice and apply the key concepts of the knowledge base relevant to the profession.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "text": "Promote public health and prevent ill health.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding, recognising signs of abuse and the relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required of them by the Health and Care Professions Council, including but not limited to the standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The importance of valid consent.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The scope of a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The legislative, policy, ethical and research frameworks that underpin, inform and influence the practice of diagnostic radiography.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The duty to make reasonable adjustments in practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "That regard to equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The emotions, behaviours and psychosocial needs of people undergoing diagnostic imaging, as well as that of their families and carers.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The principles of information and data governance and be aware of the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and recognise how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The need to provide service users or people acting on own behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles and practices of other health and care professionals and systems and how they interact with own profession.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "That leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The need to engage service users and carers in planning and evaluating diagnostics, and therapeutic interventions to meet own needs and goals.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Information from other healthcare professionals and service users, in order to maximise health gain whilst minimising risks to the service user, such as from radiation dose.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The need to involve service users in service design, service delivery, education and research.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The need to engage service users and carers in planning and evaluating their diagnostic imaging and interventional procedures.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The principles and regulatory requirements for quality control and quality assurance as they apply to their profession.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The quality improvement processes in place relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Recognise the roles of other professions and services in health and social care and understand how they may relate to the role of radiographer.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The structure and function of health and social care systems and services in the UK.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The role of the diagnostic radiographer and other operators in the promotion of health and health education in relation to public health, healthy living and health screening for disease detection.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The harms and benefits of population and targeted health screening.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The radiobiological principles on which the practice of diagnostic radiography is based.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The concept of risk vs benefit with regards to ionising radiation and non-ionising radiation, acknowledging this will differ depending on modality, and communicate this with service users, taking into consideration service user judgement.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The philosophy and principles involved in the practice of their profession.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The principles of ionising radiation production, interaction with matter, beam modification, administration of radionuclides and radiation protection.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The physical and scientific principles on which image formation using ionising and non-ionising radiation is based.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Radiation dosimetry and the principles of dose calculation.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The theoretical basis underpinning service user assessment prior to and during their procedure.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "The capability, applications and range of equipment used in their profession.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The concepts and principles involved in the practice of their profession and how these inform and direct clinical judgement and decision making.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The pharmacology of drugs used in their profession.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The legislation, principles and methods for the safe and effective administration of drugs used in their profession.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The mechanisms for the administration of drugs, including intravenous and oral contrast agents.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The principles of the safe storage, transportation and disposal of medicinal products used in relation their profession.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The different communication needs, anatomy and disease processes and their manifestation in children.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "The signs and symptoms of disease and trauma that result in referral for diagnostic imaging procedures and their image appearances.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "The structure and function of the human body in health, disease and trauma, as well as common pathologies and mechanisms of disease and trauma, including the:– musculoskeletal system– soft tissue organs– regional and cross-sectional anatomy of the head, neck, limbs, thorax, pelvis and abdomen– the cardiovascular, respiratory, genitourinary, gastrointestinal and neuroendocrine systems.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "A range of research methodologies relevant to own role.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "The value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "The need to maintain the safety of themselves and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "Relevant health and safety legislation and local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "Appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "The correct principles and applications of disinfectants, methods for sterilisation and decontamination, and for dealing with waste and spillages correctly.",
+      "options": []
+    },
+    {
+      "id": "K64",
+      "text": "The role of the profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K65",
+      "text": "How social, economic and environmental factors, wider determinants of health, can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage in safeguarding processes where necessary.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and/or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Recognise that relationships with service users, carers and others should be based on mutual respect and trust, and maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Exercise a duty of care.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Practise in accordance with current legislation governing the use of ionising and non-ionising radiation for medical and other purposes.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Recognise that they are personally responsible for, and must be able to, justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and/or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Use research, reasoning and problem-solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases, which may be unconscious, on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Make and support reasonable adjustments in own and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Communicate in English to the required standard for the profession",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Work with service users and / or own carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Use information, communication and digital technologies appropriate to own practice",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Formulate and provide information and support for service users about their treatment and / or imaging process and procedures, with regular reappraisal of their information needs as appropriate",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Advise other healthcare professionals about the relevance and application of imaging modalities to the service user’s needs",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Provide appropriate information and support for service users throughout their diagnostic imaging examinations",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Use digital record keeping tools, where required",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Work in partnership with service users, carers, colleagues and others",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Demonstrate leadership behaviours appropriate to own practice",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Act as a role model for others",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Promote and engage in the learning of others",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Demonstrate awareness of the need to empower service users to participate in the decision-making processes related to their profession",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Demonstrate awareness of the need to encourage, support and mentor staff at all practitioner levels",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Demonstrate awareness of roles and responsibilities where work is delegated and how this applies in practice",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Interpret and act upon information from other healthcare professionals and service users, in order to maximise health gain whilst minimising risks to the service user (such as from radiation dose)",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Engage in evidence-based practice",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Demonstrate awareness of the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Demonstrate awareness of the philosophy and the development of the profession of diagnostic radiography to inform understanding of current practice",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Apply the principles of ionising radiation production, interaction with matter, beam modification, administration of radionuclides and radiation protection",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Distinguish between normal and abnormal appearances on images",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Recognise and respond to adverse or abnormal reactions to medications used in relation to their profession",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Demonstrate awareness of the current developments and trends in the science and practice of diagnostic radiography",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Demonstrate awareness of the principles of Artificial Intelligence (AI) and deep learning technology, and its application to practice",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Gather appropriate information",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Analyse and critically evaluate the information collected",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Select and use appropriate assessment techniques and equipment",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Undertake or arrange investigations as appropriate",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Critically evaluate research and other evidence to inform own practice",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Engage service users in research as appropriate",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Formulate specific and appropriate management plans including the setting of timescales",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Assess, monitor and care for the service user across the pathway of care relevant to their profession",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Undertake and record a thorough, sensitive and detailed clinical assessment, selecting and using appropriate techniques and equipment",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Use physical, graphical, verbal and electronic methods to collect and analyse information from a range of relevant sources including service user’s clinical history, diagnostic images and reports, pathological tests and results, dose recording and treatment verification systems",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Interrogate and process data and information gathered accurately in order to conduct the procedures most appropriate to the service user’s needs",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Appraise image information for clinical manifestations and technical accuracy, and take further action as required",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Manage complex and unpredictable situations including the ability to adapt planned procedures",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Operate diagnostic imaging equipment safely and accurately",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Check that equipment is functioning accurately and within the specifications, and to take appropriate action in the case of faulty functioning and operation",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Select and explain the rationale for radiographic techniques and immobilisation procedures appropriate to the service user’s physical and disease management requirements",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Position and immobilise service users correctly for safe and accurate procedures",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Authorise and plan appropriate diagnostic imaging examinations",
+      "options": []
+    },
+    {
+      "id": "S84",
+      "text": "Calculate radiation doses and exposures and record and understand the significance of radiation dose",
+      "options": []
+    },
+    {
+      "id": "S85",
+      "text": "Perform a broad range of standard imaging techniques, including examinations requiring contrast agents for relevant modalities across a variety of diagnostic or screening care pathways",
+      "options": []
+    },
+    {
+      "id": "S86",
+      "text": "Assist with a range of more complex diagnostic imaging techniques and interventional procedures providing radiographic support to the service user and other members of the multidisciplinary team",
+      "options": []
+    },
+    {
+      "id": "S87",
+      "text": "Provide appropriate care for the range of service users and their carers before, during and after imaging examinations, minimally invasive interventional procedures and contrast agent examinations",
+      "options": []
+    },
+    {
+      "id": "S88",
+      "text": "Perform a range of imaging examinations where the service user’s individual characteristics require examinations to be carried out using nonstandard techniques",
+      "options": []
+    },
+    {
+      "id": "S89",
+      "text": "Perform a range of techniques using mobile imaging equipment outside of a dedicated imaging room",
+      "options": []
+    },
+    {
+      "id": "S90",
+      "text": "Manage and assist with imaging techniques performed on anaesthetised or unconscious individuals",
+      "options": []
+    },
+    {
+      "id": "S91",
+      "text": "Adjust ionising radiation exposures and image recording parameters to achieve required image quality at optimal dose for children and adults",
+      "options": []
+    },
+    {
+      "id": "S92",
+      "text": "Perform a range of imaging techniques and interventions on children",
+      "options": []
+    },
+    {
+      "id": "S93",
+      "text": "Use to best effect the processing and related technology supporting imaging systems",
+      "options": []
+    },
+    {
+      "id": "S94",
+      "text": "Manage and assist with fluoroscopic diagnostic and interventional procedures, including those that are complex and involve the use of contrast agents",
+      "options": []
+    },
+    {
+      "id": "S95",
+      "text": "Perform a broad range of computed tomographic (CT) examinations, including standard head CT examinations, and assist with CT examinations of the spine, chest and abdomen in acute trauma, and to contribute effectively to other CT studies",
+      "options": []
+    },
+    {
+      "id": "S96",
+      "text": "Perform standard magnetic resonance imaging procedures",
+      "options": []
+    },
+    {
+      "id": "S97",
+      "text": "Assist with ultrasound imaging procedures",
+      "options": []
+    },
+    {
+      "id": "S98",
+      "text": "Assist with imaging procedures involving the use of radionuclides including PET tracers and particle emitters",
+      "options": []
+    },
+    {
+      "id": "S99",
+      "text": "Critically analyse clinical images for technical quality and suggest improvement if required",
+      "options": []
+    },
+    {
+      "id": "S100",
+      "text": "Distinguish disease trauma and urgent and unexpected findings as they manifest on diagnostic images and take direct and timely action to assist the referrer",
+      "options": []
+    },
+    {
+      "id": "S101",
+      "text": "Demonstrate awareness of relevant health and safety legislation and comply with all local operational procedures and policies",
+      "options": []
+    },
+    {
+      "id": "S102",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation",
+      "options": []
+    },
+    {
+      "id": "S103",
+      "text": "Select appropriate personal protective equipment and use it correctly",
+      "options": []
+    },
+    {
+      "id": "S104",
+      "text": "Establish safe environments for practice, which appropriately manages risk",
+      "options": []
+    },
+    {
+      "id": "S105",
+      "text": "Apply appropriate moving and handling techniques",
+      "options": []
+    },
+    {
+      "id": "S106",
+      "text": "Ensure the physical safety of all individuals in the imaging/ therapeutic work environment, especially with regard to radiation safety and high-strength magnetic fields",
+      "options": []
+    },
+    {
+      "id": "S107",
+      "text": "Use basic life support techniques and deal with clinical emergencies",
+      "options": []
+    },
+    {
+      "id": "S108",
+      "text": "Empower and enable individuals (including service users and colleagues) to play a part in managing own health",
+      "options": []
+    },
+    {
+      "id": "S109",
+      "text": "Engage in occupational health, including being aware of immunisation requirements",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Demonstrate a calm demeanour with empathy, compassion and underpinning emotional resilience to manage day-to-day pressures in unpredictable, emergency and distressing situations, e.g. individuals in cardiac arrest, suffering life changing injuries and/or disease diagnosis.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Confident, flexible and adaptable within own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Demonstrate emotional intelligence.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Act with professionalism, honesty, integrity and respect in all interactions. Maintain good character as outlined in their professional Code of Conduct and not bring their profession or organisation into disrepute.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Reflect on own impact on others, take responsibility and be accountable for own actions. Sensitively challenge others and raise issues when appropriate.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Actively reflect on own practice and accept and respond to constructive criticism. Be proactive in implementing improvements in order to improve service delivery and patient care.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Be aware of and take responsibility for their own fitness in context of physical and/or mental health issues which may affect performance. Seek help and/or guidance as appropriate. Inform Health and Care Professions Council and employer of any change of circumstance that may affect the right to practise.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0619-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0619-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

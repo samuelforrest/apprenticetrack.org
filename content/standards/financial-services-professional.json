@@ -1,0 +1,313 @@
+{
+  "reference": "ST0472",
+  "slug": "financial-services-professional",
+  "title": "Financial services professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Working with companies or individuals to plan for their financial futures.",
+  "summary": "The Financial Services industry encompasses a broad range of businesses that manage, or consult around managing money. These include retail and corporate banking, investment management, investment consulting, investment banking, mortgages, and life and pensions. The completion of this apprenticeship will enable individuals to become highly competent professionals for the industry. This will be delivered by a base of core knowledge, skills and behaviours required of all individuals entering or progressing to this level in the sector, and a set of specialist options that then provide the occupationally specific competence, depending on the part of the sector and type of business the individual works for.",
+  "durationMonths": 42,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Retail Banking Manager",
+    "Retail Branch Manager",
+    "Head Office management",
+    "Individual Banking Manager",
+    "Relationship Manager (Retail)"
+  ],
+  "keywords": [
+    "financial sector",
+    "finance",
+    "operational",
+    "accounting",
+    "banking"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Commercial/Business Banking",
+    "Investment Banking",
+    "Investment Management",
+    "Operations",
+    "Retail Banking",
+    "Workplace Pensions"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Deep understanding of the structure of the Financial Services industry and in particular the role their part of the sector and organisation plays; the purpose of the function in which they work; how their function relates to the wider business. Good understanding of the impact the external environment has on Financial Services as appropriate to their role, together with relevant best practice. Sound understanding of the organisation’s ‘Values’ and professional standards and how these are evidenced through their role. Clearly understands the purpose of the different areas of the organisation they need to work with in their role, and how they support them.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Deep understanding of the relevant Financial Services legal and regulatory framework and ethics, and the purpose behind them. Sound understanding of the risk and governance frameworks of their organisation / sector, and how these manifest themselves in the role. Sound understanding of relevant rules and principles for their own role / team. Understands and can clearly articulate the implications of non-compliance for their organisation.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Deep understanding of the relevant Financial Service products and services offered to clients/customers by their organisation, together with sound knowledge of the products and services, and their features and benefits, relevant to their role.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Sound understanding of the client/customer segments that the organisation delivers to and the channels that they use. Understands the approach to delivering fair client/customer outcomes across the business in a financial services setting, including best practice. Deep understanding of their client’s/customer’s relevant financial service requirements relevant to their role (internal and external as appropriate)",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Sound understanding of the organisation’s policies and procedures. Sound understanding of the systems, tools and processes used in the role, together with the standards to be met. Proficient in the relevant IT skills, this may include the generic (e.g. excel), and organisation and Financial Service specific software/systems, as required to deliver the role outcomes",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Sound understanding of the local business market",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Good understanding of resource and cost management principles.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Good understanding of business dynamics (how businesses work and develop)",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understands the range of financial service products and services available to the customer portfolio, including pricing and margins",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understands the local market in which the role operates including financial, economic and market awareness as well as demographics, and nature of the competition",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understand the sector/s in which their business client’/customers operate, together with the tools of excellent customer service and relationship management.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Sound understanding of reporting and accounting principles",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Good understanding of primary and secondary markets and market structures.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Detailed knowledge and understanding of equity, alternative and fixed income markets",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Good knowledge of quantitative methods, accountancy, financial maths, statistics and economics",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Good knowledge of Investment/Operational risk and minimising strategies",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Good knowledge of market trends and long-term structural trends that may impact valuations.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Good understanding of processes and project management principles and how they are utilised within their area",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Deep knowledge of controls that relate to their own area of work",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Knowledge of Operational Risk and how to control it",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Knowledge of sector relevant market practises and their impact on the area under ownership.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Sound understanding of the structure of workplace pensions schemes, key rules, roles and responsibilities. This may include Trustees, trust structures, automatic enrolment, scheme rules/details, pension sharing / divorce, relevant taxation and investments",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Detailed understanding of all relevant aspects of the schemes for which they have responsibility.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Builds ethically sound and trusted relationships with internal and/or external clients/customers to form the basis of a long-term partnership. Works with client/customers to identify their relevant financial services requirements. Provides flexible and innovative solutions, integrating products and excellent service as appropriate to their role, in order to support client/customers and meet their best interests",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Carries out all required activities, using agreed systems and processes, to ensure that the relevant policies of the organisation for their area of specialisation are met. Takes the initiative to meet challenging individual and team performance measures in line with organisation policy, Values, standards and sector relevant regulatory requirements. Can identify and communicate risks to the relevant management or compliance personnel within the organisation, understanding and following the appropriate company process to address. Delivers projects as required.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Contributes to the development of strategic and operational plans for their area. Manages and reports on progress of specific elements of this in their area of responsibility. Proactively plans and organises their work and time, clearly identifying priorities to meet commitments / KPIs/ deadlines.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Evaluates information quickly and draws accurate conclusions. Assesses a problem from multiple angles to ensure all relevant issues are considered. Gathers the appropriate facts and evidence in order to make decisions effectively, using a structured approach. Responds appropriately to unexpected events.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Deals effectively with Client/customers/colleagues at every level of the organisation required by the role. Using strong interpersonal skills and communicating well through a range of media, using language that is meaningful to the recipient e.g. written reports, presentations, phone, face to face, email. Communicates complex information clearly. Listens actively to understand needs and adapts their style to the recipient. Engages and networks proactively with Client/customers and colleagues, including senior management, as required, to deliver business outcomes.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Builds/maintains strong positive working relationships with Clients/colleagues/suppliers as appropriate. Consistently supports colleagues and collaborates to achieve results. Aware of their role within team, how their team fits within the business, and how the team’s decisions impact on others. Takes a leadership role in the team when appropriate.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identifies opportunities to drive higher performance and improve service/processes delivered, including sharing, and looking outside of their team for best practice. Leads and/or contributes to development of specific changes through to implementation – this may include projects wider than their role.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Keeps up to date with sector relevant legal/regulatory changes, and alerts others to the implications where necessary. Seeks feedback and acts on it to improve their performance. Builds their capability through ownership of their own development. Acts as a role model, and supports others in their development as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Effectively manages or influences team(s) to deliver excellent customer service. This will include team coaching, performance management and resourcing.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Can effectively develop and implement business development and customer contact strategies.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Effectively manages resources, staffing and cost/income within their area of responsibility.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Effectively applies financial analysis techniques relevant to the area of the bank e.g. provide guidance on credit appetite, develop practical and appropriate credit solutions/lending structures; maximise portfolio return",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Supports client account planning and growth activities",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Able to undertake data/financial analysis, planning and use modeling tools that are required for the role.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Effectively undertakes complex financial modelling and research and analysis using appropriate tools",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Able to use trading and risk management tools, under supervision.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Can deliver technical advice to clients/customer and implement product solutions.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Strong analytic skills, including excellent data analysis, research and reporting",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Able to deliver complex financial/asset modelling and valuation/pricing techniques using appropriate tools to form solutions and recommendations, as relevant to the role.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Effectively generates qualitative and quantitative insights",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Effectively supports development, and on-going management of client/customer solutions, investment strategies and portfolios.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Effectively manages or influences small teams to deliver excellent customer service in a financial service regulated environment. This will include team coaching, performance management, resourcing and budgetary planning",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Demonstrates effective project management skills, and execution of control framework within the sphere of influence of their team.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Performs / reviews complex workplace pensions tasks such as scheme analysis and pensions calculations for clients/customers as appropriate",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Identifies opportunities for new business, which may include promoting services, preparing documents, taking part in presentations, as appropriate.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Truthful, sincere and trustworthy in their actions. Shows integrity by doing the right thing, demonstrating the organisation’s Values. Maintains appropriate confidentiality at all times. Visible role model, and coaches others where appropriate. Follows and promotes appropriate organisational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Adapts positively to changing work priorities and patterns, and is flexible to the needs of the organisation. Demonstrates willingness to adapt approach to assist organisation and individuals to manage priorities as circumstances change, new tasks need to be done, or when business requirements change. Responds well to change.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Displays energy, determination and enthusiasm in the way they go about their role, dealing positively and with determination when setbacks occur, or when managing difficult situations. Stays positive under pressure, and shows tenacity to follow jobs through to completion.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Demonstrates a curious and questioning approach in their work. Is creative, innovative and enterprising when seeking solutions to business needs, whilst understanding relevant boundaries e.g. financial services regulations.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Handles tasks with thoroughness and accuracy. Takes ownership for the quality of work, and recognises and resolves errors.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0472-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/licjkzby/st0472_financial-services-professional-assessment-plan-v11.pdf",
+  "updated": "2026-10-22"
+}

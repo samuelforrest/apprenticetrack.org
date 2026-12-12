@@ -1,0 +1,465 @@
+{
+  "reference": "ST0244",
+  "slug": "chartered-legal-executive",
+  "title": "Chartered legal executive",
+  "level": 6,
+  "version": "2.1",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Providing legal services to clients and colleagues.",
+  "summary": "This occupation is found in organisations from small law firms to large corporates and public bodies, anywhere that offers or requires legal services. A Chartered Legal Executive can work in all areas of law.\n\nThe broad purpose of the occupation is to handle legal matters including giving legal advice. They will draft legal documents and may act as a Commissioner for Oaths. \n\nDepending upon which area of law they work in, Chartered Legal Executive lawyers may handle the legal aspects of a property transfer, draft wills, draw up documents to assist in the formation of a company, advise husbands and wives with matrimonial problems or clients accused of serious or petty crime. In the public sector they may work across a range of government departments whether in a local authority or central government. \n\nChartered Legal Executive lawyers are fee earners. In private practice, their work is charged directly to clients making a direct contribution to the income of a law firm.\n\nIn their daily work, an employee in this occupation interacts with members of their immediate legal team, legally and non-legally trained stakeholders and customers who use their services. They may also interact with government departments, financial institutions, regulators and professional bodies.\n\nAn employee in this occupation will be responsible for managing a caseload of legal matters and providing advice to clients. The Chartered Legal Executive works unsupervised within their area of specialism.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": 1,
+  "jobTitles": [
+    "Chartered legal executive lawyer"
+  ],
+  "keywords": [
+    "legal services",
+    "law",
+    "legal work",
+    "law agent",
+    "exceuctive",
+    "legal",
+    "finance",
+    "professional"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Institute of Legal Executives Regulation",
+      "level": "Chartered Legal Executive"
+    }
+  ],
+  "regulatedBody": "CILEx Regulation",
+  "options": [],
+  "duties": [
+    {
+      "text": "Take instructions from clients, gather an understanding of client need and explain the risks and benefits of options available and proposed next steps",
+      "options": []
+    },
+    {
+      "text": "Set out legal research strategies, conduct legal research using a range of approaches and sources and provide analysis of outcomes to stakeholders",
+      "options": []
+    },
+    {
+      "text": "Review and analyse documents and data to identify key facts and evidence and form judgements on the quality of evidence and any gaps or contradictions",
+      "options": []
+    },
+    {
+      "text": "Apply findings from legal research to inform casework and decision-making strategies",
+      "options": []
+    },
+    {
+      "text": "Analyse and evaluate data and information to inform strategies and decision-making in legal casework",
+      "options": []
+    },
+    {
+      "text": "Make decisions in legal matters based on legal principles or the rule of law and within all legal and regulatory requirements",
+      "options": []
+    },
+    {
+      "text": "Provide ethical legal advice to clients appropriate to their circumstances and objectives",
+      "options": []
+    },
+    {
+      "text": "Communicate with a range of stakeholders including clients selecting the most appropriate approach and tools",
+      "options": []
+    },
+    {
+      "text": "Present visualisations of data and information to communicate solutions to clients and stakeholders",
+      "options": []
+    },
+    {
+      "text": "Draft and produce legal documents within a template format and bespoke",
+      "options": []
+    },
+    {
+      "text": "Advocate and negotiate on behalf of clients in legal matters",
+      "options": []
+    },
+    {
+      "text": "Undertake risk and compliance activities in regard to anti-money laundering regulations and due diligence and ensure compliance",
+      "options": []
+    },
+    {
+      "text": "Undertake \"Know Your Customer\" activities to ensure that the service being provided is the most effective and appropriate to their circumstances",
+      "options": []
+    },
+    {
+      "text": "Manage and apply financial information to caseloads to deliver outputs that are value for money and support customer or organisational objectives",
+      "options": []
+    },
+    {
+      "text": "Manage caseload in line with organisational approaches and ensure commerciality of activities is considered throughout",
+      "options": []
+    },
+    {
+      "text": "Source, handle and store confidential and sensitive information and digital data safely and securely",
+      "options": []
+    },
+    {
+      "text": "Deliver legal services using digital technology safely and securely to protect the organisation from cyber security risks and reputational harm with an awareness of benefits and risks to the organisation and clients",
+      "options": []
+    },
+    {
+      "text": "Undertake legal tasks with commercial impact and resource management in view",
+      "options": []
+    },
+    {
+      "text": "Provide technical advice and support to technical and non-technical colleagues including peer review of case work",
+      "options": []
+    },
+    {
+      "text": "Provide legal services in line with Regulatory requirements regarding Ethics Conduct and Professionalism including working with regard to Equality, Diversity and Inclusion",
+      "options": []
+    },
+    {
+      "text": "Maintain professional standards by undertaking continuous professional development activities",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Law and legal practice and procedures of specialist area of practice as set out in CILEx Regulation Chartered Legal Executive Handbooks.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Approaches to research and information gathering including identification and selection of trusted sources and documentation.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Approaches to gathering, assessing and testing evidence to identify relevant issues.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Approaches to problem solving, analytical techniques and synthesis, including the use of digital tools.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to drafting techniques.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The principles of customer service including the impact of diversity and inclusion, identification of user need and management of customer expectations.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The principles of ethical and professional frameworks and their relevance for legal service delivery including the purpose of regulatory arrangements for personal compliance.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The ethical issues and obligations applying to the provision of legal services, including legal rules and regulations, organisational policies and the CILEx Regulation Code of Conduct.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The principles of legal and regulatory liabilities with regards to clients and business to ensure compliance with all professional obligations, for example, the provision of ethical legal advice in the best interests of the customer and Anti-Money Laundering obligations.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Best practice in relation to emotional competence when dealing with customers from different backgrounds, including vulnerable clients and the principles of unconscious bias and its effects.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How the activities of a Chartered Legal Executive may contribute to their ‘professional carbon footprint’ and steps that can be taken to reduce it.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Approaches to communication, including use of clear language and the most appropriate media to communicate with different stakeholders and the principles of stakeholder management.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Emotional competence in communications with others, including respect for Equality Diversity Inclusion and vulnerability.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Approaches to formal and informal conflict resolution, advocacy and negotiation. Including, planning, preparation, strategy development, client expectations and risks to the client whilst behaving ethically and resisting pressure to condone, ignore or act unethically.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Approaches to building effective working relationships with third parties.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Financial methods and drivers operating within legal organisations including the purpose and principles of filing and recording systems and procedures. The principles of administering client accounts including the principles of time-recording and charging fee structures.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Approaches to prioritising workloads, caseloads and time management, to ensure matters progress without delay and files are managed in accordance with office practices.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Own organisation’s position in relation to different business models operating in the legal services sector, including an awareness of impact on organisations of commercial practices such as networking and marketing, developments in the legal sector and the wider economic and political environment and the principles of continuous improvement within organisations.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Principles of risk assessment, risk management and approaches to selecting the best actions for progressing matters.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Commercial drivers of organisations including time recording and billing processes for legal services.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Approaches to stakeholder identification and stakeholder management including the significance of external and internal stakeholders to organisations.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Strategies for professional development to ensure ongoing competence and good practice, including identification of needs, reflection, evaluation, emotional competence, and recognition of emotions and vulnerabilities in others.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Fundamentals of teamworking, coaching and mentoring",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Approaches to digital technology, tools and software in the legal sector such as case management systems and drafting software for tasks including quality assurance of caseload outputs and storage, retrieval and analysis of data and information.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Legal requirements and ethical challenges relating to the use of legal technology in the legal sector, including risks to confidentiality of data posed by and to client’s actions, vulnerabilities to cyber threats and defensive measures.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Conduct and collate legal and factual research around all aspects of the matter, including case law, legal procedure, legal changes and documentation in a thorough, pragmatic and organised manner, using the full range of available tools and digital technologies, including assessment of quality of research sources and apply it to the legal matter in hand, to produce research notes.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Establish the clients' existing position, needs and expectations and identify needs that they may not recognise, utilising specialist expertise as required.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Identify the applicable law and procedures for legal matters.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Test and challenge information and data, establish evidence and evaluate its validity.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Analyse, synthesise, and evaluate information in different ways to determine how to act on client’s instructions and identify any real or potential conflicts of interest.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Interpret results, present findings accurately and apply these to the legal matter using supporting evidence.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Provide clear and unambiguous legal advice to clients and service users, including advice on the available options, the risks, the costs and the benefits of alternative courses of action, next steps and providing supporting evidence.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Prepare the necessary documentation on behalf of clients, draft and present legal documentation in line with professional standards including documents with bespoke content.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Select most appropriate method of communication and use accurate and suitable language in communication, both written and oral, to communicate to clients and stakeholders in a clear and impactful way.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Take accurate instructions relating to legal matters from colleagues and clients through use of interviewing skills, including effective listening.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify where information is missing or in the hands of third parties and take steps to obtain it.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Communicate clear, accurate and practical advice to the client, including where objectives may be unrealistic and respond appropriately to manage clients' legal needs and engage others in the team and externally with the necessary legal expertise.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Represent and advise clients through negotiation and advocacy",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Mitigate against conflict by managing underlying issues and mediate and manage conflict when it arises.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Negotiate outcomes on behalf of stakeholders to deliver the best possible outcome, taking steps to ensure agreement or compromise is reached which is clear, lawful and legally binding.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Build an internal and external network of contacts.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Take a customer-focused approach and build strong relationships with customer and third-party contacts at all levels.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Deliver legal services in line with customer service level agreements and commitments.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify steps to achieve customer's wishes or further their objectives and plan and implement progress steps.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Undertake ongoing communications with the customer to keep them informed and identify and communicate emerging risks.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Assist others in combining commercial and legal expertise to bring value to customers and the organisation.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Maintain filing and recording systems in compliance with organisational procedures.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Plan caseload and wider workload to meet deadlines and deliver outcomes for the client and the organisation.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Prioritise, plan and review progress and reschedule activities in line with changing priorities to meet changing client and business demands, in accordance with procedural requirements and legal time limits.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Contribute to the financial management of cases, including budgets, work in progress, timely billing and collection and variance recognition.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Meet quality assurance expectations within legal service provision.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Work collaboratively towards achieving customer and organisational objectives.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Manage own resource requirements, caseload and workflow, to objectives and budgets.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Support and advise colleagues on routine legal matters.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Contribute to a culture of continuous improvement including feedback mechanisms.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Using reflection and evaluation of own competence, recognise when the limit of technical competence and skills is reached and ask for support.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Agree and achieve own performance objectives and key performance indicators for personal delivery.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Apply the CILEx Regulation code of conduct and related professional and ethical frameworks, including, representing information and data honestly, accurately, completely and confidentially whilst maintaining its security, contributing to a culture of data and cyber security ensuring that digital technology is used safely and securely and upholding ethical risk management and professional standards and escalating issues as required.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ethical and Professional - Acts with integrity, impartiality and independence, demonstrates principled behaviour, follows rules, adheres to organisational and professional standards and manages risk. Knows limitations of abilities, refers technical work to others with the right expertise, admits mistakes and resists pressure to condone, ignore or act unethically.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Efficient - Demonstrates the technical knowledge required for the role and uses their skills and experience to perform the job effectively, makes effective use of technology, delivers accurate and quality work and embraces new developments and ways of working.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Analytical - Collects and understands information, analyses and challenges it, identifies issues, draws appropriate conclusions to solve problems and makes robust recommendations and decisions",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Customer orientated - Focuses on clients’ needs, listens to clients to understand their current and future needs, utilises specialist expertise, builds an internal and external network of contacts, meets customer's expectations, where possible and lawful, and delivers complete client solutions.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Advocate - Acts as an ambassador to the organisation and legal profession, takes instructions and represents the interests of clients in the best way.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Collaborative - Builds positive and trusted working relationships, respects the views and opinions of others, shares knowledge, deals with issues as they arise, works across boundaries, and makes contributions to the team.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Commercial mindset - keeps up to date with developments and trends in the organisation and legal profession and combines commercial and legal expertise to bring value to clients and the organisation, demonstrates business/ commercial acumen, uses resources efficiently.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Accountable - takes responsibility for their actions and outcomes from their work.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Innovative - seeks innovative solutions to problems and challenges.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0244-v2-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0244-v2-1?view=epa",
+  "updated": "2026-05-19"
+}

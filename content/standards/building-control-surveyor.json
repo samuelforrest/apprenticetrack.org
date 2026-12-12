@@ -1,0 +1,205 @@
+{
+  "reference": "ST0652",
+  "slug": "building-control-surveyor",
+  "title": "Building control surveyor",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Construction and the built environment",
+  "overview": "Providing an impartial, independent and accountable third party service to confirm that building work achieves compliance with minimum standards.",
+  "summary": "Building Control Surveyors provide an impartial, independent and accountable third party service certificating that building work achieves compliance with minimum standards, namely those set out in the Building Regulations. Building Control differs from other surveying roles in that Surveyors perform what is essentially an enforcement function, ensuring compliance through the Building Act 1984. In addition to construction technology, a Building Control Surveyor requires a full working knowledge of Building Regulations and associated legislation in force at the time work has been carried out in relation to areas such as structural, thermal, fire, acoustics, ventilation and inclusive design. Building Control Surveyors must be excellent communicators as this is a highly customer-facing role, requiring diplomacy and assertiveness, remaining impartial using the powers conferred on them to prosecute if necessary to protect the health and safety of people, and the wider environment.\n\nBuilding Control Surveyors may be contracted or employed by local authorities, private employers, and Approved Inspectors in the capacity of enforcing the Building Act and Regulations. Building Control Surveyors typically work as part of a team including technical support administrators and other surveyors of varying expertise and experience usually reporting to a building control manager. Teams can vary in size dependant on location and workload.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "degree",
+    "building",
+    "construction",
+    "surveyors",
+    "compliance"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Demonstrate a robust knowledge of the requirements contained within the Building Act, Statutory Framework and other associated legislation related to Building Regulations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "In-depth knowledge of accurate application of Regulatory processes within the constraints of timescale, data management and confidentiality, in-line with data protection laws.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Interpret the Building Regulations in relation to all types of building work covering areas such as structural design, means of escape, active and passive fire protection, ventilation, thermal efficiency and access provisions.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Describe the principles and responsibilities imposed by Health and Safety law, codes of practice and other regulations in fulfilling the building control function.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understand how the Building Regulations places a requirement in relation to sustainability and accessibility to achieve environmental and social objectives.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Knowledge of building pathology and construction technology used in buildings including the performance criteria of materials.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Knowledge of the Charges Regulations and its relevance to service delivery.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Knowledge of the enforcement framework and powers within the Building Act to achieve compliance with the Building Regulations.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Knowledge of non-statutory duties carried out by Local Authority Building Control teams as a delegated function of their Authority e.g. dangerous structures, demolitions.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Knowledge of the dynamics of the design team to be able to offer support and guidance where required.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Knowledge of specialist functions of building control e.g. Fire Engineering, Access Officer, Acoustic Engineer, Thermal Engineer.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Knowledge of why consultation is required with other local authority functions and external statutory bodies and organisations.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Awareness of how to promote the building control service through effective marketing.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply the principles contained within the Building Act, Statutory Framework and other associated legislation related to Building Regulations.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Undertake the administrative process of a Building Regulation application and use the data to ensure performance standards are met in compliance with relevant quality assurance standards.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Utilise the Building Regulations to evaluate plans, drawings, specifications and other documents submitted for building regulation approval for all types of building work to ensure appropriate decisions are issued on applications.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify and manage risks of health, safety and welfare in-line with legislation, hazards and safe systems of work.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Advise on the Building Regulation requirement in relation to sustainability and accessibility to achieve environmental and social objectives.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Utilise knowledge of construction technology to provide advice and guidance in connection with the design or construction of building projects.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Calculate charges for the building control function.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Utilise proficient Information Technology (IT) skills and have a good knowledge of relevant technologies, including Building information modelling (BIM).",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Inspect building work in progress as may be necessary to ensure compliance with the Building Regulations.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Uphold high technical standards and best practice in building control in all aspects of building regulation compliance and its application to construction types and methods.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Communicate effectively and appropriately - both verbally and in writing - with people at all levels to achieve a compliant outcome.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Manage own time and tasks, communicate and negotiate effectively within a commercial environment.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Applies diplomacy, tact and persuasive skills when dealing with difficult situations while remaining impartial.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Always ensure your client, or others to whom you have a professional responsibility, receive the best possible advice, support or performance of the terms of engagement you have agreed to and ensure you always give attention to detail.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrate a personal commitment to professional and ethical standards, recognising one’s obligations to society and the profession.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Always be trustworthy, open, transparent and challenge where necessary.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Respect confidential information of your clients or potential clients and do not allow bias, conflict of interest or the undue influence of others to override your professional or business judgments or obligations.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Always act consistently in the public interest when making decisions or providing advice.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Treat everyone with courtesy, politeness and respect.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Always act with skill, care and diligence and deal with any complaint in an appropriate professional manner.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Be open to the changing environment of the workplace and regulatory framework.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0652-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3027/st0652_building-control-surveyor_l6_epa_for-publication_april-19.pdf",
+  "updated": "2019-05-02"
+}

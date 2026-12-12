@@ -1,0 +1,185 @@
+{
+  "reference": "ST0044",
+  "slug": "design-and-construction-management",
+  "title": "Design and construction management",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Leading, managing and coordinating the design and/or construction process on building and infrastructure projects.",
+  "summary": "This occupation is found in the construction industry. Design and Construction Managers are based in a design studio, office or on a construction site. They work for small or large organisations within a design or construction project team. The broad purpose of the occupation is the leadership, management and coordination of the design and/or construction process on building and infrastructure projects, acting as the link between designers (i.e. architects, engineers) construction teams and project stakeholders. The role can encompass overseeing internal and external design consultants, controlling the development of the design concept and translating this into the final building or installation. In their daily work, an employee in this occupation interacts with the project team, such as bid management, estimating, pre-construction management, project planning and programming. On-site, this role is more construction information focused, maintaining and co-ordinating the flow of design information to enable construction work to proceed efficiently, as well as facilitating cost control and the buildability review processes. An employee in this occupation will develop design proposals, which meet the requirements of the project brief, managing the design information and translating it to construction teams on site. They will ensure that potential risks have been taken into account in all designs and that health and safety regulations have been adhered to and will help to ensure that the project is completed to the specification outlined in the design and to agreed parameters of cost and programme, which may sometime require adherence to statutory consents and legislation. They will ensure the project has minimal impact on the environment and the local community and that sustainability objectives are realised, for the life cycle of the project, managing interfaces between the various stakeholders associated with the design and construction process. Assisting in contract administration and compliance for the project, they will ultimately contribute to the management of project handover and completion to the customer/client, and be instrumental in recording feedback from stakeholders leading to the implementation of best practice in future projects.",
+  "durationMonths": 48,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Architectural Technologist",
+    "Design Manager",
+    "Building Information Modelling (BIM) Manager",
+    "Construction Design Manager"
+  ],
+  "keywords": [
+    "degree",
+    "construction",
+    "design management",
+    "construction design",
+    "Design and Construction Management"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "K1: Design Procedures:  Know how to identify, assess and challenge client requirements and user factors, evaluate resources and assess environmental impact.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "K2: Health and Safety:  Know how to identify, control and mitigate hazards and risks and incorporate health and safety considerations into design at an early stage and ensure compliance with associated regulations.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "K3: Regulations:  Know how to assess and advise on regulatory and legal requirements and constraints, including Construction Design and Management (CDM) Regulations and Building Regulations.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "K4: Project Brief:  Know how to prepare, present and agree proposals for client briefs and develop design programmes to meet the requirements of the brief.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "K5: Project Management:  Know how to select and form a design team and agree responsibilities and processes prior to construction and monitor design team's working methods during construction, including the preparation of design and construction programmes.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "K6: Teamwork:  Understand the importance of working in teams and how to lead others towards common goals. Know how to develop and maintain relationships with other stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "K7: Design Documentation:  Know how to create and manage design information and the control of documentation associated with design.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "K8: Construction Technology:  Know how to evaluate and select materials, components and systems.  To be able to generate design solutions and plan associated construction activities.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "K9: Procurement:  Know how to select from various procurement methods and contracts, understanding their relative merits.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "K10: Value Management:  Understand and be a practitioner of value management including value engineering so that the project's value for money is maximised.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "K11: Risk Management:  Understand the nature of risk and its effect on the management of a project.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "S1 Client and User Requirements:  Be able to identify and assess client and user requirements and conduct feasibility studies so that the design reflects client needs.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "S2 Sustainability:  Be able to identify, assess and manage sustainable solutions to client requirements and minimise environmental impact of project over building lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "S3 Health and Safety:  Be able to identify, assess and manage hazards and risks throughout the project lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "S4 Project Management:  Be able to select, form and manage the project team and agree responsibilities and processes.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "S5 Regulations:  Be able to assess, advise and meet statutory regulations and legal constraints.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "S6 Design Development:  Be able to prepare, present and agree proposals for project briefs, make recommendations, develop programmes and develop detailed designs for construction.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "S7 Specifications and Information Management:  Be able to identify and prepare detailed designs and manage the project model (BIM), including integrating, evaluating and recommending changes.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "S8 Tenders and Contracts:  Be able to select and evaluate tenders, choose and agree appropriate specialist contractors and control contractual compliance during construction.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "S9 Value Management:  Be able to work with the project team to enhance value and/or reduce costs while meeting the project brief.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "S10 Risk Management:  Be able to identify, assess and manage threats and hazards while optimising project opportunities.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "S11 Project Handover:  Be able to manage project handover and completion and assemble operations and Maintenance Manuals for the building's end users.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "B1: Exercise Professional Judgement:  Be able to work within own level of competence and know when to seek advice from others and when to be able to advise clients.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "B2: Demonstrate Commitment to Code of Ethics:  Work within the Chartered Institute of Architectural Technology™s, Chartered Institute of Building (CIOB) or equivalent professional body's code of conduct and demonstrate integrity and professionalism in all activities.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "B3: Innovation:  Focus on areas for process improvement and learn from innovative solutions. Challenge current practice and be open minded about how to improve and implement a new way of working.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "B4: Collaboration:  Understand the existence of team dynamics and application of personal strengths and weaknesses in group situations. Awareness of collaborative frameworks and contract / organisational level of collaboration.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "B5: Teamworking and communication:  Be able to work with others towards common goals and understand different techniques for communication and negotiation.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "B6: Client care:  Demonstrate knowledge and ability to manage expectations and identify improvements.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "B7: Maintain CPD:  Identify own development needs and take appropriate action to meet those needs. Use own knowledge and expertise for the benefit of others.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0044-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3448/st0044_design-and-construction-management-degree-_l6-_ap_for_publication_13092019.pdf",
+  "updated": "2023-02-16"
+}

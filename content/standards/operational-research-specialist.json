@@ -1,0 +1,366 @@
+{
+  "reference": "ST0884",
+  "slug": "operational-research-specialist",
+  "title": "Operational research specialist",
+  "level": 7,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "Help clients (either internally or externally) to make strategic, tactical and operational decisions.",
+  "summary": "This occupation is found in organisations of all sizes, including businesses across all industry sectors, government and other public sector bodies. These sectors include but are not limited to: Engineering, Government, Banking, Health, Telecommunications, Defence, Management Consulting, Transport, and Education. The broad purpose of the occupation is to help clients (either internally or externally) to make strategic, tactical and operational decisions by using advanced analytical methods to understand and solve complex non-routine problems. The benefits of Operational Research include a wide range of performance improvements such as reducing costs, increasing revenue, saving lives, raising levels of customer service and designing public policy. \n\nOperational Research Specialists work with their clients and other interested parties to provide an end to end service from diagnosing and analysing a problem to making recommendations for change and supporting implementation. \n\nTypically, Operational Research Specialists will structure complex non-routine problems and formulate specific research questions. They will address these questions by evaluating and implementing approaches from the range of existing models, methods and techniques, developing and adapting these methods and adopting methods from other fields where existing approaches are insufficient. In their daily work, an employee in this occupation interacts with their team, operational and policy experts and managers in the systems and processes they are analysing. They also interact with senior stakeholders (where relevant) and other specialists such as economists, data scientists, social scientists, management and financial accountants and data and information providers. In addition, they will interact with groups and organisations such as communities of practice, local and central governments, businesses, regulators, academics, researchers and non-technical audiences, both nationally and internationally. \n\nAn Operational Research Specialist will work independently or collaboratively as required, reporting to internal or external clients at almost any level of an organisation. A typical day may include overseeing and conducting analysis, meeting clients, managing projects, leading teams and commissioning work from others. An employee in this occupation will be responsible for understanding and resolving a complex non-routine problem to meet their clients’ requirements. The Operational Research Specialist has a high degree of autonomy and accountability for their work. They are unlikely to have detailed subject matter expertise. Therefore, they will collaborate with specialists and experts to understand the organisation, its systems and processes. Following this, they will select appropriate Operational Research method(s), identify & obtain data, carry out rigorous analysis, quality assuring their & others’ work. A key part of their role is communicating their impartial, pragmatic analysis and recommendations with impact, together with its limitations and associated risks. In some cases, they will support the implementation of their recommendations and monitor their effectiveness.\n\nAn Operational Research Specialist will plan and manage their projects and may also commission research, manage budgets, supervise staff and contractors, and identify opportunities where Operational Research can help.",
+  "durationMonths": 24,
+  "maxFunding": 14000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Operational researcher",
+    "Operational research analyst",
+    "Operational research consultant",
+    "Decision support analyst",
+    "Analytics specialist",
+    "Operational analyst",
+    "Management scientist",
+    "Modeller"
+  ],
+  "keywords": [
+    "Opertational researcher",
+    "analyst",
+    "research consultant",
+    "operations",
+    "research",
+    "IT Consultant"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Work with clients to understand a problem and capture their requirements; translating complex, non-routine, real-life customer and business problems into a clear structure and formulating specific questions that can be tackled through analysis of available data and modelling.",
+      "options": []
+    },
+    {
+      "text": "Use formal and informal methods (with their clients, subject matter experts, other interested parties) to understand the organisations’ systems and processes.",
+      "options": []
+    },
+    {
+      "text": "Relate their understanding of a client problem and organisational context to a set of Operational Research problem archetypes and select appropriate Operational Research methods.",
+      "options": []
+    },
+    {
+      "text": "Carry out analysis using a range of Operational Research methods, adapting and developing them to meet client needs whilst understanding their limitations.",
+      "options": []
+    },
+    {
+      "text": "Identify what data is available to help solve a problem and how to acquire it and manipulate it, applying appropriate data protection principles.",
+      "options": []
+    },
+    {
+      "text": "Develop and implement methods to quality assure their work and others’ analyses.",
+      "options": []
+    },
+    {
+      "text": "Communicate their analysis and recommendations with impact to their clients, specialist and non-specialist audiences to help them make decisions; including the strengths and limitations of the analysis and underlying data.",
+      "options": []
+    },
+    {
+      "text": "Manage operational research projects, budgets and staff.",
+      "options": []
+    },
+    {
+      "text": "Develop professional capability by tracking developments in the field of Operational Research and improve their managerial, networking and leadership skills.",
+      "options": []
+    },
+    {
+      "text": "Identify new opportunities for applying Operational Research techniques for their organisation or clients and disseminate and share best practice inside and outside of their organisation.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How to select and apply, a range of problem structuring methods to understand complex problems.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to establish and scope client requirements into clear analytical questions.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The comparative strengths and weaknesses of informal and formal methods used to structure problems.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The approaches used to identify and obtain potentially useful data (including their provenance, scope and limitations).",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to manipulate, interrogate and manage raw data.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to conduct exploratory data analysis. This includes identifying relationships, robustness and quality, covering both model generated data and external information sources.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The range of potential Operational Research techniques & methods, their strengths and weaknesses and how they are used in practice. This includes, optimisation, machine learning, scheduling, forecasting, simulation, decision analysis, inventory models, Markov models, dynamic programming, performance measurement (such as KPIs, metrics and benefits), heuristics and statistical methods.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Operational Research software solutions (packaged and \"in-house\" developed) and their comparative strengths and weaknesses in analysing client operational research problems.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to create spreadsheets and code in at least one programming language to develop models and carry out analysis.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The role of the Operational Research team within their own organisation.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The wider political, business and social context and how these external factors might affect their clients and analysis.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The principles of Organisation theory. This includes how organisations work, change and behave. And how this impacts Operational Research practice, modelling and the uptake of findings.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Ethical principles and processes that relate to Operational Research and how to ensure compliance.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How regulatory frameworks, commercial and contract management collectively impact the practice of Operational Research.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How Data Protection legislation is implemented across own and client organisation",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The importance and value of using expertise from your own internal/external networks when considering an Operational Research question.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The techniques for managing client relationships from project initiation to closure.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Project management principles and techniques; including people, risk, financial controls and budgets.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How to translate information, insights and recommendations into client focused reports and presentations.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How Operational Research has evolved and its impact on society.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Techniques for managing and appraising your own personal and professional development.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Techniques for supporting colleagues in their professional development through provision of feedback.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The concepts of team dynamics and its relevancy to solving Operational Research problems. How to use this to create, lead and manage high performing and collaborative teams.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles and techniques of quality assurance. This includes model structure and clarity, validation & verification, recording data sources, assumptions and documentation.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "How to balance actions and benefits that meet client needs with policy, legal, codes of practice and funding requirements.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Structure a client's problem using a relevant informal or formal methodology.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Conceptualise complex client problems into tractable operational research questions.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically evaluate and synthesise data relevant to the client problem (including data provenance, scope and limitations).",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Manipulates, interrogate and manage raw data, using relevant methodology.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Undertake exploratory data analysis. This includes identifying relationships, robustness and quality, covering both model generated data and external information sources.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Exercise judgement by selecting the appropriate technique to design an approach to a client's problem.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Use relevant software solutions to support the analysis of a client's problem.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Creates a model to analyse a problem; applies an appropriate approach including programming, scripting, coding or using spreadsheets.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Critically analyse the internal and external factors relevant to an Operational Research problem to determine a holistic approach. These factors include organisational structures, the political, business and social context.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Apply holistic approaches to an Operational Research problem, taking into consideration internal and external factors.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Recommend compliant solutions that address the client's problem.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Source and use relevant internal/external technical expertise necessary to address the client's problem.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use appropriate methodologies to manage complex client relationships.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Strategically manage all variables necessary to deliver timebound Operational Research recommendations. This includes, but is not limited to, people, risk, financial controls and budgets.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Exercise judgement to deliver persuasive arguments that are objective and unbiased.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Translate complex landscapes into client focused communications that balance rationale for recommendations with project limitations & compliance.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Critically evaluate & address own developmental needs.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply judgement to provide relevant and timely feedback when supporting colleagues' development.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Use concepts of team dynamics to create, lead and manage high performing and collaborative teams.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Operate autonomously within the limits of own authority and responsibility.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Design and implement strategic approaches that motivates team members to achieve objectives.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Exercise judgement in managing and using data in accordance with relevant legislation, organisational principles and governance.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Validate quality by application of relevant quality assurance methodology.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Adapts approach to meet client needs, whilst avoiding over-attachment to pre-determined or expected outcomes.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Actively utilises diverse networks to enhance Operational research outcomes.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Overcomes challenges and perseveres in order to deliver on time.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Delivers client centric outcomes.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Seeks out the latest Operational Research techniques in order to address client problems effectively.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Adopts an analytical mindset to the client's problem.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Seeks out proportionate and pragmatic response to client issues.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Acts ethically and challenges unethical evidence/practice.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0884-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/nfflaw3k/st0884-operational-research-specialist-level-7-ap-for-publication-19112025.pdf",
+  "updated": "2026-09-04"
+}

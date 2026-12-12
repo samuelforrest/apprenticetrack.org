@@ -23,6 +23,7 @@ Every role and course lesson has a Markdown version: add \`.md\` to its URL (e.g
 - [Every role, one line each](${url("/roles.md")}): links to each role's Markdown page
 - [Recently added roles](${url("/recent.md")})
 - [Course outline](${url("/course.md")})
+- [Course Researcher](${url("/courses.md")}): every Level 6 and 7 apprenticeship course (standard), with its duties, knowledge, skills and behaviours, specialisms, job titles and open roles. Each course is at /courses/<slug>.md
 - [Full text](${url("/llms-full.txt")}): the whole course and every listing in one file
 
 ## Data
@@ -48,6 +49,7 @@ Every role and course lesson has a Markdown version: add \`.md\` to its URL (e.g
 - [Video interview practice](${url("/interview")})
 - [Personality questionnaire practice](${url("/personality")})
 - [Career coach prompts for AI assistants](${url("/coach")})
+- [Course Researcher](${url("/courses")}): what you'd learn on every degree apprenticeship course, and who's hiring for it
 - [Course: lessons on every stage of applying](${url("/course")})
 - [Salaries and trends](${url("/insights")}): salary, sector, location and closing-date statistics from every listing, with cited national figures
 

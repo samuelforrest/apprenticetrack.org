@@ -1,0 +1,270 @@
+{
+  "reference": "ST0534",
+  "slug": "architectural-assistant",
+  "title": "Architectural assistant",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Construction and the built environment",
+  "overview": "Working with Architects and other professionals such as Engineers, to design buildings and deliver architectural projects.",
+  "summary": "Architectural Assistants work with Architects and other professionals such as Engineers, to competently design buildings and deliver architectural projects across scheme phases, from the initial client briefing process where objectives are agreed and feasibility studies conducted, through conceptual and technical proposals, to construction. In collaboration with other members of a project team, they respond to client requirements by preparing, reviewing and refining building design through the use of various media such as 3D modelling, drawings and model making. Architectural Assistants work under supervision of an Architect, Senior Architect or project leader, who has the overall responsibility for delivering a project. They contribute to delivering projects of varying scale and type; for example, an office skyscraper, semi-detached house, caf&#233;, school or bridge. Architectural Assistants work on the design of new buildings and the redesign of existing buildings (such as a house extension or an internal refurbishment). They work closely with a design team assembled to deliver the project. Design teams could include: Engineers, Quantity Surveyors, Interior Designers, Landscape Architects and Project Managers. They also work with other related professionals such as Town Planning Authorities, Heritage Consultants, Building Control Inspectors and/or Party Wall Surveyors; as well as skilled trades such as Carpenters or Joiners during the construction process. Architectural Assistants work in organisations of varying sizes, from a small practice of only a few members to a large multi-disciplinary organisation. They can be based at office locations within project design teams, at on-site locations, or a combination of both. Because their skills are easily transferable they are able to work for other construction and design related businesses (e.g. property consultants, construction companies, planning authorities or interior designers). Architectural Assistants can progress to being an Architect. In order to become an architect in the UK, individuals must hold ARB (Architectural Registration Board) prescribed qualifications at Part 1, Part 2 and Part 3 levels and register with the ARB. Only ARB-prescribed qualifications meet the standards that lead to registration as an architect in the UK. Only those who are appropriately qualified and registered with ARB can use the title ‘Architect’ in the UK.",
+  "durationMonths": 48,
+  "maxFunding": 25000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "architect",
+    "architectural assistant",
+    "degree",
+    "architectural projects",
+    "product design"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "A range of design processes and techniques such as hand-sketched drawings and diagrams; use of appropriate tools and materials to create physical building models of varying scale and complexity to explore and develop design ideas and for use in client presentations",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "History of architecture and its impact on architectural practice",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Human sciences that affect the design of buildings and spaces (e.g. use of ergonomics)",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Arts that relate to theoretical concepts of architecture (e.g. the use of colour and sound in creating atmosphere in spaces)",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Urban design, town planning strategies",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Importance of architecture for an occupant or user of a space",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Impact of architectural design on the environment and wider community",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The duties and responsibilities of Architectural Assistants to clients, building users, contractors, co-professionals and the wider society",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The role of the Architect within the design team and construction industry",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The potential impact of building projects on existing and proposed communities",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The different methods of investigating and preparing a project brief (e.g. critical review of precedents relevant to the function, organisation and technological strategy of design proposals)",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The structural and engineering considerations within building design",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Strategies for building services, sustainable design and their integration in a coherent design project",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Strategies for building construction (e.g. offsite fabrication)",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Alternative materials, processes and techniques that apply to architectural design and building construction, including the impact of materials on the environment throughout material’s lifespan (e.g. the difference between how bricks or concrete are manufactured, used and recycled)",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Technologies that influence the design of buildings (e.g. façade systems)",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The role of BIM and other relevant technologies used in the design process",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The process of controlling building costs (e.g. collaboration with Quantity Surveyors)",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Approved Documents for Building Regulations",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "UK legislation and health and safety requirements",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The range of industries, organisations, regulations and procedures involved in translating design concepts into buildings",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The timeline of project development and delivery (e.g. RIBA Plan of Work)",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Generate architectural design proposals of diverse scales and type, including conducting feasibility studies",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Draft and edit drawings and 3D models (plans, sections, elevations, and details) using relevant software, including CAD, to enable co-ordination with other professional’s input",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Produce and coordinate design information with the design team (e.g. engineering, landscaping and interior design)",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Critically analyse architectural culture, theory and design to present a personal viewpoint within a structured argument",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Creatively apply theories, practices and technologies of the arts that influence architectural design",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Produce necessary drawings and documents that comply with national and local planning policy",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identify user needs and the local context in which the project is developed",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Develop the design of projects of varying scales in respect of environmental context and sustainability",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Deliver services under the supervision of an Architect or a project leader, prioritising the interests of the client and other stakeholders",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Problem solve and use professional judgement to take initiative and make appropriate contributions to decision making",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Research and investigate relevant information (e.g. site analysis, previous architectural projects) to support project development to ensure all client and regulatory requirements are met",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Investigate, critically appraise and select alternative structural, constructional and material systems relevant to architectural design",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Integrate structural, construction and engineering strategies with the overall design",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Support an Architect or a project leader with construction inspections to ensure projects are built in accordance with contractual drawings",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Evaluate materials, processes and techniques that apply to architectural designs and building construction, and where practicable integrate alternative materials, processes and techniques into design proposals",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Apply different technological methods to building design to provide conditions of comfort and protection against the environment",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Meet client’s brief within the constraints of the imposed budget limitations",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Meet client’s brief within the constraints of the building regulations",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Interact with statutory authorities or individuals to support delivery of projects in a wide variety of sectors and within diverse legislative frameworks",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be mindful of relevant professional codes of conduct (e.g. ARB and RIBA)",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be honest and act with integrity",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Strive to communicate effectively and professionally when working independently and as part of a team",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be conscious of an Architect’s obligation to their client, society and the profession",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Take into account their competence and professional experience, to ensure they are unlikely to bring the profession into disrepute",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Commit to identifying their own individual professional development needs, including keeping up to date with changing design trends",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0534-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1923/st0534-architect-assistant-l6_ap-for-publishing_220618.pdf",
+  "updated": "2021-08-11"
+}

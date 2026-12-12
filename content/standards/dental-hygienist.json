@@ -1,0 +1,948 @@
+{
+  "reference": "ST1383",
+  "slug": "dental-hygienist",
+  "title": "Dental hygienist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Dental hygienists are registered dental professionals who help patients maintain their oral and general health by preventing and treating periodontal (gum) disease and promoting good oral health practice.",
+  "summary": "This occupation is found in healthcare under the profession of dentistry. Dental hygienists are registered dental professionals who help patients maintain their oral and general health by preventing and treating periodontal (gum) disease and promoting good oral health practice. They carry out treatment direct to patients or under prescription from a dentist. Dental hygienists work in a clinical environment that could be located in the NHS or in the independent sector, in a general dental practice or in a hospital, a specialist dental practice, community dental service or in an armed forces dental clinic. They also treat individuals in their own homes or care settings if they are unable to access a dental surgery. They may work for an independent dental provider or own and operate their own independent dental hygienist practice. In addition to providing dental treatment, they deliver oral and systemic health advice to groups of all ages including antenatal groups, school children and health and social care staff to influence how they care for others. The clinical environment is called a dental surgery and consists of a dental chair, x-ray unit and various equipment and instruments required for dentistry. A dental hygienist should normally be assisted by a dental nurse and work as part of the wider team including for example dentists, registered dental specialists for example oral surgeons, clinical dental technicians, dental technicians, orthodontic therapists and dental therapists. Cross referral of patients between General Dental Council registrants is established practice. \n\nThe broad purpose of the occupation is to promote oral and systemic health and save teeth by preventing and treating gum disease, especially those that have challenging oral conditions which make every day oral care difficult. Dental hygienists carry out procedures such as dental examinations including oral cancer screenings, taking x rays, scaling teeth, which maybe under local anaesthetic, polishing teeth and applying fluoride and sealant treatments. Dental hygienists will offer advice on maintaining good oral health and may refer onto other members of the team for further treatment. In NHS community services, dental hygienists work with a wide range of vulnerable patient groups that have special or additional needs. In a hospital, dental hygienists will manage and treat the oral health care needs of patients who may have had major surgery, such as head and neck cancer patients, complicated orthodontic treatment or have particular medical conditions meaning that they may be very ill, apprehensive or unsure after life-changing surgery. In addition, they provide oral health training to other members of the health care team. \n\nIn their daily work, an employee in this occupation interacts with patients, service users and carers. They will interact with other members of the dental team including dental nurses, dentists and registered dental specialists for example oral surgeons, clinical dental technicians, dental technicians, orthodontic therapists and dental therapists. They will also interact with other members of the wider education, health and social care team such as pharmacists, staff in care homes and schools and administration, management and other non-clinical staff, such as practice managers, suppliers of equipment, cleaners and receptionists. \n\nAn employee in this occupation will be responsible for working within the limits of their competence and scope of practice to provide high quality, evidence-based care as part of the wider dental team. Dental Hygienists provide treatment and preventative care for people of all ages, different backgrounds, cultures and beliefs within a variety of environments. Dental hygienists are registered by the General Dental Council and must ensure that they only carry out a task, treatment or make decisions about a patient’s care if they are appropriately trained, competent, indemnified and have the necessary skills. They may refer patients to other members of the dental team and to the wider healthcare team. Dental Hygienists must communicate effectively and be able to adhere to strict standards, including relevant legislation, when handling sensitive information. They promote a safe and healthy working environment and assess and manage risk. They engage in quality improvement activities and must continually develop their knowledge and skills, supporting others in the team to do the same.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Dental hygienist"
+  ],
+  "keywords": [
+    "dental care",
+    "oral health",
+    "teeth cleaning",
+    "dentists surgery",
+    "dental"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "General Dental Council (GDC)",
+      "level": "Dental Hygienist"
+    }
+  ],
+  "regulatedBody": "General Dental Council (GDC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Conduct clinical consultations, oral health examinations and diagnostic procedures to assess the oral healthcare needs of patients.",
+      "options": []
+    },
+    {
+      "text": "Critically analyse and interpret the results of clinical consultations, oral health examinations and diagnostic procedures, to diagnose and plan oral health care treatment, including cross referral to other members of the dental team and wider health and social care team.",
+      "options": []
+    },
+    {
+      "text": "Provide oral healthcare advice and preventative treatments, periodontal therapy, manage tooth wear, early decay, the maintenance of dental implants and soft tissue conditions within the General Dental Council scope of practice for dental hygienists.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Provide professional leadership within the team working in partnership with patients, dental teams, other health and social care professionals.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional exercising judgement and integrity, keeping within the scope of practice and the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Promote oral health to individuals and the wider population and raise awareness of its role in preventing ill health amongst communities.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and develop the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Manage own health and well-being and promote the well-being of others in the team.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The aetiology, pathogenesis and epidemiological trends of oral and dental disease and their application to patient management.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Clinical presentations of oral and dental diseases relevant to that of a dental hygienist and the principles underpinning their diagnosis, prevention and treatment.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Variance in disease presentation across diverse cultural and social groups, and those with protected characteristics, and how this impacts diagnosis, prevention and treatment.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "General and systemic diseases and psychological conditions, and their relevance to oral health and impact on clinical treatment, patient compliance, self-care and outcomes.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Relevant and appropriate dental, oral, craniofacial and general anatomy including the diversity of anatomy across the patient population and their relevance to patient management.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Relevant physiology and its application to patient management.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Psychological and sociological concepts and theoretical frameworks of health, illness, behavioural change and disease, and how these can be applied in clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Potential routes of transmission of infectious agents in dental practice, mechanisms for the prevention of infection, the scientific principles of decontamination and disinfection and their relevance to health and safety.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The need for effective recorded maintenance and testing of equipment and requirements for appropriate storage, handling and use of materials.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The properties of relevant medicines and therapeutic agents and their application to patient management.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Medicines that may cause adverse effects in patients and the appropriate actions to manage and report.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Commonly used complementary and alternative therapies that may impact on patient management.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The health risks of prescribed, non-prescribed and recreational drug use and misuse on oral and general health and how to provide appropriate advice and support including signposting or referral.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The scientific principles underpinning the use of materials and biomaterials used in dentistry, their limitations and selection.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The scientific principles of medical ionizing radiation and statutory regulations, and their application to clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The principles of obtaining valid patient consent.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The importance of each component of the patient assessment process.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The meaning of a prognostic indicator and application of prognostic indicators to a range of clinical situations.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The risks and benefits of treatment under general anaesthesia including patient selection criteria and making referrals.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The risks and benefits of treatment under conscious sedation including patient selection criteria and making referrals.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The components of patient management including risks, benefits, contra-indications and indications.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The risks, benefits, complications of and contra-indications to interventions, non-surgical and surgical.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The signs of abuse, neglect or emotional trauma, local and national systems that safeguard welfare and how to raise concerns and act accordingly.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles of preventive care and how to apply as part of a comprehensive personalised treatment plan.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The importance of achieving a healthy oral environment prior to restoration and, or replacement of teeth.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The influence of diet and nutritional status on oral and general health and how to provide appropriate advice and support.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The need for adjunctive chemotherapeutic agents for the management of periodontal conditions in individual patients.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The aetiology and pathogenesis of diseases of the oral and maxillofacial complex.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The importance of early referral for individuals identified as having potential malignancy and tumours.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The significant of normal and abnormal facial growth, physical, mental and dental development milestones.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The roles and organisation of various referral networks, clinical guidelines and policies and local variation.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The need to take responsibility for establishing personal networks with local dental and medical colleagues.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The responsibilities of the dental team as an access point to and from wider healthcare.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The impact of medical and psychological conditions, cultural identity and values in a range of patients and how this can influence patient compliance, self-care and outcomes.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The risks around the clinical environment.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The role of surgical management of periodontal disease.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The conditions or complications that may arise following dental implant therapy.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Communication methods and technologies and their appropriate application in support of clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The importance of non-verbal communication, including listening skills, and the barriers to effective communication.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Professional expectations, potential impact, and consequence of using social media as a communication tool.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Responsibilities and limitations of referring to other members of the dental team.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The role and professional responsibilities associated with appraisal, training and review of colleagues, provision of and receipt of effective feedback in the context of developing members of the dental team.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The roles of dental and other healthcare professionals in the context of learning and working in a dental and wider healthcare team.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The contribution that team members and effective team working makes to the delivery of safe and effective high-quality care, including the benefits of working in culturally diverse teams.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The team working guidance provided by the GDC and other relevant bodies.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The impact of Direct Access on own and others’ scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The scope of practice of each member of the dental team and how the roles interact for effective teamwork and patient care.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The need to ensure that those who raise concerns are protected from discrimination or other detrimental effects.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "The differences between management and leadership.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Own management and leadership role and the range of skills and knowledge required to do this effectively.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "How to take responsibility for the quality of services and devices provided to the patient as relevant to your scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The importance of contemporaneous, complete and accurate patient records in accordance with legal requirements and best practice.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The legal responsibilities of maintaining and protecting patients’ information.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "GDC’s expectations and requirements as set out in regulations and guidance and other relevant laws, ethical guidance and systems in addition to the legal frameworks.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The importance of having appropriate indemnity arrangements in place for both the professional and patient.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "The importance of candour and effective communication with patients when things go wrong or when dealing with a complaint.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "How and where to report any patient safety issues which arise.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "The attributes of professional attitudes and behaviour in all environments and media, including interaction with social media.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "The responsibilities of, and mechanisms for raising concerns about your own or others’ health, behaviour or professional performance as described in GDC guidance.",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "The principles and procedures for good complaints handling.",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "The responsibility that dental practices and individual practitioners have in compliance with legal and regulatory frameworks.",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "The meaning of cultural competence and its relevance in assessing the needs and planning care for patients from diverse backgrounds.",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "Diversity, equality, inclusion and discrimination and the underpinning legislation, and how to apply these principles to manage patients with protected characteristics and work within the dental team noting that this legislation may differ in England, Scotland, Wales and Northern Ireland.",
+      "options": []
+    },
+    {
+      "id": "K64",
+      "text": "The basic principles of a population health approach including demographic and social trends, UK and international oral health trends, determinants of health and inequalities in health, and the ways in which these are measured and current patterns.",
+      "options": []
+    },
+    {
+      "id": "K65",
+      "text": "The dental and wider healthcare systems dental professionals work within including local and national health policy and organisation, delivery of healthcare and equity.",
+      "options": []
+    },
+    {
+      "id": "K66",
+      "text": "The principles of planning oral health care for communities to meet needs and demands.",
+      "options": []
+    },
+    {
+      "id": "K67",
+      "text": "The principles and limitations of the currently available options for funding of dental healthcare provision for individual patients.",
+      "options": []
+    },
+    {
+      "id": "K68",
+      "text": "The ethical challenges associated with providing patient care within the current dental healthcare systems.",
+      "options": []
+    },
+    {
+      "id": "K69",
+      "text": "Considerations for the management of resources in provision of care decisions including appropriate use of primary and secondary care networks.",
+      "options": []
+    },
+    {
+      "id": "K70",
+      "text": "The importance of collaboration across the health and social care sector for the benefit of communities and individual patients.",
+      "options": []
+    },
+    {
+      "id": "K71",
+      "text": "The barriers and challenges which prevent sections of the population accessing oral healthcare, including patients from marginalised populations and patients with protected characteristics.",
+      "options": []
+    },
+    {
+      "id": "K72",
+      "text": "The main principles relating to sustainable oral health care, and the challenges and barriers to implementing a sustainable approach.",
+      "options": []
+    },
+    {
+      "id": "K73",
+      "text": "The meaning of insight in the context of professional practice.",
+      "options": []
+    },
+    {
+      "id": "K74",
+      "text": "The importance of insight in ensuring safe and effective patient care, and to personal development.",
+      "options": []
+    },
+    {
+      "id": "K75",
+      "text": "The principles of an evidence-based approach.",
+      "options": []
+    },
+    {
+      "id": "K76",
+      "text": "Models for self-reflection and how this process can be used to inform personal development, viewpoint, preconceptions, bias and behaviour.",
+      "options": []
+    },
+    {
+      "id": "K77",
+      "text": "The importance of assessment, feedback, critical reflection, identification of learning needs and appraisal in personal development planning.",
+      "options": []
+    },
+    {
+      "id": "K78",
+      "text": "The importance and requirement for commitment to lifelong learning.",
+      "options": []
+    },
+    {
+      "id": "K79",
+      "text": "The principles of personal development planning, recording of evidence, and reflective practice.",
+      "options": []
+    },
+    {
+      "id": "K80",
+      "text": "Opportunities for improvement of a clinical service or to manage and mitigate risks.",
+      "options": []
+    },
+    {
+      "id": "K81",
+      "text": "Ways of self-monitoring, self-care and routes of seeking appropriate advice in terms of personal wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K82",
+      "text": "Strategies to identify and manage the personal and emotional challenges of work, teamwork and workload.",
+      "options": []
+    },
+    {
+      "id": "K83",
+      "text": "Strategies to identify and manage the personal and emotional challenges of uncertainty and change.",
+      "options": []
+    },
+    {
+      "id": "K84",
+      "text": "The role of coping strategies for practice, such as reflection, self-acceptance, debriefing, handing over to another colleague, peer support and asking for help in responding to challenges and setbacks.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Adopt an evidence-based approach to clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Underpin all patient care with a preventive approach, which takes account of patient compliance and self-care, to contribute to the patient’s long-term oral and general health.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Take account of and explain to the patient the impact of their periodontal health, including compliance with oral healthcare advice, potential effect on general health and the need for self-care in the overall treatment plan and how this influences their treatment outcome.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify potential malignancy and tumours.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Identify the signs of normal and abnormal facial growth, physical, mental and dental development.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Obtain, record and interpret a comprehensive and contemporaneous patient history, taking into account social and, or cultural sensitivities.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Undertake an appropriate systematic intra- and extra- oral clinical examination.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Assess patients’ levels of anxiety, experience and expectations in respect of dental care and oral health.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Appropriately prescribe and, or interpret the findings of clinical investigations.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Undertake relevant special investigations and diagnostic procedures, including radiography.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Synthesise the full results of the patient’s assessment and make clinical judgements taking into account patient compliance, values, cultural identity and self-care.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Formulate a differential diagnosis or diagnoses and from there a definitive diagnosis.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Formulate a personalised treatment plan, synthesising patient assessment, diagnostic data, prognosis and shared decision making.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Obtain valid consent from patients explaining all the relevant factors and taking into account the legal requirements where appropriate within scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Assess own capabilities and limitations and refer patients for specialist treatment or advice when and where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Identify and manage the impact of medical and psychological conditions in a range of patients and determine how this can influence patient compliance, self-care and outcomes, taking into account the patient’s cultural identity and values.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Prevent, diagnose, and manage patient anxiety appropriately, effectively, and safely.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Prevent, diagnose, and manage patient pain appropriately, effectively, and safely.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Safely and appropriately prescribe and administer medicines and therapeutic agents.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Monitor and review treatment outcomes and patient response to advice, providing aftercare, follow-up and ongoing preventive advice and intervention.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify the risks around the clinical environment and manage these in a safe and effective manner.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Implement, perform, and manage effective decontamination and infection control procedures according to current guidelines.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Identify, assess and manage medical emergencies.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage patients’ acute oral conditions ensuring involvement of appropriate dental team members.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Manage and review the application of preventive treatments, intervention, advice and instruction.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Provide patients and carers with comprehensive, personalised preventive advice, instruction and intervention in a manner which is accessible, promotes self-care and motivates patients and carers to comply with advice and take responsibility to maintain and improve oral health.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Assess and manage the health of periodontal and soft tissues taking into account risk, lifestyle factors, plaque control, self-care and compliance and response to advice.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Undertake non-surgical treatments to remove hard and soft deposits and stains using a range of methods.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Monitor and record changes in periodontal health using appropriate methods.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Apply antimicrobials where appropriate to manage periodontal diseases.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Manage the health of peri-implant tissues.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Assess and manage tooth wear.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Create an oral environment where restoration or replacement of the tooth is viable.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Place temporary dressings and re-cement temporary crowns with a temporary cement.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Communicate with care, compassion empathy and respect in all professional interactions with patients, their representatives, the public and colleagues.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Communicate effectively and sensitively, tailoring to context, by spoken, written and electronic means with all patients, including patients whose first language is not English, using representatives or interpreters where necessary, in relation to patients with anxious or challenging behaviour or special considerations such as emotional trauma, difficult circumstances, such as breaking bad news, or discussing issues such as alcohol consumption, smoking or diet.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Communicate effectively and sensitively by spoken, written and electronic means with the public.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Communicate effectively by spoken, written and electronic means with colleagues from dental and other healthcare professions in patients’ best interests in relation to the direct care of individual patients, oral health promotion, raising concerns when problems arise, including where patients cause distress to staff.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Respect the roles of dental and other healthcare professionals in the context of learning and working in a dental and wider healthcare team.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Demonstrate effective team working.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Contribute to their team in providing dental care for patients.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Take a patient-centred approach to working with the dental and wider healthcare team.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Where appropriate manage and refer or delegate work according to the scope of practice of the dental team, in line with competence and professional practice.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Use appropriate methods to provide accurate, clear and comprehensive information when referring patients to other dental and healthcare professionals.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Communicate appropriately and effectively in professional discussions and transactions with other sectors.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Give feedback effectively to other members of the team.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Raise concerns where appropriate about your own or others’ health, behaviour or professional performance.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Comply with systems and processes to support safe patient care.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Act in accordance with current best practice guidelines.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Act in accordance with national and local clinical governance and health and safety requirements.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Act within the legal frameworks which inform personal behaviour, the delivery of healthcare and the protection and promotion of the health of individual patients.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Maintain contemporaneous, complete and accurate patient records in accordance with legal requirements and best practice.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Act with integrity and ensure your actions maintain the trust of colleagues, patients, and the public in you, your team, and the profession across all environments and media.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Demonstrate personal accountability to patients, the regulator, the team and wider community.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Work in partnership with colleagues to develop and maintain an effective and supportive environment which promotes the safety and wellbeing of the patient and dental team.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Where appropriate lead, manage and take professional responsibility for the actions of colleagues and other members of the team involved in patient care.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Treat your patients, members of the public and your colleagues with dignity and respect and without discrimination.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Support patients to make informed decisions about their care, making their interests your first concern.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Demonstrate cultural competence, accepting and respecting the diversity of patients and colleagues.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Provide the best possible outcome for your patients by using your knowledge and skills, acting as an advocate for their needs where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Speak up to protect others from harm.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Proactively address discriminatory language and behaviour and microaggressions from colleagues, patients and other professionals.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Contribute positively to the healthcare communities of which they are a part of.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Evaluate the role of health promotion in terms of the changing environment, community and individual behaviours to deliver health gain.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Evaluate the effectiveness of evidence-based prevention at a community and or population level.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Support patients to negotiate the barriers and challenges which prevent sections of the population accessing oral healthcare, including patients from marginalised populations and patients with protected characteristics.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Evaluate and apply the evidence base in relation to the environmental impacts of common treatment methods and approaches to the delivery of oral healthcare.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Evaluate an evidence base.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Accurately assess their own capabilities and limitations in the interest of high-quality patient care and seek advice from supervisors or colleagues where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Recognise personal assumptions, biases and prejudices and manage the impact of these on patient care and professional behaviour with colleagues, patients and wider society.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Recognise the impact of contextual factors on the health care environment and manage this professionally.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Demonstrate own professional responsibility in the development of self.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Develop and maintain professional knowledge and competence.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Demonstrate appropriate continuous improvement activities.",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Critically appraise approaches to dental research and explain how to integrate the outcomes with patient care.",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Evaluate the impact of new techniques and technologies in clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Utilise the receipt of effective feedback in the professional development of self.",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Undertake personal development planning, recording of evidence and reflective practice.",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Demonstrate engagement with systems and personal strategies which promote and maintain well-being.",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Recognise when and how to take action if well-being is compromised to a point of affecting an individual’s role or professional relationships.",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Effectively manage their own time and resources.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Compassionate professional behaviour and professional responsibilities making sure the fundamental needs of patients and carers are addressed.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act with integrity, be polite, considerate, trustworthy, conscientious and honest.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Take personal and professional responsibility for their actions.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Manage time and prioritise effectively.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be open and honest in their interactions with patients, carers, colleagues and employers when things go wrong, known as the professional duty of candour.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Respect patients’ wishes about whether they wish to participate in the education of learners.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Uphold the General Dental Council Standards for The Dental Team (2013).",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Willingness to learn, and be proactive in progressing in your own development.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1383-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1383-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

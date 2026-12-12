@@ -1,0 +1,287 @@
+{
+  "reference": "ST0107",
+  "slug": "systems-engineer",
+  "title": "Systems engineer",
+  "level": 7,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Solving some of the most complex engineering challenges by organising all the information needed to understand the whole problem, exploring it and finding the most appropriate solution.",
+  "summary": "Systems engineering is an interdisciplinary field of engineering and engineering management that focuses on how to design and manage complex systems over their life cycles. The occupation is found in any sector where complex engineered systems are defined, developed and/or operated; some examples are transport (e.g. rail, aviation, automotive, maritime), defence & security, telecommunications, health, manufacturing, construction, and infrastructure. Systems Engineers are found in all parts of the supply chain from Small Medium Enterprises (SMEs) to multi-national businesses, and in commercial and public sector organisations. The broad purpose of Systems Engineering is to create and execute an interdisciplinary process to ensure that the customer and stakeholder's needs are satisfied in a high quality, trustworthy, cost efficient and schedule compliant manner throughout a system's entire life cycle. Systems Engineers integrate multiple technological elements in complex systems that, in the case of socio-technical systems, may also include organisational elements and human interactions. Socio-technical systems include requirements that span hardware, software, personnel, and community aspects (e.g. a rail network includes human considerations at many different levels). In their daily work, an employee in this occupation interacts with project managers or personnel from business development and/or sales functions. They may assemble and manage teams of domain specialists (such as mechanical, electrical, electronics, software engineers, etc.) and subject matter experts in specific technology or scientific areas. A Systems Engineer will often work in a customer-facing role ensuring that the system meets customer and user needs and preferences, often with responsibility for technical and business communication. Mostly the occupation is office-based, although site visits may be needed during implementation of designed systems. An employee in this occupation will be responsible for overall technical management and coordination within a programme or project and contribute to safety, security and quality of outputs. They may be responsible for specific processes within the lifecycle as, for example, a Requirements Engineer, Systems Architect, or Integration Engineer. For larger programmes or projects, Systems Engineers will typically be responsible for staff and budgets. Jobs typically held by individuals undertaking this occupation include Lead Engineer, Project Engineer, Technical Lead, Acquisition Engineer; Systems Engineer; Test Engineer; Requirements Engineer; Requirements Manager, Systems Architect, Systems Designer, Systems Analyst, Engineering Manager, Systems Specialist, Technical Manager, in-service Engineer, Through-life Systems Engineer, Operation and Support Engineer, Acceptance Engineer, Integration Engineer, Interface Manager.",
+  "durationMonths": 48,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Systems engineer"
+  ],
+  "keywords": [
+    "Defence",
+    "Lifecycle management",
+    "Design solutions",
+    "Developing systems",
+    "Emerging technologies"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Systems engineering lifecycle processes",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The role a system plays in the super system of which it is a part",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The characteristics of good quality requirements and the need for traceability",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The distinction between risk, issue, and opportunity and the different forms of treatment available",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The benefits and risks associated with modelling and analysis",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How creativity, ingenuity, experimentation and accidents or errors, often lead to technological and engineering successes and advances",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Different types of systems architecture and techniques used to support the architectural design process (i.e. the specification of systems elements and their relationships)",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Non-functional design attributes such as manufacturability, testability, reliability, maintainability, affordability, safety, security, human factors, environmental impacts, robustness and resilience, flexibility, interoperability, capability growth, disposal, cost, natural variations, etc.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Integration as a logical sequence to confirm the system design, architecture, and interfaces",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Interface management and its potential impact on the integrity of the system solution",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Systems verification against specified requirements and characteristics and the need to execute it in a logical sequence",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The relationship between verification, validation, and acceptance",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The purpose and importance of system validation in relevant commercial context",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Scientific, technical, engineering, and mathematics fundamentals and a broad technical domain knowledge for the relevant industry",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to take account of health and safety legislation and sustainable development requirements in the relevant industry",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The relationship of service quality to user satisfaction and cost, risk, and availability of the operational system",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The elements of a project management plan (including statement of work, work breakdown structure, resource allocation, scheduling, management plan, monitoring, risk management, change requests, record keeping, and acceptance)",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The commercial and financial environment in which a project is being executed (e.g. procurement model, interest rates, exchange rates)",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The role of systems engineering planning as part of an overall project/programme plan",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The legal, commercial, and security constraints that affect the management of data and information (e.g. General Data Protection Regulation, handling of specific commercial contract restrictions)",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Support and sustainability needs of a deployed system or product",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Select appropriate lifecycle for a system or element of a system and establish its lifecycle stages and the relationships between them",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Define context of a system from a range of viewpoints including system boundaries and external interfaces",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use appropriate methods to analyse stakeholder needs to produce good quality, consistent requirements with acceptance criteria and manage them throughout system development",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify, analyse, recommend treatment, and monitor and communicate risks and opportunities throughout project",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Generate a physical, mathematical, or logical representation of a system entity, phenomenon or process",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply creativity, innovation and problem solving techniques to system development or operation",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Define the systems architecture and derived requirements to produce an implementable solution that enables a balanced and optimum result that considers all stakeholder requirements across all stages of the lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Identify, define, and control interactions across system or system element boundaries",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Assemble a set of system elements and aggregate into the realised system, product, or service using appropriate techniques to test interfaces, manage data flows, implement control mechanisms, and verify that elements and aggregates perform as expected",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Define verification plans (including tests) to obtain objective evidence that a system of system element fulfils its specified requirements and characteristics",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Provide objective evidence that the operational system fulfils its business or mission objectives and stakeholder requirements and expectations.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Communicate effectively with all stakeholders of the project using the most appropriate medium and techniques including written and verbal presentation,",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Integrate a system into its operational environment, including the provision of support activities (e.g. specification of site preparation, training, logistics, etc.)",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Define and collect operation data for monitoring and control of a system",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Initiate design change proposals in response to system failure or degradation",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Create and maintain project management plan, including work breakdown structure, scheduling, and risk management",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Balance project scope, time, cost, risk, and resources to optimise product or service quality and return on investment",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Manage and control system elements and configuration over the project or programme lifecycle ensuring overall coherence of the design is maintained in a verifiable manner throughout the lifecycle",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Plan, execute, and control the storage and provision of information to stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Define, coordinate and maintain effective and workable plans across multiple disciplines",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Identify concepts and ideas in sciences, technologies and engineering disciplines beyond their own discipline that could benefit the project solution",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Partition between discipline technologies and work with specialists to derive discipline specific requirements",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Adopt and encourage within the team an holistic thinking approach to system development",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Perform negotiations with stakeholders recognizing different styles of negotiating parties and adapts own style accordingly",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adopt and encourage within the team a critical thinking approach using a logical critique of work including assumptions, approaches, arguments, conclusions, and decisions",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Take personal responsibility for health and safety practices and sustainable development",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Operate with integrity and in an ethical manner, and ensure that team members perform with integrity and in an ethical manner",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Take a proactive and systematic approach to resolving operational issues",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Maintain awareness of developments in sciences, technologies and related engineering disciplines.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0107-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/6402/st0107_systems_engineer_degree_l7_ap_forpublication_21092022-edited.pdf",
+  "updated": "2025-05-28"
+}

@@ -1,0 +1,341 @@
+{
+  "reference": "ST0548",
+  "slug": "supply-chain-leadership-professional",
+  "title": "Supply chain leadership professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Transport and logistics",
+  "overview": "Procuring, producing, moving and delivering a product or service from a supplier to a customer or end-user.",
+  "summary": "Supply chain leadership professionals are involved in procuring, producing, moving and delivering a product or service from a supplier (anywhere) to a customer or end-user (anywhere). They have an important role in integrating the functions and processes of customers, distributors, manufacturers, partners, regulators, sub-suppliers and suppliers within and across companies, cities, towns and countries to form an effective and efficient end-to-end supply chain. They are both globally (world-wide) and domestically (UK-wide) capable with an ability to lead effectively, facilitate trade productively and execute a supply chain successfully. To do this, supply chain leadership professionals are effective at working collaboratively with organisations and people and in the use of information and resources.",
+  "durationMonths": 48,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Supply chain executive",
+    "Supply chain management lead",
+    "Chief supply chain officer and demand planner"
+  ],
+  "keywords": [
+    "supply chain",
+    "leadership professional",
+    "professional",
+    "degree",
+    "warehousing",
+    "distrubution",
+    "supplier"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The principles of inventory, supply and demand planning and associated metrics, such as on-time, in-full, error-free and on-shelf availability",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Methods of forecasting including effects of fluctuations and seasonality and use of scheduling techniques",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The value of targeted research on supply chain dynamics",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The principles of supply chain strategies, delivery models and modes and their impact on business performance",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How the value proposition of the product and the market affects supply chain strategies and service operations for the end customer",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to use contemporary market, product and supply chain ideas to flex the supply chain network design",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The specifics of budgeting, profit and loss reporting and cash flow forecasting in complex supply chains",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How procurement processes impact across the supply-chain to ensure cost efficiencies, security of supply, continuity of service and mitigation of risk",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The range of sourcing strategies for managing cost, quality, service and time across supply chain networks",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Value chain, end-to-end and multi-channel supply chain trends in cross-border sourcing",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Options for different inventory channels to markets, factoring in constraints, cost, flexibility, quality and speed",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The different commercial, environmental, ethical and social contexts of manufacturing, storing, distributing and selling across an extended supply chain",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The optimal supplier to customer supply chain structures",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The value of alternative solutions that impact positively on time and cost, on end users and all parts of the supply chain",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The ethical, environmental, political, social, economic, technological and legal implications of operating in a supply chain life-cycle",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The nature and scope of technologies that can drive supply chain behaviour including virtual networks",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Where to leverage investment, and seek specialist advice, in supply chain technology",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The worth of modelling and simulation as a key enabling tool when applied to supply chain management problems",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The impact of national and international policy frameworks and legislation including employment, health and safety, security, environment, quality, common transport policy, tariff and taxes, trading protocols, customs classification, contracts and insurance",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The importance of tracking and recycling and e-commerce practices",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The value of asset recovery and related costs",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The 7 \"R's\" of sustainability",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The requirements for supply chain and network change using contemporary supply chain thinking",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The concepts of supply chain network coordination and leadership and their application to practice",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "How supply chain visibility and brand appeal can be raised by harnessing knowledge exchange",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Determine benefits of insourcing, offshoring or outsourcing",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Gather, analyse, interpret and use data from across the supply chain to propose and make effective decisions",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Source and plan optimal transport solutions",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Actively integrate and use data across enterprise lines",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Develop differentiated supply chain strategies aligned to relevant business unit or function to achieve long-term sustainable growth",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use end customer insight to design and evaluate end-to-end supply chain networks",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Use current market and product information to influence and challenge supply chain network design",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Leverage, and capitalise on, supply chain assets to deliver financial targets",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Drive cost efficiencies and service level improvements through the distribution network",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Practise in a sustainable and ethical way all sourcing and buying decisions",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Control information and material flow on-time and in-full",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply relevant inventory control techniques and tools",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Articulate ways to minimise costs and deploy Lean principles while optimising service",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Introduce strategies for managing inventory optimisation and rationalisation across the extended supply chain",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Implement change in the supply chain in response to changes in production, scheduling and demand",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Collaborate with manufacturing functions to meet criteria of quality, time and continuity",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Manage distribution and logistics networks, inbound and outbound",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Evolve alternative supply chains to ensure resilience and continuity of supply",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Design activities for receiving, put-away, storage, replenish, order-picking and dispatch",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Identify next-generation software and manage potentially disruptive technologies",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Match innovation in IT with business needs including global sourcing and the international trade context",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Meet the challenge of technology selection, development, implementation and application",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Give guidance on meeting environmental and legal requirements and maintain a high regard for risk identification and reduction, and safety management",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Articulate business purpose and values and establish key accountabilities for contract formation and negotiation",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Introduce innovative distribution, delivery and return methods while managing risk",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Implement the 7 \"R's\" of sustainability: remove, reduce, reuse, renew, recycle, revenue and read",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Maintain the competitiveness of the supply chain",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Agree, communicate, collaborate and coordinate supply chain and network imperatives with finance, HR, IT, sales and marketing functions and with key partners",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Initiate value-adding strategic and operational processes through effective project and task management",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be flexible to changing business requirements with a desire for achieving supply chain optimisation",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Adopt cross-functional/cross-company working to enhance supply chain connections and dependencies",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Promote an inclusive approach to a safety-first culture in the workplace and across all tasks in the supply chain",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Champion new opportunities for business growth and proactively reduce the supply chain related risks",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be a persuasive negotiator and approachable by all partners and stakeholders in the end to end supply chain",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Be an ethical role model with a reputation for sustainable development in a global supply chain community",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0548-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2526/st0548_supply-chain-leadership-prof_l6_ap-for-publication-211218.pdf",
+  "updated": "2018-12-24"
+}

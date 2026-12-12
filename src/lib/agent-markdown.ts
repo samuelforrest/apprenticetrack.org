@@ -8,6 +8,7 @@ import { COURSE_SLUGS, MODULES } from "@/lib/course";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getGuide, getGuides, type Guide } from "@/lib/guides";
 import { getRecentRoles, getRoles } from "@/lib/roles";
+import { formatMonths, getStandardSummaries, isOpen, providersForStandard, rolesForStandard, type Standard } from "@/lib/standards";
 import { ALL_TOOLS } from "@/lib/tools";
 import type { Role } from "@/lib/types";
 
@@ -202,6 +203,7 @@ export function homeMarkdown() {
     `- [All roles](${abs("/roles.md")}): every listing, with salary, location and closing date`,
     `- [Recently added](${abs("/recent.md")})`,
     `- [The free course](${abs("/course.md")}): how to apply, from CV to assessment centre`,
+    `- [Course Researcher](${abs("/courses.md")}): what you'd learn on every Level 6 and 7 apprenticeship course`,
     `- [Site map for AI assistants](${abs("/llms.txt")}) and [full text](${abs("/llms-full.txt")})`,
     "",
     "## Closing soon",
@@ -219,6 +221,72 @@ export function homeMarkdown() {
     `- MCP server: ${abs("/mcp")} (read-only, no sign-in). Setup: ${abs("/ai")}`,
     "",
     `${site.name} is free and open source: ${site.repoUrl}`,
+    "",
+  ].join("\n");
+}
+
+// ---------------------------------------------------------------------------------------------
+// Course Researcher: the apprenticeship standards (content/standards).
+
+export function coursesIndexMarkdown() {
+  const courses = getStandardSummaries().sort((a, b) => a.title.localeCompare(b.title));
+  const byRoute = new Map<string, typeof courses>();
+  for (const c of courses) byRoute.set(c.route || "Other", [...(byRoute.get(c.route || "Other") ?? []), c]);
+  return [
+    "# Course Researcher: every Level 6 and 7 apprenticeship course",
+    "",
+    `> ${courses.length} apprenticeship standards (the official course definitions), each with its duties, knowledge, skills and behaviours, specialisms, typical job titles, and the listed roles that train towards it.`,
+    "",
+    "Course content from Skills England, under the Open Government Licence v3.0.",
+    "",
+    ...[...byRoute.entries()]
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .flatMap(([route, list]) => [
+        `## ${route}`,
+        "",
+        ...list.map(
+          (c) =>
+            `- [${c.title}](${abs(mdPath(`/courses/${c.slug}`))}) (${c.reference}, Level ${c.level}, ${formatMonths(c.durationMonths)}): ${c.overview}${c.openRoles ? ` ${c.openRoles} open roles.` : ""}`,
+        ),
+        "",
+      ]),
+  ].join("\n");
+}
+
+export function standardMarkdown(s: Standard) {
+  const today = new Date().toISOString().slice(0, 10);
+  const roles = rolesForStandard(s);
+  const open = roles.filter((o) => isOpen(o, today));
+  const providers = providersForStandard(s);
+  const optionLabel = (o: number[]) => (o.length ? ` _(specialism: ${o.map((n) => s.options[n - 1]).join(", ")})_` : "");
+  const list = (items: { id?: string; text: string; options: number[] }[]) =>
+    items.map((k) => `- ${k.id ? `**${k.id}:** ` : ""}${k.text}${optionLabel(k.options)}`);
+  return [
+    `# ${s.title} (Level ${s.level} apprenticeship, ${s.reference})`,
+    "",
+    `> ${s.overview}`,
+    "",
+    `- **Level:** ${s.level}${s.degree === "integrated" ? " (degree included)" : ""}`,
+    `- **Subject area:** ${s.route}`,
+    `- **Typical length:** ${formatMonths(s.durationMonths)}`,
+    ...(s.maxFunding ? [`- **Tuition fees:** none for the apprentice; training funded up to £${s.maxFunding.toLocaleString("en-GB")}`] : []),
+    ...(s.professionalRecognition.length ? [`- **Professional recognition:** ${s.professionalRecognition.map((p) => `${p.body}${p.level ? ` (${p.level})` : ""}`).join("; ")}`] : []),
+    ...(s.options.length ? [`- **Specialisms:** ${s.options.join("; ")}`] : []),
+    ...(s.jobTitles.length ? [`- **Typical job titles:** ${s.jobTitles.join(", ")}`] : []),
+    `- **Page:** ${abs(`/courses/${s.slug}`)}`,
+    ...(s.standardUrl ? [`- **Official standard:** ${s.standardUrl}`] : []),
+    "",
+    ...(s.summary ? ["## The job", "", s.summary, ""] : []),
+    ...(s.duties.length ? ["## Duties", "", ...list(s.duties), ""] : []),
+    ...(s.knowledge.length ? ["## Knowledge", "", ...list(s.knowledge), ""] : []),
+    ...(s.skills.length ? ["## Skills", "", ...list(s.skills), ""] : []),
+    ...(s.behaviours.length ? ["## Behaviours", "", ...list(s.behaviours), ""] : []),
+    "## Open roles on this course",
+    "",
+    ...(open.length ? open.map(roleLine) : ["None listed right now."]),
+    "",
+    ...(providers.length ? ["## Universities and colleges in these listings", "", ...providers.map((p) => `- ${p.name} (${p.roles})`), ""] : []),
+    "Course content from Skills England, under the Open Government Licence v3.0. Roles are matched to courses automatically from each listing.",
     "",
   ].join("\n");
 }

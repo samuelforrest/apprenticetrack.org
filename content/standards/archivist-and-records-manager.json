@@ -1,0 +1,390 @@
+{
+  "reference": "ST0904",
+  "slug": "archivist-and-records-manager",
+  "title": "Archivist and records manager",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Using professional judgement and support of others to ensure the delivery, security and accessibility of records and other materials.",
+  "summary": "This occupation is found in local authorities, businesses, charities both small and large international non-governmental organisations (NGOs), religious organisations, courts of law, government departments and public sector services, universities, schools, national bodies archives, museums, libraries or they may be privately owned.\n\nThe profession is governed by a code of ethics and an aspiration to promote equality, diversity and inclusion through records so that they reflect the widest cross section of audiences and communities. Archivists and records managers often need to innovate and reformulate professional practice in response to technological change and the evolving needs of stakeholders and wider society.\n\nThe broad purpose of the occupation is to use professional judgement and advocacy to ensure or support the acquisition, preservation, security and accessibility of records and other materials which give evidence of the activities of their creators, for example organisations, communities and individuals. Records may be destroyed after a specific retention period; records may also be archived for their cultural and historical significance for example Domesday Book, Magna Carta, or Second World War records.\n\nRecords are materials which may be analogue or digital and are created or received by a person, family or organisation, public or private, in the conduct of their affairs and might typically consist of letters, maps, documents, emails etc. which can be formal or informal.\n\nRecords management is about controlling the lifecycle of information and allowing it to be available for as long as there is a business and legal need for it. Archives are records selected and preserved for their enduring value for historical and other research.\n\nIn managing records, archivists and records managers research how they have been maintained by organisations, communities, and individuals to ensure they have integrity, are reliable and have been retained appropriately. Archivists and records managers may be involved with or advise on making decisions about transferring records and other material from current business use to archives and negotiate transfer of custody with the owners. This may be a complex, unpredictable and a lengthy process.\n\nThey ensure that the archives and records can be located, managed and accessed by using techniques such as inventorying, cataloguing to industry standards, metadata enhancements and developing file plans. They also identify and manage records' preservation requirements along with ensuring they remain safe and secure.\n\nArchivists and records managers promote engagement with internal/external stakeholders to support the relevance of records and archives. The diversity of records that are being created will depend on the requirements of the organisation i.e., the business output of the creators and society, for example the general public and researchers. They must ensure that all stakeholders receive an efficient, effective service and that their contact is a positive experience whilst making sure that the archives and records are used appropriately.\n\nThe role requires work to be undertaken sometimes alone and in physically challenging environments for example lifting heavy objects, working in low temperatures, working in dirty environments requiring protective clothing for example when salvaging records. In their daily work, an employee in this occupation interacts with members of their own team, members of the public, external depositors, internal departments seeking assistance with the management and transfer of their records to archive. They may also come in to contact with curators, academics, students, conservators, digital records experts, creators of records from a variety of institutions, funding bodies, research agencies, accreditation bodies, government and legal bodies, volunteers, donor organisations and the police. \n\nArchivist and records managers typically report to the head of a department, senior archivist, chief executive, library manager, digital director, chief information officer or private owner. An employee in this occupation will be responsible for\n\nnegotiating with external depositors and internal transferrers, arranging for physical change of custody of records, securing rights to collections where appropriate, undertaking appraisal, selection and secure disposal, working across both analogue and digital media.\n\ngaining intellectual control of records through documenting provenance and acquisition, contextualizing, cataloguing records and enhancing metadata.\n\nensuring the preservation and security of records in all media through risk management of storage environments, business continuity planning and setting preservation policies for analogue and digital records, working with industry standards and with conservators/other specialists to establish priorities for intervention and action.\n\n ensuring appropriate access to records, compliant with statutory provisions and addressing the needs of the organisation’s stakeholders, contributing to learning and outreach, researching and developing new means of access through emerging technologies and innovation.\n\ndeveloping/maintaining and implementing archival and records management policies and procedures.\n\nensuring the organisation is aware of and complies with legal aspects of record keeping ensuring compliance with relevant legislation and regulations\n\nplanning for improvement and managing resources across a range of diverse responsibilities which may include managing a budget, fundraising and internal advocacy\n\nliaising with other key parties across the organisation, often including IT and facilities colleagues to support collections management across both analogue and digital records.\n\nmanaging staff and/or volunteers as appropriate in accordance with their organisation’s policies and processes.",
+  "durationMonths": 36,
+  "maxFunding": 12000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Archivist",
+    "Records manager",
+    "Archives officer",
+    "Archives cataloguer",
+    "Information manager",
+    "Heritage manager",
+    "Local Studies manager",
+    "Metadata specialist",
+    "Digital archivist",
+    "Digital preservation specialist"
+  ],
+  "keywords": [
+    "Publishing",
+    "archivist",
+    "records",
+    "information services",
+    "creative",
+    "design",
+    "culture",
+    "heritage"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Foundation Level (FMARA)/Registered Level (RMARA)",
+      "level": "Archives and Records Association"
+    },
+    {
+      "body": "Chartered Member of CILIP (MCLIP)",
+      "level": "Chartered Institute of Library Information Professionals"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Manage the integrity of current, semi current and permanent records/archives both analogue and digital across the organisation, ensuring relevance to business needs and supporting good information governance and digital continuity. This will include reference to current standards and legislation including those relating to Freedom of Information, Data Protection and intellectual property.",
+      "options": []
+    },
+    {
+      "text": "Make professionally informed recommendations to manage selection, retention, appraisal, classification and disposal of records and archives based on an understanding of their operational and enduring value, including their historical significance",
+      "options": []
+    },
+    {
+      "text": "Develop archive collections in-line with organisational/stakeholder requirements by taking in more materials or additional deposits to existing collections which may include acquiring new collections and transferring in-house records.",
+      "options": []
+    },
+    {
+      "text": "Manage the process to ensure that the archives and records can be located, managed and accessed by using techniques such as inventorying, retention scheduling and cataloguing to professional standards, metadata enhancement and developing file plans.",
+      "options": []
+    },
+    {
+      "text": "Plan and manage, where appropriate, the digitisation of analogue records to professional standards for the continued access and/or preservation of that material, and licensing for its publication or re-use.",
+      "options": []
+    },
+    {
+      "text": "Identify and assess the ongoing preservation needs of analogue, digitised and born digital records and archive material ensuring it is maintained. When appropriate, manage arrangements for conservation work to be carried out by specialists who could include conservators, digital records experts, and sound technicians",
+      "options": []
+    },
+    {
+      "text": "Identify and manage the physical and virtual storage conditions for analogue and digital records and archives in accordance with the relevant professional standards including controlled environments, security controls and risk management. This will include using professional judgement to manage contingency planning as well as investigations.",
+      "options": []
+    },
+    {
+      "text": "Advise stakeholders on the compliance aspects of record keeping, including relevant legislation, standards and industry regulations, including Data Protection legislation and intellectual property rights, influencing their decisions and approach.",
+      "options": []
+    },
+    {
+      "text": "Develop, manage and implement archival and records management policies and procedures for example access to collections, to ensure best practice, identifying changes as required.",
+      "options": []
+    },
+    {
+      "text": "Develop, monitor and update the business continuity plan for archives and records management which may include the disaster recovery plan.",
+      "options": []
+    },
+    {
+      "text": "Research and implement new technologies and innovative practice to enhance the preservation and access to both digital and analogue archives and records.",
+      "options": []
+    },
+    {
+      "text": "Co-ordinate, through staff/volunteers, the provision of a professional and compliant service to internal/external stakeholders to allow the end-user or public appropriate access to the service.",
+      "options": []
+    },
+    {
+      "text": "Identify and secure resources to enable their work to continue, which may include budget management, writing bids/internal business cases, funding applications, crowdfunding in accordance with budget and finance policies and procedures.",
+      "options": []
+    },
+    {
+      "text": "Work in partnership, contribute to outreach, learning and engagement activities to promote stakeholder engagement with records and archives for example publications, websites, blogs, social media, exhibitions, events, workshop, lectures. This may include selecting material, writing captions, hosting, providing access to digital collections.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The records lifecycle and records continuum as they apply to all records, including digitised and born digital.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Intellectual and custodial integrity of archives and records as they apply to all records including digitised and born digital.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles, policies and procedures for archives and records including selection, acquisition, retention, appraisal, classification, audit, appropriate access, preservation and appropriate disposal as they apply to all records including digitised and born digital.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The application of these principles, policies and procedures as they apply to all records including digitised and born digital in a range of organisations and work environments.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Professional codes of ethics, for example those of the Archives and Records Association and the Information and Records Management Society and how to embed them into working practices.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Archives, records management and information governance terminology and its appropriate use.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Professional standards and guidance, including for records management, cataloguing, preservation (including digital preservation) and access, for example PD BS 4971:2017 Guide for the storage and exhibition of archival materials and the requirements of Archives Accreditation standards https://www.nationalarchives.gov.uk/archives-sector/archive-service-accreditation/.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Information legislation and regulations, including access legislation, privacy regulations, data protection legislation, freedom of information, evolving copyright and intellectual property legislation for example http://uklaca.org/), licensing and creative commons, as they apply to the function and/or organization.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The application of broader legislation and regulations including health and safety, equality, diversity and inclusion to the archives and records sector.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Physical care, protection and preservation of analogue, digitized and born-digital records including security, environmental impacts and administration, disaster management principles and procedures and evolving best practice guidelines.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Risk identification, assessment and mitigation; how this relates to organizational risk appetite",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "IT software/systems and databases used to support the daily running and management of archives and records services.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Outreach strategies for archives or records management services, including: identifying internal/external audiences, initiatives to make public-facing service elements more accessible and inclusive",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "A range of oral and written communication techniques, including negotiation and influencing",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Service delivery and project management principles and processes",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Funding streams, income generation to support archive and records management projects",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Contractual arrangements which support archives and records management for example deposit agreements, commercial licensing.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Research methodologies and techniques appropriate to the organisation, services or collections",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Specialism(s) relevant to the organisation or collections, for example: languages, palaeography, coding or other advanced digital skills, advanced information governance, working with a specific audience (e.g. children/young people)",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The alignment of the development and management of archives, records and collections to the business strategy of the organization. This may include: key functions that records and archives support, retention and disposal of records, the acquisition of new collections",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Business planning processes and strategies, including: working within a set budget, continuity plans",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "People and/or volunteer management policies and processes such as: performance management, training needs as required by the organization.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Negotiate with depositors/donors regarding acquisitions, and with internal and external colleagues/stakeholders regarding security, maintenance and disposal of records",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Confirm that the archives and/or records are stored correctly and they are monitored in accordance with legislation, guidelines and regimes for example PD BS 4971:2017 British Standard Guide for the storage and exhibition of archival materials.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Develop and maintain archives and records management policies, procedures and processes ensuring their application.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Consider and implement selection, acquisition, retention, appraisal, classification, audit and disposal principles to records.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Organise and manage the digitisation of archival material, including identifying suitable records, scanning, creating metadata, and making images available online.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Manage the care of born-digital and digitised records, including their management, appraisal, classification, storage, access and, where appropriate, long term preservation.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Arrange, describe and classify analogue, digitised and born-digital records in a variety of formats in accordance with professional standards",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Confirm that accurate paper and digital location records are kept considering the use of different processes such as barcoding.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Manage compliance with legislation and regulations as appropriate to the service and situation, for example health and safety, Data Protection legislation, copyright and intellectual property.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Organise and manage audits to make sure that the materials are identified and are stored as safely and securely as possible. This includes making sure that flood, fire, preservation and conservation plans are identified and adhered to by the organization.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Work in partnership with other specialists for example conservators, sound technicians, or software engineers/developers and other IT experts to arrange for work to be carried out.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop/maintain risk assessment(s) and undertake regular reviews to identify and prioritise risks including mitigation actions",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use IT software and systems to accurately store, interrogate, interpret and analyse information as required by the archives/records service or by internal/external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Use appropriate technology and specialist equipment relevant to the collections or services for example workstations or software suites to support digital preservation.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop/manage outreach strategies to engage, develop and maintain internal and external audiences and communities such as open days, social media use or accessible exhibitions to ensure accessibility for as wide an audience as possible.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use influencing skills with key decision makers in the sector to enhance the archives and records management service.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Commission, undertake and disseminate research to support the archives and records management service and/or facilitate research requests from stakeholders ensuring timely and accurate responses.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Share best practice and/or deliver training to internal staff/external organisations regarding archival or records management activities",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify potential funding streams, present ideas, analysis and content and make recommendations, usually in the form of reports, to support the submission of various types of funding applications and future funding strategies.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply project and budget management principles to plan, priorities and balance workload to meet agreed timescales, cost and quality objectives, observing and acting within relevant delegated expenditure authorities and resource streams",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Create content and present information about the collections and/or services for relevant internal or external audiences. Keep up-to-date with sector and wider trends for digital engagement, making recommendations for implementation of changes identified.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply specialism(s) relevant to the organisation or collections, for example: coding or other advanced digital skills, advanced information governance, languages, paleography, working with a specific audience (e.g., children/young people).",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Identify and communicate with various internal/external stakeholders with shared strategies, goals and objectives to identify and overcome barriers to service improvement and collection development.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Undertake business planning processes including continuity planning and apply legislation and regulations as appropriate to the service and situation, for example health and safety, Data Protection legislation.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply the people/volunteer management policies for example assessing work plans and training needs and managing performance",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Authenticity: for example, adhere to relevant codes of practice and professional ethics; apply an ethical approach to professional issues and work activities, including cataloguing, engagement and user access.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Attention to detail: for example, be thorough and accurate; plan and manage complex tasks carefully.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Decision-making: for example, exercise a significant degree of autonomy and judgement in delivering the service/function, referring matters to more senior members of staff where their input is needed.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Problem solving: for example, conceptualise and address problematic situations and mitigate risks with sound solutions while foreseeing possible consequences.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Relationship building, for example establish effective working relationships with internal and external stakeholders and get along well with others.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Commitment to continuing professional development (CPD), for example proactively keep industry and best practice knowledge and skills up to date.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Leading by example: for example, use initiative, respect and apply the organisation's values, enthuse others, and speak and/or act on behalf of the service.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Innovation and change management, for example identify change, pro-actively welcome others’ ideas and experiment with technology.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0904-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/4902/st0904_archivist_records_manager_l7_ap-for-publication_15022021.pdf",
+  "updated": "2022-06-08"
+}

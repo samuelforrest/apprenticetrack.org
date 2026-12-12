@@ -1,0 +1,334 @@
+{
+  "reference": "ST0694",
+  "slug": "career-development-professional",
+  "title": "Career development professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "Assisting individuals or organisations before or during career transitions to develop long and short term career strategies.",
+  "summary": "Career Development Professionals are typically found in educational settings, training organisations, careers and employment services and human resource/learning and development departments in both the public and the private sector. \n\nThe broad purpose of the occupation is to assist individuals and/or organisations before or during career transitions to develop long and short term career strategies. Transitions could include from learning to work, returning to the labour market, returning to learning, sector/organisation/management change, redundancy and pre-retirement choices. \n\nAn employee in this occupation will be responsible for helping individuals assess their own strengths, values, beliefs, and situation and connect them meaningfully to the labour market and the education system. They are responsible for making professional judgements in the best interest of the client whilst adhering to the ethical practice required by the organisation or profession, and acting in accordance with organisational policy and relevant legislation. A career development professional is required to act with autonomy, working independently, often on their own and in collaboration with other professionals, for example careers leaders, senior academics, social workers, course tutors, managers and HR professionals.\n\nIn their daily work, Career Development Professionals will provide activities and services on an individual or group basis and these may be face-to-face or via on-line technology. They will interact with: clients with a range of needs and at different stages of career awareness; training providers who support the development of skills and vocational training; schools, colleges and universities to support educational/occupational choices and labour market entry/progression; employers to broker employment opportunities including work experience and internships; and other support organisations, such as housing associations and social services to address the client's wider needs, e.g. accommodation and financial support. \n\nThey will exercise their responsibility thorough the provision of information, ideas, tools and resources, administration of assessment and self-assessment tools, career guidance interviews, career education programmes, career coaching, taster programmes, work-search programmes, outplacement, redundancy and transition services, retention and talent assessment reviews, career progression or promotion training, and other forms of career development related consultancy, research and professional development.",
+  "durationMonths": 24,
+  "maxFunding": 9000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Career adviser",
+    "Career coach",
+    "Career guidance counsellor",
+    "Career leader",
+    "Career co-ordinator",
+    "Career consultant",
+    "Career development pracitioner",
+    "IAG adviser",
+    "Senior employability adviser",
+    "Personal adviser"
+  ],
+  "keywords": [
+    "business management",
+    "career",
+    "HR",
+    "career development",
+    "professional",
+    "Human resources"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Reflect critically on their career development practice and service delivery, evaluating it against relevant theories, models, research and appropriate professional ethical standards in order to facilitate continuing professional development and ongoing service improvement",
+      "options": []
+    },
+    {
+      "text": "Collaborate with colleagues, internal and external stakeholders, employers and other service providers to negotiate, design, develop, organise and evaluate programmes of activities that equip clients with the career management skills, knowledge and resources they need for their career development",
+      "options": []
+    },
+    {
+      "text": "Prioritise and manage workloads, making effective use of management information systems and wider technology",
+      "options": []
+    },
+    {
+      "text": "Motivate and equip clients to identify their short-term and long-term career development objectives and to develop plans to make progress in those objectives",
+      "options": []
+    },
+    {
+      "text": "Enable clients to assess their strengths, values, beliefs, situation and preferences, and to connect them to the requirements and rewards of opportunities within the education system and the labour market, inclusive of training, voluntary work and self-employment.",
+      "options": []
+    },
+    {
+      "text": "Design, plan, deliver and evaluate career-related learning activities using pedagogical approaches appropriate to the clients’ educational level and the organisational context",
+      "options": []
+    },
+    {
+      "text": "Prepare, conduct and evaluate structured career development interactions with clients using career counselling, guidance, coaching and advice work approaches appropriate to the clients’ needs and the organisational context",
+      "options": []
+    },
+    {
+      "text": "Research, assess, organise, interpret and disseminate careers-related and service delivery information, including labour market information (LMI) to meet the needs of clients, colleagues and other stakeholders",
+      "options": []
+    },
+    {
+      "text": "Promote informed engagement with the career development service offer and enable clients to access wider career development and other support services",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "What constitutes being a professional in the career development sector and own role in influencing and informing policy; methods for recognising the impact of own values, beliefs, prejudices, bias and attitudes on own work practice, learning and development, why it is important to do so and the effective use of supervision in developing practice",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The rationale of equality legislation and its major provisions, relevant ethical principles and codes of ethical practice and the consequences of not adhering to them",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Theories, models, frameworks and pedagogic approaches for the design and delivery of effective career learning curriculum that supports the development of career management skills, employability and entrepreneurialism",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Resources available to support the delivery of career-related learning, how they can be applied to enhance career learning within organisations and methods of validation and evaluation",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How people learn the different learning styles, group dynamics and interpersonal communication",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The purpose of caseload management and the provision of a holistic career offer, and the need for short and medium term tracking of client destinations to verify the impact of the service provider and a range of methods that can be used to monitor, evaluate and report on service effectiveness including, where appropriate the use of quality awards or standard",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The composition of the community network and partnerships, including the role of employers, statutory and voluntary agencies and how to use and access them",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How to make an appropriate referral within the organisation and to agencies external to the organisation",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Measures to safeguard young people and vulnerable adult, including the boundaries of confidentiality, when it is appropriate to disclose confidential information to others and the processes required",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to identify, access, maintain and evaluate networks and support systems that are beneficial to the client and own personal support and developmental needs",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to enable individuals to analyse their needs, aspirations and expectations",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Have a knowledge and understanding of career management and the related skills",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Basic employment rights, the selection and recruitment processes, and tools used in the current labour market",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The principles and roles of brokerage and advocacy, and different approaches to influencing, negotiation, co-ordination and persuasion",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The meaning of career related information, including LMI and its use in career education and career guidance counselling and developmental contexts",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to ensure career development information is managed and organised in a way that meets organisational requirements and is accessible to individuals",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The contribution of research to the body of knowledge in the profession and the concept and value of evidence-based practice",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "How the local, regional, national and international public policy framework, variations in external drivers (political, economic, legal, social and technological) and responses of learning organisations to changes in government policy can affect the context and provision of career learning and development",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The different societal expectations related to career development (e.g. from the perspective of individual clients, policy-makers and employers) and ways in which career development providers incorporate legislation and guidance relating to equality, diversity, British values (where relevant), social justice and data protection into their policies and practice",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The current policy and implications for practice with some awareness of the history and development of career development policy and practice in the U.K.; its purpose and the social and economic benefits, in particular its role in social mobility and raising aspirations",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The changing context and range of employment, education and training provision available to clients and the relationships between the organisations within the sector in which the CDP is working",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Methods of raising awareness of interested parties about the evolving labour market and organisational career structure",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Reflection and self-evaluation: set and achieve target and objectives for professional development, based on self-assessment and feedback from line-management, peers and clients, and identify strategies to manage the effects of change on self and the development of a positive mental attitude",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Organise and deliver activities with clearly defined and measurable learning outcomes that use and blend relevant resources, client-focused techniques and approaches that best meet the needs of individuals and enable them to fully engage in their career development",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critically analyse and compare the major models of career-related curricula within the organisation, evaluate activities in relation to defined outcomes and plan how to improve them and their own performance",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select, tailor and apply theory, concepts and effective practice relevant to the role and client base",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Provide critical insight in the contemporary world of work and learning, and analyse the implications of these for clients",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Explore and clarify expectations and agree the aim, purpose and scope of the career development activities with the client",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Build and sustain positive and constructive working relationships, resolve conflicts constructively in ways that do not undermine confidence",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Engage and sustain relationships with employers and opportunity providers, individually or as part of organisational networks",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Adapt activities and collaborate with other professionals to ensure that activities support and do not discriminate against clients with additional needs or who experience disadvantage",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Prioritise the needs of all clients and workloads in order to provide fair and balanced provision whilst maintaining personal well-being",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Record and analyse the outcomes of referrals so that examples of success and failure can be monitored and shared",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Maintain appropriate records of client interaction, to explain their use in helping clients to effect change and to satisfy organisational monitoring arrangements",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use information technology and web-based resources with confidence in the support of career development activities (digital literacy)",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Prioritise need and provide on-going support to clients through a variety of different types of intervention and media",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Raise client awareness of options and broaden horizons by introducing them to unfamiliar new ideas and sources of information, challenge and support them in reframing their thinking and encouraging their career adaptability",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Equip, empower and encourage clients to undertake an assessment of their knowledge, skills, abilities and characteristics",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply a knowledge and understanding of theories, models, frameworks and pedagogic approaches to support the development of an individual’s career management skills",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Understand and make effective use of occupational information and local regional, national am international labour market intelligence, including its relationship to societal developments, e.g. technological trends, policy-making, potential bias or partiality",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Equip clients to use technology effectively in their career management (digital literacy)",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Understand and apply appropriate research strategies to obtain, interpret and tailor information to meet the needs of clients and others, including the appropriate use of primary, and secondary sources, and information technology, e.g. social media and web-based information sources",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Equality – Act in ways that are just and fair, promote access and inclusion, adhere to any legal requirements and obligations and to address and challenge inequities where encountered",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Integrity – Exercise integrity, honesty and diligence – act with trustworthiness and transparency in the provision of services, management of expectations and the honouring of promises and arrangements",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Impartiality – Embed the principle of impartiality into the design and delivery of career development services so that advice is based on the best interests and potential of the client, and giving them the freedom to develop their own career paths. Where impartiality is not possible this must be disclosed at the outset",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Competence – Recognise the limits of own professional expertise and act within the boundaries of training and experience, and adhere at all times to the ethical practice required by the organisation or profession. To participate in continuous professional development informed by reflective practice",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Confidentiality - Maintain confidentiality and security of individual and organisational information that meets relevant legal requirements and organisational policy",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Duty of care to clients – Act in the best interest of the client and establish a purposeful and professional relationship. Communicate in ways that are appropriate for each individual, encouraging active engagement in the process and enabling individuals to be autonomous where possible. Agree and record a realistic achievable course of action that will help individuals to progress to meet their short, medium and long-term objectives.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Duty of Care to colleagues – Foster good practice across the profession by maintaining professional and supportive relationships, and being respectful of the contribution others make to the services and activities provided",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Duty of care to organisations – Act in accordance with the organisation’s policy and procedures when prioritising the workload, creating and maintaining records and making referrals",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0694-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3049/st0694_career-development-professional_l6_plan-for-publication_070519.pdf",
+  "updated": "2026-07-14"
+}

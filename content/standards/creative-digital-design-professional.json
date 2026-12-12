@@ -1,0 +1,309 @@
+{
+  "reference": "ST0625",
+  "slug": "creative-digital-design-professional",
+  "title": "Creative digital design professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Digital",
+  "overview": "Providing digital design solutions to internal and external clients, across a range of sectors and contexts.",
+  "summary": "This occupation is found in the Finance, Retail, Music, Government Departments, Technology, Publishing and Media industries.\n\nThe broad purpose of this occupation is to provide compelling digitally enabled design solutions to internal and/or external clients, across a range of sectors and for a range of different contexts. They implement design concepts to develop and communicate new products and to provide design solutions utilising digital design technologies. They are confident, competent and capable design professionals able to operate in a range of related roles. They are responsible for creating digital design solutions for a wide range of areas including online services, installations, design for devices, interactive services and mobile applications.\n\nIn their daily work, an employee in this occupation works collaboratively in a range of team based environments. They work with a wide range of stakeholders and third parties, and often alongside copy writers, account managers, technical developers market researchers, user experience professionals, photographers, model makers and communication specialists to ensure that their designs convey the brand through multiple creative digital assets that convey the client message through digital media. There is an interdisciplinary focus on using a broad range of creative digital techniques to create innovative digital design work for a wide range of media channels.\n\nAn employee in this occupation will be responsible for the design team and will manage this team ensuring they produced digital enabled design that responded to the brief developed with the client. All professionals in Creative Digital Design will work to a brief and within a given time allocation the budget for which will be agreed with the client.",
+  "durationMonths": 36,
+  "maxFunding": 25000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Designer",
+    "Creative Designer",
+    "Digital Designer",
+    "Web Designer",
+    "Interaction Designer",
+    "Application Designer",
+    "Creative Director",
+    "Creative Artworker",
+    "Creative Design Manager"
+  ],
+  "keywords": [
+    "digital",
+    "design",
+    "soultions",
+    "internal",
+    "external",
+    "clients",
+    "creative",
+    "designer"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Create impactful and eye catching creative designs related to digital art, digital graphic design, video, online services and installations.",
+      "options": []
+    },
+    {
+      "text": "Apply creativity to all creative digital development projects, including non-screen-based media.",
+      "options": []
+    },
+    {
+      "text": "Develop and deliver compelling digitally enabled creative design solutions to internal and/or external clients across a range of sectors in line with brand guidelines, for a range of different contexts and environments, including agile.",
+      "options": []
+    },
+    {
+      "text": "Create prototypes of design concepts and communicate these through pitches and presentations to gain agreement to develop these into final design solutions.",
+      "options": []
+    },
+    {
+      "text": "Create digital design solutions for a broad range of media including online services, installations and contribute to strategy around creative direction.",
+      "options": []
+    },
+    {
+      "text": "Interpret client briefs to create and deliver powerful ideas, ensuring that accessibility requirements are incorporated, using market research and UX input to inform creative decision making.",
+      "options": []
+    },
+    {
+      "text": "Lead and manage end to end creative design projects, adopting the organisational approach to design project governance.",
+      "options": []
+    },
+    {
+      "text": "Lead the communication of design concepts, including with brand managers, product leads, marketing directors, commercial, and sales.",
+      "options": []
+    },
+    {
+      "text": "Recognise the opportunities for complex and compelling data stories to be presented through creative digital channels.",
+      "options": []
+    },
+    {
+      "text": "Keep up with both current and future media and technology developments and current technological requirements such as 3D space, immersive technologies and artificial intelligence.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The broad range of creative processes involved in creative design, and the importance of being aware of all the principal design disciplines including the different perspectives, approaches or schools of thought and theories that underpin them.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The broad range of industry standard creative digital design tools and methods, their strengths and weaknesses and how to apply them.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How to produce and maintain a portfolio of creative digital work.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The audio, visual and verbal conventions through which sounds, images and words take meaning when creating design concepts for online and non-screen based services and installations.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Contemporary audio, video and film technologies, including motion graphics and voice control systems and how to apply them as part of the digital media authoring process.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to present compelling pitches and presentations of creative digital design proposals.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to interpret and work to a design brief to deliver creative digital design solutions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How to critically analyse, interpret and evaluate complex information and concepts for creative digital design to deliver compelling creative digital designs that achieve a determined business outcome.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The fundamental concepts of digital design/user interface design using front end frameworks and contemporary digital technologies for different digital media platforms.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to design responsive user centred solutions, including the technical opportunities and restrictions afforded by different platforms, the impact of design on performance and interaction design across a range of media platforms.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The fundamentals of user experience and user research, including user personas: needs, wants, pains, prior experiences, user-centric design, customer journeys, calls to action, information architecture and navigation, site flow and information foraging: using wireframes to prototype user journeys.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The fundamentals of different digital platform applications including the principles of mobile first design; including when it is, and isn't, relevant, and for multiple responsive breakpoints.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The legal, ethical, regulatory, accessibility and governance frameworks which affect the development of creative design artefacts and applications and how to apply them.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Contemporary methodologies such as agile and open innovation and how to apply them.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The definition and fundamentals of branding; brand strength and positivity, the attributes of effective brands (excellent, different, compelling, authentic), being aware of brand meanings and values, effective brand positioning, visual tone, messaging, editorial voice and brand articulation.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to keep up to date with emerging platforms, environments and technologies.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to work with data and apply the creative digital approaches to represent complex data.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The key features of the main UK laws, including Data Protection Act and General Data Protection Regulation (GDPR) and the opportunities and constraints offered by data and what is feasible / needed for the current project / task.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How to undertake real world 3D digital capture and process 3D data.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The principles, controls and workflow inherent in building, texturing, animating and rendering 3D models, including XYZ Space, scaling and transforms, and the range of uses in the real world (e.g. Architecture, Construction, Games, Immersive, Automotive, Aerospace, Medical, Space etc.).",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The fundamentals, origins, application and potential of contemporary immersive technologies, such as AR (Augmented Reality), VR (Virtual Reality and XR (Mixed Reality), including psychology aspects of 3D environments, and the uses in the real world (including Internet of Things, Architecture, Construction, Games, Retail,Automotive,Aerospace, Medical etc.).",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply creative design processes to all creative digital development projects, including online services and installations and\nnon-screen-based media, producing designs compelling to customers / users and to leverage the multitude of digital touch points including, but limited to; mobile, tablet, laptop, desktop,\nwearable, consoles and cars.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Create designs using industry standard methods; Typography, Digital Art, Video and Special Effects, Rendering, Animation, 3D Graphics and Digital Photography.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Create eye-catching creative design concepts and prototypes for presentation to clients using industry standard tools and advanced methods to address design problems set by clients.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Create 'production' ready digital media assets including, but not limited to designs, style guides, animations, videos, story boards, images, audio to achieve a determined business outcome.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Select, refine, adapt and apply industry standard contemporary creative digital design technologies, and working with data to develop creative design solutions. Apply and leverage data e.g. personalisation, behavioural, location, weather, in design concepts and solutions.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Communicate design concepts and solutions to team members, designers, brand managers, product leads, marketing directors, commercial and sales in a strong and compelling manner, evaluating the outputs and methods used and their implications.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Use design concept digital art to deliver creative design sales pitches to clients.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Brief and work with third parties such as photographers, model makers, agencies and data professionals.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Produce and maintain a portfolio of creative digital work.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Keep abreast of industry developments, creative trends and innovations, knowing what’s emerging, and when and when to act to make cost effective use of new and emerging tools and technologies.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Input into market/user research and UX briefs and work with their outputs.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Collaborate between team members, clients and working with a range of stakeholders including market researchers, user experience professionals, user researchers, developers, photographers, model makers, brand managers, product leads, marketing directors, commercial, sales and communication specialists.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Review and build accessibility requirements into all interactive creative digital media solutions.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Work effectively both individually and collaboratively as part of a multidisciplinary team, with methodologies such as agile, building and maintaining positive relationships with team members, clients and other stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Lead and manage end to end creative digital design projects in line with governance policies, meeting deadlines and managing client expectations for different environments, including agile.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Deliver well-designed, high quality creative digital solutions including prototyping skills within organisational brand guidelines.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Design interactive artefacts using industry standard immersive technology techniques.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Be able to plan and undertake own development and life-long learning to keep abreast of emerging technologies and techniques to review how these are best.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "A passion for creating content for creative and digital media.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "A strong work ethic and commitment to meet the standards required.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Support for others in developing an appropriate balance of leadership and technical skills.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Recognition and compliance with equality and diversity in the workplace.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrates resilience, accountability and flexibility especially when managing difficult situations.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0625-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/4726/st0625_creative-digital-design-professional_assessment-plan-for-publication_-l6_amended-st0-number.pdf",
+  "updated": "2026-12-01"
+}

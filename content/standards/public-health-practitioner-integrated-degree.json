@@ -1,0 +1,696 @@
+{
+  "reference": "ST0631",
+  "slug": "public-health-practitioner-integrated-degree",
+  "title": "Public health practitioner - integrated degree",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Assessing and managing risk of disease and ill-health, and the prevention of premature deaths.",
+  "summary": "Public Health Practitioners (PHPs) are found in a wide range of organisations including:\n\nLocal councils\n\nLocal or international agencies\n\nNational Health Service (NHS)\n\nBusiness and industry\n\nVoluntary and community agencies eg: charities\n\nPublic health practitioners (PHPs) work as part of a national workforce that strives to help people and communities to maximise their potential for a healthy, happy and productive life, to live healthier for longer.\n\nPHPs focus on health at a community or population level, assessing and managing risk of disease and ill-health, and the prevention of premature deaths. They monitor and promote health and wellbeing to ensure fairer health outcomes between different communities and groups (health inequalities). They put in place protection measures to protect the public from environmental hazards and risks. They evaluate sources of evidence, interpret it and design and plan health interventions.\n\nPHPs work independently and collaboratively, both within their organisation and with others, to initiate and develop public health interventions and services (eg: obesity prevention programmes; infection prevention and control programmes; national risk-assessment and screening programmes). They work in a wide range of settings (eg: office, community, healthcare), working with different types of organisations (see list above), and with professionals and members of the public. They will usually be part of a team of public health professionals and may report to public health specialists and consultants from a range of backgrounds (including medicine). They might be expected to work out-of-hours or on-call so they need to be flexible and adaptable.\n\nAs a professionally competent PHP they act autonomously within the scope of their role. They implement plans and policies, and may help to develop those plans. They take responsibility for their continuous development; and the development, and possibly the supervision, of others. They manage their own workload and the prioritisation of activities, utilising their problem solving skills in a complex and changing environment. They may also be responsible for resources such as people, budgets, equipment or facilities.",
+  "durationMonths": 36,
+  "maxFunding": 20000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Accident prevention officer",
+    "Cardiovascular disease (cvd) prevention lead",
+    "Community development worker",
+    "Community engagement officer",
+    "Health and wellbeing coordinator",
+    "Health improvement practitioner",
+    "Health protection practitioner",
+    "Healthy lifestyles coordinator",
+    "Immunisation programme coordinator",
+    "Public health data analyst",
+    "Public health intelligence officer",
+    "Public health practitioner",
+    "Public health project manager",
+    "Tobacco control lead",
+    "Workplace health advisor"
+  ],
+  "keywords": [
+    "Public health practitioner",
+    "risk",
+    "disease",
+    "ill-health",
+    "prevention",
+    "premature death",
+    "social care",
+    "public health"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "UK Public Health Register",
+      "level": "6"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Measure, monitor and report population health and wellbeing; health needs, risks, and inequalities; and the use of services",
+      "options": []
+    },
+    {
+      "text": "Promote population and community health and wellbeing, addressing the wider determinants of health and health inequalities",
+      "options": []
+    },
+    {
+      "text": "Protect the public from environmental hazards, communicable disease, and other health risks, while addressing inequalities in risk exposure and outcomes",
+      "options": []
+    },
+    {
+      "text": "Access and use the evidence base, conduct research and provide informed advice",
+      "options": []
+    },
+    {
+      "text": "Audit, evaluate and re-design services and interventions to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Work with, and through, policies and strategies to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively across agencies and boundaries to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Work in a commissioning based culture to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Work within political and democratic systems and with a range of organisational cultures to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Provide leadership to drive improvement in health outcomes and the reduction of health inequalities",
+      "options": []
+    },
+    {
+      "text": "Communicate with others to improve health outcomes and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Design and manage programmes and projects to improve health and reduce health inequalities",
+      "options": []
+    },
+    {
+      "text": "Prioritise and manage resources at a population/systems level to achieve equitable health outcomes and return on investment",
+      "options": []
+    },
+    {
+      "text": "Work within ethical and professional boundaries while promoting population health and wellbeing, and addressing health inequalities",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Different sources of data and intelligence and their strengths and limitations",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Methods used to determine existing and future population health needs and how they are monitored (eg: within a local authority population) and for specific communities (eg: children and young people; people with life-long conditions such as diabetes; people living in prison)",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The complexities of health inequalities, how they occur, how they are measured, monitored and reported, and the impact on different societies and populations",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to analyse and interpret the data generated when tracing patterns of disease and ill-health, and how this data is reported for communities and populations (eg: incidence and prevalence)",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The challenges of measuring health and wellbeing and health improvement, setting performance indicators for health–related programmes and services, and the importance of evaluation, audit and quality assurance",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Methods used to engage with the public and local communities in line with prevailing evidence of effectiveness (eg: asset based approaches to community development), recognising the role of agency, autonomy, power and control",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How public health and wellbeing interventions are designed, planned and developed, informed by the best available evidence (about what works, and what doesn’t), and how to evaluate these interventions to track effectiveness and ensure continuing improvement",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The theories underpinning behavioural science and its relevance to a range of health and wellbeing outcomes, for individuals, communities, and populations, and the appropriate use of behaviour change techniques and tools for different groups, in different settings with different opportunities (e.g.: helping people to make healthy dietary choices; supporting people living with addiction; informing and minimising risk-taking behaviours; heeding health promoting messages and advice)",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The determinants of health, including the wider and social determinants; how these impact on the health and wellbeing of individuals, communities and populations; and the evidence-based approaches to consider when taking action to achieve better health and wellbeing outcomes for all, while ensuring that the needs of the most vulnerable are met",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Infectious disease (incubation, transmission, hygiene, infection control, personal behaviours); how infectious disease can spread in a range of settings; and the prevention and management strategies and protocols used to manage the spread of infectious disease, including the identification, reporting and tracking of notifiable diseases, and current legislation",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The range of environmental hazards that can pose a risk to the public’s health, including chemical contamination and radiation, and the systems in place to prevent, report, monitor and manage these risks",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The challenges and successes of disease prevention and management programmes such as immunisation and screening, for whole populations, or specific groups, and the pre-requisites for these programmes to be most effective",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Systems supporting emergency planning and response, the organisations responsible, and the role of public health",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to mitigate risks to the public’s health using different approaches such as legislation, licensing, policy, education, fiscal measures",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to critically appraise the evidence base, interpret its relevance and application to practice, and how it informs the basis of key public health messages and advice, and national guidance",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How public health interventions are designed, planned and developed, informed by the best available evidence (about what works, and what doesn’t), and when the evidence base is evolving",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to evaluate public health interventions to track effectiveness; ensure continuing improvement; and contribute to the evidence base",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The ways in which health and care organisations and professionals are held to account for the quality and effectiveness of services and interventions, and how they keep themselves informed of new developments in technologies, treatments and therapies to improve efficacy",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The complexities of measuring health improvement, setting performance indicators for programmes and services, and the importance of evaluation, audit and quality assurance",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How health and care services are designed, planned and developed, informed by the best available evidence, and how they are monitored to track effectiveness and ensure continuing improvement",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How policy and strategy is formed and developed, nationally and locally",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "How policies and strategies are used to implement change, improve services, and secure wide engagement in public health issues and outcomes, the social determinants of health, and the different government and local government departments that influence these",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The extent to which national and local policies, strategies and service planning impact on health and wellbeing",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The theories underpinning behavioural science and its relevance to a range of health and wellbeing outcomes, and how it informs the development of policy, strategy, and the planning and implementation of public health interventions and services",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The principles of partnership working and collaboration, and the skills and approaches necessary to do this successfully",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Ways to determine the organisational relationships and inter-dependencies in the local field of operation; the boundaries of jurisdiction, accountability, and purpose; and where the opportunities for collaboration might lie",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The different approaches to evaluating the effectiveness of existing partnerships",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How health and care services are funded, the organisations responsible for the delivery of different services, and the tensions that arise from the availability of finite resources",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The complexities of measuring health improvement when setting performance indicators for programmes and services in specifications and agreements",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The legislation and regulations relating to procurement, commissioning models and theories of commissioning for outcomes",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "How progress and deliverables against outcomes and processes agreed through a contract, service level agreement, or memorandum of understanding are managed and monitored",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The different organisations and agencies, both nationally and locally, that play a key role in the public’s health, their statutory duties and remits, and the leadership and other roles where key accountabilities lie",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Ways to determine and overcome the challenges of making the business case for prevention against competing, and more immediate priorities, for key agencies positioned to promote and protect the public’s health",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The legislative framework and decision making, administrative and reporting processes that support political and democratic systems (e.g.: unitary and tiered local government structures and service accountabilities)",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "A critical awareness of the political and other tensions that impact on public service provision, and public protection, and ways to encourage a focus on the interests of the public’s health (including helping individuals and communities to have more control over decisions that affect them and promote health equity, equality and justice)",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The theories and approaches that underpin the leadership and management culture within decision making organisations, including systems leadership approaches",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Healthcare management systems and their applicability to public health systems (locally, regionally)",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Leadership and management approaches that support the influencing role of public health practitioners in situations where they have some statutory authority, (e.g. through the statutory requirement for local authority public health teams to provide public healthcare advice to NHS commissioners), but also in situations when they do not have this authority",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Approaches to transformational change management within health and care systems",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Techniques and methods for communicating sometimes complex messages to different segments of the population to support choices and decisions made at an individual level that impact on health and wellbeing",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The techniques and methods used to engage with the public and local communities, and to consult with the public in a meaningful way, with an understanding of best practice in the use and application of these methods",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Theories underpinning health education in addressing the wider determinants of health, and the promotion of health for individuals, groups and communities",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The relevance and application of behavioural science, and the use of social marketing techniques, to deliver accessible messages to different segments of populations and communities, to support behaviours and choices that are made at an individual or community level that impact on health, wellbeing, and healthy life expectancy",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The principles of programme and project management, and an understanding of the models of project and programme management being used to deliver public health activity",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The principles of corporate governance and accountability, and a recognition and understanding of the governance frameworks in place within your own organisation and through which public health action is delivered",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The importance of evaluation, audit and quality assurance",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "How to identify opportunities to build capacity through the specialised and wider public health workforce to strengthen approaches to prevention, understanding the impact of local system capacity on the delivery of public health services and interventions",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The principles of corporate governance and accountability, and the importance of engaging with the organisational governance frameworks through which public health action is delivered",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Economic analysis of services and interventions using tools and techniques to determine cost effectiveness, return on investment and value for money to inform decision making",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The factors that affect the ability of individuals to learn and develop within a community or work environment; and how to provide accessible learning opportunities that enable people to develop both their own learning and the learning of others",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Theories informing the development of public health ethics and law, how these compare to medical ethics, and the different ethical theories that support different public health challenges",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Making the best use of a range of ethical frameworks to support decision making when faced with different ethical dilemmas in practice",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "A developed area of expertise in a particular area of public health (eg: the management of risk behaviours such as smoking, inactivity, poor nutrition; infectious disease prevention and control such as sexually transmitted infections, Tuberculosis (TB), or anti-microbial resistance (AMR); the implementation of immunisation and vaccination programmes; mental health and wellbeing; public health intelligence etc.)",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "A critical insight into the accessibility and availability of health, care and other public services for different groups in the population and the barriers that may exist to prevent the public from successfully receiving the care and support that they need.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Analyse a range of data sets to draw informed conclusions about local public health needs and use of services, contributing to strategic needs assessments and operational service planning",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Provide and present public health information, analysis, interpretation and insight to support decision making, business planning, policy and strategy development, performance monitoring, and quality assurance",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Manage data and information in compliance with policy and protocol and assess and manage risks associated with using and sharing data and information, data security and intellectual property",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Work with communities to facilitate their engagement and participation in needs assessments, service design and delivery, including action to improve access to, and navigation of, local services",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Recognise where health inequalities prevail; determine how they will influence the planning of public health interventions and services; and to apply the evidence appropriately to make the most impact in alleviating these inequalities",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply behavioural insights and information about community needs to support healthy choices that individuals might wish to make, and provide individuals, groups and communities with the capabilities to make changes to their behaviours (eg: increasing levels of physical activity), in the context of a wider set of interventions and actions",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Participate effectively in the assessment and management of outbreaks, incidents, and single cases of contamination and communicable disease, locally and across boundaries",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply protocol and standard operating procedures related to the management of infectious disease, and in response to civil emergencies and unscheduled events, within the scope of the role",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Help to identify, analyse and manage the local impact of longer-term hazards and risks to health that may play out at a global, national or local level",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Communicate the risks and benefits of immunisation and screening programmes to a range of audiences eg: health professionals, parents, people from a range of cultures",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Use appropriate methods to access and appraise evidence gained through systematic methods and through engagement with the wider research community",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Critique published and unpublished research, synthesise the evidence and draw appropriate conclusions",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Report and advise on the implications of the evidence base for the most effective practice; to define problems and shape solutions; and to help in the delivery of value for money",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Present an evidence based narrative that is suitably adjusted to inform different types of audiences with different levels of health literacy",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use and adapt appropriate research techniques and principles to evaluate local services and interventions to contribute to the local evidence-base for effectiveness",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Monitor, evaluate and disseminate (report) the impact of health and care projects, services and interventions, including quality impact",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Engage stakeholders (including service users) in service design and development, to deliver accessible and equitable person-centred services",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Implement standards, protocols and procedures, incorporating national ‘best practice’ guidance into local delivery systems",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Appraise and implement government-led policies and strategies locally (eg: ensuring the equitable and effective implementation of winter fuel schemes to prevent deaths from cold; the implementation of the NHS Health Check programme)",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Assess the impact and benefits of health and other policies and strategies on the public’s health and health inequalities (eg: using health impact assessment approaches or tools)",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Develop or implement actions plans, with, and for, specific groups and communities, to deliver outcomes identified in strategies and policies",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Evaluate one’s own interpersonal skills, and adapt to different situations through a developed proficiency in negotiation, influencing, diplomacy, mediation, facilitation",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Use appropriate methods to establish and sustain effective working relationships with local partners in order to bring about positive outcomes in the health and wellbeing of the local population",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Work collaboratively with colleagues across a broad range of partnership organisations to identify local needs, agree priorities, and deliver on action plans for joint health improvement programmes or services across the area",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Interact with other specialists and colleagues to improve health and reduce health inequalities through the development, monitoring and review of public health programmes, including the commissioning and delivery of these programmes",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Ensure, where relevant, that tendering and procurement processes are managed appropriately and within policy and legislative requirements when commissioning, planning or providing a range of services to bring about improvements in the public’s health (including the drawing up and negotiation of service specifications and performance indicators)",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Facilitate positive contractual relationships understanding how disagreements and changes can be managed within legislative and operational frameworks",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Operate appropriately within the decision making, administrative and reporting processes that support political and democratic systems",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Present a compelling case for action to improve health and wellbeing and reduce inequalities, using appropriate methods to capture and interpret the evidence",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Use appropriate community engagement techniques to support individuals and communities to have more control over decisions that affect them while promoting health equity, equality and justice",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Respond constructively to political and other tensions while encouraging a focus on the interests of the public’s health",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "To engender trust by acting reliably with integrity, consistency and purpose",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Work effectively within a team that is collectively responsible for leading and managing areas of public health business including the management or supervision of staff, resources or finances",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Use appropriate leadership skills to engage others, build relationships, manage conflict, encourage contribution and sustain commitment to deliver shared objectives",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Adapt to change, manage uncertainty, solve problems, and align clear goals with lines of accountability in complex and unpredictable environments",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Communicate complex information and concepts, including health outcomes, inequalities and life expectancy, to a range of different audiences using different methods (e.g.: exploiting the evolving opportunities of digital capability and dependency, and the associated need for some audiences to be assisted with digital communications)",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Work with communities to facilitate their engagement and participation in action to improve access to, and navigation of, local services and interventions, and to improve health literacy where it is a barrier to access",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Apply a range of tools and technologies to improve health literacy where it is creating a barrier to accessing services and information",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Manage public perception of health risks or solutions, and convey key messages using a range of media processes",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Consult, and listen to individuals, groups and communities likely to be affected by planned intervention or change",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Engage stakeholders and work collaboratively with colleagues across a broad range of partnership organisations to identify local needs, agree priorities and develop action plans for joint public health programmes across boundaries",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Support the development, monitoring and review of public health programmes; identifying risks to delivery and the appropriate risk and issue reporting mechanisms; and re-assessing delivery schedules and methods to respond constructively to change",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Develop projects and plans with key stakeholders and partner agencies to address local public health needs and bring about improvements in identified areas. Lead or contribute to delivery of these projects as appropriate within the scope of your role",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Identify the resources needed to develop and deliver new public health activity, or to sustain public health services and interventions, and how these resources might be sourced",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Help to determine shared priorities and action plans for public health programmes working with colleagues both from within the same organisation and across a range of other agencies",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Build capacity and capability across the field of operation to increase impact and effectiveness of public health programmes and interventions, engaging with professional colleagues, and other groups of workers or volunteers who make up the wider public health workforce",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Use appropriate tools and methods to appraise ethical tensions and to make decisions that promote ethical practice",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Think and write reflectively about one’s own practice, lessons learned, and things that can be done differently for better outcomes eg: to keep a reflective log as part of one’s continuing professional development",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Demonstrate professional characteristics throughout the course of one’s work eg: engendering trust; assuring confidentiality where appropriate; understanding one’s own limitations in terms of capability, accountability and expertise; the addressing of risks and issues in a timely and appropriate manner",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Demonstrate awareness of personal impact on others, both fellow professionals, external partners and members of the public",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Promotes the ability of others to make informed decisions",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Acknowledges the importance of data confidentiality and disclosure and use of data sharing protocols",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Acts in ways that are consistent with legislation, policies, governance frameworks and systems",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Recognises peoples expressed beliefs and preferences",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Promotes equality and diversity",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Recognises the need for, and makes use of, opportunities for personal and others’ development while recognising different approaches and preferences for learning",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Recognises ethical dilemmas or issues and addresses them appropriately e.g.: through the use of ethical frameworks",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Recognises and acts within the limits of own competence seeking advice when needed",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Contributes to the development and improvement of own and others' practice in public health by the application of evidence in improving own area of work",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Objectively and constructively contributes to reviewing the effectiveness of own area of work",
+      "options": []
+    },
+    {
+      "id": "B11",
+      "text": "Values people as individuals",
+      "options": []
+    },
+    {
+      "id": "B12",
+      "text": "Continually develops own practice by reflecting on own behaviour and role, identifying where improvements can be made",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0631-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/0qajcza3/st0631_public-health-practitioner_l6_ap_v12_for-publication_07082024.pdf",
+  "updated": "2026-09-03"
+}

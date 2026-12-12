@@ -1,0 +1,120 @@
+{
+  "reference": "ST0423",
+  "slug": "business-to-business-sales-professional",
+  "title": "Business to business sales professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Sales, marketing and procurement",
+  "overview": "Selling products and services to other businesses.",
+  "summary": "A Business to Business (B2B) Sales Professional is responsible for delivering value to business customers, including corporate, public sector, SME, not-for-profit organisations as well as their own organisation. In addition, the individual may work in a national or international environment. It is a multi-facteted role which includes leading on long term, complex propositions, such as multiple pricing options or which may interface to procurement specialists. Using insights, critical thinking and commercial judgement they deliver commercial benefit to a number of customers or a complex, high value account. Commercially astute, they strategically and financially manage customer accounts, lead cross-functional teams through the sales process and deliver winning solutions and customer satisfaction. Influential, they are adept at understanding the needs of customers and developing strong stakeholder relationships whilst demonstrating strong, ethical practice.\n\nOccupation / Profile: B2B Sales professionals operate in organisations of all sizes and across multiple industry sectors such as manufacturing, pharmaceuticals, fast moving consumer goods (FMCG), business services, professional services and technology. The occupation profile covers different areas of B2B Sales such as: Account Management, Sales Specialist, New Business Development and Channel Sales.",
+  "durationMonths": 36,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "Business to Business Sales Professional",
+    "b2b",
+    "Business to Business",
+    "Sales Professional",
+    "sales"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Prospecting and Qualification: Analyse the business environment, industry, sector and competitors to identify potential new customers. Build, prioritise and manage the pipeline of prospects according to their potential, ensuring strategic and commercial fit with own organisation.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Sales Planning: Plan strategically and consistently to meet sales targets through prospecting, qualification and pipeline management. Define, refine and validate specific customer requirements in the terminology of the customer’s business and industry.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Solution Development: Use customer insight/requirements underpinned by an excellent level of portfolio and product knowledge. Analyse and create innovative solutions and propositions that deliver tangible business benefits to customers.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Developin Proposals: Develop effective sales proposals, tender documents and presentations utilising a range of communications tools and techniques. Produce compelling formal proposals using the customers’ terminology and framed in a way to meet the customers’ needs.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Commercial Acumen: Contribute to commercial strategies with a deep understanding of financial principles and the external environment such as relevant markets, competitors and associated products and services. Assess opportunities and risks for consideration through line management of others to support successful outcomes.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Post Sales Delivery: Manage customer’s expectations and the strategic value of achieving these. Influence teams to ensure company alignment with the customer. Analyse the company’s performance together with the customer’s view of every interaction and summise how this can be used to inform continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Applied Insights: Interpret and apply customer, competitor, consumer and market insight and intelligence from digital and traditional sources. Use these insights to effect actionable and ethical change of behaviors for mutual commercial benefit.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Working with others: Influential, able to conduct stakeholder analysis and develop strong relationships at all levels, internally and externally, to build trust. Interacts professionally and ethically maintaining a positive and flexible attitude. Demonstrates emotional intelligence.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Consultative Selling: Works with customers to identify new business and market challenges, utilising insights and good questioning and listening techniques. Identifies strategic & innovative solutions integrating products and excellent service solutions, to meet customer needs.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Pitching: Leads a confident, clear and compelling sales pitch in front of a customer, which builds rapport, establishes credibility and delivers commercial benefit. Handles questions, objections and demonstrates the value of the proposal in a clear, quantifiable way.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Negotiation and Closing: Applies the principles of negotiation, develops strategies and tactics to a mutually agreeable outcome, ensuring both customer and supplier leave committed to the outcome.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Psychology of Sales: Critically reflects on the different psychological needs of customers and other key stakeholders in the buying/selling process. Takes into account strategic and organisational context when adapting their sales approaches, by using the psychological models pertinent to developing positive and ethical buyer and seller relationships.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Leveraging Digital Business: Adopts different approaches to social selling & digital technologies which aid the sales process. Develops a digital selling strategy that leverages social selling to support lead generation, nurturing and customer engagement. Develops digital networks and drives insight-led engagements. Measures results and return on investment.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ethics, trust and Integrity: Promotes and protects good sales practices (in accordance with the organisation’s Sales Code of Conduct). Maintains the highest level of integrity in all business relationships.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Management of Self: Ensures effective time management, prioritisation and strategic alignment of activities. Continually reflects and reviews its own performance. Understands the impact on others",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Interpersonal Skills: Relates well to all people and builds effective relationships diplomatically and tactfully. Demonstrates a positive mindset and attitude and has a range of skills and approaches and knows when to use different models of communication and influencing with whom.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Customer focused: Acts as a customer advocate within their own organisation.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0423-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5266/st0423_b2b-sales-professional_l6_ap-for-publication_july-2021.pdf",
+  "updated": "2021-07-22"
+}

@@ -1,0 +1,121 @@
+{
+  "reference": "ST0001",
+  "slug": "accountancy-or-taxation-professional",
+  "title": "Accountancy or taxation professional",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Providing financial information and advice to different organisations.",
+  "summary": "Accountancy or taxation professionals are recognised around the world as respected leaders in accountancy, taxation, finance and business. From providing strategic business advice to audited financial statements or driving mergers and acquisitions, a career as an Accountancy or taxation professional can be diverse and challenging; it's not just about putting numbers into a spreadsheet. Accountancy or taxation professionals use technical knowledge, skills and experience to lead organisations and people to make responsible and sustainable financial decisions. They are required to act in the public interest and must therefore maintain the highest standards of professional conduct and competency; upholding ethical behaviour and integrity at all times. Accountancy or taxation professionals provide financial information and advice to organisations of all types and sizes; from owner managed businesses to multi-national organisations; from private enterprises to public sector institutions, from entrepreneurs to charities. Examples of roles as an Accountancy or taxation professional include, but are not limited to, Financial accountant, Management accountant, Tax accountant, Tax adviser, Tax specialist, External auditor, Internal auditor, Financial analyst, Management consultant, Forensic accountant and Business advisor.",
+  "durationMonths": 36,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Financial accountant",
+    "Management accountant",
+    "Tax accountant",
+    "Tax adviser",
+    "Tax specialist",
+    "External auditor",
+    "Internal auditor",
+    "Financial analyst",
+    "Management consultant",
+    "Forensic accountant and Business advisor"
+  ],
+  "keywords": [
+    "taxation",
+    "accouting",
+    "professional",
+    "accountant",
+    "tax"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Provide a degree of assurance that stakeholders can trust information (financial and non-financial) regarding the organisation, as relevant to their role. In doing so, they will be able to exercise professional judgement and consider both risks and risk management approaches.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Demonstrate knowledge of key business objectives and measurements of success.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Prepare, analyse and interpret an organisations financial information (both for internal and external purposes), as relevant to their role.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understand, interpret and apply the legislation, standards and principles that apply to Standards and their role. This may include, but not be limited to, accounting standards, auditing Principles standards, taxation legislation, ethical codes and internal principles adopted by an organisation.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Apply their judgement and make sustainable business decisions (including recommendations for good governance) using financial and non-financial information. Support strategic decision making with meaningful financial analysis and project appraisal. Present a balanced conclusion, with supporting evidence, which includes internal and external factors.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Build trusted and sustainable relationships with individuals and organisations. Consistently support individuals and collaborate to achieve results as part of a team.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Influence the impact of business decisions on relevant and affected communities based on an appreciation of different organisations and the environments in which they operate.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Communicate in a clear, articulate and appropriate manner.  Adapt communications to suit different  situations, individuals or teams.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify ethical dilemmas, understand the implications and behave appropriately. Understand their legal responsibilities, both within the letter and the spirit of the law, as well as be aware of the procedures for reporting concerns over potentially unethical activities.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Take ownership of allocated projects and effectively manage their own time and the time of others.  Demonstrate good project management skills to deliver high quality work within the appropriate timeline. Act as a role model and motivate others to deliver results.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Evaluate information quickly and draw accurate conclusions. Assess a problem from multiple angles  to ensure all relevant issues are considered. Gather the appropriate facts and evidence in order to make decisions effectively.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Anticipate an individual™s organisations future needs and requirements.  Identify opportunities that can  add value for the individual and organisation.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Take responsibility for their own professional development by seeking out opportunities that enhance their knowledge, skills and experience.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adapt approach to assist organisations and individuals to manage their conflicting priorities as circumstances change.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Apply a questioning mind to conditions which may indicate a possible misstatement of financial information due to error or fraud.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0001-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1438/accountancy-taxation-professional-assessment-plan.pdf",
+  "updated": "2026-07-09"
+}

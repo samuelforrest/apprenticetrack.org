@@ -1,0 +1,319 @@
+{
+  "reference": "ST0881",
+  "slug": "geotechnical-engineer",
+  "title": "Geotechnical engineer",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Understand, model and analyse the ground.",
+  "summary": "Geotechnical engineers operate in the engineering sector and deal with engineering in the ground.\n\nThey may work for contractors, asset owners and operators, consultants, developers and regulatory bodies.\n\nThe broad purpose of the occupation is to understand, model and analyse the ground in relation to natural and engineering processes. They specify and manage ground investigations (both desk studies and intrusive investigation) and create detailed ground models to analyse the response of the ground to loading for example, by man-made structures, engineering activities such as railway cuttings and natural processes such as erosion. They are required to manage and interact with a broad range of stakeholders (engineers, clients, asset owners, developers) from conceptual advice through to construction of ground engineering projects. They undertake and manage the specification and detailed design, including optioneering/value engineering of geotechnical structures and ground engineering solutions. They manage resources, budgets, sustainability and risk in relation to ground engineering projects. They manage teams and/or other professionals and aid other’s professional development.\n\nIn their daily work, an employee in this occupation interacts with their direct team within the organisation in which they work, as well as other internal teams, managers and senior employees. External to the organisation in which they work, they will interact with representatives from suppliers (material and services), contractors, engineers, asset owners and operators, regulatory bodies, developers, and clients. They will typically report to team leaders and directors within the organisation in which they work. They will have considerable autonomy in their day to day work.\n\nThey may work within an office, on site or split their time between both of these.\n\nAn employee in this occupation is responsible for managing ground engineering projects specifically in relation to sustainability, risk, cost, programme, resources, health, safety and environment. They are responsible for understanding the effects of natural and engineering process on the ground and modelling the response of the ground in relation to these activities. They understand and have a working knowledge of the relevant commercial, contractual and legal requirements of the projects that they work on. They work and adhere to their organisation’s internal processes and management systems. They are required to undertake continuing professional development activities and encourage and aid the development of others. They are required to undertake all duties in a professional and ethical manner representing the organisation in which they work and adhering to specific and relevant standards, execution codes and accepted methods of practice.",
+  "durationMonths": 30,
+  "maxFunding": 21000,
+  "assessmentMonths": 9,
+  "jobTitles": [
+    "Tunnelling engineer",
+    "Geo-environmental engineer",
+    "Geotechnical engineer",
+    "Engineering geologist"
+  ],
+  "keywords": [
+    "geography",
+    "geology",
+    "engineer",
+    "geotechnical",
+    "manufacturing",
+    "surveying",
+    "land",
+    "ground"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Institution of Civil Engineers",
+      "level": "Chartered Engineer"
+    },
+    {
+      "body": "The Geological Society",
+      "level": "Chartered Geologist"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Create ground-models by interpreting geological, geomorphological and hydrogeological data and identify geo-hazards for example, adverse settlements, subsidence and landslides, across both surface and sub-surface to facilitate management of risk and uncertainty in the ground throughout the life of a project.",
+      "options": []
+    },
+    {
+      "text": "Analyse, interpret and critically evaluate the data of a ground investigation via desk study research, using for example, historical maps and planning records to plan future engineering investigations and activities.",
+      "options": []
+    },
+    {
+      "text": "Design and supervise a ground investigation for example, intrusive investigations such as trial pits and boreholes, non-invasive investigations via geophysical techniques, taking of samples for laboratory testing and testing in the field (to determine ground properties), scheduling laboratory testing, establishing monitoring approaches and setting up appropriate instrumentation to monitor ground responses.",
+      "options": []
+    },
+    {
+      "text": "Identify, manage and mitigate risks for example, health and safety, project and financial risks on site (throughout the life of a project, whether during ground investigation or construction process).",
+      "options": []
+    },
+    {
+      "text": "Work with contaminated land specialists to identify risks associated with contaminated land and determine engineering measures to manage those risks.",
+      "options": []
+    },
+    {
+      "text": "Undertake detailed assessment and analysis (using appropriate methods for example, analytical, numerical, critical analysis) of the ground behaviour including properties of rocks and soils, and their response to natural or proposed engineering activities.",
+      "options": []
+    },
+    {
+      "text": "Design geotechnical structures for example, slopes, foundations, retaining structures including optioneering and detailed design, allowing for consideration of sustainability, constructability and ground conditions.",
+      "options": []
+    },
+    {
+      "text": "Produce geotechnical reports throughout the phases of investigation, optioneering, design and construction for stakeholders for example, engineers and clients.",
+      "options": []
+    },
+    {
+      "text": "Provide geotechnical and/or engineering geology support to stakeholders for example, engineers and clients and guidance throughout investigation and construction stages.",
+      "options": []
+    },
+    {
+      "text": "Develop maintenance strategies and recommend practical interventions for asset management of geotechnical structures for example, earthworks, retaining structures, foundations.",
+      "options": []
+    },
+    {
+      "text": "Manage, supervise and develop (depending on the level of seniority) other engineers/professionals.",
+      "options": []
+    },
+    {
+      "text": "Manage stakeholders for example, communicate and negotiate with other engineers, clients, subcontractors and regulatory bodies .",
+      "options": []
+    },
+    {
+      "text": "Manage geotechnical projects, including: planning, programming, design, risk, budgets, costs and resources.",
+      "options": []
+    },
+    {
+      "text": "Assess and promote sustainable geotechnical solutions considering societal, environmental and economic impacts.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Ground investigation techniques and solutions to derive soil and rock parameters for subsequent geotechnical engineering activities: intrusive and non-intrusive in situ techniques, laboratory tests, and instrumentation and monitoring techniques.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Ground conditions and ground shaping processes: soil and rock forming, hydrology, hydrogeology and geomorphology; naturally occurring and/or from human activities. How they can impact on construction projects and create geohazards for geotechnical assets.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Soil and rock behaviour (soil and rock mechanics) when exposed to changes in load and/or environmental conditions and the implications this can have on the short- and long-term performance of geotechnical assets.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Numerical, analytical and critical analysis techniques for the analysis of engineering problems and development of solutions. The limitations of these approaches.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Desk based research techniques for developing a specification for a ground investigation. Correlating outcomes from a ground investigation with fundamental engineering parameters relating to the soil/rock.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of economic responsibilities, ethical principles, social responsibilities and, environmental protection and sustainability. How they must be applied to geotechnical engineering activities in the short- and long-term.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The implications of contaminated land on geotechnical activities and design solutions in the short- and long-term. Contaminated land remediation approaches.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Design principles and methods for geotechnical engineering and their limitations.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Design codes and standards for geotechnical engineering activities.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Current and previous industry developments, case studies and forensic analysis for use in design solutions.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The need for 'buildability' and consideration of long-term asset performance during the design stage.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Geotechnical asset management techniques and approaches through construction and post construction; and the importance of considering these during the design stage.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Construction methods and management approaches used when constructing/managing geotechnical assets.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Project management techniques for geotechnical engineering activities: estimating, programming, cost and budget control and resource management.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Risk management techniques relating to the uncertainty/ambiguity inherent geotechnical engineering activities. For example, controlling risks to the environment, economy and society, risks arising during construction, risks on the geotechnical assets themselves, and those associated with the project: programme/budget control, commercial and financial issues.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Legal requirements, including Health and Safety at Work, Environmental Protection and sustainability, Construction Design Management (CDM), data protection.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Commercial and contractual requirements when undertaking geotechnical engineering activities: forms of contract, mechanisms of payment, specifications, and procurement.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Time management techniques.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Teamwork and leadership: negotiation techniques, conflict management, development techniques and, diversity, equality and inclusivity considerations.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Communication techniques: oral, written, drawings and presentations.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Information technology: digital tools for research, analysis, and presentation of data, Building Information Modelling (BIM), digital communication and collaboration packages.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Specify ground investigations to obtain geotechnical data including in situ techniques, laboratory tests and instrumentation and monitoring techniques.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Interpret the ground investigation data and develop a ground model including the identification of geohazards, contaminated land and other risks to the project as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Collect, analyse, and interpret data using numerical, analytical and critical analysis techniques to develop an engineering understanding of the ground and how this will impact upon future design solutions; short- and long-term responses.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Undertake research and employ suitable methods to improve understanding of the engineering response of the ground. For example, undertake a laboratory study, numerical analysis, interpret previously published data on the ground conditions (or data from laboratory/numerical investigations), learn from previous case studies and/or utilise established correlations between parameters.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Make geotechnical engineering decisions.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use geotechnical design principles, methods, codes and standards when developing geotechincal solutions.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop geotechnical engineering strategies and evaluate the potential impacts of these. For example, economic sustainability, ethical, societal and, environmental and sustainability perspectives and practical considerations such as buildability and long-term asset management.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Produce geotechnical engineering designs, specification and drawings. For example, for tender and construction stages.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use project management techniques. For example, estimating, programming, cost and budget control and resource management.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Identify and comply with legal and statutory requirements. For example, health and safety, Environmental protection and sustainability, CDM and data protection.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Use risk management techniques and manage risks associated with geotechnical engineering activities.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Work with and lead others including, negotiation, conflict management and developing others; taking account of diversity, equality and inclusivity.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Communicate with colleagues and stakeholders: oral, written, drawings, and presentations.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use information technology: digital tools for research, analysis, and presentation of data, Building Information Modelling (BIM), digital communication and collaboration packages.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Prioritises and promotes ethical, sustainable and socially responsible practices.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Adaptable, flexible and resilient in challenging and/or changing environments.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Takes responsibility for decisions, designs and procedures.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Takes a whole life cycle view.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Committed to continued professional development and is open to innovation.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Collaborates and promotes team work across diverse teams: internal, external and across disciplines.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0881-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5270/st0881_geotechnical-engineer_l7_epa_for-publication-adj-23072021.pdf",
+  "updated": "2022-02-03"
+}

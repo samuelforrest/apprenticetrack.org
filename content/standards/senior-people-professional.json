@@ -1,0 +1,546 @@
+{
+  "reference": "ST0813",
+  "slug": "senior-people-professional",
+  "title": "Senior people professional",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "Improve people practices in organisations in order to drive organisational performance and effectiveness.",
+  "summary": "This occupation is found in small, medium and large organisations which sit within any of the public, private or third sectors. Senior People Professionals are found in all industries and are a key component of virtually all types of business model where there is a workforce to support and manage.\n\nThe broad purpose of the occupation is to improve people practices in organisations in order to drive organisational performance and effectiveness. Senior People Professionals are the in-house experts in people, work and change. They champion the people agenda to create working environments and cultures that help get the best out of people, delivering great organisational outcomes. They may be involved in the transitions of an organisations workforce to a sustainable, ethical, or net carbon zero focused model in order to fight climate change. \n\nIn their daily work, an employee in this occupation interacts with a range of stakeholders across their organisation, creating medium to long-term value for a wide audience. In larger organisations, they may be part of a wider specialist team. They may also lead a team of HR/L&D/OD consultants/advisers. In smaller organisations, they might be solely responsible for the entire people agenda and report directly to the organisation lead. At this level, Senior People Professionals are ambassadors for their organisations and will typically have wide-ranging networks and need to interact with a wide range of internal and external senior stakeholders.\n\nAn employee in this occupation will be responsible for applying their knowledge and expertise to lead the design, implementation and evaluation of people policies and practices aligned to the needs of the organisation and its employees. They will be responsible for leading people projects and/or playing a key role in larger organisation-wide programmes, managing their own work with a high level of autonomy. Senior People Practitioners have to keep up to date with relevant legislation and regulation and make timely interventions to ensure their organisation’s relations with its people are effective and compliant.\n\nSenior People Professionals engage with a wide range of stakeholders, including developing and maintaining strong relationships with senior stakeholders to facilitate engagement on people issues. Keeping up to date with key trends and developments in the profession is critical to this occupation. They may need to analyse the transferability of skills in the current workforce and devise strategies that enable a just transition for staff into the green economy. Analysis of future workforce trends and providing insight around people analytics is an essential responsibility which enables Senior People Professionals to influence senior stakeholders and make recommendations for change. Senior People Professionals are increasingly responsible for seeking out, evaluating and utilising technology to deliver the people strategy. Typically, Senior People Professionals have some budget responsibility and will be expected to employ continuous improvement approaches to maximise the use of limited resources.\n\nSenior People Professionals may specialise in either Human Resources (HR), Learning and Development (L&D) or Organisation Development (OD). This Apprenticeship Occupational Standard takes a core and options approach. All apprentices will complete the core and must select the one most appropriate option to their role from HR, L&D and OD.",
+  "durationMonths": 36,
+  "maxFunding": 19000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "senior people professional",
+    "business",
+    "HR",
+    "human resources",
+    "business management",
+    "people"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "CIPD",
+      "level": "Chartered Member"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [
+    "Senior Human Resources (HR) Professional",
+    "Senior Learning & Development (L&D) Professional",
+    "Senior Organisation Development (OD) Professional"
+  ],
+  "duties": [
+    {
+      "text": "Lead the design, creation, implementation and review of people policies and practices aligned to the needs of the organisation, Critically evaluate a range of people practices to ensure fit for purpose and review as appropriate.",
+      "options": []
+    },
+    {
+      "text": "Using critical analysis and evaluation of internal and external factors contribute to the development of the wider organisational people strategy and lead on the implementation of a workstream (e.g. HR/L&D/OD) relevant to the role.",
+      "options": []
+    },
+    {
+      "text": "Manage and lead people projects and lead the people element of broader organisation wide projects and programmes. Critically analyse, interpret and evaluate complex information, concepts and problems to develop business cases for change and evaluate and apply appropriate change management methodologies.",
+      "options": []
+    },
+    {
+      "text": "Assess both current and future workforce needs, building future capability and talent and actively contribute to the organisation's strategic workforce planning or talent management processes for example, they may need to analyse the transferability of skills in the current workforce and devise strategies that enable a just transition for staff into the green economy.",
+      "options": []
+    },
+    {
+      "text": "Proactively develop and maintain relationships with senior stakeholders in order to communicate, engage, influence and challenge effectively in order to achieve the people strategy and represent the organisation externally.",
+      "options": []
+    },
+    {
+      "text": "Bring together the right people to ensure resource availability to drive sustained commercial success and value for people. Manage a budget and people metrics, review and forecast spend relating to the workforce.",
+      "options": []
+    },
+    {
+      "text": "Select and implement appropriate technology to deliver the people strategy, policy and practices, taking into account the risks, opportunities, impact and value of technology. Seek out, critically evaluate and utilise technologies to drive a continuous improvement approach.",
+      "options": []
+    },
+    {
+      "text": "Review and critically evaluate current and future trends to ensure organisation effectiveness and commercial awareness. Interpret people analytics to provide insight, make recommendations, and to influence senior stakeholders regarding organisation decisions.",
+      "options": []
+    },
+    {
+      "text": "Proactively shape and drive the organisation's culture and role model the organisations core values and beliefs, creating working practices that reflect the organisation's culture, core values and beliefs.",
+      "options": []
+    },
+    {
+      "text": "Integrate diversity and inclusion into people and wider organisation approaches.",
+      "options": []
+    },
+    {
+      "text": "Proactively keep up to date with external trends and developments, both in the people profession and wider context (relevant to your role) and take responsibility for the development of other people professionals, managers and leaders, including providing coaching and mentoring where appropriate, for example, the current and potential impacts of the transition to net carbon zero emissions by 2050.",
+      "options": []
+    },
+    {
+      "text": "Keep up to date with and interpret relevant legislation and regulation, such as employment law, ethics, equality and diversity and critically evaluate relevant organisation people policies and practices to ensure compliance and mitigate risk.",
+      "options": []
+    },
+    {
+      "text": "Lead and advise on complex HR and employment issues & practices to mitigate risk and maximise effectiveness.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Create and sustain a positive employee relations climate to ensure the relationship between the organisation and its people is managed through its practices and relevant law.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Critically evaluate, develop and implement approaches to maximise employee engagement within the organisation.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Champion, design and implement approaches to employee well-being across the organisation.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Critically analyse, design and implement people reward strategies to attract, motivate and retain employees.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Critically analyse and review approaches to managing performance across the organisation, design and implement changes where appropriate.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Critically analyse and evaluate the formulation and implementation of the learning and development strategy ensuring it is underpinned by the full learning cycle, ensuring the creation of an organisation learning culture that shapes and ensures continuing professional development. .",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Critically evaluate, select and apply a range of approaches and processes to establish learning and development needs at an organisational, group/team, occupational and individual level in collaboration with relevant senior stakeholders.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Critically evaluate a range of learning design theories, channels, methods and approaches in order to select the appropriate solutions which will meet organisation wide development needs.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Initiate and drive an appropriate coaching and mentoring strategy and culture to enhance the effectiveness and capability of the organisations people. Critically analyse and develop the coaching and mentoring capability and capacity to ensure it drives performance and/or supports the culture of the organisation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Select and use complex or sophisticated facilitation techniques in order to facilitate complex events, development interventions and discussions to support senior colleagues, groups and teams to achieve a desired successful outcome.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Design and implement appropriate evaluation strategies and methods to assess the effectiveness of learning plans and interventions.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Critically evaluate overarching organisation strategy and establish organisation development needs through using a range of consulting processes, styles and diagnostic tools and methodologies.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Lead the design, creation and review of a range of organisation development interventions in order to improve organisational effectiveness and performance.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Actively measure organisation culture and critically analyse, select and implement different approaches to culture development.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Apply models of systemic thinking to a range of people practices.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Critically evaluate and implement appropriate organisation design structures to align with business needs and improve performance.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Critically evaluate and apply work design choices (who does what/how work is done).",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The employee lifecycle and the range of people practices that underpin it, including relevant regulation, compliance, governance and relevant law and how to develop policy in line with this.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Organisational culture, theories and concepts, organisational behaviour, models and theories of human behaviour, ethics, values and beliefs. This may include approaches to sustainability.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Business acumen, including organisational strategy creation, strategic planning tools (including business cases) and trends in the wider business context as well as drivers of organisational performance and methods of measuring organisational data. Knowledge of financial and commercial information and value for money principles. This may include the impacts of the transition to a green economy and net carbon zero emissions by 2050.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Methods of measuring value and impact and types of analytical tools relating to creating value for an organization as well as methods of evaluating opportunity costs including qualitative and quantitative metrics.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Ways in which technology supports the delivery of people practice and enables collaboration and the risks, opportunities and impact of technology on ways of working, both in the wider organisation and in the people profession, including how social media fits with the organisational communication strategy.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Change methodology and tools and the psychology and impact of change on the workforce and the organisation.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The elements that make up strategic workforce planning, such as talent management, succession planning and resourcing. This may include approaches to ensuring a just transition for employees within the high carbon legacy economy to the low carbon economy by 2050.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How to integrate diversity and inclusion into wider organisational approaches.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Strategies, tools and techniques to build management, coaching and mentoring capability across the organisation.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "A range of consulting processes and styles as well as diagnostic tools appropriate to the role.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How projects fit as part of wider programme management and how to use project management methodologies in order to deliver a project.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Worker voice tools and approaches and how these potentially impact on worker engagement and performance.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "(OD) How to critically evaluate and apply models and measures of culture and behaviour in organisational development.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K14",
+      "text": "(OD) Organisational design theories, principles, models, structures, good work design and job design.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K15",
+      "text": "(OD) Organisation development theories, principles, models, tools, interventions and scenario planning.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K16",
+      "text": "(OD) Essential concepts of systems thinking.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K17",
+      "text": "(LD) How to critically evaluate and apply theories, concepts and the value of learning, coaching and mentoring cultures.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "(LD) The psychology of learning as well as current and future trends in adult learning and motivation and how to integrate into an organisations learning approach.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K19",
+      "text": "(LD) Learning design principles and methods aligned to learning strategy.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K20",
+      "text": "(LD) Complex facilitation techniques and when to use them.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K21",
+      "text": "(HR) Strategies and drivers of employee well-being and engagement and how to integrate into wider organisation approaches.",
+      "options": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "K22",
+      "text": "(HR) How to create remuneration and benefit approaches that are aligned to current and future organisation needs and market conditions such as equal pay.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K23",
+      "text": "(HR) Employment law, (including associated case law), different theories and perspectives on employee relations and employee body relationships, and the implications on people policies and practices.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "(HR) The impact of performance management approaches and how performance management data can be used to drive improvement.",
+      "options": [
+        1
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Design and implement a range of people policies, processes, approaches and practices in line with the organisations strategic plan, culture and values.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify and recognise the interventions an organisation needs to create the desired culture and behaviours.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Create and manage relevant budgets (for example HR and projects) and make balanced commercial decisions, recording them appropriately.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Design and contribute to the formulation and shaping of the People strategy and ensure alignment to organisational strategy.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Devise, analyse, interpret and offer insight into data and metrics and the insights they provide to the industry and organisation for the purpose of creating value.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Evaluate, identify and where appropriate select a technological/digital solution that will enhance current ways of working.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Question accepted practices and articulate the need for change, implementing change programmes where required (including diagnostics, options and methodologies).",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Develop and implement people plans and integrated people practices in line with organisational and people strategy.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Ensure that people policies and practices are inclusive, recognising the impact on individuals and groups and supporting diversity.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Develop the management, coaching and mentoring capabilities utilising appropriate tools and methodologies.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Select and apply a range of consulting processes, styles and diagnostic tools appropriate to the role.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Align and evaluate worker voice tools and approaches and drive forward the outputs.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Select appropriate project management methodologies and resources in order to plan, lead and deliver complex projects (often as part of wider programmes) including the management of risk.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Influence senior leaders in order to position the people strategy at the heart of the business and ensure it is considered when decisions are taken across the organisation. Manage complex relationships across multiple and diverse stakeholders, building trust and rapport with the ability to positively challenge. Lead beyond area of control/authority and influence, negotiate and use advocacy skills to build reputation and effective collaborations.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Present complex information (which may include difficult messages) selecting channels that are tailored to the audience and can be clearly understood, including across the organisational boundaries, cultures and other disciplines.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "(OD) Select and apply organisation development models and measures and lead the implementation of different approaches to enable cultural development.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S17",
+      "text": "(OD) Select, evaluate and apply appropriate design theories, principles, models, structures, for good work design and job design.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S18",
+      "text": "(OD) Select, evaluate and apply appropriate organisation development theories, principles, models, tools (including scenario planning), to design and implement interventions.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S19",
+      "text": "(OD) Apply appropriate systems thinking approaches to organisational development and design.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S20",
+      "text": "(LD) Select, evaluate and apply appropriate theories and concepts to embed the value of learning, and to create a coaching and mentoring culture.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S21",
+      "text": "(LD) Integrate appropriate current and future trends in adult learning and motivation into an organisation’s learning approach, evaluating the effectiveness of the approach.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "(LD) Select and apply appropriate complex facilitation techniques to achieve the desired outcome.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "(LD) Select, evaluate and apply appropriate design principles and methods aligned to learning strategy.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "(HR) Select, evaluate and apply appropriate strategies to integrate employee well-being and engagement into wider organisation approaches.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "(HR) Select, evaluate and apply appropriate remuneration and benefit approaches which are aligned to current and future organisation needs and market conditions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "(HR) Recognise, interpret and apply employment law, (including associated case law), and the implications on people policies and practices, ensuring the relationship between an organisation and its people is managed through transparent practices and relevant law whilst taking account of different theories and perspectives on employee relations.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "(HR) Select, evaluate and apply appropriate performance management approaches and use relevant data to drive improvement.",
+      "options": [
+        1
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Role models ethical behaviour and practices and challenge decisions and actions that are not ethical.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrates professional courage and influence by challenging constructively and confidently in the face of opposition and tailoring influencing techniques to gain buy-in.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Makes a visible commitment to valuing people; demonstrate compassion and fairness and enable people to have a meaningful voice in decisions that impact them.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Role models collaborative and inclusive working across organisational and cultural boundaries, driving diversity to achieve positive outcomes.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Actively searches and creates opportunities to learn, sharing insights and future trends with others (internally and externally). Brings a reflective mind-set to experiences and learning to innovate and continuously improve performance.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Assimilates evidence and ideas from multiple sources to identify themes and connections and gain insights on whole issues and their wider implications.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Takes an adaptable, evidence based approach to decision making in the context of specific situations or environments.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Applies a strategic and commercial mind-set to drive and enable change and create value for the organisation and its people.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0813-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/u42nvmvg/st0813_l7_senior_people_professional_epa-plan_19072023.pdf",
+  "updated": "2021-01-07"
+}

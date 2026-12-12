@@ -1,0 +1,1078 @@
+{
+  "reference": "ST1419",
+  "slug": "community-nurse-specialist-practitioner-nmc-2022",
+  "title": "Community nurse specialist practitioner (NMC 2022)",
+  "level": 7,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Caring for patients with a wide range of health conditions.",
+  "summary": "Community nurse specialist practitioners provide health care at an advanced level of practice to people of all ages and communities. They work across different organisations and settings; for example, primary care, social care, third-sector organisations, hospitals (including mental health), hospices, prisons, schools and other community services.\n\nThe occupation’s broad purpose is working with people in a domestic setting (which could be an individual’s house), care homes, a hostel/hotels, prison services etc, a healthcare setting or even the streets, in the case of the homeless population. Community nurse specialist practitioners work independently and autonomously in situations that may be complex and challenging within the context specific environment they are working and are accountable for a large caseload of people with a wide range of complex and/or long-term health conditions, for whom they prioritise care, assess risk and may prescribe medication, dressings and appliances, in accordance with legislation. They will manage the response to changing local demands, which require very careful oversight and case-management. They will typically lead a team, who often work in isolation, without immediate and direct access to medical advice. They influence and lead change-management initiatives within the service; for example, new ways of working and new models of care.\n\nThey will role model leadership values and behaviours within teams and work with senior leaders of organisations to implement policy, working within legislative boundaries in their workplace. They demonstrate an in depth understanding of operational and financial issues within their organisation and acknowledge how this may impact on advanced clinical assessment of individuals. They will follow the individual’s journey in dealing with co-morbidities, co-occurring conditions and medicines management promoting a person-centred approach using advanced clinical decision-making skills based on a holistic bio-psychosocial perspective which may include an advanced psychological, emotional or financial assessment.\n\nThey are highly skilled in complex risk assessments, risk formulations and risk management and will be comfortable advocating for people in their care and the services they work in and with. They are innovators, creative and culturally sensitive and are inclusive in their practice, promoting public health to improve the quality of outcomes for the individual they are caring for. \n\nIn their daily work, a community nurse specialist practitioner interacts with individuals, their carers and relatives, and a wide variety of professionals, including GPs, allied health professionals, social workers, police, housing workers, and voluntary workers.",
+  "durationMonths": 24,
+  "maxFunding": 14000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Adult social care nurse",
+    "Community children’s nurse",
+    "Community learning disabilities nurse",
+    "Community mental health nurse",
+    "Community palliative and end of life care nurse",
+    "District nurse",
+    "General practice nurse",
+    "Health and justice nurse",
+    "Inclusion health nurse",
+    "Specialist community nurse"
+  ],
+  "keywords": [
+    "nurse",
+    "district nurse",
+    "patients",
+    "health",
+    "health condition",
+    "caring"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Nursing and Midwifery Council (NMC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Provide accountable, autonomous professional care in partnership with service users.",
+      "options": []
+    },
+    {
+      "text": "Promote health and wellbeing.",
+      "options": []
+    },
+    {
+      "text": "Prevent Ill health.",
+      "options": []
+    },
+    {
+      "text": "Assess people’s abilities and needs.",
+      "options": []
+    },
+    {
+      "text": "Plan community nursing care.",
+      "options": []
+    },
+    {
+      "text": "Provide and evaluate evidence-based nursing care.",
+      "options": []
+    },
+    {
+      "text": "Lead, support and manage teams.",
+      "options": []
+    },
+    {
+      "text": "Lead improvements in safety and quality of care.",
+      "options": []
+    },
+    {
+      "text": "Coordinate care for service users across different services and agencies.",
+      "options": []
+    },
+    {
+      "text": "Provide system leadership to enhance communication and decision making.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Relevant legal, regulatory and governance requirements, policies, and professional and ethical frameworks, differentiating where appropriate between the devolved legislatures of the United Kingdom.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How decisions, actions and omissions are made when working with complexity, risk, unpredictability and when all of the information required might not be available.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The characteristics of care provision that is person-centred, anti-discriminatory, culturally competent and inclusive.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Stigma and the potential for bias in practice.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The need for reasonable adjustments for people, groups and communities and how to influence health policy and promoting best practice.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The principles of courage, transparency and the professional duty of candour and how to take responsibility to address poor practice wherever it is encountered.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How personal values and beliefs might impact on behaviour and practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The opportunities, risk and demands of specialist community nursing practice, and how to take action to maintain own mental and physical health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The numeracy, literacy, digital and technological skills required to deliver safe and effective specialist practice that meets the needs of people, their families and carers.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "What is required to be effective ambassador and role model, and a positive influence on the profession.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Epidemiology, demography and the social determinants of health and illness, and how to influence policy, service design and delivery.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The factors that may lead to inequalities in health outcomes, and their associated ethical dilemmas.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The effects of social influences, health literacy, individual circumstances, behaviours and choices on people’s current and future mental and physical health.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to assess health needs in partnership with people, families, communities and populations, to support them to take decisions and actions that improve their own mental, physical, and behavioural health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Opportunities for people, families, communities and populations to use their personal strengths and assets to make informed choices about their own health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to conduct, interpret and evaluate health and social care assessments, screening and profiling activity for people and communities, and take appropriate action to improve health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Social prescribing to support individual and community health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The characteristics of communities, their assets and any areas for development in order to build networks and alliances that can enhance health outcomes for people and families.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How people, communities and populations connect effectively with local initiatives, support networks, programmes and third sector organisations that support their health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The impact of networks and how they enhance and support the mental and physical needs of people, families and communities, and any potential deficiencies in support.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The role and application of genomics and epigenetics and how to inform and advise people about the implications for personalised health care.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The range of advanced communication skills needed to develop public health information that is accessible and enables people to make informed decisions about their health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "How to share information regarding communicable diseases and the approaches necessary for communicable disease surveillance, infection prevention and control, including immunisation and vaccination programmes.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "How to mitigate risks of environmental factors and other pollutants that have the potential to affect the health and wellbeing of people now and in the future.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Person-centred approaches to care, including working in partnership to support shared decision making within the assessment and care planning processes when working with people, their families or carers, and communities.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Advanced communication strategies and relationship management skills when interacting with people, including families and carers, who may have a range of mental, physical, cognitive, behavioural and social health challenges.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The principle of the presumption of capacity, and the requirement to seek informed consent throughout the assessment and planning process.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to make reasonable adjustments to maximise opportunities for people to understand the outcome of their abilities and needs assessment, and the implications for their treatment and care.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "How to make professional judgements, within the required legislative framework, about a person’s lack of capacity to make a decision or give consent at that time.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The required level of support needed to ensure that vulnerable people receive the maximum levels of independence throughout the continuum of care.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "How to escalate, report, plan and coordinate immediate and continuing care for people in need of safeguarding.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "How to proactively obtain and distil information from formal and informal sources to inform individual assessments, involving others as required.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How to critically analyse complex assessment information and data, distinguishing between normal and abnormal findings, recognising when prompt action is required, including requesting additional investigations, and involving others when appropriate.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "New and emerging science and technology, including genomics, and how it can be used to inform assessment and treatment options, when agreeing personalised care plans with people and their families, carers or nominated persons.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Problem solving, influencing and negotiation skills needed to maximise opportunities for shared decision making when co-producing care plans.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "How to assess individual abilities and needs when co-producing plans of care, and agree opportunities for supported self-care and treatment interventions.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The impact and influence of people’s preferences, close relationships, support systems, home environment, social, environmental, and spiritual factors when agreeing the plan of care.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The opportunities for people, and where needed their families, carers or nominated person, to remain independent and to facilitate self-care.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "How to effectively communicate the benefits and risks of different care and treatment options, and how the person and their family or carers will be supported in the choices they make.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The impact that unexpected events and changes may have on the plan of care.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The management and evaluation of complex episodes of care from referral to service and admission, to discharge from caseload, or referral to other appropriate services or agencies.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "How to assess and manage transition of people to other services or agencies, and collaborate with colleagues of other disciplines and agencies to find solutions to mitigate any risks.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The implications of delegation of any aspect of the individual’s care to an alternative person.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "What factors may lead to reduced concordance, changes in motivation or dissatisfaction with the care and treatment plan.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "How to proactively engage with, and effectively advocate for, people using services provided by other professionals or agencies to identify and find solutions where there is inconsistency, disagreement or conflict.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Evidence-based care and treatment, including care, therapeutic interventions and social prescribing, that may be supportive, curative, symptom relieving or palliative.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Complex medicines administration, optimisation and medicines reconciliation, and how to continually evaluate to ensure optimum effectiveness.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "How to ensure adequate safeguards for people when they are vulnerable.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "How to maintain therapeutic relationships with people, their families and/or carers throughout the episode of care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Techniques to educate people, their families, carers or nominated persons about their condition, treatment and care, to promote independence and confidence in supported self-care and self-management.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The importance of including people and their families or carers in making decisions about their care and how to mitigate any risks as a result of changes in a person’s mental and physical health, their living environment, or social arrangements.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The preferences, beliefs, cultural requirements and wishes of the deceased and people who are bereaved.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "Why it’s important to clearly explain and accurately record the rationale for decisions, actions taken and resulting outcomes either in writing, or using digital technology, which can be shared with the person, their family, carers, nominated person and interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The role of leadership in applying human rights, equality, diversity and inclusion, to improve the health and wellbeing of people, families and communities.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The importance of compassionate leadership.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "How to influence and improve the care of communities through partnership working.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "The range of available local community assets and how to engage them.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "Indicators used to determine the skill mix and appropriate characteristics of the workforce required to meet the needs of specific caseloads.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "How to effectively communicate complex information to justify decisions about resource allocation.",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "How to delegate responsibility for the management of budget, people and other resources to team members, while retaining overall accountability.",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "Personal workload requirements and that of the wider team and how to lead and prioritise activities in order to manage demand and capacity.",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "How to safely and effectively delegate responsibilities to team members based on an assessment of their level of knowledge, skill and confidence.",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "How digital technology can maximise the use of resources across interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "K64",
+      "text": "Procurement policies, value for money considerations and health and safety requirements.",
+      "options": []
+    },
+    {
+      "id": "K65",
+      "text": "The need to continually reflect on own leadership approach and adapt own leadership style to different situations, including but not limited to when working with diverse teams who may be geographically dispersed.",
+      "options": []
+    },
+    {
+      "id": "K66",
+      "text": "How to effectively use systems to measure the impact, quality, productivity and cost efficacy of interdisciplinary and interagency teams to allow effective leadership and performance management.",
+      "options": []
+    },
+    {
+      "id": "K67",
+      "text": "How and when to conduct conversations with team members to provide opportunities for positive reinforcement and challenge.",
+      "options": []
+    },
+    {
+      "id": "K68",
+      "text": "The importance of developing a positive learning culture for interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "K69",
+      "text": "The approaches and resources available to educate, support and motivate people, manage talent and succession plan.",
+      "options": []
+    },
+    {
+      "id": "K70",
+      "text": "Leadership strategies that are effective in supporting positive team development and cohesion across disciplines and agencies.",
+      "options": []
+    },
+    {
+      "id": "K71",
+      "text": "Strategies which are appropriate to the composition of the team, to enable supervision, reflection and peer review.",
+      "options": []
+    },
+    {
+      "id": "K72",
+      "text": "The importance of understanding the individual’s abilities and learning needs when applying the standards of education and training for pre- and post-registration nursing, midwifery and nursing associate students, in order to educate, supervise and assess effectively.",
+      "options": []
+    },
+    {
+      "id": "K73",
+      "text": "How health and safety legislation and regulations inform policy and guidance to support staff working across the range of home and community environments.",
+      "options": []
+    },
+    {
+      "id": "K74",
+      "text": "The importance of evaluating the outputs and recommendations of internal and external risk reporting to enable prioritisation, decision making and the development of action plans to mitigate risk.",
+      "options": []
+    },
+    {
+      "id": "K75",
+      "text": "The judgements required to balance competing risks and priorities.",
+      "options": []
+    },
+    {
+      "id": "K76",
+      "text": "The use of innovative and emerging technology to collect and store data which allows analysis and forecasting to inform service improvement and safety plans.",
+      "options": []
+    },
+    {
+      "id": "K77",
+      "text": "The importance of systematically and effectively capturing and evaluating people’s lived experiences of care to lead improvements in the quality of service delivery.",
+      "options": []
+    },
+    {
+      "id": "K78",
+      "text": "Different research designs and methodologies used to generate evidence for service improvement.",
+      "options": []
+    },
+    {
+      "id": "K79",
+      "text": "How to implement improvement methodologies.",
+      "options": []
+    },
+    {
+      "id": "K80",
+      "text": "How service evaluation, research findings, data and audit can inform service improvement.",
+      "options": []
+    },
+    {
+      "id": "K81",
+      "text": "How to present relevant research, quality and audit findings and proposals for care improvement to a range of audiences.",
+      "options": []
+    },
+    {
+      "id": "K82",
+      "text": "How political and economic policies and drivers that may have an impact on the health, care and wellbeing of local communities.",
+      "options": []
+    },
+    {
+      "id": "K83",
+      "text": "The economic principles that drive health and social care, and their impact on resource allocation in integrated primary and community care services.",
+      "options": []
+    },
+    {
+      "id": "K84",
+      "text": "The impact and influence of epidemiological, demographic, social, political and economic trends on current and prospective community nursing services.",
+      "options": []
+    },
+    {
+      "id": "K85",
+      "text": "How to build relationships between teams within different systems in health and care, appreciating the value of different approaches, skill sets and expertise.",
+      "options": []
+    },
+    {
+      "id": "K86",
+      "text": "How different services within the system can collaborate and co-design to ensure that services work seamlessly together to meet the needs of people and communities.",
+      "options": []
+    },
+    {
+      "id": "K87",
+      "text": "Methodologies that drive continuous service improvement within the variety of different organisations and agencies that deliver services.",
+      "options": []
+    },
+    {
+      "id": "K88",
+      "text": "How the creation and development of effective system networks enhance communication and decision making across organisations and agencies.",
+      "options": []
+    },
+    {
+      "id": "K89",
+      "text": "The importance of cultural competence and leadership when challenging discriminatory, oppressive cultures and behaviours at a system level.",
+      "options": []
+    },
+    {
+      "id": "K90",
+      "text": "How to influence the health and social care strategies and policies at a local, regional and national level.",
+      "options": []
+    },
+    {
+      "id": "K91",
+      "text": "How effective partnership working can promote and influence change and improve health outcomes for the people and communities served.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Practise autonomously, proactively and innovatively, demonstrating self-awareness, emotional intelligence and openness.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Lead and manage a service, with the ability to effectively admit, discharge and refer people to other professionals, services and agencies as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Deliver specialist person-centred care in complex, challenging and unpredictable circumstances.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Account for their decisions, actions and omissions when working with complexity, risk, unpredictability and when all of the information required might not be available.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply relevant legal, regulatory and governance requirements, policies, and professional and ethical frameworks, differentiating where appropriate between the devolved legislatures of the United Kingdom.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Lead and promote care provision that is person-centred, anti-discriminatory, culturally competent and inclusive.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Demonstrate critical awareness of stigma and the potential for bias, taking action to resolve any inequity arising from either, and educate others where necessary.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Recognise the need for, and lead on action to provide, reasonable adjustments for people, groups and communities, influencing health policy and promoting best practice.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Demonstrate the principles of courage, transparency and the professional duty of candour, taking responsibility to address poor practice wherever it is encountered.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Critically reflect and recognise when own personal values and beliefs might impact on own behaviour and practice.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Assess the opportunities, risk and demands of specialist community nursing practice, and take action to maintain own mental and physical health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply the numeracy, literacy, digital and technological skills required to deliver safe and effective specialist practice that meets the needs of people, their families and carers.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Be an effective ambassador and role model, and a positive influence on the profession.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Apply specialist knowledge of epidemiology, demography and the social determinants of health and illness, taking action to influence policy, service design and delivery.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Critically analyse the factors that may lead to inequalities in health outcomes, and their associated ethical dilemmas, to plan care in partnership with people, families and communities to improve them.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Recognise health as a fundamental human right and evaluate the effects of social influences, health literacy, individual circumstances, behaviours and choices on people’s current and future mental and physical health.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Critically assess health needs in partnership with people, families, communities and populations, to support them to take decisions and actions that improve their own mental, physical, and behavioural health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Maximise opportunities for people, families, communities and populations to use their personal strengths and assets to make informed choices about their own health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Conduct, interpret and evaluate health and social care assessments, screening and profiling activity for people and communities, to take appropriate action to improve health outcomes.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply specialist knowledge of social prescribing to support individual and community health outcomes.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Critically analyse and assess the characteristics of communities, their assets and any areas for development in order to build networks and alliances that can enhance health outcomes for people and families.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Promote and support people, communities and populations to connect effectively with local initiatives, support networks, programmes and third sector organisations that support their health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Utilise and evaluate the impact of networks to enhance and support the mental and physical needs of people, families and communities, and identify and address any deficiencies in support.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Inform and advise people about the implications of genomics and epigenetics for personalised health care.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply a range of advanced communication skills to develop public health information that is accessible and enables people to make informed decisions about their health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Share information regarding communicable diseases and approaches necessary for communicable disease surveillance, infection prevention and control, including immunisation and vaccination programmes.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Mitigate risks of environmental factors and other pollutants that have the potential to affect the health and wellbeing of people now and in the future.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Create and apply a person-centred approach to care, working in partnership to support shared decision making within the assessment and care planning process when working with people, their families or carers, and communities.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Use advanced communication strategies and relationship management skills when interacting with people, including families and carers, who may have a range of mental, physical, cognitive, behavioural and social health challenges.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Recognise and apply the principle of the presumption of capacity, and the requirement to seek informed consent throughout the assessment and planning process.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Make reasonable adjustments to maximise opportunities for people to understand the outcome of their abilities and needs assessment, and the implications for their treatment and care.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Make best interests decisions within the required legislative framework if, after seeking informed consent and making reasonable adjustments, their professional judgement is that a person lacks capacity to make a decision or give consent at that time.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Assess and plan the care of people when they are vulnerable, agreeing on the required level of support needed to ensure maximum levels of independence throughout the continuum of care.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Escalate, report, plan and coordinate immediate and continuing care for people in need of safeguarding.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Proactively obtain and distil information from formal and informal sources to inform individual assessments, involving others as required.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Critically analyse complex assessment information and data, distinguishing between normal and abnormal findings, recognising when prompt action is required, including requesting additional investigations, and involving others when appropriate.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Critically apply clinical reasoning to decision making, taking into account differential diagnosis and the potential for diagnostic overshadowing.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Maximise the potential use of technology and informatics to assist with assessment and diagnosis.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Apply knowledge and understanding of new and emerging science and technology, including genomics, to inform assessment and treatment options, when agreeing personalised care plans with people and their families, carers or nominated persons.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Apply a range of problem solving, influencing and negotiation skills to maximise opportunities for shared decision making when co-producing care plans.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Assess individual abilities and needs when co-producing plans of care, agreeing opportunities for supported self-care and treatment interventions.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Take into account the impact of people’s preferences, their close relationships and support systems, their home environment, and the influence of social, environmental and spiritual factors when agreeing the plan of care.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Create and maximise opportunities for people, and where needed their families, carers or nominated person, to remain independent and to facilitate self-care.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Effectively communicate the benefits and risks of different care and treatment options, explaining how the person and their family or carers will be supported in the choices they make.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Anticipate and explain the impact that unexpected events and changes may have on the plan of care.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Autonomously manage and evaluate complex episodes of care from referral to service and admission, to discharge from caseload, or referral to other appropriate services or agencies.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Assess and manage transition of people to other services or agencies, proactively collaborating with colleagues of other disciplines and agencies to find solutions to mitigate any risks.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Agree and negotiate with the person and where necessary their family, carer or nominated person, the implications of delegation of any aspect of their care to an alternative person.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Recognise reduced concordance, changes in motivation or dissatisfaction with the care and treatment plan, and work in partnership with people to influence and negotiate any revisions to the plan.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Proactively engage with, and effectively advocate for, people using services provided by other professionals or agencies to identify and find solutions where there is inconsistency, disagreement or conflict.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Initiate a range of evidence-based care and treatment, including care, therapeutic interventions and social prescribing, that may be supportive, curative, symptom relieving or palliative.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Safely and effectively manage complex medicines administration, optimisation and medicines reconciliation, and continually evaluate to ensure optimum effectiveness.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Evaluate and adjust plans to ensure adequate safeguards for people when they are vulnerable.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Maintain therapeutic relationships with people, their families and/or carers throughout the episode of care and treatment, and actively address any differing views.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Apply a range of techniques to educate people, their families, carers or nominated persons about their condition, treatment and care, to promote independence and confidence in supported self-care and self-management.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Work in partnership with people, their families, carers and other members of the team to continuously monitor and evaluate the care and treatment provided.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Include people and their families or carers in making decisions about their care and mitigate any risks as a result of changes in a person’s mental and physical health, their living environment, or social arrangements.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Make autonomous decisions in challenging and unpredictable situations, and be able to take appropriate action to assess and manage risk.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Work with people and where appropriate their families, carers or nominated person to agree and provide evidence-based person-centred nursing care for those who are dying or near to the end of life.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Sensitively accommodate the preferences, beliefs, cultural requirements and wishes of the deceased and people who are bereaved.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Clearly explain and accurately record the rationale for decisions, actions taken and resulting outcomes either in writing, or using digital technology, which can be shared with the person, their family, carers, nominated person and interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Demonstrate leadership in applying human rights, equality, diversity and inclusion, to improve the health and wellbeing of people, families and communities.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Demonstrate compassionate leadership when managing community nursing, interdisciplinary and interagency teams, to promote equality, diversity and inclusion, support individual professionals’ wellbeing, motivate, and encourage team cohesion and productivity.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Lead, promote and influence the nursing profession in wider health and social care contexts.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Identify available local community assets and engage with a range of providers, including third sector and faith-based support organisations and networks, to enhance the support and care of people.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Evaluate a range of indicators to determine the skill mix and appropriate characteristics of the workforce required to meet the needs of specific caseloads.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Review, lead and manage the people, financial and other resources required to safely meet caseload requirements, making professional risk-based decisions when necessary to resolve resource issues.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Construct cogent arguments and effectively communicate complex information to justify decisions about resource allocation.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Delegate responsibility for the management of budget, people and other resources to team members, while retaining overall accountability.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Critically analyse own personal workload requirements and that of the wider team to lead and prioritise activities in order to manage demand and capacity.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Safely and effectively delegate responsibilities to team members based on an assessment of their level of knowledge, skill and confidence.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Use digital technology to maximise the use of resources across interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Procure equipment and other items in line with relevant procurement policies, value for money considerations and health and safety requirements.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Articulate a clear and evidence-based rationale for complex decision making and professional judgement when leading teams in challenging situations.",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Continually reflect on own leadership approach and take action to adapt own leadership style to different situations, including but not limited to when working with diverse teams who may be geographically dispersed.",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Effectively use systems to measure the impact, quality, productivity and cost efficacy of interdisciplinary and interagency teams to allow effective leadership and performance management.",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Conduct conversations with team members to provide opportunities for positive reinforcement and challenge, and agree any development plans or remedial actions in line with appraisal processes.",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Lead the development of a positive learning culture for interdisciplinary and interagency teams.",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Use a range of approaches and resources available to educate, support and motivate people, manage talent and succession plan.",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Apply a range of leadership strategies that are effective in supporting positive team development and cohesion across disciplines and agencies.",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Select, implement and evaluate strategies which are appropriate to the composition of the team, to enable supervision, reflection and peer review.",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Recognise individual abilities and learning needs when applying the standards of education and training for pre- and post-registration nursing, midwifery and nursing associate students, in order to educate, supervise and assess effectively.",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Interpret health and safety legislation and regulations in order to develop local policy and guidance to support staff working across the range of home and community environments.",
+      "options": []
+    },
+    {
+      "id": "S84",
+      "text": "Evaluate the outputs and recommendations of internal and external risk reporting to enable prioritisation, decision making and the development of action plans to mitigate risk.",
+      "options": []
+    },
+    {
+      "id": "S85",
+      "text": "Exercise the knowledge, skills and professional judgement required to balance competing risks and priorities, undertaking quality impact assessments that reflect the balance between safety, quality and least restrictive practices.",
+      "options": []
+    },
+    {
+      "id": "S86",
+      "text": "Co-produce strategies and plans for service design with people, families and communities to improve care outcomes.",
+      "options": []
+    },
+    {
+      "id": "S87",
+      "text": "Use innovative and emerging technology effectively to ensure collection and storage of data to allow analysis and forecasting to inform service improvement and safety plans.",
+      "options": []
+    },
+    {
+      "id": "S88",
+      "text": "Devise methods of systematically and effectively capturing and evaluating people’s lived experiences of care to lead improvements in the quality of service delivery.",
+      "options": []
+    },
+    {
+      "id": "S89",
+      "text": "Evaluate different research designs and methodologies and their application to develop and address research questions and generate evidence for service improvement.",
+      "options": []
+    },
+    {
+      "id": "S90",
+      "text": "Initiate and lead a continuous quality improvement programme, selecting an appropriate improvement methodology, collating and presenting results and proposing improvement actions.",
+      "options": []
+    },
+    {
+      "id": "S91",
+      "text": "Critically appraise published results of service evaluation, research findings, improvement data and audit, and distil relevant learning that can be applied in practice to bring about service improvement.",
+      "options": []
+    },
+    {
+      "id": "S92",
+      "text": "Present relevant research, quality and audit findings and proposals for care improvement to a range of audiences.",
+      "options": []
+    },
+    {
+      "id": "S93",
+      "text": "Critically analyse political and economic policies and drivers that may have an impact on the health, care and wellbeing of local communities.",
+      "options": []
+    },
+    {
+      "id": "S94",
+      "text": "Synthesise epidemiological, demographic, social, political and economic trends to forecast their impact and influence on current and prospective community nursing services.",
+      "options": []
+    },
+    {
+      "id": "S95",
+      "text": "Build relationships between teams within different systems in health and care, appreciating the value of different approaches, skill sets and expertise.",
+      "options": []
+    },
+    {
+      "id": "S96",
+      "text": "Maximise the effectiveness of different services within the system through collaboration and co-design, ensuring that services work seamlessly together to meet the needs of people and communities.",
+      "options": []
+    },
+    {
+      "id": "S97",
+      "text": "Apply a range of methodologies to drive continuous service improvement within the variety of different organisations and agencies that deliver services.",
+      "options": []
+    },
+    {
+      "id": "S98",
+      "text": "Proactively lead on the creation and development of effective system networks that enhance communication and decision making across organisations and agencies.",
+      "options": []
+    },
+    {
+      "id": "S99",
+      "text": "Demonstrate cultural competence and leadership when challenging discriminatory, oppressive cultures and behaviours at a system level.",
+      "options": []
+    },
+    {
+      "id": "S100",
+      "text": "Influence health and social care strategies and policies at a local, regional and national level.",
+      "options": []
+    },
+    {
+      "id": "S101",
+      "text": "Effectively work in partnership with peers at a strategic level to promote and influence change and improve health outcomes for the people and communities served.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity at all times.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Respect people’s diversity, beliefs, culture and individual needs.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Show respect and empathy for individuals, their families and carer’s and those you work with at all times.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be adaptable, reliable and consistent and have the courage to challenge areas of concern.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Show leadership, flexibility, self-awareness and emotional intelligence when dealing with individuals, carers, colleagues, other teams and self.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Act as a positive role model for all those you work with, including wider teams and students.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1419-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1419-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

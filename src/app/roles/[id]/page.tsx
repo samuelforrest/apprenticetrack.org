@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles, getRole, toSummary } from "@/lib/roles";
+import { standardForRole } from "@/lib/standards";
 import type { Role } from "@/lib/types";
 
 // Anything not pre-rendered is a real 404, not a soft one.
@@ -87,6 +88,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
   if (!o) notFound();
 
   const jsonLd = jobPostingJsonLd(o);
+  const course = standardForRole(o);
   // Mirrors the visible breadcrumb, so search results can show "Roles › Level 6" instead of the raw URL.
   const breadcrumbLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -169,6 +171,18 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             {o.qualification && (
               <Fact label="Qualification" wide={o.qualification.length > 30}>
                 {o.qualification}
+                {course && (
+                  <Link href={`/courses/${course.slug}`} className="block text-primary hover:underline">
+                    What you&apos;ll learn
+                  </Link>
+                )}
+              </Fact>
+            )}
+            {!o.qualification && course && (
+              <Fact label="Course" wide={course.title.length > 30}>
+                <Link href={`/courses/${course.slug}`} className="text-primary hover:underline">
+                  {course.title}
+                </Link>
               </Fact>
             )}
             {o.trainingProvider && (

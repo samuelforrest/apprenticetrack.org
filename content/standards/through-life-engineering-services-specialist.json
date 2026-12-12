@@ -1,0 +1,309 @@
+{
+  "reference": "ST0740",
+  "slug": "through-life-engineering-services-specialist",
+  "title": "Through life engineering services specialist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Develop and deliver the support services that keep engineered assets working better and for longer.",
+  "summary": "This occupation is found in the engineering sector, working in industries where there is a strong dependency on long life, high reliability assets, with high support costs such as aerospace, defence, space, machine tools, transportation and built environment (buildings and infrastructure) etc. Assets may include helicopters, aircraft, engines, trains, ships, buildings etc. This occupation is found within asset manufacturers, asset support providers and asset user organisations.\n\nThe broad purpose of the occupation is to develop and deliver the support services that keep engineered assets working better, for longer at lower net cost of ownership. These services include asset design optimisation and upgrade, maintenance planning and provisioning, operational health monitoring, installed maintenance (reactive and preventative), fault finding and isolation, installation and removal, inspection, overhaul and repair, safety testing and ongoing safety compliance assurance, transportation, spares provisioning, support resource logistics and decommissioning TES-Specialists will undertake activity that spans the full scope of TES as defined in BSI publication PAS-280. This includes:\n\n1) innovation of business strategy, proposals and commercial arrangements for viable TES offerings\n\n2) creation and implementation of engineering services spanning avoidance of asset wear and tear, containment of operational impacts from asset deterioration, recovery of asset performance, health and useful life (maintenance and repair) and operational optimisation based upon asset performance monitoring\n\n3) implementation and operation of the engineering support services created in 2) and\n\n4) eventual retirement of those services.\n\nIn their daily work, an employee in this occupation interacts with asset designers, manufacturers, owners (e.g. leasing companies), regulators, users and maintainers to deliver effective and commercially viable support services, ensuring safe, available, reliable and affordable long term asset operation. They may be office based, providing remote technical support, factory based providing operational maintenance services or customer based providing technical or physical services at the assets location.\n\nAn employee in this occupation will be responsible for leading, coaching or supporting teams in the development, implementation and operation of complex engineering services. Developing and selling business cases for diverse stakeholders within supplier, integrator and customer organisations. Negotiating and managing budgets and resources. Technically leading programmes of work. Managing regulatory compliance including safety accountability.",
+  "durationMonths": 24,
+  "maxFunding": 17000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Support service designer",
+    "Support service engineer",
+    "Service engineer",
+    "Service manager",
+    "Service specialist",
+    "Service analyst",
+    "Service value manager",
+    "Asset value manager",
+    "Life cycle engineer",
+    "Maintenance specialist"
+  ],
+  "keywords": [
+    "business",
+    "management",
+    "services",
+    "engineering",
+    "science"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Institution of Engineering and Technology",
+      "level": "Chartered Engineer (CEng)"
+    },
+    {
+      "body": "The Institution of Mechanical Engineers",
+      "level": "Chartered Engineer (CEng)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Select optimal Through Life Engineering Service (TES) solutions to maximise asset capability, reliability, availability and sustainability at minimum capital and operational cost",
+      "options": []
+    },
+    {
+      "text": "Select optimal business models, revenue models and contractual models for effective delivery and risk management of sustainable, profitable services",
+      "options": []
+    },
+    {
+      "text": "Establish TES contracts for service delivery including risk and reward sharing (setting objectives, constraints, key performance measures and penalty clauses to ensure effective collaborative working across the whole delivery eco-system)",
+      "options": []
+    },
+    {
+      "text": "Design TES supply chains for service delivery (integrating component, system, owner, operator and consumer interactions for optimum value in use outcome per unit of support cost)",
+      "options": []
+    },
+    {
+      "text": "Prepare organisations for TES delivery (or receipt) including organisational design (scenario planning, capacity testing, risk mitigation etc.)",
+      "options": []
+    },
+    {
+      "text": "Deliver TES education and training (preparing suppliers and customers throughout the supply chain for collaborative, outcome based contracting rather than transactional contracting)",
+      "options": []
+    },
+    {
+      "text": "Implement technology and methods to enable the capture and analysis of data to provide exploitable TES insight",
+      "options": []
+    },
+    {
+      "text": "Plan TES asset and service delivery (demand forecasting, capacity planning and project management)",
+      "options": []
+    },
+    {
+      "text": "Design the integrated TES asset and service (create verified and validated service and product integrated designs)",
+      "options": []
+    },
+    {
+      "text": "Prepare and implement product and service delivery systems",
+      "options": []
+    },
+    {
+      "text": "Manage product and service operational delivery",
+      "options": []
+    },
+    {
+      "text": "Undertake product and service decommissioning",
+      "options": []
+    },
+    {
+      "text": "Undertake asset design and upgrade (for optimal operational life and supportability)",
+      "options": []
+    },
+    {
+      "text": "Undertake asset operational support (technical issue investigation, management and logistics support to maximise asset operational availability)",
+      "options": []
+    },
+    {
+      "text": "Undertake asset monitoring and surveillance (health prediction, monitoring and management for minimum operational disruption risk)",
+      "options": []
+    },
+    {
+      "text": "Undertake asset maintenance planning and execution (implement policies and capabilities to maximise asset health recovery / cost)",
+      "options": []
+    },
+    {
+      "text": "Innovate and implement processes, tools and methodologies to enable effective TES delivery",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Through life Engineering Service (TES) framework: the capabilities and activities that comprise a full TES delivery system as described in British Standards Institute PAS 280.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "TES value and risks: from the viewpoint of all parties in the supply chain, including increased value in use, decreased cost of use and risk transfer.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Service models and business constructs: the wide variety of service models from basic spares services through to advanced pay for outcome services, including when and where they are applicable.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Servitisation as a journey: the process steps, methods, risks and success factors involved in the journey from a product focus to a service focus.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The fundamentals of deterioration and obsolescence: the physical initiators, drivers and consequences of deterioration. Deterioration prediction and detection methods. Deterioration recovery (repair) methods. The significance of product deterioration as the driver for the core through life services. The significance of managing product deterioration as a driver for sustainability and reduced carbon footprint throughout the life of an asset.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Service value streams: their component service elements (avoid, contain, recover, convert) and how to configure them to meet differing needs depending upon the sector, product and business context.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Product and Service life cycle: the life cycle of a product and service combination and the activities involved in the processes of planning, developing, preparing, utilising and retiring them.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Supply chain design: the dynamics, interactions, mind-sets, motivations and incentivisation methods of complex networks of organisation’s involved in overall service delivery and consumption.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Constraints: legal, commercial and other constraints that impact service design and delivery, including export control, intellectual property, health & safety and environmental.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Contracting methods: alternative contracting arrangements [e.g. customer/supplier, risk and revenue sharing) and how they may be reformulated for different service and engineering product contexts.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Value analysis: the alternative methods for value analysis, including value opportunity identification, value ranking, value realisation potential and competitive advantage analysis.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Accounting and business cases: service accounting methods (e.g. International Financial Reporting Standard IFRS15) and their impact on service business valuation and financing options.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Requirements management: service requirements of outcome, quality, quantity, timeliness, responsiveness, cost, data flows and how they can be translated into product requirements.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Logistics management: techniques in product support services, including forecasting, provisioning, warehousing, transportation etc.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Data capture: methods for acquisition of equipment utilisation & health data including Equipment Health Monitoring (EHM), inspection, maintenance and Internet of Things (IoT) technologies.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Capability - Data Management: data management techniques for product service data flows (‘as designed’, ’as made’, ‘as configured’, ‘as operated’, ‘as maintained’), including the impact of big data (cloud) computing capability; cyber security considerations; data storage options.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Data Analysis: service data mining, visualisation and analytics capabilities, e.g. reliability, sentiment, cost, correlation, causal factor, anomaly detection, statistical characterisation, trend analysis etc.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Modelling and simulation: service modelling and simulation methods e.g. variability & sensitivity analysis, scenario modelling, simulation and artificial intelligence etc.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Capability - Decision support: optimisation techniques and their applicability to supporting the human decision making process at the key decision points in the engineered product/service life cycle. For example intervention timing, logistics optimisation, life-cycle cost optimisation.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Critical evaluation of Service solutions: research options and select optimal solutions within complex business contexts.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Systems thinking: understand and integrate service system elements to achieve an optimised overall solution.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Opportunity recognition: identify and prioritise opportunities to increase value or reduce risks and costs in the context of current or future products and services.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Business model design: design business models and commercial constructs that enable effective, profitable and sustainable service delivery networks within complex business contexts.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Recommendation and Decision making: optimise recommendations & decisions at significant points in the product/service lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Technical and commercial communication: use appropriate methods and means to facilitate communications between and within engineering and commercial stakeholder groups, ensuring effective integration of activity across the technical / commercial interfaces.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Service Design: design an engineered product/service offering from requirements capture through to verification/validation.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Service Delivery: manage and optimise delivery of the service to a defined process and monitor the service delivery metrics to identify both risks and opportunities.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Service Data management: use specialist skills to define data requirements, acquire data and manage data flows within and between organisations within a complex service ecosystem.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Service analysis and prediction: derive insight from available data, apply appropriate methodologies and approaches within the engineering and commercial domains to understand, model and predict causes and effects.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Technical Issue management & engineering problem solving: use specialist knowledge, methodologies and approaches in the process of issue investigation, failure mode & root cause analysis, issue mitigation and solution implementation.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Service change Management: plan and execute a programme of change within a complex service delivery system.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Entrepreneurial mind-set: for example, a big picture and strategic thinker, willing to critically analyse the current state, identify opportunities and propose beneficial change.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Value focused: clearly seeking value for the total service system, yet responsive of the needs for all parties to achieve a local value return.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Pragmatic: a practical thinker, aware of and responsive to facts and evidence but willing to take managed risk where appropriate.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Ethical: always operates in an ethical manner, respecting the rights and opinions of others and always seeking the zero harm outcome and approach. Personal commitment to professional standards recognizing obligations to society, the profession and the environment.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Leader, champion & influencer: an enthusiast for services in the right context; willing to educate and support others on their journey to service value delivery.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Integrator: encourages integrated activity to develop and deliver services.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0740-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3427/st0740_-through-life-engineering-services-specialist_l7_ap-for-publication_160819_.pdf",
+  "updated": "2021-12-09"
+}

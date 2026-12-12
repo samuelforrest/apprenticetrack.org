@@ -1,0 +1,395 @@
+{
+  "reference": "ST1356",
+  "slug": "geoscientist",
+  "title": "Geoscientist",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "To guide sustainable development and stewardship of the natural and built environment.",
+  "summary": "This occupation is found in a wide range of sectors and environments. Typical settings can require the discovery, development and utilisation of natural resources, environmental protection or consideration of the built environment. Geoscientists work onshore and/ or offshore. They typically work for local authorities, government organisations, environmental consultancies, mining, quarrying, energy resources, water industry, multidisciplinary consultancies, ground investigation/engineering contractors and consultancies. Geoscientists may conduct their activities in an office, a laboratory, in the field or on site. \n\nThe broad purpose of the occupation is to guide sustainable development and stewardship of the natural and built environment. Geoscientists evaluate earth systems and advise on the viable exploration, management, development, remediation, and storage of earth resources. This advice may relate to, minerals, water, aggregates, hydrocarbons, carbon dioxide and radioactive waste, housing development or infrastructure alignment. Geoscientists also advise on the mitigation and management of geohazards (for example, flooding, coastal erosion, earthquakes, volcanic eruptions, and landslides), the energy transition and alternative forms of energy that underpin the route to net zero carbon and sustainability. They may use engineering geology and geotechnical engineering approaches in activities that include land restoration, site investigations, geohazard assessment, waste disposal and the development of civil engineering infrastructure or construction activities.\n\nGeoscientists investigate past climates to understand climate change and its impact on the environment and society. They manage and communicate potential risks and opportunities, with an awareness that the application of their expertise should be considered within a wider socioeconomic and environmental context. Geoscientists gather and analyse evidence to develop predictive models that assist resilience planning and safe development across a range of sectors. Data can be collected from examination of the ground surface, examination of past records (such as mapping and academic research), sub-surface investigation (for example, by drilling, probing and geophysical methods) followed by monitoring, examination and laboratory testing on the samples obtained. \n\nIn their daily work, an employee in this occupation interacts with internal and external stakeholders at all levels. They are likely to deal with specialists such as scientists, engineers, other professionals, as well as project managers and society at large. Typical activities range from visiting sites to collect geological information, looking at the consistency of information collected to find anomalies and trends, for example, ore concentrations, soft ground, or contamination. \n\nAn employee in this occupation will be responsible for working on projects in areas such as resource management, environmental conservation and sustainability, renewable energy, water management, and the natural and built environment. Geoscientists are responsible for conducting scientific investigations of the geological materials, processes and products of the past and present. They interpret data to assess risk, identify potential opportunities and influence and advise on present day decisions. This can inform policy direction and adaptation strategies for a changing climate. They are versed in the commercial, contractual, and legal aspect of the projects they support and manage, and they work in accordance with their employer’s processes, procedures and relevant professional and ethical standards. Geoscientists are likely to report to a senior geoscientist, manager, project managers, clients, or shareholders. They can be specialists within a business or work independently on a consultancy basis. Geoscientists will have a high level of autonomy and identify what balance of work is required for each project.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": 9,
+  "jobTitles": [
+    "Engineering geologist",
+    "Exploration geologist",
+    "Geochemist",
+    "Geo-environmental engineer",
+    "Geological engineer",
+    "Geomorphologist",
+    "Geophysicist",
+    "Geoscientist",
+    "Hydrogeologist",
+    "Hydrologist",
+    "Mine geologist",
+    "Quarrying/industrial minerals geologist",
+    "Resource geologist",
+    "Sedimentologist",
+    "Structural geologist"
+  ],
+  "keywords": [
+    "Geoscientist",
+    "sustainable",
+    "natural",
+    "built environment",
+    "earth"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Geological Society of London",
+      "level": "Fellow"
+    },
+    {
+      "body": "The Science Council",
+      "level": "Registered Scientist (RSci). Upon successful completion of the apprenticeship and upon receipt of the apprenticeship certificate, individuals are eligible to apply for RSci through a shortened application route. Individuals also need to be a member of a professional body that is licensed by the Science Council to be awarded this status. Further information is on the Science Council’s website."
+    },
+    {
+      "body": "Institute of Materials, Minerals & Mining (IOM3)",
+      "level": "Member (MIMMM) as Registered Scientist"
+    },
+    {
+      "body": "SocEnv (Society for the Environment)",
+      "level": "Registered Environmental Practitioner - REnvP This standard meets the requirements of Registered Environmental Practitioner – REnvP.  Upon receipt of the apprenticeship certificate, individuals are eligible to apply for REnvP through a shortened application route.  Individuals also need to be a member of a professional body that is licensed by the Society for the Environment to be awarded this status. Further information is on the SocEnv website."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Manage and apply geoscience information to deliver outputs and support client and organisational objectives.",
+      "options": []
+    },
+    {
+      "text": "Conduct geoscientific assessments within multi-disciplinary projects.",
+      "options": []
+    },
+    {
+      "text": "Conduct research using tools and documents such as maps, remotely sensed imagery, existing data sets.",
+      "options": []
+    },
+    {
+      "text": "Develop preliminary geoscientific understanding of data using digital and non-digital methods.",
+      "options": []
+    },
+    {
+      "text": "Evaluate geoscientific representations to determine whether they are sufficient for project needs and identify gaps in data.",
+      "options": []
+    },
+    {
+      "text": "Design and conduct geoscientific investigations and produce predictive computer-based models.",
+      "options": []
+    },
+    {
+      "text": "Undertake and supervise relevant fieldwork activities, e.g., geological mapping, site investigation.",
+      "options": []
+    },
+    {
+      "text": "Update geoscientific representations using new information. Collect and correlate additional data to continue to develop understanding of project requirements.",
+      "options": []
+    },
+    {
+      "text": "Prepare factual and interpretative reports, figures, and diagrams.",
+      "options": []
+    },
+    {
+      "text": "Present findings and contribute to developing cost effective solutions and providing advice on possible geoscientific solutions.",
+      "options": []
+    },
+    {
+      "text": "Develop and follow health and safety plans to cover identified works.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain relationships, adapting communication style and format to different audiences.",
+      "options": []
+    },
+    {
+      "text": "Manage change and schedule programme activities to ensure projects are delivered on time and within budget.",
+      "options": []
+    },
+    {
+      "text": "Keep up to date with advances in working practices and technological developments, sharing good practice.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Formation of the earth and the solar system and how this informs our understanding of planet earth.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Earth layers, their movement, distribution of materials, composition and properties of materials and how this can be used to predict natural events.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Petrography and petrology of rocks and minerals, including metamorphic processes, sedimentary processes and igneous processes.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The role of modelling in earth system science.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Earth surface processes, including superficial deposits, hydrology, geomorphology and the impact on landscape natural resources and natural hazards.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Sub-surface processes, including hydrogeology, fluid flow, rock deformation and mechanics and how this informs 4D distribution of Earth materials, natural resources and natural hazards.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Earth history, evolution and stratigraphy and how this can inform modelling and geoscientist predictions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Long term and anthropogenic climate change and how it can be influenced by the management and development of natural and renewable resources, and how this affects natural and human related geohazards.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Applied geoscience, including engineering geology, geophysics, environmental geology, urban geology, mining geology.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Socio-environmental global development frameworks (for example, UN Sustainable Development Goals) and the concepts of geoethics and environmental justice.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Socio-economic, commercial and business principles relevant to the earth sciences.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Global perspectives on the historical development of the geosciences and how these influence the approach of current practices and geopolitics.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Coding to facilitate analysis, modelling and interpretation of Earth and other planetary systems across a range of scales.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Creation, analysis and interpretation of geospatial data (including maps and cross-sections) in both digital and analogue formats, using appropriate professional software such as a Geographic Information System (GIS).",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Instrument-based investigation of the surface and sub-surface of the Earth, including drilling, remote sensing, geophysical and geochemical techniques.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Handling of data and drawing conclusions, taking into account uncertainty and incomplete data.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Health and safety risk, hazard and consequence definitions and how they apply to carrying out geoscientific tasks, including design.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The importance of Equality, Diversity and Inclusion (EDI), how it is managed within the employer and geoscientific community.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The impact of exploitation of other cultures and geopolitical landscape.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The implications, limitations and consequences of applying different geoscientific theories, paradigms, concepts and principles.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Methods used to cost geoscientific projects, and the principles of cost management and control.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "How to establish the client brief, the form of contract and terms of engagement.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Company procedures and policies and organisational objectives.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Numerical, statistical, geostatistical and qualitative techniques in the evaluation of data and information.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The importance of keeping up to date with advances in working practices and emerging technologies and how this can positively impact the wider business.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Integrate and critically evaluate information from different sources to test findings and hypotheses.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Consider, appraise and inform ground related issues to multidisciplinary teams.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Define complex geoscience related problems, a strategy to understand the problem and evaluate possible solutions. For example: resource scarcity, foundations, sustainability energy supply.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Test geological models to inform and design investigations.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Plan, conduct and present independent geoscientific projects with appropriate guidance.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Consider inconsistencies and uncertainty and gaps in data when developing geological models.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Apply geoscientific theories, paradigms, concepts and principles.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Conduct and supervise fieldwork, geoscience mapping and laboratory investigations as appropriate and in accordance with safe working practices and legal requirements.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply appropriate numerical, statistical, geostatistical and qualitative techniques in the evaluation of data and information.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Utilise digital technologies, instrumentation and remote sensing for the collection, analysis and modelling of data.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Communicate relevant geoscience insights to external stakeholders using different formats and media.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Evaluate personal strengths and weaknesses and develop personal development goals.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Plan and organise own workload and contribute to the completion of geoscientific projects.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Collaborate with stakeholders online, remotely and in person, using appropriate techniques.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Carry out geoscientific site surveys independently across a range of environments.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Keep up to date with advances in working practices and emerging technologies and disseminate learning across the organisation.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Prepare geoscience risk assessments in accordance with associated legislation for health, safety and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply equality, diversity and inclusivity good practice to inform decision making.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Produce recommendations that align to client requirements and organisational objectives that demonstrate the application of ethical, environmental sustainability and compliance with relevant legislation.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act as a role model and advocate for ethical, social, environmental and sustainable professional practices.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adapt to and show resilience in challenging or changing situation.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commit to their own and supports others' professional development.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Act as an advocate for equality, diversity, and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Act as a role model and advocate for health, safety and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Reflect on the process of learning and evaluate personal strengths and weaknesses.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Inspires, guides and motivates others.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Takes responsibility for decisions, designs and procedures.",
+      "options": []
+    },
+    {
+      "id": "B10",
+      "text": "Recognise and respect the views of others and acknowledges different perspectives.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1356-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1356-v1-1?view=epa",
+  "updated": "2024-10-25"
+}

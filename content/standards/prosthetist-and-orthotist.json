@@ -1,0 +1,744 @@
+{
+  "reference": "ST0601",
+  "slug": "prosthetist-and-orthotist",
+  "title": "Prosthetist and orthotist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Caring for people who need an artificial limb or a device to support or control part of their body.",
+  "summary": "A prosthetist and orthotist is a registered clinician. This unique occupation provides the opportunity to practise in two areas of healthcare. Most will specialise in prosthetics or orthotics; a small number continue in both. Prosthetists Provide gait (walking) analysis and engineering solutions to service users with limb(s) loss. They are trained in mechanics, biomechanics, and material science along with anatomy, physiology and pathophysiology. They are able to design, provide and modify prostheses that replicate the structural or functional characteristics of a service user's absent limb(s). They provide care to service users with congenital (from birth) limb loss, as well as those with limb loss due to conditions including diabetes, reduced vascularity, infection and trauma. Orthotists Provide gait (walking) analysis and engineering solutions to service users with problems of the neuro, muscular and skeletal systems. They consider a range of factors when assessing service users, including mechanics, biomechanics, material science, anatomy, physiology and pathophysiology. They design and provide orthoses that modify the structural or functional characteristics of a service user's neuro, muscular and skeletal systems, enabling them to mobilise, eliminate gait deviations (improve walking), reduce falls, reduce pain, prevent and facilitate healing of ulcers and prevent physical deformities from progressing. They fit and modify orthoses and are accountable and responsible for the impact of any changes. \n\nProsthetists and orthotists manage their own caseloads, working across all age ranges and with a wide variety of conditions, often providing lifetime care. Whilst acting as autonomous practitioners, with leadership and management responsibilities, they work collaboratively as a key part of a Multi-Disciplinary Team (MDT) to provide holistic care through the provision of rehabilitation and long-term care. Prosthetists and orthotists work for both the NHS and independent companies. Prosthetists and orthotists demonstrate confidence, compassion, competency and effective judgement about risk and are responsible and accountable for their decisions. A prosthetist and orthotist instruct and guide their technicians in the specification and manufacture of prostheses and orthoses. They also advise them in matters of interaction and care when the technicians are dealing directly with service users; for example, for repairs. They use current evidence to evaluate the effectiveness of their practice, with the aim of continually improving outcomes for service users. They are responsible for ensuring their own knowledge and skills are current and support the development of others.\n\nIn their daily work, a prosthetist and orthotist interacts with:\n\nService users, their families and carers in clinical settings, such as hospitals, community clinics, care homes and general practices\n\nProsthetist and orthotist technicians\n\nOther health and social care professionals; for example, doctors, nurses, physiotherapists, occupational therapists and care workers\n\nAdministrative and clerical staff providing support to the prosthetics and orthotics team",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Prosthetist and orthotist"
+  ],
+  "keywords": [
+    "prosthetics",
+    "orthotics",
+    "degree",
+    "limb",
+    "body",
+    "caring"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Work with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practice and apply the key concepts of the knowledge base relevant to the profession.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "text": "Promote public health and prevent ill health .",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding, signs of abuse and relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required of them by the Health and Care Professions Council, including but not limited to the Standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The importance of valid consent.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The scope of a professional duty of care, and how to exercise that duty.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The quality guidelines and device design principles that apply to the specifications of individual devices.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The duty to make reasonable adjustments in practice and be able to make and support reasonable adjustments in owns and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How regard to equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The psychology of loss and disability as it affects and influences prosthetic and orthotic management, and be able to apply such understanding to clinical decision-making.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The social factors affecting the rehabilitation of service users.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The principles of information and data governance and the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "That the concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and recognise how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The need to provide service users or people acting on own behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The need for effective communication with technical staff to ensure the appropriateness and quality of prostheses and orthoses.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The principles and practices of other health and care professionals and systems and how they interact with own profession.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "That leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The need to engage service users and carers in planning and evaluating diagnostics, and therapeutic interventions to meet own needs and goals.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The role(s) of other professions and services in health and social care and how they may relate to the role of prosthetists/orthotists.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The structure and function of health and social care systems and services in the UK.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The theoretical basis of, and the variety of approaches to, assessment and intervention.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Human structure and function, especially the human musculoskeletal system.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The aetiology and pathophysiology of human disease and general genetic principles relevant to prosthetic or orthotic practice, and recognise when disorders are not amenable to prosthetic or orthotic treatment.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The structure and properties of materials and their appropriate application to prosthetic or orthotic hardware and clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Biomechanical principles and the appropriate application of forces to the human body following prescription and supply of a prosthesis or orthosis.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The biomechanics of gait and interventions.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The theoretical basis of prosthetic and orthotic science.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "A range of research methodologies relevant to own role.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The need to maintain all equipment to a high standard.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The need to maintain the safety of themself and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Relevant health and safety legislation and local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "How to position or immobilise service users correctly for safe and effective interventions.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The role of own profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "How social, economic and environmental factors, wider determinants of health, can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage in safeguarding processes where necessary.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and/or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Recognise that relationships with service users, carers and others should be based on mutual respect and trust, and maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Recognise that they are personally responsible for, and must be able to, justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and/or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Use research, reasoning and problem-solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Make reasoned decisions to accept or decline requests for intervention.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases, which may be unconscious, on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Communicate in English to the required standard for their profession.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Work with service users and/or own carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Use information, communication and digital technologies appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Use digital record keeping tools, where required.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Work in partnership with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Demonstrate leadership behaviours appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Act as a role model for others.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Promote and engage in the learning of others.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Engage in evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Evaluate the supply, fit and delivery of any device on an ongoing basis as part of the review mechanism, including the body – device interface, functional alignment, mechanical integrity, functional suitability, cosmesis, clinical effectiveness, and the needs and expectations of service users.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Demonstrate awareness of the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Gather appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Analyse and critically evaluate the information collected.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Select and use appropriate assessment techniques and equipment.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Undertake or arrange investigations as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Critically evaluate research and other evidence to inform own practice.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Engage service users in research as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Formulate specific and appropriate management plans including the setting of timescales.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Use equipment and machinery appropriately to capture and modify anthropometric, kinetic, and kinematic data safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Provide, where appropriate, a suitable cast or electronic data to accompany the written information.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Use contemporary technologies that aid service user assessment.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Complete an accurate clinical assessment.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Demonstrate awareness of the weight and potential level of activity of service users, and the uses that prostheses or orthoses will be subject to, as part of health and safety assessments.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Measure and cast for prostheses and orthoses and, where necessary, rectify them.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Prescribe orthotic or prosthetic treatment including, where necessary, the specification for manufacture, and recognise the need to carry out risk analyses where required for unapproved combinations or applications of components.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Analyse normal and abnormal gait, locomotor function and movement using both qualitative and quantitative means.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Assess factors important to the relevant design specification of prostheses and orthoses and apply these when designing a device.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Conduct neurological, vascular, biomechanical and dermatological assessments in the context of prosthetics and orthotics.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Use a systematic approach to formulate a clinical diagnosis.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Demonstrate awareness of relevant health and safety legislation and comply with all local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Select appropriate personal protective equipment and use it correctly.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Establish safe environments for practice, which appropriately manages risk.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Apply appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Empower and enable individuals, including service users and colleagues, to play a part in managing own health.",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Engage in occupational health, including being aware of immunisation requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity, respecting diversity, beliefs, culture, needs, values, privacy and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Demonstrate respect and empathy for those with whom you work and have the courage to challenge areas of concern.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Demonstrate a commitment to evidence-based best practice and consensus working.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be adaptable, reflective, reliable and consistent.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrate discretion, resilience, self-awareness and leadership.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0601-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0601-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

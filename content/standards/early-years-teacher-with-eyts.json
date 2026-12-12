@@ -1,0 +1,593 @@
+{
+  "reference": "ST1077",
+  "slug": "early-years-teacher-with-eyts",
+  "title": "Early years teacher (with EYTS)",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Education and early years",
+  "overview": "To be responsible for the learning, physical, emotional, social and intellectual development, and care of young children from birth to 5 years.",
+  "summary": "This occupation is found in all settings with an early years provision. This includes school-based provision, group-based provision, and registered childminders. Private, voluntary, and independent (PVI) settings make up a significant portion of the sector. Early years teachers hold early years teacher status (EYTS). This allows them to work as lead teachers within the PVI settings, childminders, and within some academy’s early years settings. Early years teachers with EYTS cannot work as lead teachers within maintained schools as these settings require qualified teacher status (QTS).\n\nThe broad purpose of the occupation is to be responsible for the learning, physical, emotional, social and intellectual and development, and care of young children from birth to 5 years within the setting, and to have an awareness of progression for children from 5-7 years. Early years teachers will plan and facilitate learning through a range of approaches including play, modelling, and direct teaching. They observe, assess, and evaluate the learning experiences of children to inform planning and establish an environment that is motivating and challenging for all children. An early years teacher will adapt education and care to respond to the strengths and needs of all children.\n\nIn their daily work, an employee in this occupation interacts with children, parents, families, and carers. They work with colleagues and other professionals to support all children’s learning and development. Early years teachers will interact and work collaboratively with external agencies, early help services, health workers, and children's services.\n\nAn employee in this occupation will be responsible for ensuring the safety and wellbeing of the children within the setting. Early years teachers must ensure that they lead practice and follow relevant statutory frameworks in the provision they provide, such as the Early Years Foundation Stage. They must ensure that children’s health is promoted and protected. They will typically report to a line manager within the setting and may have responsibility for other members of staff themselves.",
+  "durationMonths": 33,
+  "maxFunding": 27000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Early years teacher"
+  ],
+  "keywords": [
+    "Early years teacher",
+    "teacher",
+    "school",
+    "nursery",
+    "learning",
+    "EYTS"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Department for Education",
+      "level": "Early Years Teacher Status (EYTS)."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Establishes and maintains a safe, stimulating, ambitious, and inclusive learning environment across the early years setting that inspires, motivates and challenges all children.",
+      "options": []
+    },
+    {
+      "text": "Establishes and maintains a culture that safeguards, promotes, and protects the welfare, health, and wellbeing of all children.",
+      "options": []
+    },
+    {
+      "text": "Leads and develops the curriculum and pedagogy for children’s education and care within the setting.",
+      "options": []
+    },
+    {
+      "text": "Leads the learning of colleagues.",
+      "options": []
+    },
+    {
+      "text": "Establishes and maintains a culture of collaboration with parents, colleagues, caregivers and other professionals to ensure the individual needs of all children are met.",
+      "options": []
+    },
+    {
+      "text": "Leads the planning of children’s learning and physical, emotional, social and intellectual development, informed by assessments, observations, and reflections in collaboration with stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Plans and engages in supervision and continuous professional development and collaborates to support the professional development of others.",
+      "options": []
+    },
+    {
+      "text": "Establish, embed and maintain positive and collaborative relationships with parents, carers, other professionals and external agencies.",
+      "options": []
+    },
+    {
+      "text": "Promotes, protects, records and reports on children’s learning, development, safety, health, and wellbeing.",
+      "options": []
+    },
+    {
+      "text": "Influences and contributes to the strategic direction of the early years pedagogy of the early years setting.",
+      "options": []
+    },
+    {
+      "text": "Maintains up to date sector knowledge, with reference to research, relevant policies and statutory frameworks.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The theories, principles, and approaches to early childhood development, the associated research and evidence bases, and the impact on children’s learning and development.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The areas of effective learning development, within statutory frameworks.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The communication and language needs of babies and children including the relationship between early literacy .",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Patterns of typical and atypical development, and how to support all children considering their current and future needs.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Relational theories and their impact on children’s development and relationships.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The importance of attachment theory within a relational context, and the significance of the key person.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The principles of the different paradigms influencing early years education and care.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Pedagogical strategies and approaches to learning (for example play, approaches to adult-led teaching, sustained shared thinking, group learning and relational approaches).",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Methods to evaluate pedagogical approaches to inform their own approach.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Approaches to the pedagogy of early language and literacy and the importance of developing a love of early reading.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Approaches to the pedagogy of early mathematics and the importance of a love of early number.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How early mathematics, early literacy, children’s holistic communication development, and the prime areas of learning support children when starting school.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to plan experiences to support learning, based on an understanding of children’s interests and needs.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to adapt education and care to support all children.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The principles of co-construction of the curriculum.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The factors that contribute to enabling environments and how to adapt environments to the needs of children.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The impact of enabling environments, in the setting and in the home, on children’s learning and development.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The impact of environmental factors, trauma and stress on children’s learning and development.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The importance of play-based opportunities in children’s learning and development.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The principles and approaches to observations, of children’s play.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The implications of observation and assessment on practice.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Theories of transition, the range of transitions that children will experience, and the impact of transition on children.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The statutory and non-statutory frameworks and guidance for provision in early years.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The statutory and non-statutory frameworks and guidance for special educational needs and disabilities (SEND) provision in early years.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "How to access additional support for all children who need it",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The principles, processes, and procedures related to early identification of SEND.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The principles of safeguarding and child protection.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The statutory frameworks and statutory duties required with regards to safeguarding and SEND.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Local approaches to safeguarding and child protection and how these vary.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The principles of professional curiosity in the context of safeguarding.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The principles of professional accountability within early years, and how this relates to the role of key person, safeguarding, and advocacy for children.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The other professionals that contribute to the multi-agency system that supports children, young people, and families.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How early years professionals fit within, and contribute to, the multi-agency system that supports children, young people, and families.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Current policy, statutory and non-statutory frameworks, and guidance relevant to the setting and the community.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The factors that impact health and wellbeing in children.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The importance of health and wellbeing as a factor in children’s holistic development.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The theories and contemporary research underpinning approaches to supporting children’s health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Respectful and nurturing personal care practices, and how these impact on children’s development.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Ethical approaches to advocacy.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The principles of practice-based enquiry.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The principles of supervision in an early years context.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Approaches to mentoring, coaching, and supporting others in their professional development.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The importance of a scholarly approach to continuing professional development.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The purpose of reflection, its impact on children, the early years teacher, and other early years professionals.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Approaches to, and models of, reflective practice, including proactive reflection.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Methods of identifying, evaluating and analysing evidence bases.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Approaches to critically analysing policy and theory.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "How national policy translates to impact local contexts.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Theories and approaches to leadership.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The principles of leading in an early years context.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Approaches to leading change and improvement.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The purposes of and approaches to recording, storing, reporting, and sharing information in the early years context.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The principles of equality, diversity, and inclusion within the early years setting.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The theories and principals of working with parents.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "The rights of the child.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "How to establish and sustain a safe environment and employ practices that promote children’s health and safety.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply understanding of child development to observations, assessments, and practice.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Plan experiences for children, based on an understanding of their individual interests and needs.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Integrate the child's voice into the design of the curriculum.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Conduct observations of all children to understand what they are learning, how they are developing and what they are experiencing.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Lead practitioners in the setting to embed observation of children into daily practice.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Analyse and use the outcomes of observations to inform planning and practice.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Lead and model strategies to develop and extend children's learning.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply approaches to the pedagogy of early reading and early literacy.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply approaches to the pedagogy of early mathematics.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Critically analyse pedagogies and evaluate when to apply certain pedagogies in practices.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Adapt education and care to all children.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply the principles, processes, and procedures for the early identification of SEND.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Establish enabling environments, and adapt those environments, to support children’s learning and development.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Support parents, carers, and families to provide enabling home environments for children.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Promote secure attachments and relationships.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Reflect on the effectiveness of pedagogy and provision and lead other practitioners in reflecting on provision.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply the principles of practice-based enquiry.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Analyse the outcomes of practice-based enquiry and embed learning in practice.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Manage change in early years practice to drive quality.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Critically analyse theories and evidence bases to inform practice.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Critically analyse policy and translate policy to local contexts.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Align policy, processes, and procedures with practice.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply the principles of safeguarding and child protection in line with statutory requirements and local approaches.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Identify when a child is at risk, applying an understanding of verbal and non-verbal cues and the norms for individual children.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Lead the application of approaches to safe practice.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Lead the settings approach to multi-agency working.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Mentor or coach early years practitioners within the setting to support their professional development.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Lead practitioners to establish a culture of cooperative play learning and development.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Apply approaches to team working and leadership within the early years setting.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Advocate for, and support colleagues to advocate for, children's rights.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Record, store, and report information on children to a range of audiences.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Communicate with colleagues to share information and improve practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Lead communication with parents, carers, and families.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Maintain the rights of the child, including the promotion of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Lead the learning and development of staff through peer observation, supervision and support.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Quality assure the curriculum and how it meets the needs of all children.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be accountable for leading practice and children's outcomes.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Value and promote a culture of safeguarding.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act ethically and responsibly.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be confident to challenge others.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be proactive in seeking out opportunities for Continuing Professional Development (CPD) and reflective practice.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Be visionary and influence colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Establish a culture of cooperative working.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Promote equality of opportunity and inclusive practice.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Model the positive values, attitudes and behaviours expected of children.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1077-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1077-v1-1?view=epa",
+  "updated": "2026-12-02"
+}

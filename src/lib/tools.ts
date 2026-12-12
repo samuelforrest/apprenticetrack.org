@@ -15,6 +15,7 @@ import {
   MailIcon,
   MessageCircleIcon,
   SearchIcon,
+  TelescopeIcon,
   VideoIcon,
   type LucideIcon,
 } from "lucide-react";
@@ -44,6 +45,7 @@ export const ALL_TOOLS: Tool[] = [
   { href: "/arctic-shores", title: "Arctic Shores Test", description: "Practise the game-based assessments many employers use.", icon: Gamepad2Icon, beta: true },
   { href: "/personality", title: "Personality Test", description: "See how you come across on work-style questionnaires.", icon: BrainIcon, beta: true },
   { href: "/interview", title: "Video Interview", description: "Answer timed questions on camera and watch back.", icon: VideoIcon, beta: true },
+  { href: "/courses", title: "Course Researcher", description: "What you'd learn on every degree apprenticeship course, and who's hiring for it.", icon: TelescopeIcon, beta: true },
   { href: "/course", title: "Course", description: "Short lessons on every stage of applying.", icon: GraduationCapIcon },
   { href: "/ai", title: "Use with AI", description: "Connect Claude or ChatGPT to the listings.", icon: BotIcon },
   { href: "/deadline-calendar", title: "Deadline Calendar", description: "Every closing date in your calendar.", icon: CalendarIcon, beta: true },

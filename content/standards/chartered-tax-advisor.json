@@ -1,0 +1,451 @@
+{
+  "reference": "ST1459",
+  "slug": "chartered-tax-advisor",
+  "title": "Chartered tax advisor",
+  "level": 7,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Help organisations and individuals achieve their financial goals and comply with the tax requirements in the UK and potentially internationally",
+  "summary": "This occupation is found in professional firms in accountancy or law, commercial organisations and the public sector such as local authorities and central government. All organisations and individuals that are liable to taxation may interact with people in this occupation where they require advice on their taxation position.\n\nThe broad purpose of the occupation is to help organisations and individuals achieve their financial goals and comply with the tax requirements in the UK and potentially internationally. Chartered Taxation Advisors may specialise in a particular branch of taxation. These could advise companies on corporate taxes. They may advise businesses on income tax, VAT and other indirect taxes or employment tax. They may specialise in particular aspects of tax reliefs such as Research and Development, international tax or capital allowances. If specialising in helping individuals they may become a personal tax specialist. They may advise on tax efficient wealth management, capital gains tax and inheritance tax. They may work as a tax advisor on their own or with a professional firm. They may work in local authorities or public bodies such as the NHS working on employment taxes and VAT. They may work in estates planning alongside lawyers to ensure an efficient and smooth transfer of assets between generations.\n\nIn their daily work, an employee in this occupation interacts with stakeholders such as clients or internal teams within an organisation. They also work closely with His Majesty's Revenue and Customs (HMRC) to ensure that tax obligations are met and queries raised or resolved in a timely way. They may interact with other public bodies such as Land Registry depending on the taxes concerned. They may also interact with financial institutions, legal teams and the courts and tribunals system.\n\nAn employee in this occupation will be responsible for interpreting and explaining current and new tax legislation to non-technical stakeholders such as clients or leaders and managers within an organisation. They keep up to date with changes, looking for new ways to effectively apply new legislation and scanning for risks and opportunities for their stakeholders. Chartered Taxation Advisors are highly focused on meeting deadlines to ensure that taxation returns are made on time and accurately. They analyse data in real time and may interact with real time tax dashboards and visualisation techniques to evaluate and explain opportunities to stakeholders.",
+  "durationMonths": 36,
+  "maxFunding": 26000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Capital allowances tax manager",
+    "Chartered taxation advisor",
+    "Corporate tax manager",
+    "Direct tax manager",
+    "Indirect tax manager",
+    "International tax manager",
+    "Private client tax manager",
+    "Property tax manager",
+    "Research and development tax manager",
+    "Tax accountant",
+    "Tax analyst",
+    "Tax consultant",
+    "Tax director",
+    "Tax manager",
+    "Tax partner",
+    "Tax senior",
+    "Tax specialist",
+    "Vat manager"
+  ],
+  "keywords": [
+    "Chartered Taxation Advisor",
+    "chartered tax advisor",
+    "tax",
+    "advisor",
+    "finance"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Institute of Taxation (CIOT)",
+      "level": "Chartered Tax Advisor (CTA)"
+    }
+  ],
+  "regulatedBody": "Chartered Institute of Taxation (CIOT)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Take instructions from stakeholders, gather an understanding of stakeholder needs, explain the risks and benefits of options available, and proposed next steps.",
+      "options": []
+    },
+    {
+      "text": "Undertake all taxation activities within the professional codes and ethics of the relevant professional body.",
+      "options": []
+    },
+    {
+      "text": "Manage, implement, and monitor taxation activities and strategies.",
+      "options": []
+    },
+    {
+      "text": "Ensure that taxation records, returns, calculations, and schedules comply with laws and regulations relevant to the appropriate taxation regime and jurisdiction.",
+      "options": []
+    },
+    {
+      "text": "Maintain records of taxation and related activity undertaken to form an evidence trail and support collaborative working.",
+      "options": []
+    },
+    {
+      "text": "Research technical taxation topics to inform advice, using recognised resources such as legislation, accounting standards, and government manuals and guidance.",
+      "options": []
+    },
+    {
+      "text": "Review and analyse documents and data to identify key facts and evidence, and form judgements on the quality of the evidence and any gaps or contradictions.",
+      "options": []
+    },
+    {
+      "text": "Carry out taxation tasks with reference to the wider context and provide insight and recommendations to add value to stakeholders' tax positions. For example, scheduling of key transactions, changes in tax treatments of specific activities, due diligence, value-for-money or value-added approaches to tax strategies.",
+      "options": []
+    },
+    {
+      "text": "Make decisions in legal matters based on legal principles or the rule of law, and within all legal and regulatory requirements.",
+      "options": []
+    },
+    {
+      "text": "Manage stakeholder exposure to current and future tax risk, and implement internal checks and controls relevant to the organisational needs of the role.",
+      "options": []
+    },
+    {
+      "text": "Represent stakeholders in dealings and negotiations with tax authorities using appropriate communication skills and techniques.",
+      "options": []
+    },
+    {
+      "text": "Liaise with stakeholders on taxation queries, engaging in problem identification, generating options for resolution, and escalating matters that are outside the remit.",
+      "options": []
+    },
+    {
+      "text": "Provide ethical tax advice to stakeholders appropriate to their circumstances and objectives.",
+      "options": []
+    },
+    {
+      "text": "Undertake risk and compliance activities regarding anti-money laundering regulations and due diligence, and ensure compliance.",
+      "options": []
+    },
+    {
+      "text": "Use digital tools to analyse financial and non-financial information, explore options, manage performance, and support decision-making.",
+      "options": []
+    },
+    {
+      "text": "Interpret financial and taxation information and data to provide appropriate advice for stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Use digital technology safely and securely in taxation activities to prepare financial and non-financial information that supports taxation reporting and returns. For example, HMRC self-assessment systems, taxation reports, and schedules.",
+      "options": []
+    },
+    {
+      "text": "Communicate reliable taxation information and technical advice to stakeholders, tailoring the channel and language to suit their needs.",
+      "options": []
+    },
+    {
+      "text": "Develop stakeholder relationships and maintain them to the benefit of the organisation.",
+      "options": []
+    },
+    {
+      "text": "Manage workloads and adhere to deadlines to ensure prioritisation and Key Performance Indicators are met, or flagged as a cause for concern.",
+      "options": []
+    },
+    {
+      "text": "Collaborate with technical and non-technical stakeholders and colleagues to achieve results as part of a team.",
+      "options": []
+    },
+    {
+      "text": "Take ownership of taxation projects to ensure delivery of quality outputs within agreed timelines.",
+      "options": []
+    },
+    {
+      "text": "Provide leadership to colleagues to support delivery of organisational objectives.",
+      "options": []
+    },
+    {
+      "text": "Undertake continuous development in line with professional body requirements to stay up to date with developments in taxation relevant to the specialism and role.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Financial and management accounting principles used in the planning, decision making, implementation and control of strategic taxation options.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Principles of risk assessment, risk management and approaches to selecting the best actions for progressing tax matters. Including identification of potential vulnerabilities that could lead to issues such as internal fraud or money laundering.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles of strategic tax planning, this may include sustainable decision making and change management.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Financial, taxation and business reporting to relevant stakeholders. This may include reports dealing with tax liabilities, tax planning, or compliance issues including how the tax specific issues fit within the wider client context.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Legislation, standards and principles that apply to taxation in line with the specialism, role and the operating environment. This may include accounting standards, taxation legislation, legal requirements, and organisational principles.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Approaches to research and information gathering including identification and selection of trusted sources and documentation.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Approaches to problem solving, analytical techniques and synthesis, including the use of digital tools.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Approaches to stakeholder identification and stakeholder management including the significance of external and internal stakeholders to organisations.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Approaches to communication, including use of clear language and the most appropriate media to communicate with different stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Emotional intelligence in communications with others, including respect for Equality, Diversity, Inclusion and vulnerability.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Digital technologies within a taxation environment.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Principles of data analytics and data visualisations within a taxation environment.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The principles of ethical and professional frameworks and their relevance for tax service delivery.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The ethical issues and obligations applying to the provision of tax services, including legal rules and regulations, organisational policies and the Chartered Institute of Taxation's (CIOT) Member Rules.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The principles of legal and regulatory liabilities with regards to clients to ensure compliance with all professional obligations, for example, the provision of ethical advice in the best interests of the client and Anti-Money Laundering obligations.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Legal requirements and ethical challenges relating to the use of technology in the tax sector, including risks to confidentiality of data, vulnerabilities to cyber threats and defensive measures.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The wider tax professional landscape including the role of a tax advisor; the requirement to be aware of changes in the political and legal landscape, tax technology, and tax practice; and the role of tax authorities and professional bodies.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Approaches to identifying how changes in the tax landscape might be implemented in practice.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Strategies for professional development to ensure ongoing competence and good practice, including identification of needs, reflection, evaluation, emotional intelligence, and recognition of emotions and vulnerabilities in others.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Prepare, analyse and interpret a stakeholder’s tax information for compliance and advisory purposes by establishing the stakeholder’s existing position, needs and expectations and identifying needs that they may not recognise, utilising specialist expertise as required.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identify tax risks and approaches to risk management and control in providing assurance to stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Set key strategic and operational objectives and measure performance against those objectives.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Interpret and apply appropriate legislation, standards and principles. This may include accounting standards, taxation legislation, legal requirements, ethical codes and internal principles.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Gather and evaluate information and data from a range of sources, considering multiple stakeholder perspectives and operational environments, in order to make clear and justifiable recommendations that support sustainable decision-making.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Undertake independent research in the areas of tax specialism using standard tax resources and use professional scepticism to identify and select the most appropriate source.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Collate research including, where appropriate, case law, legal procedure, legal changes and documentation in a thorough, pragmatic and organised manner, using the full range of available tools and digital technologies, including assessment of quality of research sources and apply it to the matter in hand, to produce research notes.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Test and challenge information and data by establishing what is relevant information, evaluating its validity, and identifying missing information to be provided by a stakeholder and ensure complete information and data.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Analyse, synthesise, and evaluate information in different ways to determine how to act on a stakeholder's instructions and identify any real or potential conflicts of interest.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Give clear and unambiguous tax advice to stakeholders including advice on the available options, the risks, the costs and the benefits of alternative courses of action, next steps and provide supporting evidence as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Present and make a reasoned choice between alternative solutions.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Make strategic and sustainable decisions based on tax and non-tax based analysis. Present balanced conclusions, with supporting evidence, which includes internal and external factors.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Take accurate instructions from colleagues and other stakeholders through use of interviewing skills, including effective listening.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Communicate in a clear, articulate and appropriate manner to clients and other professionals, including tax authorities. Adapt communication techniques and styles to suit different situations, individuals or teams.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Communicate clear, accurate and practical advice to stakeholders, including where stakeholder objectives may be unrealistic and respond appropriately to manage stakeholders' needs and engage others in the team or externally with the necessary specialist tax knowledge when appropriate.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Mitigate against conflict by managing underlying issues and mediate and manage conflict when it arises.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Negotiate outcomes on behalf of stakeholders to deliver the best possible outcome, taking steps to ensure agreement or compromise is reached which is clear, ethical and lawful.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Plan and deliver work, including projects, within a predetermined timeframe, within budget, and to a predefined standard, to deliver outcomes for stakeholders based on a ‘right first time’ approach.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Prioritise, plan and review progress and reschedule activities in line with changing priorities to meet changing stakeholder demands.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Manage own resource requirements and workflow, to objectives and budgets.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use digital technologies and techniques, undertaking data management in compliance with legislation and employer policies.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Use data analytics tools to visualise findings, make recommendations, and communicate them to stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply professional scepticism when undertaking taxation activities to inform and evaluate decision making, and in the context of providing accurate information to tax authorities.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Be alert to conditions which may indicate possible misstatement of information due to error or fraud, establish the facts sensitively and be aware of unconscious bias.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Contribute to the financial management of stakeholders, including budgets, work in progress, and, where appropriate, timely billing and collection and variance recognition.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Work collaboratively towards achieving stakeholder and organisational objectives.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Build and maintain trusted and sustainable relationships with internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Provide support to individuals and collaborate to achieve results as part of a team.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Support and advise colleagues on routine tax matters.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Contribute to a culture of continuous improvement including feedback mechanisms.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Using reflection and evaluation of own competence, recognise when the limit of technical competence and skills is reached and ask for support.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "With an enquiring mind, exercises professional scepticism when evaluating information.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Open minded and curious, seeks out information on external developments to enhance own performance and that of the organisation.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Demonstrates professional judgement, making informed decisions about appropriate courses of action.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Acts appropriately when faced with potential ethical issues. Demonstrates principled behaviour, follows rules, adheres to organisational and professional standards and manages risk. Recognises limitations of own abilities, refers technical work to others with the right expertise, admits mistakes and resists pressure to condone, ignore or act unethically.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrates effective leadership, acting as a role model and providing leadership, guidance and challenge where necessary to their business area. Takes responsibility for own actions and outcomes from own work.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Takes responsibility for personal professional development by seeking out opportunities that enhance knowledge, skills and experience.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Flexible and willing to adapt approaches to assist organisations and individuals to manage conflicting priorities as circumstances change.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Builds and maintains strong positive working relationships with stakeholders such as clients, colleagues, suppliers and regulators as appropriate. Actively engages in the wider business or practice and provides information that contributes to influencing decisions.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Applies a transparent and appropriate manner in dealings with tax authorities in relation to the tax affairs of stakeholders.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1459-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1459-v2-0?view=epa",
+  "updated": "2026-11-19"
+}

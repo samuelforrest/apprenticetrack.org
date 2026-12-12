@@ -1,0 +1,661 @@
+{
+  "reference": "ST1310",
+  "slug": "family-and-systemic-psychotherapist",
+  "title": "Family and systemic psychotherapist",
+  "level": 7,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Family and systemic psychotherapists help individuals, families, couples and wider networks to find ways to help each other when one or more members are struggling with mental health, relational and or behavioural difficulties. They may provide therapy for whole families, parts of families, individuals, couples, or other significant relationships.",
+  "summary": "This occupation is found in the NHS, adult, children and young people’s social care services, independent practices, private health and care facilities, charitable organisations, and educational institutions. Family and systemic psychotherapists may work with a specific population, for example, children and young people, adults of all ages, or people with learning disabilities. They may provide family and systemic psychotherapy in a particular work setting, such as mental health or social care.\n\nThe broad purpose of the occupation is to help individuals, families, couples and wider networks to find ways to help each other when one or more members are struggling with mental health, relational and or behavioural difficulties. Family and systemic psychotherapists may provide therapy for whole families, parts of families, individuals, couples, or other significant relationships. They will typically explore the beliefs, behaviours, and relationships within the family to facilitate and engage members to share understanding and views with each other. This can enable the various individuals to better understand the issues they are experiencing that are causing concern and explore ways forward that work for them.\n\nFamily and systemic psychotherapists draw on systemic approaches, theories and techniques with their clients and their networks to understand and address issues causing concern. This can help families to improve communication between members and with significant others outside of the family by making interactions more effective and productive. Improved communication can help individuals and families make important changes in the way they relate to each other and assist in resolving persistent patterns of conflict.\n\nTypically, family members are seen together for therapy sessions, but family and systemic psychotherapists may work with individuals, couples, or combinations of family members. This depends on who is available and what the presenting and emerging concerns are. Clients can be seen in mental health or social care consulting rooms and sometimes in their own homes. They can also be seen in formal family therapy clinics and in training contexts.\n\nThe clients that family and systemic psychotherapists engage may be experiencing high levels of distress. This may manifest in a range of ways such as depression, anxiety, acts of self-harm, high expressed emotion or eating disorders. Family and systemic psychotherapists will undertake a detailed initial assessment discussion with their clients focusing on complex, sensitive and personal information related to their mental health difficulties. This will also require the therapist to undertake and complete risk assessments, risk formulation and risk management for their clients. From this they will then be required to draw upon this complex assessment material to provide verbal and written systemic formulations that will support evidence-based interventions for the individual, couple, or family they are working with.\n\nIn their daily work, an employee in this occupation interacts with the wider team in the organisation within which they are embedded, along with external professionals and networks. This may include:\n\nmedical practitioners, psychiatrists, psychologists, paediatricians, nurses, occupational therapists, administration and other hospital staff\n\npsychotherapists: art psychotherapists, cognitive behavioural therapists, child psychotherapists, cognitive analytic psychotherapists\n\ncommunity and specialist social workers, such as fostering and adoption\n\nNHS and social care managers\n\nschools and college staff\n\nprobation service, police officers and youth offending services\n\npalliative care staff\n\nstaff in mental health charitable organisations\n\ncharities\n\nhousing benefit staff\n\nAn employee in this occupation will be responsible for:\n\nacting autonomously within agreed limits set by the protocols of their employing organisation and in negotiation with their supervisor\n\nimplementing a range of systemic interventions for individuals, families, couples, their wider networks and professional networks\n\nproviding formal written reports on their work as well as other keeping accurate records\n\nautonomous liaison with internal clinical colleagues and outside agencies\n\nco-constructing with each client a realistic and appropriate care plan within the resources of the employing organisation\n\nco-constructing with each client a systemic risk assessment, the accuracy and appropriateness of which will be regularly appraised, monitored, and updated over time\n\nparticipating in and contributing to multidisciplinary meetings, team meetings, child safeguarding case conferences, reviews, and network meetings\n\nadhering to and working with relevant clinical and ethical frameworks and codes of practice\n\nparticipating in and contributing to both managerial and clinical supervision\n\ncontributing to service evaluations\n\ncontributing to the organisation’s training agenda\n\ncontributing to leadership, providing feedback on systemic psychotherapy within the organisation\n\nparticipating in personal learning, identifying areas of personal strength and learning needs, seeking, and responding to support and feedback\n\nmaintaining up to date knowledge in their field of practice and taking part in continuing professional development",
+  "durationMonths": 24,
+  "maxFunding": 16000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Family and systemic psychotherapist",
+    "Family therapist",
+    "Systemic psychotherapist"
+  ],
+  "keywords": [
+    "psychotherapy",
+    "family",
+    "couples",
+    "mental health",
+    "social care"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Association for Family Therapy and Systemic Practice (AFT)",
+      "level": "professional training standards for accreditation at qualifying level in Systemic Psychotherapy"
+    },
+    {
+      "body": "United Kingdom Council for Psychotherapy (UKCP)",
+      "level": "full clinical membership as a qualified Systemic Psychotherapist and registration"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Be an ethically accountable and autonomous professional by placing service user needs at the centre of practice whilst adhering to professional standards, workplace routines, policies and protocols.",
+      "options": []
+    },
+    {
+      "text": "Undertake risk assessments, risk formulation and risk management to inform multi agency understandings, decision making and actions.",
+      "options": []
+    },
+    {
+      "text": "Undertake detailed and specialist systemic assessments.",
+      "options": []
+    },
+    {
+      "text": "Draw upon complex assessment material to provide verbal and written, evidence-based systemic hypotheses and collaborative formulations to agree the appropriate packages of therapeutic and or multi-agency care.",
+      "options": []
+    },
+    {
+      "text": "Plan a broad range of systemic interventions, taking into account child and adult development processes, the life cycle of families and personal and professional systems surrounding the individual.",
+      "options": []
+    },
+    {
+      "text": "Implement agreed therapeutic interventions, revising therapeutic plans as appropriate during the work, including utilising outcome measures and planning for endings.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain therapeutic relationships, working collaboratively within highly distressing, emotionally charged and challenging circumstances, whilst managing own, and other’s wellbeing.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain positive working relationships, promoting equality, diversity, inclusion, and Human Rights in one’s own working practices.",
+      "options": []
+    },
+    {
+      "text": "Participate in and contribute to regular clinical and management supervision to evaluate own systemic practice and implications of therapeutic interventions.",
+      "options": []
+    },
+    {
+      "text": "Undertake research relevant to own field of systemic practice.",
+      "options": []
+    },
+    {
+      "text": "Provide specialist systemic guidance, consultation and training to professional colleagues on the use of family therapy and systemic psychotherapy techniques.",
+      "options": []
+    },
+    {
+      "text": "Participate in and contribute to multidisciplinary and multi-agency meetings.",
+      "options": []
+    },
+    {
+      "text": "Create and maintain accurate records that adhere to professional and organisational codes of practice.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The Association of Family Therapists (AFT) and UK Council for Counselling and Psychotherapy (UKCP) codes of ethics and practice.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Statutory and legal frameworks that surround and inform practice contexts.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "National and local clinical governance guidelines and policies.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The principles of confidentiality, consent its limits, and the specific conditions when it is appropriate to breach confidentiality.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Models of risk assessment and the practice of ongoing risk management.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Policies and practices needed in relation to safeguarding children and vulnerable adults and the role of the systemic psychotherapist in relation to this.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Policies and processes for reporting and escalating risks, hazards or harms to self, the individuals, or others.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Theories and research that informs systemic assessment.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Current evidence based systemic models of assessment.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Systemic models for determining patterns of distress.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Societal factors that cause, maintain and exacerbate relational distress, physical and mental ill health.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Diverse family values, structures and close interpersonal relationships.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Information necessary to inform a systemic psychotherapeutic assessment.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Mental health problems, their presentations, interventions, and the ways in which they may affect relationships.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Models of human development and human relationships throughout the lifecycle of family and other relational systems.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Biopsychosocial approaches to distress and mental health problems.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Systemic model, theories and their limitations underpinning systemic psychotherapy and their applications to different situations and groups.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Systems and processes for making referrals to internal or external teams or agencies.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Systemic psychotherapeutic theories that enable change.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How different systemic psychotherapeutic models and techniques can be used to meet the needs of diverse communities, relationships and individuals’ life choices.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Techniques and interventions used in systemic psychotherapy.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "An approach to systemic psychotherapy that is a manualised evidenced based protocol.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "When to revise the therapeutic plan.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Outcomes measures and approaches that inform and evaluate practice.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The process of online systemic psychotherapy.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Factors that underpin a therapeutic alliance and engagement.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Models, approaches and actions to be followed for planned and unplanned therapeutic endings.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The therapeutic and emotional processes of ending systemic psychotherapeutic work for individuals, systems and therapists.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The use of self and consideration of power within the therapeutic relationship.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Anti-discriminatory and anti-oppressive practice.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The importance of partnership working with community groups and experts by experience in tackling racial, social and health inequalities.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The influence of health and social inequalities on individual and family wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Culturally sensitive practices.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Principles of systemic psychotherapy co-production.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Theoretically informed approaches to supervision both as a supervisee and as a supervisor.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Own role in developing an effective supervision relationship.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Principles of reflective and reflexive practice.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The process of personal development planning.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Differences between clinical and management supervision.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The limits of own personal expertise and skills.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Quantitative and qualitative research methodologies relevant to the situation and service context.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Critical evaluation techniques applied to evidence and practice based research findings.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "How research is conducted and implemented to inform effectiveness in systemic practice.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Legal, ethical, professional, financial and organisational policies and procedures that apply to clinical research activities.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "A range of research approaches that draw on specialist systemic tools to collect data to evaluate own practice as well as to enhance service delivery.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "How knowledge of evidence-based practice is applied by supporting others in planning audit, evaluation and research of their work.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Adult learning theories.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The range of tools and techniques that can be used to support learning, set goals and evaluate learning.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "The impact of engaging with others to enhance reflective and reflexive practice in a range of learning and service settings.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Principles of systemic leadership and how this can be applied to working in teams.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Principles, roles and responsibilities of multidisciplinary working and their effect on service delivery.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The use of self and consideration of power within the multidisciplinary or multi-agency team.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "Principles of handling clinical information and knowing how and when to share this information.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The importance of providing and maintaining clear, concise, timely and factual clinical records.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Act in accordance with the Association of Family Therapists (AFT) and UK Council for Counselling and Psychotherapy (UKCP) codes of ethics and practice.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Adopt a rights-based approach consistent with national and service standards.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Act in accordance with national and local clinical governance, standards and policies.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Communicate the range of options to enable choice, decision-making and informed consent.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Work collaboratively to manage the ongoing nature of risk.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Report and escalate concerns around risk, hazards, or harms to self, individuals and others.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Act within organisational and national safeguarding policies and procedures.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Work with individuals to understand safeguarding concerns and effectively communicate safeguarding processes in line with national safeguarding confidentiality and sharing information guidance.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Undertake a detailed and collaborative systemic psychotherapy assessment of the presenting concerns.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Use theories and research findings to inform assessment and formulation.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Collaboratively develop a systemic psychotherapy formulation.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Adapt assessments to fit the needs of individuals across the life span.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Communicate complex assessment material in both oral and written forms as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Recognise the limits of a systemic psychotherapy approach and make referrals to internal or external professionals based on need when required.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Co-create a context in which change becomes possible.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use outcome measures to inform the therapeutic plan.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Collaboratively agree the therapeutic plan.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Adapt the therapeutic plan to take account of emotional distress and mental health difficulties.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Adapt the therapeutic plan to take account of the needs of diverse communities, relationships and individuals life choices.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Deliver systemic psychotherapy.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Revise therapeutic plans as appropriate during the work.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply systemic psychotherapeutic interventions with flexibility and creativity, adapting them to meet the individuals needs.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Deliver systemic psychotherapy using a range of digital media.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Use outcomes measures and qualitative approaches and adjust the therapy accordingly.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Use outcome measures and qualitative approaches to assess the therapeutic alliance.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Develop and maintain effective therapeutic relationships even when there are different views and goals.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Communicate clinically sensitive information.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Act in a self and relationally reflexive manner in relation to others.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Attend to power and differences in respect to human identity, relationships, and experience.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Gauge and manage emotions within sessions, including own, so that vulnerable members are protected in situations of discomfort and tension and important issues which may be contentious, or distressing can be explored safely.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Manage planned and unplanned endings of the therapeutic relationship.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Promote anti-discriminatory practices.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Promote equality, diversity and inclusion in practice and organisations.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Promote social justice by acknowledging and responding to individuals experience of marginalisation.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Prepare and actively engage in systemic supervision and live supervised practice to sustain safe and effective practice.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Manage personal connections with the work and reflect on changes that could be made.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Actively participate in personal learning and identify areas of personal strength and learning needs, seeking and responding to support and feedback.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Identify and act on own well-being needs when faced with challenging, distressing, or abusive behaviour.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Recognise the limits of own personal expertise and skills and where required refer individuals to internal or external professionals based on the need.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Evaluate research evidence and outcomes to take an evidence-based approach to systemic practice.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Engage in research activity applying quantitative and qualitative methods within the context of own practice.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Evaluate and audit systemic practice through conducting service evaluations to inform change.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Disseminate clinically relevant research and service evaluation findings to individuals and or groups.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Form and maintain the leadership-follower relationship in ways that are mutually enhancing.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Provide a systemic psychotherapeutic perspective to colleagues.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Work collaboratively to identify and meet the learning and development needs of professional colleagues.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Provide constructive feedback to challenge and overcome barriers to implementation of best systemic psychotherapeutic practice to others.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Present systemic psychotherapeutic principles and techniques to individuals and or groups.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Develop and sustain collaborative relationships with colleagues from a range of disciplines and backgrounds surrounding the individual.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Act in a self and relationally reflexive manner in relation to professional self.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Produce and maintain clear, legible and contemporaneous records regarding direct and indirect contacts adhering to organisational, professional and ethical standards.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Use clinical record systems in accordance with national and local governance requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Inclusive and culturally sensitive.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Value lived experiences and partnership working.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Treat individuals with dignity, empathy and compassion.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Trustworthy, honest and act with integrity.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Open and transparent putting best interests of the individual first.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Committed to supporting individuals to become empowered.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1310-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1310-v1-1?view=epa",
+  "updated": "2026-09-03"
+}

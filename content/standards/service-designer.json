@@ -1,0 +1,351 @@
+{
+  "reference": "ST0894",
+  "slug": "service-designer",
+  "title": "Service designer",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "Improve or redesign services currently offered and develop or design new service propositions to meet the needs of the user as well as the business and other stakeholders.",
+  "summary": "This occupation is found in the private, public and third sector, local, national, and multinational organisations and employers. Relevant sectors include the health sector, finance sector, business and professional services, retail sector, technology sector, government, public sector, and the charity sector. There has been a growing demand for service design skills to be embedded within culture and governance structures to support future ways of working.\n\nThe broad purpose of the occupation is to improve/redesign services currently offered or develop/design new service propositions to meet the needs of the user as well as the business and other stakeholders. Service designers take a user-centred, collaborative and exploratory approach to design the new service, iterating toward implementation. \n\nThey work collaboratively with service/product owners and multidisciplinary teams; to (re)design services: \n- from end to end (the start of a process to the very end step they take), \n- from front to back (both user-facing and back office to create a seamless service) and \n- cross-channel (to seamlessly and often interchangeably deliver the service through the various available platforms, which sometimes - but not always - include digital touch points). \n\nIn short, the purpose of a services designer is to (re)design services collaboratively and iteratively, taking a user-centred approach.\n\nIn their daily work, an employee in this occupation interacts with a wide range of internal stakeholders, from front-line staff to service managers, senior leaders to heads of the organisation. If involved in the research, they also interact with a range of external stakeholders, which may include members of the public and individuals working in other organisations. They may, in large organisations, report to programme boards and to shareholders in private sector organisations. They often work in collaboration with multidisciplinary teams (through formal or informal arrangement) which may include marketing, finance, communications, logistics, project management, HR, digital (developers, systems/solutions architects) and user research. \n\nService Designers enable services to be (re)designed in a user/customer-centred way and therefore the most important stakeholder is the end user/service beneficiary.\n\nAn employee in this occupation will be responsible for guiding and facilitating the (re)design of a service, product, or solution; ensuring the work is user-centred. Increasingly, service designers design with the environment as a key stakeholder, creating services that serve the triple bottom line (profit, people, planet).\n\nService Designers are responsible for guiding, leading, facilitating and educating those involved in the (re)design, providing adequate challenge to ensure that they are responding to the right problem statement, that the scope of the work is appropriately sized and the limitations (i.e. with technology or the outcome an organisation wants to achieve) are understood to ensure anything (re)designed is viable.\n\nThey are responsible for selecting the most useful methodologies, tools, and techniques for use in the service design and continually work between a macro and micro view, ensuring the work has pace/is progressing and that the strategic view is not lost within the work.\n\nService Designers are expected to understand and contribute to budgets and return on investment considerations. In larger organisations, they may have management oversight of their own budgets.",
+  "durationMonths": 24,
+  "maxFunding": 15000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Experience designer",
+    "Human-centred designer",
+    "Service designer"
+  ],
+  "keywords": [
+    "service designer",
+    "ux",
+    "digital",
+    "management",
+    "users",
+    "design",
+    "IT"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Question and challenge the design brief in order to lead, influence and guide stakeholders to determine the scope of the service design work, both strategically and operationally.",
+      "options": []
+    },
+    {
+      "text": "Define and conduct research activities including primary/secondary research using both qualitative and quantitative data to fully understand users and their needs as well as the context of a service.",
+      "options": []
+    },
+    {
+      "text": "Synthesise research to build themes and clusters, find insights, and discover opportunity areas for improving the experience of the user.",
+      "options": []
+    },
+    {
+      "text": "Analyse, interpret and communicate complex information or data sets from the research to build a case and direction for change.",
+      "options": []
+    },
+    {
+      "text": "Develop multiple potential solutions to the design brief using ideation tools and techniques",
+      "options": []
+    },
+    {
+      "text": "Prototype, test with users and analyse potential solutions, making continuous improvements to designs and selecting ideas that best deliver the desired impact on a user’s experience of a service and the environmental and economic needs of the organisation.",
+      "options": []
+    },
+    {
+      "text": "Direct the transition from prototype into pilot projects through working with the service areas who will take this forward and lead on-going evaluation, including creating clear success metrics for the improved service.",
+      "options": []
+    },
+    {
+      "text": "Lead the design of services through engaging with and influencing stakeholders, colleagues, and service users.",
+      "options": []
+    },
+    {
+      "text": "Develop others with the skills needed to contribute to the work through coaching, mentoring, shadowing, working collaboratively or delivering training.",
+      "options": []
+    },
+    {
+      "text": "Manage time frames and guide budget decisions, working within organisational project management processes, and manage risks in order to meet business needs.",
+      "options": []
+    },
+    {
+      "text": "Manage and lead ongoing change and identify individuals and groups who are able to make a case for a service design approach for future change requirements.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The theory and history of the discipline of service design, including definitions and principles, the different perspectives, approaches, or schools of thought.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How and when service design practices can be used to design and improve services.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Other business areas and professions involved in the design of services such as research, UX, technology, policy, and delivery.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The use of creative processes involved in design such as user-centred design approaches and design thinking methods.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to mapping a service and when to use them.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Methodologies for user research and data collection to understand user needs, pain points, opportunities and areas that should be prioritised.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Ideation tools and techniques to developing potential solutions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Methodologies to evaluate prototypes and ideas.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Continued improvement of a service, using iterative and agile approaches.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Methods and tools for working collaboratively with groups, teams, and individuals.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Project management and agile principles and methods.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Approaches to change management.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Tools and techniques for prioritisation.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Techniques for measuring cost, value, risk, and impact of decisions",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Use of current and emerging technologies to inform the design of services.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Principles of design and research ethics for service design.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Equity, justice, diversity, and inclusion and how they impact on outcomes for people and organisations.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Relevant regulatory and legislative requirements such as data protection, GDPR, confidentiality, for the handling and processing of data and its application during a project.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "How a service designer can contribute to a service becoming more environmentally sustainable.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How to support the continuous development requirements and training and learning needs of people they work with.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Organisation structures; business modelling; global and horizon scanning perspectives; governance and accountability; technological and policy implications.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Champion and advocate the benefits of service design and user centred solutions.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Interpret, analyse, and challenge a design brief.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Systematically analyse and apply problem-solving techniques to complex service design challenges.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use service design methods to design new propositions, products, and services, and improve existing ones.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Co-design, workshop, and facilitation of service design activities with stakeholders and users.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Map the current and future states of a service journey collating information from multiple sources to form a single view of the service.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Select, formulate and apply qualitative and quantitative user research methods and approaches.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Analyse and evaluate findings from qualitative and quantitative research methods to understand and prioritise user needs.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Evaluate arguments, assumptions, abstract concepts, and data to make judgements, and develop questions to achieve a solution to a problem.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Select and use ideation methods to generate multiple solutions to complex problems.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Prioritise potential solutions to select which to take forward to further development.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Prototype concepts and solutions from low to high degrees of fidelity.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Evaluate prototype solutions, selecting the most appropriate methodology.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Select, formulate and apply a range of user testing methods to ensure any service changes create the desired impact.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply user-centred design processes to iteratively develop concepts and solutions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Evaluate solutions in place to continually improve the service for users and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Critically analyse, interpret and evaluate complex information and concepts.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Communicate complex information, concepts and ideas adapting for different audiences.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Influence, negotiate and challenge stakeholders in the delivery and decision-making process.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Considers multiple viewpoints including those of the internal stakeholders, service users and service providers.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Work with multidisciplinary teams.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Work ethically and sustainably, to ensure research and design activities are carried out to the highest practice in ethical standards.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Manage project to timescales and budget requirements.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Identify and apply emerging industry developments to continuously improve service design practice.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Provide support, specialist advice, and guidance.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Identify the training requirements for their teams and stakeholders.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Role models ethical behaviour and practices.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Considers the “big” picture and the detail together.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Works flexibly and adapts to circumstances.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Seeks learning opportunities and continuous professional development.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Takes responsibility, shows initiative, and is organised.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Championing the user and putting them at the centre of the design process",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0894-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0894-v1-0?view=epa",
+  "updated": "2023-03-28"
+}

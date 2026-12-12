@@ -1,0 +1,377 @@
+{
+  "reference": "ST1311",
+  "slug": "licensed-conveyancer-or-licensed-probate-practitioner",
+  "title": "Licensed conveyancer or licensed probate practitioner",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Deliver legal services within conveyancing or probate as an Authorised Person under the regulation of the Council for Licensed Conveyancers",
+  "summary": "This occupation is found in all legal firms that deliver conveyancing, and, or probate legal services and advice. Licensed Conveyancer and Probate Practitioners work in a variety of legal teams and settings. They deal with a broad range of professional organisations or persons. These can include accountants, banks, local authorities, tax authorities, trusts, charities and property professionals.\n\nLicensed Conveyancers and Licensed Probate Practitioners work as principal fee earners. They have a significant level of autonomy and are responsible for compliance with Regulatory Arrangements and Lender requirements. Digital skills are increasingly important as is a due regard for the security and sensitivity of customer data. Licensed Conveyancers and Licensed Probate Practitioners need to understand their customers’ needs so that they can give the most appropriate service in the customer's best interests and in accordance with professional and ethical demands. They will handle customer monies and work closely with regulatory requirements to ensure that they provide an ethical service.\n\nLicensed Conveyancers are qualified, professional property lawyers who specialise in the legal aspects surrounding buying and selling property in England and Wales. Licensed Conveyancers are also Commissioners for Oaths. This means they have legal authority to administer and witness official documents such as affidavits to swear that a statement is the truth. A Licensed Conveyancer will ensure that all documentation, contracts and financial arrangements associated with buying or selling a property or piece of land are in order. They understand that each property transaction is unique and work closely with clients. Licensed Conveyancers work with clients who are the buyers and sellers of property and often also a lending institution. The role is varied as no two property transactions are the same. The Licensed Conveyancer helps clients often at a stressful time so they must be able to demonstrate empathy and understanding. Licensed Conveyancers can work anywhere that deals with the transfer of a title to property or land in a legal department headed by a qualified person. The scope of employment is not limited to a law firm. Licensed Conveyancers can work in housing associations, local authorities, banks and building societies to property development companies and even railways and airports.\n\nLicensed Probate Practitioners are qualified, professional probate lawyers. They specialise in the legal aspects surrounding inheritance and the administration of Wills and estates in England and Wales. Licensed Probate Practitioners are experts in the legal documentation and processes for dealing with the affairs of a deceased person (“estate”). They advise and draft Wills and Lasting Powers of Attorney. They liaise with the deceased’s representatives to administer the estate in accordance with their Will. When the deceased has not left a Will, they work under the Intestacy provisions. Licensed Probate Practitioners are also Commissioners for Oaths. This means they have legal authority to administer and witness official documents, such as, affidavits to swear that a statement is the truth. Licensed Probate Practitioners work in a variety of legal settings recognised in the private client industry, including Licensed Conveyancing or Solicitors’ practices. The role is varied as no two estates are the same. The Licensed Probate Practitioner helps clients often at an emotional time and so must be able to demonstrate empathy and understanding. They must be vigilant to the needs and risks posed to vulnerable clients such as the elderly to ensure that their interests are protected.\n\nAn employee in this occupation will be responsible for work managing and guiding junior staff such as conveyancing technicians and probate technicians.\n\nThe Licensed Conveyancing and Licensed Probate Practitioner Apprenticeship is one of several equivalent ways to qualify as a Licensed Conveyancer or Probate Practitioner and become an Authorised Person.",
+  "durationMonths": 56,
+  "maxFunding": 18000,
+  "assessmentMonths": 3,
+  "jobTitles": [
+    "Licensed conveyancer",
+    "Licensed probate practitioner"
+  ],
+  "keywords": [
+    "legal services",
+    "licensed conveyancer",
+    "Licensed Probate Practitioner",
+    "law",
+    "conveyancing"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Council for Licensed Conveyancers and Probate Professionals",
+      "level": "Licensed Conveyancer"
+    },
+    {
+      "body": "Council for Licensed Conveyancers and Probate Professionals",
+      "level": "Licensed Probate Practitioner"
+    }
+  ],
+  "regulatedBody": "Council for Licensed Conveyancers",
+  "options": [
+    "Licensed Conveyancer",
+    "Licensed Probate Practitioner"
+  ],
+  "duties": [
+    {
+      "text": "Provide ethical legal services ensuring high standards of client care ensuring they are acting in the best interests of the client.",
+      "options": []
+    },
+    {
+      "text": "Work closely with third party stakeholders and other professionals to understand their technical legal requirements and provide excellent client service, for example property managing agents, probate lawyers, mortgage brokers, or land registry.",
+      "options": []
+    },
+    {
+      "text": "Undertake legal research to understand technical legal requirements and provide excellent customer service.",
+      "options": []
+    },
+    {
+      "text": "Undertake professional case review of self and others to identify risks and recommend areas for improvement, remedial actions, paths to progression, and escalation.",
+      "options": []
+    },
+    {
+      "text": "Engage in identifying the limits of their personal professional experience and competence, and escalate instructions that are beyond their scope of expertise.",
+      "options": []
+    },
+    {
+      "text": "Manage client and organisation data securely and confidentially in compliance with legislation.",
+      "options": []
+    },
+    {
+      "text": "Conduct all transactions with awareness of fraud, including taking a defensive approach towards cybercrime.",
+      "options": []
+    },
+    {
+      "text": "Risk assess the impact of transactions on clients and other stakeholders to ensure compliance with legislation and professional standards, including recommendations for the mitigation of risks.",
+      "options": []
+    },
+    {
+      "text": "Ensure all transactions are undertaken in compliance with Anti-Money Laundering regulations.",
+      "options": []
+    },
+    {
+      "text": "Undertake Know Your Client activity comprehensively and with due diligence to ensure that the appropriate legal services are provided.",
+      "options": []
+    },
+    {
+      "text": "Lead case progression activity to ensure caseloads move with timeliness and with a view to commerciality.",
+      "options": []
+    },
+    {
+      "text": "Work closely with clients and third parties, providing excellent client service.",
+      "options": []
+    },
+    {
+      "text": "Manage their personal and professional continuous development.",
+      "options": []
+    },
+    {
+      "text": "Provide conveyancing legal advice in connection with sale and purchase, re-mortgage, or transfers of equity of residential property.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Work closely with lending institutions to understand their requirements and provide excellent client service.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Manage a case load of property and land transactions to demanding timescales, including a range of types of property, and land transactions such as freehold, re-mortgages, and transfers of equity.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Provide advice and drafting of Wills and Lasting Powers of Attorney to clients.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Provide advice to clients during probate activities and the administration of estates.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Manage a case load of drafting of Wills, Lasting Powers of Attorney, and probate activities to appropriate timescales and quality standards.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Principles of legal and regulatory liabilities with regard to the client or clients, and organisation, to ensure compliance with all professional obligations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Requirements for acting in the best interest of the client to protect clients and limit liability for negligence, such as identifying and acting for vulnerable clients.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles of Anti-Money Laundering regulations in relation to legal transactions, including personal and professional liability.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Principles of managing client accounts.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to communication with different stakeholders, and how to translate complex concepts into plain English to provide clarification and explanation of standard Legal terms.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Approaches to client engagement and conducting Know Your Client activities to establish needs and risks.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Principles of digital tools and software, such as case management systems, databases, and online drafting software.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Fundamentals of the legal requirements relating to the use of data, including risks to data confidentiality posed by, and arising from, clients’ actions.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Fundamentals of cybersecurity vulnerabilities in an organisation, and steps that can be taken to mitigate those risks.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The impact of diversity and inclusion on client service delivery.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The activities of the occupation which contribute to their ‘professional carbon footprint’, and steps that can be taken to reduce it.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Principles of Law applicable to conveyancing in respect of residential property and land.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K13",
+      "text": "Principles of regulatory arrangements for personal compliance with requirements as a licensed conveyancer.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K14",
+      "text": "The impact of climate change on the legal landscape, such as the Green Deal, electric vehicle charge points, green buildings, EPC certification, planning implications, and emerging green technologies and regulations.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K15",
+      "text": "Fundamentals of tax implications for conveyancing.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K16",
+      "text": "Principles of regulatory arrangements for personal compliance with requirements as a licensed probate practitioner.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K17",
+      "text": "Principles of law applicable to Will drafting, Lasting Powers of Attorney, and probate activities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "Fundamentals of tax implications for probate activities.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Manage caseload to prioritise client service and working in the clients’ best interests.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Manage relationships with other lawyers and professional third parties using the most effective channels to progress caseloads.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Manage clients and their expectations using the most effective channels to ensure clarity of understanding and facilitate clients in making informed choices.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Handle points of contact with clients and key milestones in an organised and controlled way to lead the client experience.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use the principles of law and translate using plain English to provide clarification and explanation of the legal process and standard legal terms.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Organise and manage workflow, such as legal files, case management, and accounting systems, to progress work within service level expectations.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Protect interests of clients to ensure they receive an honest and lawful service.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Manage risk in relation to legal and regulatory liabilities with regard to the client and the organisation, in order to satisfactorily discharge all professional obligations and limit exposure to complaints and reputational harm to the organisation.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Manage legal processes, adhering to professional, supervisory and regulatory Codes of Conduct.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Deliver a cost‑effective service by analysing the financial costs and fees generated by activities to inform good decision‑making through price transparency. For example, operating within the organisation’s cost model, or identifying when fees have exceeded the initial quote and taking mitigating action.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply fraud protection measures and cyber security procedures in relation to transactions.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Undertake Know Your Client activities to ensure a clear picture of needs and risks throughout legal transactions.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Provide legal services in connection with sale and purchase and or re-mortgage or transfers of equity of residential property, including advice and guidance to clients relevant to conveyancing.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S14",
+      "text": "Assess legal, regulatory and commercial risk related to sale and purchase, re-mortgage, or transfers of equity of residential property.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S15",
+      "text": "Review and interpret legal documents related to sale and purchase, re-mortgage, or transfers of equity of residential property, including land registry file documents, statutory declarations, and completing documents as required.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S16",
+      "text": "Provide legal services in connection with disposal of an estate, including advice and guidance to clients relevant to wills and probate.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S17",
+      "text": "Assess legal, regulatory, and commercial risk related to disposal of estate.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S18",
+      "text": "Review and interpret legal documents related to disposal of estate, including completing documentation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S19",
+      "text": "Draft legal documents related to probate transactions, such as Wills and Lasting Powers of Attorney.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Accountable for a caseload of fee‑generating work and the costs incurred in delivering organisational outputs.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Provides a timely, efficient, and legally correct service to generate a positive client experience. Manages professional relationships and resolves conveyancing or probate issues impartially and comprehensively, taking advice where needed.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Generates solutions to conveyancing or probate problems, considering a range of options and identifying when to escalate problems that fall outside their remit.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Takes an analytical approach to risk in legal transactions, ensuring that the client and organisation are protected from financial crimes and cybercrime.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Adheres to professional codes of conduct in legal activities and relationships with others.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1311-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1311-v2-0?view=epa",
+  "updated": "2026-08-04"
+}

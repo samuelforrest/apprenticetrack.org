@@ -1,0 +1,684 @@
+{
+  "reference": "ST0781",
+  "slug": "registered-nurse-degree-nmc-2018",
+  "title": "Registered nurse degree (NMC 2018)",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Giving care, advice and support to sick, injured or disabled people.",
+  "summary": "This occupation is found in every sector. Registered nurses work in the public, independent and voluntary sector. Registered nurses are a statutorily regulated profession and the standards for proficiency are set by the Nursing and Midwifery Council (NMC) and successful completion of this apprenticeship will meet the education requirements to see registration with the NMC. This standard covers the NMC Standards for Proficiency and Annexes A & B for registered nurses and covers the four fields of practice that are adult, mental health, learning disability and child. \n\nThe broad purpose of the occupation is to play a vital role in providing, leading, coordinating and evaluating care that is compassionate, evidence based, and person centred. They are accountable for their own actions and those who they delegate to and must be able to work autonomously, or as an equal partner with a range of other professionals. They provide nursing care for people across the whole lifespan who could have complex and concurrent mental, physical, cognitive and behavioural care needs and for people at the end of their life.\n\nRegistered nurses make an important contribution to the promotion of health, health protection and the prevention of ill health. They do this by empowering people, communities and populations to exercise choice, take control of their own health decisions and behaviours and by supporting people to manage their own care where possible.\n\nIn their daily work, an employee in this occupation interacts with a variety of service users, families and carers, and with an extensive range of health and care professionals and other agencies including social services, police, probation, prisons, housing, education, language interpreters and third sector agencies. They will also work with, support and facilitate the learning of a range of learners from across health and care professions. They might be working in a hospital, someone’s home, the community, social care or public health and may work various shift patterns which enable care to be provided 24 hours per day, seven days per week, 365 days of the year. Registered nurses are a key part of the multi-disciplinary teams that meet the integrated health and care needs of patients and service users. \n\nAn employee in this occupation will be responsible for providing leadership in the delivery of care for people of all ages and from different backgrounds, cultures and beliefs. They must be able to care for people in their own home, in the community or hospital or in any health care settings where their needs are supported and managed. All registered nurses work as part of a team but on a day to day basis may be working alone when seeing people in their own homes or in the community. They work in the context of continual change, challenging environments, different models of care delivery, an older and more diverse population, innovation and rapidly evolving technologies. Increasing integration of health and social care services will require registered nurses to negotiate boundaries and play a proactive role in multi-disciplinary teams. The confidence and ability to think critically, apply knowledge and skills and provide expert, evidence based, direct nursing care therefore lies at the centre of all registered nursing practice. In order to respond to the impact and demands of professional nursing practice, they must be emotionally intelligent and resilient individuals, able to manage their own personal health and wellbeing, and know when and how to access support.\n\nRegistered nurses may have responsibility for delegating work to other members of the nursing team and take accountability for the delegated activity.",
+  "durationMonths": 48,
+  "maxFunding": 26000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Registered nurse (adult)",
+    "Registered nurse (child)",
+    "Registered nurse (learning disability)",
+    "Registered nurse (mental health)"
+  ],
+  "keywords": [
+    "nurse",
+    "care",
+    "advice",
+    "support",
+    "sick",
+    "injured",
+    "disabled",
+    "nursing"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Nursing and Midwifery Council / Minimum Level 6",
+      "level": "6"
+    }
+  ],
+  "regulatedBody": "Nursing and Midwifery Council (NMC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Be an accountable professional acting in the best interests of people, putting them first and providing nursing care that is person-centred, safe and compassionate.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, act as a role models for others and be accountable for their own actions.",
+      "options": []
+    },
+    {
+      "text": "Promote health and prevent ill-health to improve and maintain the mental, physical and behavioural health and well-being of people, families, communities and populations.",
+      "options": []
+    },
+    {
+      "text": "Assess individuals nursing care needs and plan care using information obtained during assessments to identify the priorities and requirements for person-centred and evidence-based nursing interventions and support.",
+      "options": []
+    },
+    {
+      "text": "Provide and evaluate nursing care to individuals and groups taking the lead in providing evidence based, compassionate and safe nursing interventions.",
+      "options": []
+    },
+    {
+      "text": "Improve safety of care by assessing risks to safety or experience and take appropriate action to manage those, putting the best interests, needs and preferences of people first.",
+      "options": []
+    },
+    {
+      "text": "Improve quality of care by making a key contribution to the continuous monitoring and quality improvement of care and treatment in order to enhance health outcomes and people’s experience of nursing and related care.",
+      "options": []
+    },
+    {
+      "text": "Provide professional leadership in the coordination and management of complex nursing and integrated care needs of people at any stage of their lives, across a range of organisations and settings.",
+      "options": []
+    },
+    {
+      "text": "Lead nursing care, taking responsibility for managing nursing care and accountability for the appropriate delegation and supervision of care provided by others in the team including lay carers.",
+      "options": []
+    },
+    {
+      "text": "Work in teams, collaborating and communicating effectively with a range of colleagues.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Understand the code: Professional standards of practice and behaviour for nurses and midwives and how to fulfil all registration requirements.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understand the demands of professional practice and demonstrate how to recognise signs of vulnerability in themselves or their colleagues and the action required to minimise risks to health.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understand the professional responsibility to adopt a healthy lifestyle to maintain the level of personal fitness and wellbeing required to meet people’s needs for mental and physical care.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understand research methods, ethics and governance in order to critically analyse, safely use, share and apply research findings to promote and inform best nursing practice.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understand the need to base all decisions regarding care and interventions on people’s needs and preferences, recognising and addressing any personal and external factors that may unduly influence their decisions.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Understand and apply relevant legal, regulatory and governance requirements, policies, and ethical frameworks, including any mandatory reporting duties, to all areas of practice, differentiating where appropriate between the devolved legislatures of the United Kingdom.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understand the principles of courage, transparency and the professional duty of candour.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understand how discriminatory behaviour is exhibited.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand the aims and principles of health promotion, protection and improvement and the prevention of ill health when engaging with people.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understand epidemiology, demography, genomics and the wider determinants of health, illness and wellbeing and apply this to an understanding of global patterns of health and wellbeing outcomes.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understand the factors that may lead to inequalities in health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understand the importance of early years and childhood experiences and the possible impact on life choices, mental, physical and behavioural health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understand the contribution of social influences, health literacy, individual circumstances, behaviours and lifestyle choices to mental, physical and behavioural health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Apply knowledge of human development from conception to death when undertaking full and accurate person-centred nursing assessments and developing appropriate care plans.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Apply knowledge of body systems and homeostasis, human anatomy and physiology, biology, genomics, pharmacology and social and behavioural sciences when undertaking full and accurate person-centred nursing assessments and developing appropriate care plans.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Apply knowledge of all commonly encountered mental, physical, behavioural and cognitive health conditions, medication usage and treatments when undertaking full and accurate assessments of nursing care needs and when developing, prioritising and reviewing person centred care plan.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Understand and apply a person-centred approach to nursing care, demonstrating shared assessment, planning, decision making and goal setting when working with people, their families, communities and populations of all ages.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understand and apply the principles and processes for making reasonable adjustments.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Understand and apply the relevant laws about mental capacity for the country in which you are practising when making decisions in relation to people who do not have capacity.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Understand co-morbidities and the demands of meeting people’s complex nursing and social care needs when prioritising care plans.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Know when and how to refer people safely to other professionals or services for clinical intervention or support.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understand what is important to people and how to use this knowledge to ensure their needs for safety, dignity, privacy, comfort and sleep can be met, acting as a role model for others in providing evidence based person-centred care.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Know and understand how to support people with commonly encountered mental health, behavioural, cognitive and learning challenges, and act as a role model for others in providing high quality nursing interventions to meet people’s needs.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Know and understand how to support people with commonly encountered physical health conditions, their medication usage and treatments, and act as a role model for others in providing high quality nursing interventions when meeting people’s needs.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Know how to act as a role model for others in providing evidence-based nursing care to meet people’s needs related to nutrition, hydration and bladder and bowel health.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Know how to act as a role model for others in providing evidence-based, person-centred nursing care to meet people’s needs related to mobility, hygiene, oral care, wound care and skin integrity.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Know how to identify and initiate appropriate interventions to support people with commonly encountered symptoms including anxiety, confusion, discomfort and pain.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Understand what is important to people and their families when providing evidence-based person-centred nursing care at end of life including the care of people who are dying, families, the deceased and the bereaved.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Know the signs of deterioration or distress in mental, physical, cognitive and behavioural health and use this knowledge to make sound clinical decisions.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Understand how to initiate and evaluate appropriate interventions to support people who show signs of self-harm and/or suicidal ideation.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Understand the principles of safe and effective administration and optimisation of medicines in accordance with local and national policies and demonstrate proficiency and accuracy when calculating dosages of prescribed medicines.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Understand the principles of pharmacology and recognise the effects of medicines, allergies, drug sensitivities, side effects, contraindications, incompatibilities, adverse reactions, prescribing errors and the impact of polypharmacy and over the counter medication usage.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Know and understand how prescriptions can be generated, the role of generic, unlicensed, and off-label prescribing and an understanding of the potential risks associated with these approaches to prescribing.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Apply knowledge of pharmacology to the care of people, demonstrating the ability to progress to a prescribing qualification following registration.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Understand the principles of health and safety legislation and regulations.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Understand the relationship between safe staffing levels, appropriate skill mix, safety and quality of care.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Understand how to identify, report and critically reflect on near misses, critical incidents, major incidents and serious adverse events in order to learn from them and influence their future practice.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Understand the differences between risk aversion and risk management and how to avoid compromising quality of care and health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Understand and accept the need to accept and manage uncertainty, and demonstrate an understanding of strategies that develop resilience in self and others.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Understand the role of registered nurses and other health and care professionals at different levels of experience and seniority when managing and prioritising actions and care in the event of a major incident.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Understand the principles of quality improvement methodologies.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Understand how the quality and effectiveness of nursing care can be evaluated in practice, work with people, their families, carers and colleagues to develop effective improvement strategies for quality and safety.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Understand the principles of partnership, collaboration and interagency working across all relevant sectors.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Understand health legislation and current health and social care policies, and the mechanisms involved in influencing policy development and change, differentiating where appropriate between the devolved legislatures of the United Kingdom.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Understand the principles of health economics and their relevance to resource allocation in health and social care organisations and other agencies.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Understand how current health policy and future policy changes for nursing and other professions and understand the impact of policy changes on the delivery and coordination of care.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Understand and recognise the need to respond to the challenges of providing safe, effective and person-centred nursing care for people who have co-morbidities and complex care needs.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Understand the complexities of providing mental, cognitive, behavioural and physical care services across a wide range of integrated care settings.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Understand how to monitor and evaluate the quality of people’s experience of complex care.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Understand the principles and processes involved in supporting people and families with a range of care needs to maintain optimal independence and avoid unnecessary interventions and disruptions to their lives.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Understand the principles and processes involved in planning and facilitating the safe discharge and transition of people between caseloads, settings and services.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Understand the processes involved in developing a basic business case for additional care funding by applying knowledge of finance, resources and safe staffing levels.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "Understand the importance of exercising political awareness throughout their career, to maximise the influence and effect of registered nursing on quality of care, patient safety and cost effectiveness.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "Understand the principles of effective leadership, management, group and organisational dynamics and culture and apply these to team working and decision-making.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "Understand the principles and application of processes for performance management and how these apply to the nursing team.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "Understand the roles, responsibilities and scope of practice of all members of the nursing and interdisciplinary team and how to make best use of the contributions of others involved in providing care.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "Understand and apply the principles of human factors, environmental factors and strength-based approaches when working in teams.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "Understand the mechanisms that can be used to influence organisational change and public policy, demonstrating the development of political awareness and skills.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Act in accordance with the code: Professional standards of practice and behaviour for nurses and midwives, and fulfil all registration requirements.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Think critically when applying evidence and drawing on experience to make evidence informed decisions in all situations.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use resilience and emotional intelligence and is capable of explaining the rationale that influences judgments and decisions in routine, complex and challenging situations.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Take responsibility for continuous self-reflection, seeking and responding to support and feedback to develop their professional knowledge and skills.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Safely demonstrate evidence-based practice in all skills and procedures required for entry to the register.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Acts as an ambassador, upholding the reputation of their profession and promoting public confidence in nursing, health and care services.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Communicate effectively using a range of skills and strategies with colleagues and people at all stages of life and with a range of mental, physical, cognitive and behavioural health challenges.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Support people at all stages of life who are emotionally or physically vulnerable.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop, manage and maintain appropriate relationships with people, their families, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Provide and promote non-discriminatory, person centred and sensitive care at all times, reflecting on people’s values and beliefs, diverse backgrounds, cultural characteristics, language requirements, needs and preferences, taking account of any need for adjustments.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Report any situations, behaviours or errors that could result in poor care outcomes.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Identify and challenge discriminatory behaviour.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Contribute effectively and proactively in an interdisciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Apply the principles of health promotion, protection and improvement and the prevention of ill health when engaging with people.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use all appropriate opportunities, making reasonable adjustments when required, to discuss the impact of smoking, substance and alcohol use, sexual behaviours, diet and exercise on mental, physical and behavioural health and wellbeing, in the context of people’s individual circumstances.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Promote and improve mental, physical, behavioural and other health related outcomes by understanding and explaining the principles, practice and evidence-base for health screening programmes.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use up to date approaches to behaviour change to enable people to use their strengths and expertise and make informed choices when managing their own health and making lifestyle adjustments.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use appropriate communication skills and strength based approaches to support and enable people to make informed choices about their care to manage health challenges in order to have satisfying and fulfilling lives within the limitations caused by reduced capability, ill health and disability.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Provide information in accessible ways to help people understand and make decisions about their health, life choices, illness and care.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Promote health and prevent ill health by understanding and explaining to people the principles of pathogenesis, immunology and the evidence-base for immunisation, vaccination and herd immunity.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Protect health through understanding and applying the principles of infection prevention and control, including communicable disease surveillance and antimicrobial stewardship and resistance.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Accurately process all information gathered during the assessment process to identify needs for individualised nursing care and develop person-centred evidence-based plans for nursing interventions with agreed goals.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Effectively assess a person’s capacity to make decisions about their own care and to give or withhold consent.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Recognise and assess people at risk of harm and the situations that may put them at risk, ensuring prompt action is taken to safeguard those who are vulnerable.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Demonstrate the skills and abilities required to recognise and assess people who show signs of self-harm and/or suicidal ideation.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Undertake routine investigations, interpreting and sharing findings as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Interpret results from routine investigations, taking prompt action when required by implementing appropriate interventions, requesting additional investigations or escalating to others.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Identify and assess the needs of people and families for care at the end of life, including requirements for palliative care and decision making related to their treatment and care preferences.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Work in partnership with people, families and carers to continuously monitor, evaluate and reassess the effectiveness of all agreed nursing care plans and care, sharing decision making and readjusting agreed goals, documenting progress and decisions made.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Support people with commonly encountered mental health, behavioural, cognitive and learning challenges, and act as a role model for others in providing high quality nursing interventions to meet people’s needs.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Support people with commonly encountered physical health conditions, their medication usage and treatments, and act as a role model for others in providing high quality nursing interventions when meeting people’s needs.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Act as a role model for others in providing evidence-based nursing care to meet people’s needs related to nutrition, hydration and bladder and bowel health.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Act as a role model for others in providing evidence-based, person-centred nursing care to meet people’s needs related to mobility, hygiene, oral care, wound care and skin integrity.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Identify and initiate appropriate interventions to support people with commonly encountered symptoms including anxiety, confusion, discomfort and pain.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Prioritise what is important to people and their families when providing evidence-based person-centred nursing care at end of life including the care of people who are dying, families, the deceased and the bereaved.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Respond proactively and promptly to signs of deterioration or distress in mental, physical, cognitive and behavioural health and use this knowledge to make sound clinical decisions.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Manage commonly encountered devices and confidently carry out related nursing procedures to meet people’s needs for evidence based, person-centred care.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Provide first aid procedures and basic life support.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Demonstrate numeracy, literacy, digital and technological skills to meet the needs of people receiving nursing care to ensure safe and effective nursing practice.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Co-ordinate and undertake the processes and procedures involved in routine planning and management of safe discharge home or transfer of people between care settings.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Maintain safe work and care environments.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Comply with local and national frameworks, legislation and regulations for assessing, managing and reporting risks, ensuring the appropriate action is taken.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Recognise risks to public protection and quality of care, escalating concerns appropriately.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Accurately undertake risk assessments in a range of care settings, using a range of contemporary assessment and improvement tools.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Identify the need to make improvements and proactively respond to potential hazards that may affect the safety of people.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Participate in all stages of audit activity and identify appropriate quality improvement strategies.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Use service delivery evaluation and audit findings to bring about continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Share feedback and learning from positive outcomes and experiences, mistakes and adverse outcomes and experiences.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Facilitate equitable access to healthcare for people who are vulnerable or have a disability.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Advocate on behalf of people who are vulnerable or have a disability when required, and make necessary reasonable adjustments to the assessment, planning and delivery of their care.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Identify and manage risks and take proactive measures to improve the quality of care and services when needed.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Safely and effectively lead and manage the nursing care of a group of people, demonstrating appropriate prioritisation, delegation and assignment of care responsibilities to others involved in providing care.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Guide, support and motivate individuals and interact confidently with other members of the care team.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Monitor and evaluate the quality of care delivered by others in the team and lay carers.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Support and supervise students in the delivery of nursing care, promoting reflection and providing constructive feedback, and evaluating and documenting their performance.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Challenge and provide feedback about care delivered by others in the team, and support them to identify and agree individual learning needs.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Contributes to supervision and team reflection activities to promote improvements in practice and services.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Use a range of digital technologies to access, input, share and apply information and data within teams and between agencies.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity, respecting individual's diversity, beliefs, culture, needs, values, privacy and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show respect and empathy for those you work with, have the courage to challenge areas of concern and work to evidence based best practice.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reliable and consistent, show discretion, resilience and self-awareness and demonstrate leadership.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0781-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0781-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

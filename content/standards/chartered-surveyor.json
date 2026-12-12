@@ -1,0 +1,362 @@
+{
+  "reference": "ST0331",
+  "slug": "chartered-surveyor",
+  "title": "Chartered surveyor",
+  "level": 6,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Providing professional advice and recommendations to clients on land, property or construction.",
+  "summary": "This occupation is found in the land, property and construction sectors. The broad purpose of the occupation is to provide professional advice relating to land, property, construction or infrastructure including design, building, procurement, value and management. Chartered Surveyors measure, value, manage and protect the world’s physical and natural assets to ensure their potential is maximised. They play an integral part in all transactions across land, property, construction and infrastructure and are responsible for entire projects and the lifecycle of buildings from overseeing planning, design and construction, through to occupation, sustainable usage, demolition and redevelopment. From city skyscrapers to sports stadiums, forests to festival sites, shopping centres to the homes we live in Chartered Surveyors are involved in them all. \nChartered Surveyors require a mix of high level technical skills, business skills, an understanding of people and communities, appreciation of the built and natural world and the ability to bring these diverse skills together. Chartered Surveyors solve problems, use leading edge technology and take account of a wide range of issues in order to provide their advice including legal and regulatory issues, finance, cost, sustainability, inclusivity and health and safety. Chartered Surveyors abide by the Royal Institution of Chartered Surveyors’ Rules of Conduct and ethical principles because they hold positions of responsibility and make decisions that have significant financial implications and impact on the natural and built environment. The occupation is regulated by high standards of professionalism assuring clients and employers of the quality of service they will receive. Chartered Surveyors are responsible for autonomously managing their own work programs and time while maintaining their own personal development and contributing to that of others.\n\nThere are three distinct pathways:\n\nBuilding Surveying: providing professional advice on buildings and construction, ranging from city office blocks and skyscrapers to home extensions. Undertaking detailed surveys of buildings identifying defects and advising on repair, maintenance and restoration options.\n\nQuantity Surveying & Project Management: negotiating contracts and prices, assessing, evaluating and managing construction projects to ensure the best value for money and quality including life cycle costing, cost planning, procurement and tendering, contract administration and commercial management.\n\nProperty: valuing (including inspecting and measuring), managing, buying, selling, developing and leasing land and property (including minerals).",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Chartered Surveyor",
+    "Chartered Building Surveyor",
+    "Chartered Quantity Surveyor",
+    "Chartered Minerals Surveyor",
+    "Chartered Planning and Development Surveyor",
+    "Chartered Valuation Surveyor",
+    "Chartered Rural Surveyor",
+    "Chartered Commercial Property Surveyor",
+    "Chartered Project Management Surveyor",
+    "Residential Surveyor",
+    "Corporate Real Estate Surveyor and Property Management Surveyor"
+  ],
+  "keywords": [
+    "property",
+    "building contacts",
+    "land law",
+    "valuation",
+    "procurement",
+    "tendering",
+    "construction",
+    "building surveys"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Building Surveying",
+    "Property",
+    "Quantity Surveying & Project Management"
+  ],
+  "duties": [
+    {
+      "text": "Provide professional advice and recommendations to clients relating to land, property or construction",
+      "options": []
+    },
+    {
+      "text": "Manage client instructions from engagement to completion",
+      "options": []
+    },
+    {
+      "text": "Liaise with other professionals typically including legal advisers, architects, engineers, town planners and contractors",
+      "options": []
+    },
+    {
+      "text": "Negotiate contracts and prices",
+      "options": []
+    },
+    {
+      "text": "Analyse data relating to land, buildings or construction",
+      "options": []
+    },
+    {
+      "text": "Follow due diligence in providing advice to clients",
+      "options": []
+    },
+    {
+      "text": "Undertake detailed inspections of buildings, land or construction",
+      "options": []
+    },
+    {
+      "text": "Analyse information from inspections or visits to buildings, land and construction sites",
+      "options": []
+    },
+    {
+      "text": "Undertake detailed inspections and surveys and identify defects. Provide advice relating to surveys and inspections.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Prepare designs and specifications including at outline and detail levels.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Implement administrative procedures for the running of a construction project",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Advise on procurement routes and tender processes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Undertake costing and cost planning of construction projects.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Manage efficiencies in construction projects",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Prepare capital and rental valuations and appraisals of land and property and provide reports",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Negotiate solutions relating to legal issues regarding land and property ownership, occupation and/or development",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Undertake the inspection and measurement of land and property",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Law - The law and the role of legal advisers relating to either acquisition/disposal of property, standard forms of building contracts or other property related contracts.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Information management - The methods and techniques for providing information, data and advice to clients.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Finance - Accounting procedures and methods for obtaining and managing finance.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Health and safety - How to ensure safe and secure working environments for self and others.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Diversity and inclusion - The importance and recognition of diversity. Legal, regulatory and ethical requirements including inclusive environments.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Sustainability - How to embed sustainability into projects and how to influence client behaviour.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Construction technology - The technology of complex buildings including materials.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Ethics and professionalism - The role, governance and regulatory frameworks of the RICS. Global and professional ethical standards and Rules of Conduct and how to deal with ethical dilemmas.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Client relationships - How to manage client/customer relationships.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Building pathology - The detailed pathology of buildings and the related defects, causes and remedies. The methodology for completing a property inspection and inspection techniques.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K11",
+      "text": "Design and specification - The various stages of the design process, legal requirements and regulations including planning, Building Regulations and health and safety requirements and the structural implication of design.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K12",
+      "text": "The standard forms of building/construction contract and subcontract, contractual mechanisms and procedures applied at various stages of the contract. The role and responsibilities of the contract administrator and the duties of the parties to the contract.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K13",
+      "text": "Procurement and contracts - Identifying when different forms of procurement and tendering are appropriate and the clauses of building/infrastructure contracts.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K14",
+      "text": "Costing and cost planning of construction works - The detailed quantification and costing of construction works and the methods of cost planning that can be applied.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K15",
+      "text": "Construction project control and reporting – Management of a construction project and the principles of contingencies and risk allowances. Life cycle costing and value engineering. Techniques to manage contractors, sub contractors and/or suppliers. Reporting and forecasting.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K16",
+      "text": "Applied valuation and appraisal - How to undertake complex capital and rental valuations of land and property and the requirements for valuation reporting.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K17",
+      "text": "Land, property and planning law - How land law, the law of landlord and tenant and planning law affects the occupation, management and use of buildings and land.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "Inspection and measurement – The requirements and reasons for a property inspection. Safety issues when undertaking an inspection and identifying access arrangements. The basis on which measurement should be undertaken, data capture techniques and appropriate standards and guidance. Limitations and degrees of accuracy required for measurements",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Information management - Provide data, information and advice for clients relevant to the surveying discipline.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Health and safety - Recommend solutions to ensure safe and secure working environments.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Construction technology - Provide advice relating to the construction technology of buildings and their materials.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Law - Negotiate and agree terms for acquisition/disposal of property, standard forms of building contracts or other property related contracts and liaise with legal advisers.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Consultancy - Manage instructions from engagement to completion.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Building surveys – Undertake inspections and surveys and provide advice and recommendations to clients relating to building surveys.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S7",
+      "text": "Prepare designs and specifications – Carry out the preparation of the design and specification of building projects from outline proposals to completion of the design and specification process.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S8",
+      "text": "Administer contracts – Implement administrative procedures for the running of a construction project. Issue instructions, deal with payment provisions, manage variation procedures and deal with completion and possession issues and the issuing of certificates.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S9",
+      "text": "Tendering and procurement - Provide advice and recommendations as to appropriate procurement routes and manage the tendering processes relevant to them.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S10",
+      "text": "Costing and cost planning of construction works - Undertake the detailed quantification, costing and cost planning of complex construction works.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S11",
+      "text": "Manage efficiencies of construction contracts – Manage the construction phase of a construction project. Carry out life cycle costing and apply value engineering processes. Prepare data, reports and forecasts.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S12",
+      "text": "Valuation and appraisal - Prepare capital and rental valuations of land and property for a range of formal and appraisal purposes and prepare client reports.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S13",
+      "text": "Land, property and planning law - Negotiate solutions to issues affecting both owners and occupiers of land and property including at least two of management, sales, lettings, purchase and/or planning.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S14",
+      "text": "Inspection and measurement – Undertake inspections of land and property and prepare related reports and advice. Use appropriate instrumentation to take measurements of land and property. Apply the appropriate guidance and use the appropriate basis to undertake measurements. Prepare and present measurements in an appropriate manner.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Provide a high standard of service - Always ensure your client, or others to whom you have a professional responsibility, receive the best possible advice, support or performance of the terms of engagement you have agreed to and ensure you always give attention to detail.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act in a way that promotes trust in the surveying profession - Act in a manner, both in your professional life and private life, to promote you, your firm or the organisation you work for in a professional and positive way.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act with integrity - Always be trustworthy, open and transparent. Respect confidential information of your clients or potential clients and do not allow bias, conflict of interest or the undue influence of others to override your professional or business judgments or obligations. Always act consistently in the public interest when making decisions or providing advice.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Treat others with respect - Treat everyone with courtesy, politeness and respect and consider cultural sensitivities and business practices.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Take responsibility - Always act with skill, care and diligence and deal with any complaint in an appropriate professional manner.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0331-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/zn3fxgko/st0331-epa-plan-for-chartered-surveyor-dispensation-clean-copy_140526.pdf",
+  "updated": "2022-07-26"
+}

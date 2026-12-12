@@ -1,0 +1,284 @@
+{
+  "reference": "ST0512",
+  "slug": "serious-and-complex-crime-investigator",
+  "title": "Serious and complex crime investigator",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Protective services",
+  "overview": "Conduct serious and complex investigation.",
+  "summary": "This occupation is found in law enforcement. A Serious and Complex Crime Investigator (S&CCI) could typically be employed by Her Majesty's Revenue and Customs, The National Crime Agency, Police Forces, The Ministry of Defence or the Financial Conduct Authority. The broad purpose of the occupation is to conduct serious and complex investigations. They will dynamically conduct investigations through research, analysis and planning to carry out operational activity. Typically this is a non-emergency response function. Some of these roles may require a S&CCI to have relevant designated powers where necessary. They could carry out investigations locally, nationally, and internationally which many involve the use of covert investigative techniques and using advanced technologies to target high level organised crime groups. In their daily work, an employee in this occupation interacts with diverse communities relevant to their organisations in order to, for example, obtain witness statements, gather evidence, conduct lawful searches of physical and virtual spaces and where relevant powers are designated, arrest and interview suspects. An employee in this occupation also interacts with other law enforcement agencies in order to support their work. The environment in which a S&CCI works will typically be office based, although there will be a requirement to deploy operationally outside of the office environment. An employee in this occupation will be responsible for investigating serious and organised criminality as part of a dedicated case team. There will be a Senior Investigating Officer who will allocate tasks and oversee the investigation, however the employee will be expected to undertake tasks independently, with limited supervision, as well as with other members of the case team or with other specialists.",
+  "durationMonths": 30,
+  "maxFunding": 21000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Detective constable",
+    "Operations officer",
+    "Investigator"
+  ],
+  "keywords": [
+    "Serious and Complex Crime Investigator",
+    "Investigator",
+    "Crime",
+    "Serious Crime",
+    "Degree",
+    "investigation",
+    "complex",
+    "public services"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Prepare victim and/or witness strategies, assessing their needs, providing support and a point of contact. Categorise the victim and/or witness, and use appropriate methods of interviewing. Re-evaluate information gathered throughout the investigation to formulate further actions to progress the case",
+      "options": []
+    },
+    {
+      "text": "Prepare suspect strategies and arrest strategies. Conduct the apprehension of individuals and/or prepare arrest submissions for law enforcement partners in accordance with relevant legislation and codes of practice",
+      "options": []
+    },
+    {
+      "text": "Carry out systematic searches of vehicles, premises and open areas in accordance with relevant legislation",
+      "options": []
+    },
+    {
+      "text": "Exploit forensic opportunities both digitally and traditionally. This will include reviewing physical exhibits and downloads of digital exhibits in order to determine their evidential value and identifying opportunities to use such material to progress the investigation",
+      "options": []
+    },
+    {
+      "text": "Conduct intelligence driven briefings, taskings and debriefings",
+      "options": []
+    },
+    {
+      "text": "Gather relevant information to enable internal and external communications officers to formulate briefings to the media and third parties and have an awareness of how to use the media to progress investigations",
+      "options": []
+    },
+    {
+      "text": "Maintain an awareness of the capabilities of internal and external specialists and law enforcement partners. Liaise with and task such teams in order to progress serious and complex investigations",
+      "options": []
+    },
+    {
+      "text": "Work with Financial Investigators to formulate a financial strategy and use powers and appropriate legislation to disrupt criminal activity and recover proceeds of crime",
+      "options": []
+    },
+    {
+      "text": "Create and use intelligence to progress serious and complex investigations. This will include undertaking in depth research, conducting high level data analysis, searching intelligence databases, evaluating large volumes of data to assess its intelligence potential and disseminating intelligence",
+      "options": []
+    },
+    {
+      "text": "Use covert tactics lawfully and effectively to gather intelligence and evidence to progress the investigation. Make applications for covert information using the required authorities and regulatory powers and identify and mitigate operational risk where necessary",
+      "options": []
+    },
+    {
+      "text": "Prepare interview briefings and strategies. Undertake complex suspect interviews, using a range of interview methods and techniques and addressing complex circumstances when conducting interviews",
+      "options": []
+    },
+    {
+      "text": "Formulate investigative strategies to maximise evidence gathering opportunities and support serious and complex investigations",
+      "options": []
+    },
+    {
+      "text": "Manage and prepare a case file throughout a serious and complex investigation. This will include formulating a disclosure strategy and reviewing and managing large volumes of sensitive and non-sensitive material. Work with The Crown Prosecution Service (CPS) and other relevant prosecuting bodies to deliver a successful prosecution",
+      "options": []
+    },
+    {
+      "text": "Present evidence in court and at other hearings in an effective manner, complying with the relevant rules of evidence, procedure and professional standards",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "U.K law and other legislation relevant to the organisation and how it supports a serious and complex crime investigation",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The relevance and purpose of developing hypothesis in a serious and complex crime investigation",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How to task intelligence analysts",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The breadth of covert capabilities available to support investigations including surveillance",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The evidential standards required to prepare and submit serious and complex crime prosecution files to the Crown Prosecution Service and other relevant prosecuting bodies",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Conflict resolution and the lawful use of force",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The Police and Criminal Evidence Act in relation to the lawful arrest and interviewing of suspects and witnesses including searching individuals, vehicles, premises and virtual spaces",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The Criminal Procedure and Investigations Act (CPIA) 1996 and its purpose within a serious and complex crime investigation",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The diverse nature of the communities within which investigations are conducted. Methods for engaging with a range of communities and managing the impact of law enforcement activity on such communities",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Crime scene management, forensics and exhibit handling within a serious and complex crime context",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How advanced technologies can be utilised to progress investigations such as cell site analysis and digital forensic techniques",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Health and Safety legislation applicable to the investigator's organisation",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to effectively manage risk and decision making models",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to develop a Victim/Witness strategy including identifying, interviewing and working with differing categories of victims and witnesses",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The ability to communicate information and ideas appropriately using a variety of methods available. Uses language and style of communication appropriate to the situation and audience. Displays listening, comprehension and understanding skills. Knowledge of how to interpret non-verbal communication cues displayed by suspects and witnesses",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Effectively apply relevant legislation to a variety of serious and complex crime investigations",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Carry out serious and complex crime investigations in line with Authorised Professional Practice (APP) or other policies or guidance relevant to their organisation",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Evaluate information gathered and develop and test hypothesis to support the investigation of serious and complex crimes",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use Intelligence Analysts to support complex investigations through focused tasking",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Prepare and submit applications to undertake covert operations",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Prepare and submit crime prosecution files to the Crown Prosecution Service and other legal bodies to ensure successful judicial outcomes",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Attend at the Magistrate, Youth, Crown or Coroners courts to provide evidence in support of the Crown Prosecution Service or other prosecuting bodies",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Undertake thorough research to ensure that any arrests and subsequent searches are carried out effectively and lawfully maximising evidence recovery",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Conduct interviews of suspects in line with approved interviewing techniques to obtain evidence and create fresh lines of enquiry to support investigations",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Effectively carry out the role of Disclosure Officer within a serious and complex crime investigation to ensure the Criminal Procedure and Investigations Act (CPIA) is lawfully complied with",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Safeguard vulnerable victims and witnesses, and when carrying out interviews apply Achieving Best Evidence principles to gather best evidence. Ensure that special measures are used appropriately to protect vulnerable people",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Preserve and manage crime scenes whilst also developing forensic strategies to exploit evidential opportunities from available material",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Utilise advanced technologies effectively so that material and evidence gathering opportunities are maximised",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify operational risks to public, self and colleagues applying health and safety legislation and any other policies and procedures relevant to their organisation to mitigate those risks to enable investigations to continue in a variety of challenging environments. Have an awareness of the importance of prioritising investigative actions in the context of vulnerable victims or dangerous suspects in order to minimise risk and harm",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Use and apply problem solving techniques to identify issues and propose appropriate solutions in order to ensure that investigations maintain their momentum and progress. Persuade and influence key stakeholders and negotiate to find acceptable solutions",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Apply investigative decision making to serious and complex crime investigations so that actions are focused and all key decisions are rational and considered",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Personal Accountability - Demonstrates accountability for overall service delivery, displays commitment and perseverance. Accountable for their own workload and performance, making recommendations and decisions where appropriate. An awareness of methods for managing high volumes of work in order to limit impact on personal health and prevent risk to the investigation and to the public",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Integrity - Act with a high degree of integrity, common sense and sound judgement following the appropriate Code of Conduct and taking responsibility for maintaining relevant security clearance applicable to their organisation. Their professional behaviour and personal/private profile on, for example, social media must demonstrate the integrity, reliability and trustworthiness expected of staff working in a law enforcement agency. Treat everyone with fairness and respect and adhere to the principles of Inclusion, Diversity and Equality",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Emotion - Maintains a balance that recognises the concerns of all parties involved in the investigative process. Remains calm, rational and professional under pressure",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Investigative Mind-set – Using investigative evaluation and developing and testing case theory to understand the material generated throughout the course of the investigation and to assess whether additional material is required to progress the investigation. Encourage creativity and actively seek the ideas and input of others",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Teamwork and Partnership - Work collaboratively with the public, partners and colleagues. Develop strong working relationships with internal and external stakeholders to achieve common goals. Adopt a flexible approach to working with others and promote mutual respect",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Leadership - Act professionally when carrying out daily work, actively encourage and support colleagues. Set goals and high performance standards for self and others. Inspire others by acting as a role model",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0512-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/4342/st0512_serious-and-complex-crime-investigator_l6_ap-for-publication_02072020.pdf",
+  "updated": "2023-03-17"
+}

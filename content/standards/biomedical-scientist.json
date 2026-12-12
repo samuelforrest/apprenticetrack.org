@@ -1,0 +1,807 @@
+{
+  "reference": "ST1314",
+  "slug": "biomedical-scientist",
+  "title": "Biomedical scientist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Carry out a range of laboratory and scientific tests to support the diagnosis and treatment of disease.",
+  "summary": "This occupation is found in the health and care sector. Biomedical scientists are mainly found working in hospitals, but they may also be found working in other healthcare settings including primary care and in public health. Biomedical scientists may also be employed in industry working in laboratory and research facilities and there maybe opportunity for employment in higher education.\n\nThis occupation is regulated by the Health and Care Professions Council and biomedical scientist is a protected title. Upon successful completion of the apprenticeship, including the HCPC approved degree or the HCPC approved Certificate of Competence delivered by the IBMS, the apprentice will be eligible to apply for registration with the HCPC as a biomedical scientist. Biomedical scientists can apply to be members of a professional body eg the Institute of Biomedical Science.\n\nThe broad purpose of the occupation is to carry out a range of laboratory and scientific tests to support the diagnosis and treatment of disease. Biomedical scientists investigate a range of medical conditions, including for example cancer, diabetes, blood disorders (eg anaemia), meningitis and hepatitis. Biomedical scientists perform a key role in screening for hereditary and acquired diseases, identifying those caused by bacteria and viruses and monitoring the effects of medication and other treatments. Biomedical scientists must be able to work with computers, sophisticated automated equipment, microscopes and other hi-tech laboratory equipment and to use a wide range of complex modern techniques in their day-to-day work. Biomedical scientists usually specialise in one of three broad discipline areas. These are infection sciences, blood sciences or cellular sciences. \n\nIn their daily work, an employee in this occupation interacts with\n\n&#183; patients, service users and carers\n\n&#183; other healthcare scientists and other members of the healthcare science team, for example laboratory assistants\n\n&#183; healthcare professionals, for example allied health professionals, doctors, nurses and healthcare support workers\n\n&#183; administration, management and other non-clinical staff, such as porters, cleaners and receptionists\n\nAn employee in this occupation will be responsible for using a range of scientific tools, equipment and techniques to carry out a range of tests, investigations and procedures, playing a critical role in supporting the healthcare team in the diagnosis and treatment of human disease. Biomedical scientists must work with a high degree of accuracy and must be able to follow standard operating procedures, protocols and policies consistently to ensure the quality of the techniques they use.\n\nBiomedical scientists are responsible for the safe use and day to day maintenance of the laboratory tools and equipment they use. Biomedical scientists are required to communicate effectively, in an easy to understand manner, with patients, carers and other healthcare professionals. Biomedical scientists may provide professional leadership in their area of practice. They may supervise the work of others, for example laboratory assistants, and can delegate certain tasks to their wider team under supervision. They are responsible for maintaining their knowledge and skills and must maintain registration with the Health and Care Professions Council. They may contribute to the development of others. Biomedical scientists are able to apply the principles of evidence-based practice to their decision making, using research other sources of evidence to improve the quality of their practice.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Biomedical scientist"
+  ],
+  "keywords": [
+    "biomedical",
+    "diagnosis",
+    "treatment",
+    "disease",
+    "laboratory"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Biomedical Science",
+      "level": "Biomedical Science Licentiate"
+    },
+    {
+      "body": "Science Council for Registered Scientist",
+      "level": "(RSci)"
+    }
+  ],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Work with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practise and apply the key concepts of the knowledge base relevant to the profession.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "text": "Promote and prevent ill health.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding and relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required by the Health and Care Professions Council, including but not limited to the Standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The importance of valid consent which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The scope of a professional duty of care and how to exercise that duty.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The British, European and International Standards that govern and affect pathology laboratory practice.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The duty to make reasonable adjustments in practice and be able to make and support reasonable adjustments in own and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "That equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The principles of information and data governance and the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Recognise that the concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The need to provide service users or people acting on their behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The risks and possible serious consequences of errors and omissions in both requests for, and results of, laboratory investigations.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The need to adhere to protocols of specimen identification, including bar coding and electronic tag systems.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The importance of backup storage of electronic data.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The principles and practises of other health and care professionals and systems and how they interact with own profession.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Recognise that leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The need to engage service users and carers in planning and evaluating diagnostics and assessment outcomes to meet their needs and goals.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The impact of pathology services on the service user care pathway.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The roles of other professions in health and social care and understand how they may relate to the role of biomedical scientist.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The structure and function of health and social care systems and services in the UK.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The theoretical basis of, and the variety of approaches to, assessment and intervention.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The underpinning scientific principles of investigations provided by clinical laboratory services.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The role of the following specialisms in the diagnosis, treatment and management of disease: cellular science, blood science, infection science, molecular and genetic science and reproductive science.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The techniques and associated instrumentation used in the practice of biomedical science.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The biological hazards groups and associated containment levels.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Recognise a range of research methodologies relevant to own role.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Recognise the value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The implications of non-analytical errors.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The extent of the role and responsibility of the laboratory with respect to the quality management of hospital, primary care and community based laboratory services for near- service user testing and non-invasive techniques.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The need to assess and evaluate new procedures prior to routine use.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "The need to maintain the safety of self and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Relevant health and safety legislation, local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The principles of good laboratory practice.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "The role of own profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "How social, economic and environmental factors, wider determinants of health, can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Actively look for signs of abuse and engage in relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and/or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Recognise that relationships with service users, carers and others should be based on mutual respect and trust, and maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Exercise a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Work in accordance with the British, European and International Standards that govern and affect pathology laboratory practice.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Recognise that they are personally responsible for and must be able to justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and / or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Use research, reasoning and problem solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases, which may be unconscious, on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Communicate in English to the required standard for the profession.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Work with service users and/or carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Use information, communication and digital technologies appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Communicate the outcomes of biomedical procedures.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Use digital record keeping tools, where required.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Recognise and communicate the risks and possible serious consequences of errors and omissions in both requests for, and results of, laboratory investigations.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Use systems for the accurate and correct identification of service users and laboratory specimens.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Work in partnership with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Demonstrate leadership behaviours appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Act as a role model for others.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Promote and engage in the learning of others.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Engage in evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Select and apply quality and process control measures.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Identify and respond appropriately to abnormal outcomes from quality indicators.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Apply the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Evaluate analyses using qualitative and quantitative methods to aid the diagnosis, screening and monitoring of health and disorders.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Gather appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Analyse and critically evaluate the information collected.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Select and use appropriate assessment techniques and equipment.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Undertake or arrange investigations as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Critically evaluate research and other evidence to inform own practice.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Engage service users in research as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Perform and supervise procedures in clinical laboratory investigations to reproducible standards.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Operate and utilise specialist equipment according to own discipline.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Validate scientific and technical data and observations according to pre-determined quality standards.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Demonstrate proficiency in practical skills in cellular science, blood science, infection science, molecular and genetic science and reproductive science, where appropriate to the discipline.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Demonstrate practical skills in the processing and analysis of specimens including specimen identification, the effect of storage on specimens and the safe retrieval of specimens.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Demonstrate practical skills in the investigation of disease processes.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Work in conformance with standard operating procedures and conditions.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Work with accuracy and precision.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Perform calibration and quality control checks.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Demonstrate operational management of laboratory equipment to check that equipment is functioning within its specifications and to respond appropriately to abnormalities.",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Formulate specific and appropriate management plans including the setting of timescales.",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Select suitable specimens and procedures relevant to service users’ clinical needs, including collection and preparation of specimens as and when appropriate.",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Investigate and monitor disease processes and normal states.",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Use standard operating procedures for analyses including point of care in vitro diagnostic devices.",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Use statistical packages and present data in an appropriate format.",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Design experiments, report, interpret and present data using scientific convention, including application of SI units and other units used in biomedical science.",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Safely interpret and authorise service user results.",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Comply with all relevant health and safety legislation, local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation.",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Select appropriate personal protective equipment and use it correctly.",
+      "options": []
+    },
+    {
+      "id": "S84",
+      "text": "Establish safe environments for practice, which appropriately manages risk.",
+      "options": []
+    },
+    {
+      "id": "S85",
+      "text": "Empower and enable individuals, including service users and colleagues, to play a part in managing their own health.",
+      "options": []
+    },
+    {
+      "id": "S86",
+      "text": "Engage in occupational health, including being aware of immunisation requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Treat people with dignity.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Show respect and empathy for those you work with.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be adaptable, reliable and consistent.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Uphold high quality and safe practice.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1314-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1314-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

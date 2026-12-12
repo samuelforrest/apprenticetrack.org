@@ -1,0 +1,526 @@
+{
+  "reference": "ST0574",
+  "slug": "ordnance-munitions-and-explosives-ome-professional",
+  "title": "Ordnance munitions and explosives (OME) professional",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Analysing, interpreting and evaluating technical information, concepts and ideas to propose solutions to problems",
+  "summary": "An Ordnance Munitions and Explosives career is challenging, stimulating and dynamic. A fully competent OME Professional can work in a wide range of organisations, including defence, chemical, commercial, military, security, nuclear and analytical services (from multi-nationals to SMEs) and government bodies (e.g. MoD). Although there is close collaboration between these organisations, the needs and requirements are different for each. OME professionals working within one of these organisations may move between government and industry and, as such, are central to maintaining national security now and in the future. An OME Professional can carry out a range of technical, engineering and scientific activities which may include laboratory based investigations, engineering studies and scientific experimentation in their specialist field. They will analyse, interpret and evaluate technical information, concepts and ideas and use these to develop subsequent products, experiments or investigations and to propose solutions to problems. They can apply knowledge of underlying OME principles to implement new processes according to the literature or input from senior team members. They can work autonomously and as part of a wider specialist team, taking responsibility for the quality of the work that is undertaken and deliver value to their organisation. They are proactive in finding solutions to problems, can identify areas of business improvement and propose innovative ideas. In all contexts working safely and ethically is paramount. All OME professionals are required to operate under highly regulated conditions because of the need to control safety and quality.",
+  "durationMonths": 60,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "degree",
+    "Weapons",
+    "Ordinance",
+    "Munitions and Explosives",
+    "WOME"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Research and Development Professional",
+    "Safety Professional",
+    "Manufacturing & Processing Professional",
+    "Breakdown & Disposal Professional",
+    "Test & Evaluation Professional"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The requirement to prevent fire or explosion, limit the extent of fire or explosion and protect persons from the effects of fire or explosion.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Security provisions relating to explosives; including preventing the unauthorised access and acquisition of explosives.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The requirements for traceability, record keeping and reporting a loss of explosives.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Environmental requirements associated with an OME lifecycle",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to develop and apply a theoretical and practical knowledge of the physics and chemistry of energetic materials, from the laboratory scale through to final item.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Underlying engineering/material science to implement product lifecycle processes.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to apply mathematical methods and modelling to support technical design and analysis using the principles of analysis and interpretation of experimental data.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The evaluation of OME concepts and designs.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The implications of change in design and/or manufacturing processes of both energetic materials and items to ensure product quality and safety.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Emerging technologies and applications together with a broader view of how they can be used within the OME environment.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Implement safety and environmental requirements to the OME industry lifecycle and all other tasks.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The internal and external regulatory environment pertinent to the sector.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The business environment in which their company operates including their role within the organisation, ethical practice and codes of conduct",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Project management procedures and how to incorporate these into the OME work environment.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The requirements of internal or external customers and how to recommend the appropriate workflows, improvements or OME solutions.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "OME based studies in Science or Engineering at an advanced level, (e.g. how propellants burn and ways of modifying them, or fracture mechanics of metal casings).",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The design and/or performance of OME through its lifecycle and an understanding of related specialisms",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The means of achieving the design function or purpose for an OME item, (e.g. matching an explosive to the correct casing material or how to safely detonate a system).",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Developments in new and existing technologies, (e.g. the rise of additive manufacturing and how this might affect OME production in the future).",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The need and application of a systems based approach to design within specified parameters, (e.g. appreciating that an integrated OME device is not simply an assembly of separate components).",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "A range of research methods applicable to this field, ranging from molecular modelling of energetic materials through to full OME field trials.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Mitigation and control of the hazards and effects associated with the OME life-cycle (e.g. safe manufacturing processes, fire and explosion during test and evaluation).",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Techniques for assessing the severity of events with regards to OME facilities (e.g. unexpected fire in an explosives storage facility, flood scenarios).",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Application and implementation of explosives regulations, legislation relating to OME and industry best practice (e.g. Explosives Regulations 2014).",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Facility infrastructure and operations and their associated hazards (e.g. manufacturing plant maintenance, competence of staff and training requirements).",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Explosives Licensing, and emergency planning (e.g. safeguarding and separation distances).",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The development and implementation of safety management systems using appropriate safety tools (e.g. Hazard Identification (Haz ID), Hazard Operations (Haz OP)).",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The influence of human factors on manufacturing and operational environments (e.g. in relation to past accidents or process design).",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The importance, rationale and emphasis placed on OME product critical features and their effect on the overall system (e.g. the need to eliminate cavities in explosive shell filling or need to maintain a specified centre of gravity during a filling process).",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Process functional requirements and design choices available to achieve them. (e.g. selection of mixers for bulk explosive dry powders or wet mixing explosive slurries).",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "How to ensure the correct design choice is made by assessing several solutions from a list of proposed options (e.g. use of multi-criteria analysis to compare OME manufacturing systems).",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The requirements of the end-to-end manufacturing process (e.g. design of process layout including explosives safety, logistics and facilities).",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The balance of workplace and product safety and the appropriate quality measures required to maintain safe operation throughout the OME life-cycle. (e.g. the effect of the input from Haz ID and Haz Op on the manufacturing process).",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "OME design, initiation systems, safety and arming mechanisms and their operation to enable the ability to safely breakdown devices.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Detailed breakdown and disposal techniques when applied to a range of OME systems (including sampling, x-ray, forensics).",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The hazards associated with the breakdown and disposal of OME and how to reduce the risk, such as bespoke and remote tooling.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The risk control and safety requirements for the safe evaluation, breakdown or disposal of OME, including mitigation options.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The decontamination techniques and the potential environmental impacts of breakdown and disposal of OME – (e.g. collection of fluids and contaminated products will need specialist disposal).",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The science of energetic materials/articles and how they behave under trial or test conditions. (e.g. temperature of ignition, friction).",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The technology, methods and scientific equipment used in the evaluation of OME including the calibration, accuracy, consistency and limitations of various instrumentation methods (e.g. imagery, diagnostics, radar etc.).",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The range of large scale tests and trials (e.g. climatic trials, vibration testing, flight trial).",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "How to identify and mitigate risk in a trials/test environment to people, equipment and infrastructure. (e.g. safety procedures, exclusion zones).",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "How to implement safe systems of work and the consequences of unsafe working practices. (e.g. electrostatics and necessity of earthed manufacturing equipment).",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The maintenance regimes of Test House and Range equipment and Facilities. (e.g. calibration of test systems, humidity control for x-ray systems).",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Implement measures to prevent unplanned fire or explosion, limit the extent of fire or explosion and protect people from the effects of a fire or explosion.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Implement measures to prevent unauthorised people having access to locations where explosives are manufactured, stored or kept or to explosives themselves.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Implement measures to protect the environment throughout the OME lifecycle.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Identify and develop solutions to OME based problems and areas of improvement, proposing innovative ideas (e.g. Routes to lessening armour weight).",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use scientific/engineering and commercial knowledge to take an OME idea from concept to implementation.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Explore, develop and recommend initiatives that support and improve existing OME performance (e.g. obsolescence management or new technology introduction).",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Implement a safe system of work via interpretation of hazard data, identification of environmental effects and potentially dangerous events.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Share acquired knowledge, including safety, technical aspects and mentorship.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Interpret and implement industry standards, procedures and specifications (e.g. National Occupational Standards and NATO Standardisation Agreement).",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Contribute to longer term technical planning, customer requirements and participate in business case creation (e.g. Strategic Defence Review and Defence White Paper).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Procure and operate OME according to explosives regulations.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop and implement business directed plans and strategies to time, cost and quality requirements using the knowledge of relevant aspects of their company.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Interpret and translate customer requirements into a deliverable solution for research benefits, (e.g. selecting the correct explosive for a new munition design).",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Specify performance of energetics tests and interpretation of data",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply the appropriate research method and analyse the resulting data, (e.g. choice of appropriate safety tests for new OME items and correctly interpreting the test data).",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Apply new and emerging technologies in the development of new and existing OME, such as nanomaterials and how to handle them.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Respond rapidly to changing developments (e.g. issues such as a material becoming obsolete and is able to suggest a replacement).",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Report/communicate technical aspects to both technical and non-technical audiences (e.g. the ability to cooperate with customers or report to senior management",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Influence policy, standards & guidance, and provide advice on safety matters relating to the OME life-cycle (e.g. OME manufacture and transport).",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Develop safety management systems through the application of key risk control systems (e.g. management of change, permits to work, control of contractors).",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Observe, monitor, inspect and report on OME processes and facilities.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply appropriate safety tools (e.g. Haz ID, Haz OP, risk assessments, safety cases & review lessons learnt to determine root causes and common factors)",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply appropriate hierarchy of controls in order to continuously improve safety (e.g. use As Low As Reasonably Practicable (ALARP) principles).",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Interpret explosives characterisation test results (e.g. sensitiveness, electrical, thermal, chemical reaction etc.) in order to identify the intrinsic properties of explosives.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply knowledge to process design and the selection of controls to prevent precursors of fire/explosion (e.g. ESD, friction, impact etc.) via the application of a hierarchal approach.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Determine whether the control measures render any risk associated with the OME life-cycle to be tolerable",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Compare process design concepts and use appropriate tools and techniques to select the most viable option for OME manufacturing (e.g. Quality Function Deployment (QFD), Process Failure Mode and Effect Analysis (PFMEA)).",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Prepare OME manufacturing, commissioning and plant test plans, taking the process design from the production of OME prototypes through to bulk manufacture.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Interpret failure modes and identify OME process improvements using the output from the PFMEA to improve process capability and safety",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Compile and deliver an OME process control plan via the use of noises and controls analysis, reducing process variability.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Demonstrate OME process capability and produce OME process capability reports, quality reports and preventative maintenance schedules.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Demonstrate compliance with explosives legislative requirements via auditable processes, procedures and records. (e.g. the control and movement of explosives).",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Communicate effectively using a range of strategies to maintain OME process capability and troubleshoot potential problems. (e.g. OME factory visits, process audits).",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Evaluate, select and implement the appropriate breakdown or disposal technique for specified OME items (e.g. non-destructive breakdown for in-service surveillance).",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Plan disposal routes, decommissioning and breakdown activities for OME items – (e.g. collection of contaminated water after jet washing).",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Apply suitable risk control and mitigation methods to ensure the safe breakdown and disposal of OME (e.g. knowing when to use remote methods or when it is safe to work on system or parts of systems).",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Generate and communicate decommissioning, breakdown and disposal instructions, including safety arrangements – (e.g. writing risk assessments and emergency plans).",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Apply best practice to protect the environment (e.g. solutions to reduce waste, recycle/reuse materials and reduce noise from demolitions).",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Apply the concepts of the one area / capability / technology to another by working from first principles to establish clear pathways to goals. (e.g. by identifying connections, sequences and common relationships).",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Select and set-up various instrumentation and scientific equipment to obtain the desired test/trial results.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Select, plan and execute appropriate large scale test methodologies (e.g. impact simulation trials and drop tests).",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Interpret customer requirements in order to formulate the appropriate trials and tests to meet their expectations.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Interpret the association between hazards and risks and can apply sound judgement to manage appropriately.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Safely and methodically conduct trials and tests in accordance with approved processes. (e.g. safety procedures and documentation).",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Effectively communicate using different ways of presenting results of trials and tests to the customer",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Innovate and adapt within the boundaries of your responsibilities",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act ethically and with integrity",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Engage and take responsibility for your personal development",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Demonstrate commitment to learning and self-improvement and be open to feedback",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Work autonomously and as part of a wider team",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Take responsibility for the quality and safety of work",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Environmentally responsible approach",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Work within the limits of your experience and knowledge",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0574-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1975/st0574_ordnance-munitions-explosives-professional_l6_ap-for-publication_24072018.pdf",
+  "updated": "2021-01-22"
+}

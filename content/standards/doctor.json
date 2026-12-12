@@ -1,0 +1,1001 @@
+{
+  "reference": "ST0995",
+  "slug": "doctor",
+  "title": "Doctor",
+  "level": 7,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Applying the principles and procedures of medicine to assess, prevent, diagnose, care for and treat patients with illness, disease and injury and to maintain physical and mental health.",
+  "summary": "This occupation is found in\n\na large range of employers across the NHS, General Practitioner practices, universities (both in teaching and research roles), research institutes, Public Health, local authorities, a range of industries such as pharma and biotechnology, and the voluntary and independent sector. \n\nThe broad purpose of the occupation is that \n\ndoctors apply the principles and procedures of medicine to assess, prevent, diagnose, care for and treat patients with illness, disease and injury and to maintain physical and mental health. They supervise the delivery of care and treatment plans by others in the health care team and conduct medical education and research. They also deal with population health and disease prevention and work with related fields in industry. Doctors must have the ability to assimilate new knowledge, evaluate evidence critically and have strong intellectual skills and understanding of scientific principles. They must be able to deal with and manage uncertain and complex situations. All doctors must be committed to reflective practice, monitoring their contribution and always working to improve their own and their team's performance. The doctor must possess the ability to work effectively as a member of a healthcare team. They must recognise and respect the skills and attributes of other professionals and of patients. Patients with long term and disabling conditions are particularly likely to be experts in their own condition. All doctors have a role in the maintenance and promotion of population health, through evidence-based practice. Some will take on roles in health education or research whilst others will work in service improvement and re-design or in public health. Others will work in the commercial or charity sectors in which expert medical knowledge needs to be deployed. Recognising the primacy of the individual doctor: patient relationship, the doctor must view the needs of the patient in the context of the wider health needs of the population. Wherever a doctor is employed the patient must come first. As a critical decision maker, the doctor must be capable of both management and leadership and of taking ultimate responsibility for clinical decisions, while simultaneously being an effective team member. Doctors have a duty to use resources effectively and engage in constructive debate about their use. They should ensure that their own and others' skills and knowledge are used to the best possible effect.\n\nOn successful completion of the apprenticeship, which will include the Medical Licensing Assessment, apprentices will be eligible to apply to the General Medical Council for provisional registration. This allows the individual to apply for a place on an approved UK Foundation Training Programme.\n\n In their daily work, an employee in this occupation interacts with:\n\nPatients, service users and carers\n\nRegistered healthcare professionals, for example: other doctors, medical associate professionals, registered nurses, nursing associates, allied health professionals and healthcare support workers\n\nSocial care staff including registered managers, care workers and social workers\n\nAdministration, management and other non-clinical staff like porters, cleaners, and receptionists\n\nStudents training for a range of roles in healthcare\n\nResearchers and academics.\n\n An employee in this occupation will be responsible for:\n\nEnsuring they understand and apply the professional duties and expectations required by the General Medical Council\n\nApplying their knowledge and skills to assess, diagnose and treat the patients' healthcare needs, or to know what steps need to be taken to achieve such an outcome taking into account patients personal and social circumstances\n\nSupporting patients in understanding their condition and what they might expect, including times when patients present with symptoms that could have several causes\n\nIdentifying, advising on and delivering appropriate treatment options or preventive measures\n\nExplaining and discussing the risks, benefits and uncertainties of various tests and treatments and where possible supporting patients to make decisions about their own care.\n\nProviding education and support to students training for a range of roles in healthcare\n\nFacilitating the advancement of evidence-based practice\n\nAssessing and managing risk; this requires high-level decision-making skills and the ability to work outside defined protocols when necessary.\n\nPrescribing medication or alternative treatments\n\nKeeping medical records\n\nMaking difficult decisions in situations of clinical complexity and uncertainty, drawing on their knowledge and clinical judgement and considering what is in the best interest of patients and of the population served\n\nMaintaining their own physical and mental wellbeing\n\nWorking with the multi-disciplinary team across multiple care setting\n\nSupervising junior staff\n\nDeveloping themselves as lifelong learners, acquiring disparate skills as required by the direction in which their career is progressing, which may include some of the following functions: clinical care, education, research, leadership and management, etc.\n\nDoctors have a key role in enhancing clinical services through their positions of responsibility. Some will move on from clinical leadership and management to leadership roles within organisations at various levels nationally and internationally.\n\nThis occupation is constantly changing alongside the needs and expectations of patients and where patients are increasingly better informed and act as partners in their own healthcare.\n\nDoctors will work shifts including unsocial hours and weekends.\n\nOn completion of the apprenticeship and subject to satisfactory confirmation of Fitness to Practise by the GMC progression will be into the Foundation Programme to undertake a further higher-level programme of workplace-based, supervised training before they are eligible for full registration with the General Medical Council and able to progress to further speciality training posts.",
+  "durationMonths": 60,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Foundation Doctor"
+  ],
+  "keywords": [
+    "doctor",
+    "medicine",
+    "health",
+    "science",
+    "health professional",
+    "foundation doctor"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "General Medical Council",
+      "level": "7"
+    }
+  ],
+  "regulatedBody": "General Medical Council (GMC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Be an accountable professional and behave according to statutory ethical and professional principles",
+      "options": []
+    },
+    {
+      "text": "Maintain personal physical and mental wellbeing and incorporate compassionate self-care into their personal and professional life",
+      "options": []
+    },
+    {
+      "text": "Practice safely and participates in and promotes activity to improve the quality and safety of patient care and clinical outcomes",
+      "options": []
+    },
+    {
+      "text": "Recognise the complex and uncertain nature of illness and health inequalities and by seeking support and help from colleagues, develops confidence in managing these situations and responding to change",
+      "options": []
+    },
+    {
+      "text": "Recognise and identify factors that suggest patient vulnerability and take action in response",
+      "options": []
+    },
+    {
+      "text": "Learn and work effectively within and alongside a multi-professional and multi-disciplinary team and across multiple care settings",
+      "options": []
+    },
+    {
+      "text": "Communicate, openly and honestly with patients, their relatives, carers or other advocates, and with colleagues, applying patient confidentiality appropriately",
+      "options": []
+    },
+    {
+      "text": "Carry out effective consultations with patients",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively with patients and colleagues to diagnose and manage clinical presentations safely in community, primary and secondary care settings and in patients’ homes and must, wherever possible, support and facilitate patients to make decisions about their care and management",
+      "options": []
+    },
+    {
+      "text": "Work collaboratively with patients, their relatives, carers or other advocates to make clinical judgements and decisions based on a holistic assessment of the patient and their needs, priorities and concerns, appreciating the importance of the links between pathophysiological, psychological, spiritual, religious, social and cultural factors for each individual",
+      "options": []
+    },
+    {
+      "text": "Prescribe medications safely, appropriately, effectively and economically and is aware of the common causes and consequences of prescribing errors",
+      "options": []
+    },
+    {
+      "text": "Use information effectively and safely in a medical context, and maintain accurate, legible, contemporaneous and comprehensive medical records",
+      "options": []
+    },
+    {
+      "text": "Apply scientific method and approaches to medical research and integrate these with a range of sources of information used to make decisions for care",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The current ethical dilemmas in medical science and healthcare practice; the ethical issues that can arise in everyday clinical decision-making; and apply ethical reasoning to situations which may be encountered in the first years after graduation",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The potential impact of their attitudes, values, beliefs, perceptions and personal biases (which may be unconscious) on individuals and groups and know how to identify personal strategies to address this",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The principles of quality assurance, quality improvement, quality planning and quality control, and in which contexts these approaches should be used to maintain and improve quality and safety",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How errors can happen in practice and that errors should be shared openly to be able to learn from own and others’ errors and promote a culture of safety",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Basic human factors principles and practice at individual, team, organisational and system levels and the importance of recognising and responding to opportunities for improvement to manage or mitigate risks",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The principles and methods of quality improvement to improve practice (for example, plan, do, study, act or action research)",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The value of national surveys and audits for measuring the quality of care.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The complex medical needs, goals and priorities of patients, the factors that can affect a patient’s health and wellbeing and how these interact. These include psychological and sociological considerations that can also affect patients’ health",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Signs and symptoms of abuse or neglect and systems for sharing information, recording and raising concerns, obtaining advice, making referrals and taking action",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Legislation that may result in the deprivation of liberty to protect the safety of individuals and society",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How addiction (to drugs, alcohol, smoking or other substances), poor nutrition, self neglect, environmental exposure, or financial or social deprivation contribute to ill health.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The principles of equality legislation in the context of patient care.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The role of doctors in contributing to the management and leadership of the health service",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The principles of how to build teams and maintain effective team work and interpersonal relationships with a clear shared purpose",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The impact of own behaviour on others",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Theoretical models of leadership and management that may be applied to practice",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The communication techniques and strategies that can be used with the patient, their relatives, carers or other advocates",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "How normal human structure and function and physiological processes applies, including at the extremes of age, in children and young people and during pregnancy and childbirth",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The relevant scientific processes underlying common and important disease processes",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Justify, through an explanation of the underlying fundamental principles and clinical reasoning, the selection of appropriate investigations for common clinical conditions and diseases",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The principles of holding a fitness for work conversation with patients, including how to assess social, physical, psychological and biological factors supporting the functional capacity of the patient, and how to make referrals to colleagues and other agencies",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Principles and knowledge relating to anatomy, biochemistry, cell biology, genetics, genomics and personalised medicine, immunology, microbiology, molecular biology, nutrition, pathology, pharmacology and clinical pharmacology, and physiology",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Clinical phenomena and the clinical reasoning in how to formulate a differential diagnosis and management plan",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Describe and illustrate from examples of normal human behaviour at an individual level",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Integrate psychological concepts of health, illness and disease into patient care and apply theoretical frameworks of psychology to explain the varied responses of individuals, groups and societies to disease",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The relationship between psychological and medical conditions and how psychological factors impact on risk and treatment outcomes",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The impact of patients’ behaviours on treatment and care and how these are influenced by psychological factors",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How patients adapt to major life changes, such as bereavement, and the adjustments that might occur in these situations",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Appropriate strategies for managing patients with substance misuse or risk of self-harm or suicide",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "How psychological aspects of behaviour, such as response to error, can influence behaviour in the workplace in a way that can affect health and safety and know how to apply this understanding to their personal behaviours and those of colleagues",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The range of settings in which patients receive care, including in the community, in patients’ homes and in primary and secondary care provider settings",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Explain and illustrate from their own professional experience the importance of integrating patients’ care across different settings to ensure person-centred care",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Emerging trends in settings where care is provided, for example the shift for more care to be delivered in the community rather than in secondary care settings",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The relationship between healthcare and social care and how they interact",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "That there are differences in health and social care systems across the four nations of the UK",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "How to access information about the different systems, including the role of private medical services in the UK",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The processes by which doctors make and test a differential diagnosis and how to prepare to explain own clinical reasoning to others",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The potential consequences of over-diagnosis and over-treatment",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The concept of wellness or wellbeing as well as illness, and be able to help and empower people to achieve the best health possible, including promoting lifestyle changes such as smoking cessation, avoiding substance misuse and maintaining a healthy weight through physical activity and diet",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The health of a population using basic epidemiological techniques and measurements",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Evaluate the environmental, social, behavioural and cultural factors which influence health and disease in different populations",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The principles underlying the development of health, health service policy, and clinical guidelines, including principles of health economics, equity, and sustainable healthcare",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The role of ecological, environmental and occupational hazards in ill-health and the ways to mitigate their effects",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "The role and impact of nutrition to the health of individual patients and societies",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "The determinants of health and disease and variations in healthcare delivery and medical practice from a global perspective and explain the impact that global changes may have on local health and wellbeing",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "How society influences and determines the behaviour of individuals and groups and apply this to the care of patients",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "The sociological concepts of health, illness and disease and apply these to the care of patients",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Apply theoretical frameworks of sociology to explain the varied responses of individuals, groups and societies to disease",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "The sociological factors that contribute to illness, the course of the disease and the success of treatment and apply these to the care of patients − including issues relating to health inequalities and the social determinants of health, the links between occupation and health, and the effects of poverty and affluence",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The sociological aspects of behavioural change and treatment concordance and compliance, and apply these models to the care of patients as part of person-centred decision making",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Describe and illustrate from examples the spectrum of normal human behaviour at an individual level",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Integrate psychological concepts of health, illness and disease into patient care and apply theoretical frameworks of psychology to explain the varied responses of individuals, groups and societies to disease",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The relationship between psychological and medical conditions and how psychological factors impact on risk and treatment outcomes",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "The impact of patients’ behaviours on treatment and care and how these are influenced by psychological factors",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "How patients adapt to major life changes, such as bereavement, and the adjustments that might occur in these situations",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "Appropriate strategies for managing patients with substance misuse or risk of self-harm or suicide",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "How psychological aspects of behaviour, such as response to error, can influence behaviour in the workplace in a way that can affect health and safety and apply this understanding to their personal behaviours and those of colleagues",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "Medications and medication actions:• therapeutics and pharmacokinetics • medication side effects and interactions, including for multiple treatments, long term physical and mental conditions and non-prescribed drugs• the role of pharmacogenomics and antimicrobial stewardship",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "The role of clinical pharmacologists and pharmacists in making decisions about medications",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "The challenges of safe prescribing for patients with long term physical and mental conditions or multiple morbidities and medications, in pregnancy, at extremes of age and at the end of life",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "The existence and range of complementary therapies, why patients use them, and how this might affect the safety of other types of treatment that patients receive",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "The challenges of delivering the required standards of care when prescribing and providing treatment and advice remotely, for example via online services",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "The risks of over-prescribing and excessive use of medications and apply these principles to prescribing practice",
+      "options": []
+    },
+    {
+      "id": "K64",
+      "text": "Professional and legal responsibilities when accessing information sources in relation to patient care, health promotion, giving advice and information to patients, and research and education",
+      "options": []
+    },
+    {
+      "id": "K65",
+      "text": "The role of doctors in contributing to the collection and analysis of patient data at a population level to identify trends in wellbeing, disease and treatment, and to improve healthcare and healthcare system",
+      "options": []
+    },
+    {
+      "id": "K66",
+      "text": "The role and hierarchy of evidence in clinical practice and decision making with patients",
+      "options": []
+    },
+    {
+      "id": "K67",
+      "text": "The role and value of qualitative and quantitative methodological approaches to scientific enquiry",
+      "options": []
+    },
+    {
+      "id": "K68",
+      "text": "Basic principles and ethical implications of research governance including recruitment into trials and research programmes",
+      "options": []
+    },
+    {
+      "id": "K69",
+      "text": "Describe stratified risk",
+      "options": []
+    },
+    {
+      "id": "K70",
+      "text": "The concept of personalised medicine to deliver care tailored to the needs of individual patients",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Demonstrate clinical responsibilities and role of the doctor",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Maintain confidentiality and respect patients’ dignity and privacy",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Manage their time and prioritise effectively",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Recognise and acknowledge their own personal and professional limits and seek help from colleagues and supervisors when necessary, including when they feel that patient safety may be compromised",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Protect patients from any risk posed by their own health including: • the risks to their health and to patient safety posed by self-prescribing medication and substance misuse• the risks to their health and to patient safety posed by fatigue – they must apply strategies to limit • the impact of fatigue on their health.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Demonstrate person-centred care and include patients and, where appropriate, their relatives, carers or other advocates in decisions about their healthcare needs",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Seek patient consent, or the consent of the person who has parental responsibility in the case of children and young people, or seek the views of those with lasting power of attorney or independent mental capacity advocates",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Provide information about options for investigations, treatment and care in a way that enables patients to make decisions about their own care",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Assess the mental capacity of a patient to make a particular decision, including when the lack of capacity is temporary, knowing when and how to take action.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Act appropriately, with an inclusive approach, towards patients and colleagues",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Raise and escalate concerns through informal communication with colleagues and through formal clinical governance and monitoring systems about:• patient safety and quality of care • bullying, harassment and undermining",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Demonstrate commitment to professional development and lifelong learning",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Mentor and teach other learners in the multi-professional team",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Access and analyse reliable sources of current clinical evidence and guidance and have established methods for making sure their practice is consistent with these",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Engage with revalidation, maintaining a professional development portfolio which includes evidence of reflection, achievements, learning needs and feedback from patients and colleagues",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Engage in induction and orientation activities, learn from experience and feedback, and respond constructively to the outcomes of appraisals, performance reviews and assessments.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Adhere to the principles of the legal framework in which medicine is practised in the jurisdiction in which they are practising, and is aware of where further information on relevant legislation can be found",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Self-monitor, self-care and seek appropriate advice and support, including by being registered with a GP and engaging with them to maintain their own physical and mental health",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Manage the personal and emotional challenges of coping with work and workload, uncertainty and change",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Develop a range of coping strategies, such as reflection, debriefing, handing over to another colleague, peer support and asking for help, to recover from challenges and set-backs.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Place patients’ needs and safety at the centre of the care process",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Promote and maintain health and safety in all care settings and escalate concerns to colleagues where appropriate, including when providing treatment and advice remotely",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Learn from their own and others’ errors to promote a culture of safety",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Apply measures to prevent the spread of infection, and apply the principles of infection prevention and control",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply quality improvement to improve practice and seek ways to continually improve the use and prioritisation of resources",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Adapt management proposals and strategies for dealing with health problems to take into consideration patients’ preferences, social needs, multiple morbidities, frailty and long term physical and mental conditions",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Work collaboratively with patients, their relatives, carers or other advocates, in planning their care, negotiating and sharing information appropriately and supporting patient self-care",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Work collaboratively with other health and care professionals and organisations when working with patients, particularly those with multiple morbidities, frailty and long term physical and mental conditions",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Recognise how treatment and care can place an additional burden on patients and make decisions to reduce this burden where appropriate, particularly where patients have multiple conditions or are approaching the end of life",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Manage the uncertainty of diagnosis and treatment success or failure and communicate this openly and sensitively with patients, their relatives, carers or other advocates",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Evaluate the clinical complexities, uncertainties and emotional challenges involved in caring for patients who are approaching the end of their lives and demonstrate the relevant communication techniques and strategies that can be used with the patient, their relatives, carers or other advocates.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Safeguard children, young people, adults and older people, using appropriate systems for sharing information, recording and raising concerns, obtaining advice, making referrals and taking action",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Take a history that includes consideration of the patient’s autonomy, views and any associated vulnerability, and reflect this in the care plan and referrals",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Assess the needs of, and support required, for children, young people and adults and older people who are the victims of domestic, sexual or other abuse",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Assess the needs of, and support required, for people with a learning disability",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Assess the needs of, and support required, for people with mental health conditions",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Adhere to the professional responsibilities in relation to procedures performed for non-medical reasons, such as female genital mutilation and cosmetic interventions",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Take action by seeking advice from colleagues and making appropriate referrals where addiction (to drugs, alcohol, smoking or other substances), poor nutrition, self neglect, environmental exposure, or financial or social deprivation are contributing to ill health",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Maintain effective teamwork and interpersonal relationships with a clear shared purpose",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Demonstrate leadership and the ability to accept and support leadership by others",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Contribute to effective interdisciplinary team working with doctors from all care settings and specialties, and with other health and social care professionals for the provision of safe and high-quality care",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Work effectively with colleagues in ways that best serve the interests of patients.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Safely pass on information using clear and appropriate spoken, written and electronic communication: • at handover in a hospital setting and when handing over and maintaining continuity of care in primary, community and social care settings • when referring to colleagues for investigations or advice • when things go wrong, for example when errors happen questioning colleagues during handover where appropriate • working collaboratively and supportively with colleagues to share experiences and challenges that encourage learning • responding appropriately to requests from colleagues to attend patients • applying flexibility, adaptability and a problem-solving approach to shared decision making with colleagues",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Recognise and show respect for the roles and expertise of other health and social care professionals and doctors from all specialties and care settings in the context of working and learning as a multi-professional team.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Communicate clearly, sensitively and effectively with patients, their relatives, carers or other advocates, and colleagues from medical and other professions, by: • listening, sharing and responding• demonstrating empathy and compassion• demonstrating effective verbal and non-verbal interpersonal skills• making adjustments to their communication approach if needed, for example for people who communicate differently due to a disability or who speak a different first language• seeking support from colleagues for assistance with communication if needed",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Communicate by spoken, written and electronic methods (including in medical records) clearly, sensitively and effectively with patients, their relatives, carers or other advocates, and colleagues from medical and other professions. This includes, but is not limited to, the following situations: • where there is conflict or disagreement • when sharing news about a patient’s condition that may be emotionally challenging for the patient and those close to them • when sharing news about a patient’s death with relatives and carers or other advocates • when discussing issues that may be sensitive for the patient, such as alcohol consumption, smoking, diet and weight management or sexual behaviour • when communicating with people who lack insight into their illness or are ambivalent about treatment • when communicating with children and young people • when communicating with people who have impaired hearing, language, speech or sight • when communicating with people who have cognitive impairment • when communicating with people who have learning disabilities • when English is not the patient’s first language - by using an interpreter, translation service or other online methods of translation • when the patient lacks capacity to reach or communicate a decision on their care needs • when advocating for patients’ needs • when making referrals to colleagues from medical and other professions • when providing care remotely, such as carrying out consultations using telecommunications.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Use methods of communication used by patients and colleagues such as technology-enabled communication platforms, respecting confidentiality and maintaining professional standards of behaviour.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Elicit and accurately record a patient’s medical history, including family and social history, working with parents and carers or other advocates when the patient is a child or young person or an adult who requires the support of a carer or other advocate",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Encourage patients’ questions, discuss their understanding of their condition and treatment options, and take into account their ideas concerns, expectations, values and preferences",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Acknowledge and discuss information patients have gathered about their conditions and symptoms, taking a collaborative approach",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Provide explanation, advice and support that matches patients’ level of understanding and needs, making reasonable adjustments to facilitate patients’ understanding if necessary",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Assess a patient’s capacity to understand and retain information and to make a particular decision, making reasonable adjustments to support their decision making if necessary, in accordance with legal requirements in the relevant jurisdiction and the GMC’s ethical guidance as appropriate",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Work with patients, or their legal advocates, to agree how they want to be involved in decision making about their care and treatment",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Apply scientific principles, methods and knowledge to medical practice and integrate these into patient care.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Select appropriate forms of management for common diseases, and ways of preventing common diseases their modes of action and their risks from first principles",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Illustrate, by professional experience, the principles for the identification, safe management and referral of patients with mental health conditions",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Conduct appropriate critical appraisal and analysis of clinical data",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Interpret and communicate research evidence in a meaningful way for patients to support them in making informed decisions about treatment and management",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Apply epidemiological data to manage healthcare for the individual and the community and evaluate the clinical and cost effectiveness of interventions",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "60. Apply the basic principles of communicable disease control in hospital and community settings, including disease surveillance",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Assess, by taking a history, the environmental, social, psychological, behavioural and cultural factors influencing a patient’s presentation, and identify options to address these, including advocacy for those who are disempowered",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Apply social science principles, methods and knowledge to medical practice and integrate these into patient care",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Apply the principles, methods and knowledge of population health and the improvement of health and sustainable healthcare to medical practice",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Assess, by taking a history, the environmental, social, psychological, behavioural and cultural factors influencing a patient’s presentation, and identify options to address these, including advocacy for those who are disempowered",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Apply the principles of primary, secondary and tertiary prevention of disease, including immunisation and screening",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Propose an assessment of a patient’s clinical presentation, integrating biological, psychological and social factors, agree this with colleagues and use it to direct and prioritise investigations and care",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Safely and sensitively undertake: • an appropriate physical examination (with a chaperone present if appropriate) a mental and cognitive state examination, including establishing if the patient is a risk to themselves or others, seeking support and making referrals if necessary• a developmental examination for children and young people",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Interpret findings from history, physical and mental state examinations",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Propose a holistic clinical summary, including a prioritised differential diagnosis/diagnoses and problem list",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Propose options for investigation, taking into account potential risks, benefits, cost effectiveness and possible side effects and agree in collaboration with colleagues if necessary, which investigations to select",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Interpret the results of investigations and diagnostic procedures, in collaboration with colleagues if necessary",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Synthesise findings from the history, physical and mental state examinations and investigations, in collaboration with colleagues if necessary, and make proposals about underlying causes or pathology",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Make clinical judgements and decisions with a patient, based on the available evidence, in collaboration with colleagues and as appropriate for their level of training and experience, and understand that this may include situations of uncertainty",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Take account of patients’ concerns, beliefs, choices and preferences, and respect the rights of patients to reach decisions with their doctor about their treatment and care and to refuse or limit treatment",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Seek informed consent for any recommended or preferred options for treatment and care",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Propose a plan of management including prevention, treatment, management and discharge or continuing community care, according to established principles and best evidence, in collaboration with other health professionals if necessary",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Support and motivate the patient’s self-care by helping them to recognise the benefits of a healthy lifestyle and motivating behaviour change to improve health and include prevention in the patient’s management plan",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Make appropriate clinical judgements when considering or providing compassionate interventions or support for patients who are nearing or at the end of life, understanding the need to involve patients, their relatives, carers or other advocates in management decisions, making referrals and seeking advice from colleagues as appropriate",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Provide immediate care to adults, children and young people in medical and psychiatric emergencies and seek support from colleagues if necessary",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Recognise when a patient is deteriorating and take appropriate action",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Assess and determine the severity of a clinical presentation and the need for immediate emergency care",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Diagnose and manage acute medical and psychiatric emergencies, escalating appropriately to colleagues for assistance and advice",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Perform the core set of practical skills and procedures (defined by the GMC) safely and effectively, and identify, according to own level of skill and experience, the procedures for which they need supervision to ensure patient safety",
+      "options": []
+    },
+    {
+      "id": "S84",
+      "text": "Provide immediate life support (GMC Practical Skills and Procedures)",
+      "options": []
+    },
+    {
+      "id": "S85",
+      "text": "Provide cardiopulmonary resuscitation (GMC Practical Skills and Procedures)",
+      "options": []
+    },
+    {
+      "id": "S86",
+      "text": "Establish an accurate medication history, covering both prescribed medication and other drugs or supplements, and establish medication allergies and the types of medication interactions that patients experience",
+      "options": []
+    },
+    {
+      "id": "S87",
+      "text": "Carry out an assessment of benefit and risk for the patient of starting a new medication taking into account the medication history and potential medication interactions in collaboration with the patient and, if appropriate, their relatives, carers or other advocates",
+      "options": []
+    },
+    {
+      "id": "S88",
+      "text": "Provide patients, their relatives, carers or other advocates, with appropriate information about their medications in a way that enables patients to make decisions about the medications they take",
+      "options": []
+    },
+    {
+      "id": "S89",
+      "text": "Agree a medication plan with the patient that they are willing and able to follow",
+      "options": []
+    },
+    {
+      "id": "S90",
+      "text": "Access reliable information about medications and be able to use the different technologies used to support prescribing",
+      "options": []
+    },
+    {
+      "id": "S91",
+      "text": "Calculate safe and appropriate medication doses and record the outcome accurately",
+      "options": []
+    },
+    {
+      "id": "S92",
+      "text": "Write a safe and legal prescription, tailored to the specific needs of individual patients, using either paper or electronic systems and using decision support tools where necessary",
+      "options": []
+    },
+    {
+      "id": "S93",
+      "text": "Prescribe in consultation with clinical pharmacologists and pharmacists and other colleagues as appropriate",
+      "options": []
+    },
+    {
+      "id": "S94",
+      "text": "Communicate appropriate information to patients about what their medication is for, when and for how long to take it, what benefits to expect, any important adverse effects that may occur and what follow-up will be required",
+      "options": []
+    },
+    {
+      "id": "S95",
+      "text": "Detect and report adverse medication reactions and therapeutic interactions and react appropriately by stopping or changing medication",
+      "options": []
+    },
+    {
+      "id": "S96",
+      "text": "Monitor the efficacy and effects of medication and with appropriate advice from colleagues, reacting appropriately by adjusting medication, including stopping medication with due support, care and attention if it proves ineffective, is no longer needed or the patient wishes to stop taking it",
+      "options": []
+    },
+    {
+      "id": "S97",
+      "text": "Respect patient choices about the use of complementary therapies",
+      "options": []
+    },
+    {
+      "id": "S98",
+      "text": "Make effective use of decision making and diagnostic technologies",
+      "options": []
+    },
+    {
+      "id": "S99",
+      "text": "Apply the requirements of confidentiality and data protection legislation and comply with local information governance and storage procedures when recording and coding patient information",
+      "options": []
+    },
+    {
+      "id": "S100",
+      "text": "Apply the principles of health informatics applied to medical practice",
+      "options": []
+    },
+    {
+      "id": "S101",
+      "text": "Interpret common statistical tests used in medical research publications",
+      "options": []
+    },
+    {
+      "id": "S102",
+      "text": "Critically appraise research information, including study design, the results of relevant diagnostic, prognostic and treatment trials, and other qualitative and quantitative studies as reported in the medical and scientific literature",
+      "options": []
+    },
+    {
+      "id": "S103",
+      "text": "Formulate simple relevant research questions in biomedical science, psychosocial science or population science, and design appropriate studies or experiments to address the questions",
+      "options": []
+    },
+    {
+      "id": "S104",
+      "text": "Evidence from large scale public health reviews and other sources of public health data to inform decisions about the care of individual patients",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Compassionate professional behaviour and professional responsibilities making sure the fundamental needs of patients and carers are addressed",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act with integrity, be polite, considerate, trustworthy, conscientious and honest",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Take personal and professional responsibility for their actions",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Manage time and prioritise effectively",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be open and honest in their interactions with patients, carers, colleagues and employers when things go wrong – known as the professional duty of candour",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Respect patients’ wishes about whether they wish to participate in the education of learners",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Meets the standards for Good medical practice (GMC)",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0995-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0995-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

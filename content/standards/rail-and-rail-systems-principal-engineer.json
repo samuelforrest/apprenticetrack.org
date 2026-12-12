@@ -1,0 +1,350 @@
+{
+  "reference": "ST0497",
+  "slug": "rail-and-rail-systems-principal-engineer",
+  "title": "Rail and rail systems principal engineer",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Helping maintain railway tracks and equipment.",
+  "summary": "A Rail and Rail Systems Principal Engineer is a senior strategic role and provides industry wide leadership related to their chosen specialism. Specialisms include Rail Civils; Rail Track; Rail Signalling and Control; Rail Systems & Integration; Rail Traction & Rolling Stock, Rail Telecoms, Network & Digital; Rail Electrical, Mechanical & Building Services. They are responsible, and where appropriate accountable for, defining the scope of the railway related (conventional or high speed)– work to be done within their specialism. They liaise with industry partners beyond their immediate organisation and this can include other train operators and government departments. They lead integrated safe design, construction, installation, maintenance, renewal, or decommissioning, to provide a safe and reliable railway. They have a deep understanding of how their organisation fits into the national railway network and their responsibilities regarding legislation and government policy. They are a key decision maker, influencer and leader who will be proactive in finding different potential solutions to problems and identifying areas for improvement at a project, organisation or rail industry level. They are likely to be a subject matter expert and the technical lead for their organisation or professional engineering discipline with the associated accountability for the interactions between rail technical areas and inter-disciplinary and inter-organisational teams.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Principal Railway Systems Integration Engineer",
+    "Head of Track (Lineside)",
+    "Principal Electrification Engineer",
+    "Head of Rail Building Services",
+    "Principal Telecoms Engineer",
+    "Principal Modelling Engineer",
+    "Principal Mechanical Engineer",
+    "Principal Signalling & Control Systems Engineer",
+    "Principal Traction and Rolling Stock Engineer"
+  ],
+  "keywords": [
+    "rail",
+    "Rail Systems",
+    "degree",
+    "tracks",
+    "principal",
+    "engineer",
+    "engineering"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Rail Civil Engineering",
+    "Track Engineering",
+    "Signalling and control systems",
+    "Rail Systems Integration",
+    "Telecoms, Networks and Digital",
+    "Traction and Rolling Stock",
+    "Electrical, Mechanical or Building Services"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The scientific, technical, engineering, mathematical and design principles and practices across the majority of railway engineering disciplines for the delivery of design, maintenance, renewal, construction and / or decommissioning across the railway. Knows how the railway works as an integrated, complex system, and understands technological developments and how they influence future operation of the railway/ways of working.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Rail and Rail Systems Engineering innovation and solutions, including project management principles, asset, data, quality and risk management and assurance systems and business improvement processes and techniques.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Business planning including: project / scheme sponsorship, detailed financial planning and government rail regulatory funding rules, commercial imperatives, contractual obligations, supply chain management, and resourcing.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Research and development methodologies informed by business and data analytics, problem solving and structured continuous improvement tools/techniques.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Leading teams to work effectively, often in complex situations, across multiple disciplines or railway worksites. Understands employment law and strategic workforce planning, change management and transformational leadership theory/processes.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Approaches to partner, stakeholder and supplier relationship management including negotiation, influencing, and networking. Detailed knowledge of collaborative working techniques and how to share best practice pan-industry. Detailed understanding of conflict resolution and stakeholder engagement, particularly related to railway regulation/funding rules.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The requirements, methods and techniques for the installation and maintenance of the track support and track foundation.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The impact of the railway environment e.g. geotechnics, structures, bridges, tunnels, embankments, cuttings, vegetation and drainage.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The integrated system approach required e.g. interfaces between the physical rail structures and assets to ensure trains remain within the swept and kinematic envelope.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The application of track standards e.g. Eurocodes, TSIs and industry norms.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Rail materials and componentry e.g. construction material strengths and grades, components and proprietary elements (e.g. bearings, sleepers, rail etc.)",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Rail track geometry requirements and influences of track layouts from particular aspects of the railway environment, e.g. geotechnical, structures, bridges, tunnels, embankments, cuttings, vegetation and drainage including relevant techniques (e.g. rail milling, grinding and stone blowing)",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Fail-safe concepts and risk management and how that impacts and shapes rail signalling and control systems e.g. risk, designer, fault tree analysis, hazard logs etc. Interface with track assets and bonding/connections",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Operational rules for the railways and how signalling and control systems operate within these parameters e.g. how systems are initiated, implemented, delivered, upgraded and decommissioned.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to lead the end to end process for Rail Systems Integration e.g. requirements management, project interface management, safety in the railway system, verification, validation and assurance processes, and project migration (i.e. into other aspects of the system).",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The design principles used in Rail Traction & Rolling Stock (T&RS) engineering systems and the various generic types of legacy or modern rolling stock in a railway environment across the whole rolling stock lifecycle.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Railway specific telecommunication engineering systems e.g. mobile networks, fixed networks and other services delivered over networks (e.g. CCTV, customer train time information systems) and the potential impacts of security breaches e.g. cyber security and the integrity of systems and data.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The operating principles in legacy or modern rail telecommunication technologies including power supplies and electrical systems.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The physical interfaces between railway assets and optimisation processes e.g. reliability.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Immunisation e.g. that associated with preventing electrical interference.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The physical and systems interfaces between electrical, electronic and mechanical assets and systems and other aspects of the railway and operating requirements, implications and constraints of these. Interface with track assets and bonding/connections.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Asset reliability, availability, maintainability within defined safety parameters.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Key accountabilities associated with regulations and standards e.g. electricity at work, building regulations, pressure systems safety directive, F-gas regulations etc.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Keep themselves and others safe by implementing and leading on safe working practices on the railway. Promote and champion within areas of influence compliance with statutory rail regulations and organisational safety requirements, including competence and safe access to work locations. Lead risk assessment workshops and hazard reviews.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Lead value engineering and whole life costing; identifying resources and cost options including draft railway specifications, concept or detailed designs.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Deliver rail and rail systems engineering solutions including planning, resource allocation, management and delivery to rail industry specifications, taking strategic decisions, and critical judgements informed by change and risk management priorities commensurate with one’s technical authority (e.g. being the specifier of the standard).",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Lead Senior Management / Executive meetings reporting on technical and financial issues. Delivers interactive presentations, communicating rail technical and business data. Able to deliver papers to technical and non-technical internal and external conferences. May be an advisor on rail technical content to professional presentations.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Strategically contribute to long-term rail business planning within and beyond the organisation. Able to make risk-based decisions informed by business performance shaping factors, e.g. finance, commercial, contractual, including the impact of organisational change and change management.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Engage in the creative and innovative development of railway engineering technology and structured continuous improvement tools and techniques. Lead research and development for rail products, services or processes.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Lead multiple, multi-disciplinary, high performing teams. Delegate challenging tasks. Identifies appropriate mentorship / coaching required in line with talent management /succession planning, informed by strategic workforce plans and regulatory requirements.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Work collaboratively being aware of personal and team actions and impacts on others. Developing and maintaining effective relationships with rail colleagues, clients, suppliers and the public within their level of influence e.g. government, regulator, cross-industry, academia, and professional institutions. Lead multi-company or multi-discipline teams",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Lead the definition of project, business and technical needs, considering the complete problem and associated risks to deliver from concept through to successful operation.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Provide expert rail specific civil engineering judgement to ensure all engineering projects are assured and integrated, within financial targets, safe, risk assessed and delivered to targeted deadlines and requirements.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Lead the provision of expert technical advice and input, including development of rail Civil Engineering policies, standards, specifications and means of compliance and assurance.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Sponsor research; undertake design/development of innovative rail engineering solutions.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply track engineering skill-sets in a wide range of environments/settings e.g. railway tunnelling, to support the effective performance and operation of the business, including understanding and application of appropriate techniques for maintenance, construction, and temporary works communicating findings to affected parties.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Lead the provision of expert technical advice and input, including development of rail track policies, standards, specifications and means of compliance and assurance.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Lead the definition of project, business and technical needs, considering the complete problem and its associated risks for track engineering.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Provide expert rail engineering judgement to ensure projects are assured and integrated, within budget, safe, risk assessed and delivered to deadlines and requirements.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Lead implementation of standards, procedures or requirements within a project or for defined tasks including within a broader field e.g. national or global.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Produce rail signalling and control solutions for the railway industry based on known and defined concepts and principles and new and novel approaches including leading interdisciplinary reviews and identifying better way of working e.g. automation / tooling.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Take responsibility for leading the development of integrated designs that shall maintain or improve on the existing safety, reliability, capability (capacity), performance, efficiency and maintainability of the railway.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Deliver national rail projects within specified time scales and programme budgets, to specified quality and contractual requirements, identifying and addressing any associated risks with adherence to government requirements.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Provide strategic oversight of the practical application of systems integration across a range of sponsored programmes to avoid conflicts between multiple stakeholders/worksite.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Lead teams to develop, produce, alter, review and approve detailed specifications relevant to new or altered rail traction and rolling stock assets.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Obtain and retain relevant rail industry specific technical accreditation/ licences applicable to role.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Providing rail engineering leadership and strategic thinking in the context of rail design, application, alteration, configuration, operation, maintenance and disposal of traction and rolling stock.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Support railway telecommunication, network and digital engineering design, application, configuration, operation, maintenance or decommissioning and disposal.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Undertake company standards review and development as a designated subject matter expert within the discipline.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Obtain / retain rail industry specific technical accreditation/ licences applicable to role",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Lead teams to undertake rail standards review, operational practice, approvals and assessment of relevant asset types in line with technical knowledge.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Undertake systems reliability engineering and monitoring relevant to railway asset types.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Approve and certify electrical and mechanical and building services assets, as appropriate within the defined safety legislation e.g. building regulations",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Communication and influencing skills, choosing appropriate media to suit the audience and situation; influencing outcomes. Leads high level communication activity including Government, rail regulators, stakeholders and representative groups e.g. Unions.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Professionalism, dependability, determination, consistency, resilience, honesty and integrity. Respects others, acts ethically and contributes to sustainable development. Demonstrates leadership and followership, being a role model within the rail industry.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "A proactive self-disciplined, self-motivated and motivational approach to work, demonstrating continued resilience to set backs and railway operational challenges.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Safe working practices, to approved rail industry standards, and ensuring others do likewise. Identifies and take responsibility for obligations for health, safety and welfare issues. Creates a culture of safety where this is everyone’s responsibility at all times.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Collaborative working that leads to a culture where people are aware of their actions and the impact they may have on others within a railway/regulated environment.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Continuous Professional Development, giving and receiving constructive feedback, creating an environment for lifelong learning. Maintains and extends a sound theoretical approach to the application of technology in rail engineering practice recognising technological, political, and economic developments affecting the industry.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0497-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2507/st0497_rail-and-rail-systems-principal-engineer_l7_ap-for-publication_220618.pdf",
+  "updated": "2018-06-27"
+}

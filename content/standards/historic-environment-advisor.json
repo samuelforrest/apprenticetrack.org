@@ -1,0 +1,331 @@
+{
+  "reference": "ST0831",
+  "slug": "historic-environment-advisor",
+  "title": "Historic environment advisor",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Responsible for providing specialist and authoritative advice, guidance and assessment to those working on heritage assets and the legal and policy frameworks for their protection.",
+  "summary": "This occupation is found in the Cultural Heritage, Historic Environment, Engineering, Construction, Design, Planning, Local Government, Education and Tourism sectors.. The broad purpose of the occupation is to be responsible for providing specialist and authoritative advice, guidance and assessment to those working on heritage assets and the legal and policy frameworks for their protection. Examples of heritage assets include historic buildings, places, landscapes, townscapes, monuments, the historic marine environment, archaeological sites and deposits of heritage interest, registered parks, gardens and battlefields. Legislation or policy frameworks may be international, national or local, and include (but are not limited to) the Planning (Listed Buildings and Conservation Areas) Act 1990, Ancient Monuments and Archaeological Areas Act 1979, National Planning Policy Framework, Protection of Wrecks Act 1973, Town and Country Planning Regulations 2017, Ecclesiastical Exemption Order 2010. In their daily work, an employee in this occupation interacts with a range of clients, colleagues and stakeholders in the public, private and third sectors, within organisations of any size. The Historic Environment Advisor is typically office based but normal duties include activities which require outdoor working, visiting historic sites and attendance at meetings with stakeholders, clients or colleagues.. An employee in this occupation will be responsible for delivering professional advice and recommendations on change, protection, maintenance, interpretation, conservation or restoration within the Historic Environment; through critically analysing, interpreting and evaluating complex information. They assess the significance and/or condition of the historic environment, and its sensitivity to change. They design, provide strategic leadership and monitor the implementation of programmes of work and investigation and where necessary present arguments clearly and effectively on the significance of the historic environment in a broad context. They undertake research within their specialist area to develop understanding of the historic environment, setting standards and best practice and provide strategic leadership within the sector. They provide supervision and leadership to more junior roles within historic environment advice teams where relevant.",
+  "durationMonths": 36,
+  "maxFunding": 15000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Historic Environment Consultant",
+    "Heritage Consultant",
+    "Heritage Advisor",
+    "Archaeological Advisor",
+    "Inspector of Ancient Monuments",
+    "Inspector of Historic Buildings and Areas",
+    "Heritage at Risk Projects Officer",
+    "Conservation Officer",
+    "Conservation Advisor",
+    "Listed Buildings Officer",
+    "Churches Conservation Advisor",
+    "Architectural Investigator"
+  ],
+  "keywords": [
+    "public services",
+    "advisor",
+    "environment",
+    "historic",
+    "policy",
+    "creative",
+    "design",
+    "cultural",
+    "heritage",
+    "collections",
+    "conservation"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Institute for Archaeologists",
+      "level": "Membership"
+    },
+    {
+      "body": "Chartered Institute of Building",
+      "level": "Membership"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Define, assess or provide advice on significance with regard to planning and other regulatory systems relevant to the historic environment, e.g. preparation of statements of significance and other heritage statements, supported by investigation where appropriate. This includes special architectural, historical and archaeological interest.",
+      "options": []
+    },
+    {
+      "text": "Make, or provide advice on, designations, including national and local statutory designations and non-statutory designations e.g. scheduled monuments, listed buildings, conservation areas etc, and non-designated heritage assets.",
+      "options": []
+    },
+    {
+      "text": "Undertake character analysis of heritage assets and areas e.g. Conservation Area Appraisals, historic landscape or area characterisation, urban design analysis, assessment of setting.",
+      "options": []
+    },
+    {
+      "text": "Assess the condition of the historic environment, including actioning measures for monitoring, protection and discharge of legal responsibilities.",
+      "options": []
+    },
+    {
+      "text": "Prepare specifications for, undertake, lead on or monitor compliance of, specialist research and investigation where required to support the provision of historic environment advice e.g. desk-based assessment, field investigation and analysis, evaluation or building fabric analysis.",
+      "options": []
+    },
+    {
+      "text": "Prepare, appraise, lead or provide advice on plans for the management of change of heritage assets and areas, and strategies for managing their loss, their protection, enhancement or regeneration, including preparation, appraisal and management of statutory consents and legal responsibilities, including supporting statements, conditions, appeals and enforcement/prosecution.",
+      "options": []
+    },
+    {
+      "text": "Establish performance requirements, monitor and assure quality for projects and schemes which impact heritage assets and areas to ensure they meet agreed specifications, e.g ensure construction works comply with the approved architectural or landscape design and constructional specification.",
+      "options": []
+    },
+    {
+      "text": "Provide advice on or appraise the quality of design proposals involving the historic environment and the impact of proposals for change e.g. the impacts of infrastructure alterations, new build development, extensions, adaptations, refurbishments and public realm schemes. Contribute to Environmental Impact Assessments, Strategic Environmental Assessments and Sustainability Appraisals.",
+      "options": []
+    },
+    {
+      "text": "Provide advice on or assess sustainability in the historic environment. For buildings, it includes assessment of building performance and potential for retrofitting.",
+      "options": []
+    },
+    {
+      "text": "Prepare, provide advice on or assess repair and specifications for conservation, maintenance, repair and renovation of heritage assets",
+      "options": []
+    },
+    {
+      "text": "Prepare, lead, appraise or provide advice on the financial aspects of a wide range of projects and initiatives relating to the historic environment, e.g. project costings, grant applications and monitoring, economic viability assessments, feasibility studies and business plans.",
+      "options": []
+    },
+    {
+      "text": "Provide formal and informal oral and written advice and professional judgments to clients, colleagues, external stakeholders and others on historic buildings, structures, areas, archaeological sites and landscapes.",
+      "options": []
+    },
+    {
+      "text": "Lead on the development, interpretation or assessment of heritage legislation, policy and guidance at local, regional, national and international levels.",
+      "options": []
+    },
+    {
+      "text": "Prepare, lead or provide advice on, or appraise strategies for heritage, including the role of heritage in addressing economic development and sustainability, neighbourhood planning, regeneration, housing, employment, town centres, rural areas, and other planning and placemaking issues.",
+      "options": []
+    },
+    {
+      "text": "Provide leadership and manage staff, volunteers, external specialists or others, review and monitor others’ work to technical standards. Be responsible for education and skills development in the workplace including dissemination of information.",
+      "options": []
+    },
+    {
+      "text": "Raise awareness, appreciation and understanding of the historic environment, historic environment resources and promote good conservation practice. Effectively lead and manage communications with stakeholders and other interested parties, including statutory consultation.",
+      "options": []
+    },
+    {
+      "text": "Contribute to, or lead, the development of practice through research, publication, participation in professional or academic events. Develop, or lead on the development of, new techniques and best practice.",
+      "options": []
+    },
+    {
+      "text": "Prepare, lead on the production of, or review products derived from work on the historic environment for both professional and public audiences, e.g. publications, exhibitions and archives (including Historic Environment Records).",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Relevant statutory legislation, policies, frameworks, strategies, and best practice for the historic environment.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Standards and compliance processes for the historic environment.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Established techniques of investigation, research, documentation and management for the historic environment, as well as new techniques or approaches and their associated risks. How to conduct these techniques, and how to monitor others doing so.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Conservation principles and the agents of deterioration, and how to evaluate the significance and condition of the historic environment.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "British archaeological or architectural practice and chronology, including expert understanding and recognition of archaeological site or building types, styles, and periods.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Wider political, social and economic context of the historic environment and other sectors within the individual’s specialist area of work (e.g. construction, planning, design, tourism), their relationship to historic environment decision-making and the roles and responsibilities of statutory authorities, heritage organisations and specialists.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "When and how to provide advice and guidance, either verbally, through written reports, publication or public speaking.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Current academic research, and regional, national and international research agendas, developing and expanding on knowledge within their area of expertise.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Editorial, drawing and report writing techniques required within the historic environment.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to develop a personal action plan for learning and self-development with realistic but challenging objectives, expectations and priorities, and how to align this with the interests of the organisation/employer.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Techniques for the leadership, management and delivery of projects, including complex projects with many interacting factors. Techniques include budgeting, timetabling and quality assurance, assessment of skillsets and capacity of wider teams. How to review and report on the quality of other’s work.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Their Employer’s Health and Safety Policy and Procedures and operational procedures, including risk assessment, and how those relate to industry standards.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The needs and expectations of a range of customers, colleagues and stakeholders. How to communicate effectively, including management of stakeholders, mediation, public engagement and partnership working.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to practice in line with current theories and methodologies, and to question and reframe these to develop fresh perspectives and new ways of working to manage complex historic environmental conceptual issues at senior level in a strategic context.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Appropriate techniques and materials for the repair of historic buildings and monuments.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Professional ethics and codes of conduct involved in the management of projects and the historic environment, including recognising conflicts of interests and appropriate processes for dealing with these.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to assess sustainability in the historic environment, and the contribution of the historic environment to placemaking, planning and economic development issues.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "How to demonstrate critical analysis, interpretation and evaluation of complex historic environmental information, synthesising multi-source data and concepts to make high level recommendations and drive changes in historic environment practice in keeping with organisational and sectoral strategic priorities.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Contextualise, interpret and apply relevant statutory legislation, policies, frameworks, strategies, and best practice for the historic environment.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Establish and monitor implementation of standards and compliance processes for the historic environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Provide expert advice and guidance to clients, colleagues and stakeholders, exercising appropriate judgement and decision making and recognising when to involve others.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Prepare and deliver evidence for the enhancement or protection of the historic environment, including that required for relevant hearings, inquiries, public meetings, appeals, written statements, proofs of evidence and expert witness testimony.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Lead and work as part of a team to manage and deliver projects of all scales and complexities. Be responsible for own work, and where applicable have significant personal accountability for others and/or the allocation of resources, in a wide variety of contexts.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Design, execute and monitor project plans and investigations. Conduct specialist research and investigation, reformulate and interpret complex historic environment data to provide specialist analysis.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Review and report on the quality of other’s work constructively and effectively, including technical work, be responsible for quality assurance.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Lead on, produce, review, or update documentation and information on the historic environment using relevant analytical, editorial, drawing and report writing techniques.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply policy to decision making, including developing new approaches and policy and best practice guidance. Assess and evidence gaps in knowledge or skills to support heritage protection, management and policy development.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Raise awareness, appreciation and understanding of the historic environment, promoting good conservation practice, including through public engagement activities.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Contribute to advances in the body of knowledge and historic environment practice, through research, publication, participation in professional and academic networks and events.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Supervise, train and develop colleagues, external clients and stakeholders where relevant.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply relevant sustainability principles to historic environment projects.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Present verbal and written arguments clearly and effectively.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Manage significant workloads of complex and conflicting data from multiple sources, demonstrating fluency with a wide range of historic environment theory, method and data sources, that can be used to challenge, reformulate and produced clear strategic recommendations and significant changes in historic environment advice.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Take reasonable care for the health and safety of themselves and of others, including members of the public, who may be affected by their acts or omissions at work",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be capable of conceptual thought, independent decision-making and professional judgement in order to solve problems and tackle complex projects with many interacting factors",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Commit to quality and their continuous professional development",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work effectively individually and as part of a team, including providing strategic leadership. Contributing to, and supporting others to, work and drive change and innovation within the context of organisational, sectoral and wider governmental and commercial strategic priorities relevant to the historic environment.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Develop and maintain honest and constructive client and colleague relationships. Be approachable and able to communicate with all levels of their own and other organisations, as well as the general public",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Be resilient and deal with controversial issues and conflicts of interest, difficult situations and confidential data sensitively. Be sensitive to and aware of the significance of the historic environment, and the needs of its stakeholders, being conscious of integrity, honesty and professional ethical requirements.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0831-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/4310/st0831_historic_environment_advisor_l7_ready_for_publication_-ap_cycle26_020620.pdf",
+  "updated": "2022-01-18"
+}

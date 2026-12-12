@@ -1,0 +1,457 @@
+{
+  "reference": "ST1409",
+  "slug": "advanced-digital-forensic-professional",
+  "title": "Advanced digital forensic professional",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Digital",
+  "overview": "Undertake and innovate the capture, processing, and analysis of specialist digital forensic evidence.",
+  "summary": "This occupation is found in organisations that undertake and innovate regarding the capture, processing, and analysis of specialist digital forensic evidence. These roles can be found in different public and private sector bodies and organisations that include digital forensics and criminal investigations within their service delivery. There is a significant demand on policing to examine digital devices making this a primary service offered by forensic service providers to policing. The role is relevant to Security and Defence teams including the National Crime Agency, Ministry of Defence, Border Force, Academia, and other aspects of the Criminal Justice System. Private forensic service providers service all public sector requirements for device examinations as well as other investigation types not just criminal, including internal corporate and Intellectual Property theft investigations. These companies vary in size and breadth of digital capability.\n\nThe broad purpose of the occupation is to act as a senior advisor within the digital forensic environment and support and manage the delivery of digital services for major crimes, incidents, operations, or any investigations that require specialist digital forensic investigative assistance. They provide an enhanced specialist service and knowledge regarding the detecting, preserving, seizing, gathering and analysing of digital intelligence and evidence for investigations where digital technology and data acquisition opportunities exist. They have an advanced understanding of digital forensic investigation techniques and demonstrate an ability to work independently, managing processes and complex technical problem solving. They can produce, develop, design and implement appropriate tactical digital forensic strategies for challenging and atypical crime investigation scenarios and/or emerging digital forensic practice. A key aspect of this role is the research and development of emerging digital technologies and ensuring practices are developed to support investigations. As such it is critical to attract talented experienced digital staff into this role. The titles of the roles may vary across different organisations including police forces, but the core skills required of the role remain the same.\n\nIn their daily work, an employee in this occupation interacts with their local forensics team and across the forensic capability and academia nationally where emerging technology is encountered. They will provide technical advice and guidance to digital forensic practitioners and advise investigating officers on digital strategy. They will support the criminal justice system understand the impact of the evidence which will include legal counsel. As part of their role to embed emerging practice and improve effectiveness they will have daily interaction with unit lead and quality managers.\n\nAn employee in this occupation will be responsible for the exercise of broad autonomy and judgement across a specialism developing digital forensic strategy. Explaining complex technical concepts in a clear and understandable manner to support criminal or civil prosecutions. \n\nThey will critically capture, process and analyse complex digital material and information, concepts and theories to produce investigative best practice. Taking responsibility for planning and developing innovative practice that initiate or underpin substantial changes or developments. Advise and influence on the financial implication of technological and process improvements considerate of return on investment. \n\nEngage with external stakeholders, such as digital forensic service providers, academia, and industry experts, to foster collaborations, share knowledge, and remain informed and embed advancements in the digital forensic field. Continuously monitor and research emerging technologies, tools, and techniques in the field of digital forensics, staying up to date with the latest developments and best practices to enhance investigative capabilities. Adherence to strict professional ethics, ensuring the confidentiality, privacy, and security of all digital evidence and maintaining the highest standards of integrity throughout the forensic process. \n\nThe role requires security vetting, adhering to the legal framework, and an expectation to work to professional policing standards and Forensic Science Regulator Codes of Practice and the Conduct of Forensic Science Providers codes of practice.",
+  "durationMonths": 36,
+  "maxFunding": 27000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Digital forensic specialist",
+    "Senior digital forensic investigator",
+    "Senior digital forensic practitioner"
+  ],
+  "keywords": [
+    "Forensics",
+    "Digital",
+    "Policing",
+    "Cyber",
+    "Security",
+    "Investigation"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Chartered Institute of Information Security",
+      "level": "Chartered"
+    },
+    {
+      "body": "Institute of Cyber Digital Investigation Professionals",
+      "level": "Chartered"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Establish a comprehensive understanding of the legislation for the examination of digital devices and material for use in the criminal justice system and investigations.",
+      "options": []
+    },
+    {
+      "text": "Lead the advanced application of specialist principles for digital forensic science, utilising cutting edge technical evidence for the investigative process.",
+      "options": []
+    },
+    {
+      "text": "Establish actionable forensic evidence for investigations by processing, analysing and interpreting digital information from data and electronic devices.",
+      "options": []
+    },
+    {
+      "text": "Forensically interrogate the components and artefacts of complex digital material to find evidence relevant to investigations.",
+      "options": []
+    },
+    {
+      "text": "Adhere to strict professional ethics when implementing systems that ensure confidentiality, security, and integrity of all digital evidence throughout the forensic process.",
+      "options": []
+    },
+    {
+      "text": "Ensure privacy when handling and managing evidential material and its sources.",
+      "options": []
+    },
+    {
+      "text": "Solve complex problems and technically challenge the constraints of digital forensic methodologies legally and ethically, reacting to any changing circumstances to maximize evidence gathering for digital investigations.",
+      "options": []
+    },
+    {
+      "text": "Transition technical proof of concepts from unpredictable digital environments to embedding as approved techniques within an established quality-controlled laboratory.",
+      "options": []
+    },
+    {
+      "text": "Act as a proactive critical point of contact for complex technical investigative challenges, providing specialist technical knowledge and advice to senior investigators on forensic strategies for digital forensic opportunities in serious and complex investigations.",
+      "options": []
+    },
+    {
+      "text": "Workplace technical transformation to improve productivity, capability, and forensic impact.",
+      "options": []
+    },
+    {
+      "text": "Use competency frameworks to implement technical transformation for continuous business improvement.",
+      "options": []
+    },
+    {
+      "text": "Meet current and future business requirements by conducting technology foresight activities to review changes to the IT and digital landscape.",
+      "options": []
+    },
+    {
+      "text": "Communicate with technical and non-technical stakeholders, negotiating and influencing effectively to ensure understanding of highly technical concepts and issues.",
+      "options": []
+    },
+    {
+      "text": "Provide unbiased digital forensics evidence for the legal process that distinguishes between factual and interpretive expert reporting, producing comprehensive reports, technical explanations and statements for court in accordance with rules of evidence.",
+      "options": []
+    },
+    {
+      "text": "Develop, promote and manage a working culture that is safe and lawful when dealing with digital devices and data that contain personal, sensitive or potentially distressing information.",
+      "options": []
+    },
+    {
+      "text": "Engage and collaborate with cross-sector partners to build relationships that advance national digital forensics.",
+      "options": []
+    },
+    {
+      "text": "Supervise staff to perform their duties. Manage their welfare and development through coaching and mentoring.",
+      "options": []
+    },
+    {
+      "text": "Co-ordinate the allocation, delivery, and priority of team workload to advance and support investigations.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Interpretation, implication and application of legislation and guidance for the examination of digital devices and material for use in investigations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to conduct investigations and leverage intelligence in order to identify and safeguard victims and vulnerable persons.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Ethical handling and management of evidential material and its sources to ensure privacy.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Techniques for identifying and managing well-being within a digital forensic team and the strategies to address trauma and how to access support due to the impact that processing sensitive or potentially distressing content can have on an individual.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Processes for accrediting and embedding novel techniques in the laboratory, from proof of concept to approved techniques, associated risks and the impact of Quality Standard Requirements and Forensic Science Regulator (FSR) Codes of Practice (including information security, assurance, and business continuity).",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Scientific requirements needed to establish a technical standard for a new forensic science activity, including validation of methods and tools, practitioner competency, and training.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Scope of techniques within digital forensics regarding the acquisition, preservation, handling, processing and analysis of digital intelligence.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "What a digital forensic strategy entails, and how this supports the investigation whilst mitigating the risks presented.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Mentoring and how to support the professional development of others.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Techniques to co-ordinate the allocation, delivery, and priority of team workload to advance and support investigation in line with organisational priorities.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Horizon scanning, technological advances, and their value to inform strategies for triage and frontline and investigative capability.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Core network design and storage technologies across multiple devices and common architectures.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Specialist video multimedia, recovery, processing and analysis to enhance digital forensics compliance.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Common data features across specialist forensics capabilities, including forensic linguistics, and image authenticity relevant to evidence handling and interpretation of digital forensic material.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Opportunities for complementary evidence, for example open source, cell site, communications intelligence, text encoding initiative and vehicles.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The function of, and forensic opportunities presented by, common block device file systems, for example New Technology File System (NTFS), File Allocation Table (FAT), Extended File System (ext), Hierarchical File System Plus (HFS+), Apple File System (APFS) and partitioning technologies.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Common data structures for storage of text and media, for example text, XML, JSON, image, and video formats.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Data and database-type structures for storage of system and application data, for example system logs, Windows Registry, system configuration, (b)plists, SQLite, RealmDB, ProtoBuffers.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The complexities of technical and dynamic risks identified through the investigative process, for example data vulnerabilities.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Encryption technologies and security methods employed by device manufacturers and their impact on forensic activity and circumventions.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Artefact types across digital forensic disciplines, and how they can be exploited in investigations.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Handling treatment opportunities and challenges of various storage media, including magnetic, optical, and flash memory.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Applications and uses of artificial intelligence to identify and generate evidential material.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Fault-finding and diagnostic techniques and equipment, including use of voltmeters, thermal imagers and continuity checkers for non-functional electronic devices.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "How to capture evidence compromised by environmental conditions.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The importance of independent, impartial decision-making that respects the opinions and views of others in complex, unpredictable and changing circumstances.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Tactical solutions and interpretation of local network architecture to inform plans for examining digital evidence.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Script programs to extract and report data not processed by extraction tool capability, including writing structured query language (SQL) and scripts for interpretation of data, for example Python.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Decomplication, reverse-engineering, static and dynamic analysis approaches, including application virtualisation.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Requirements for providing unbiased interpretive evidence, understanding of the limitations of results, including unconscious bias and performance of tools.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "E-Discovery strategy for large and complex cases.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Conducting literature reviews.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Research methods and statistical analysis, including data science and Artificial Intelligence.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Statistical methods and data interpretation.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "How to draw meaningful conclusions and the communication of research findings.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "How to effectively collaborate with partners and across disciplines to advance national digital forensics and evaluate emerging technology.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "How their role contributes to sustainability goals.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Principles and policies of equity, diversity and inclusion in the workplace and their impact on the organisation.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Techniques to identify evidential anomalies associated with manipulated or faked material.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Emerging trends and technological threats that could disrupt and influence the credibility of forensic evidence.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply legislation and guidance for the capture and examination of digital data to casework and decision-making.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Conduct investigations and manage evidence ethically to ensure safeguarding of victims and vulnerable persons, including providing support in the technical working environment when dealing with digital devices and data that may contain personal, sensitive or potentially distressing information.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Undertake work to support the accreditation of novel techniques, from proof of concept through to embedding approved techniques within the laboratory.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Develop legal and ethical digital forensic strategies and communicate with a range of stakeholders to implement these to proactively support serious and complex investigations.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Mentoring skills to support the performance of the digital forensics team. Providing advice and guidance with particular emphasis on embedding specialist techniques.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Co-ordinate the allocation, delivery, and priority of team workload to advance and support investigation.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Lead the advanced application of specialist principles for digital forensic science, ensuring the use of cutting-edge technical evidence for the investigative process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Process, analyse and interpret complex digital data for the purposes of establishing forensic evidence for investigations.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Interrogate the components and artefacts of complex digital material in a forensic manner to find evidence relevant to investigations.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Physically examine damaged or broken devices and remove data, utilising specialist tools and techniques, for example Chip-off and Joint Test Action Group (JTAG).",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Solve complex problems and technically challenge the constraints of digital forensic methodologies.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Communicate, negotiate, and influence on various skill and sensitivity levels to support all parts of the investigative process, including addressing highly technical concepts in an accessible format.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Provide trusted digital forensic evidence for the investigative process, producing comprehensive reports, technical explanations, and statements in accordance with rules of evidence. Distinguishing between factual and interpretive expert reporting.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Conduct literature reviews and select appropriate research methodologies to address research gaps in digital forensics.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Research data collection, analyse information to draw meaningful conclusions, and communicate the research findings.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Collaborate with partners across disciplines to advance national digital forensics and evaluate emerging technology.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Follow and apply sustainability, equity, diversity and inclusion policies and procedures.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use specialist multi-capability techniques to forensically identify and examine the authenticity of evidential material.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Apply knowledge of new technological risks and threats to influence change to the digital forensic examination process.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "A strong work ethic and commitment in order to meet the standards required.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Acts with integrity with respect to ethical, legal and regulation ensuring the protection of personal data, safety and security.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Shows initiative and personal responsibility to overcome digital forensic challenges.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commitment to continuous professional development; maintaining knowledge and skills in digital forensic developments that influence their work.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Comfortable and confident interacting with people from technical and non-technical backgrounds.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Participates and shares best practice in their organisation and the wider community of Digital Forensics.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Maintains awareness of trends and innovations utilising a range of academic literature, online sources, community interaction, conference attendance and other methods that can deliver business value.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Leads by example, acting as a role model for equity, diversity and inclusion.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1409-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1409-v1-1?view=epa",
+  "updated": "2026-10-07"
+}

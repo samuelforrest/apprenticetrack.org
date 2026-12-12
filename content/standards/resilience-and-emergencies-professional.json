@@ -1,0 +1,403 @@
+{
+  "reference": "ST1322",
+  "slug": "resilience-and-emergencies-professional",
+  "title": "Resilience and emergencies professional",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Protective services",
+  "overview": "Contribute to the local or national resilience and security agendas.",
+  "summary": "Resilience and emergencies professionals are found in Category 1 and Category 2 organisations as defined in the Civil Contingencies Act 2004 (for example emergency services, local authorities, NHS, utility companies), military, the voluntary, charitable, and international sectors, and government. They are also found in the private sector and those subject to major accident hazard, radiation, or pipeline regulation (for example companies transporting or storing toxic chemicals).\n\nThe broad purpose of the occupation is to contribute to the local or national resilience and security agendas. They protect and ensure public safety and continuity of essential services by effectively mitigating risks, preparing and planning for emergencies, and coordinating the response to incidents and recovery after the event. Working with stakeholders before, during, and after an incident, they develop locally appropriate ways to avoid disruptive events and prepare and recover from disasters. They ensure organisations satisfy their statutory obligations related to hazards and threats. For example, the Civil Contingencies Act 2004, Control of Major Accident Hazards Regulations 2015 (COMAH), Water Act 2014, Network and Information Systems Regulations 2018, Health and Social Care Act 2012.\n\nIn their daily work, a resilience and emergencies professional interacts with stakeholders at all levels of seniority across Category 1 and Category 2 organisations, local or national government, the military, voluntary organisations, community groups, and members of the public. Many resilience and emergencies professionals will work within or interact with a local resilience forum including planning for and embedding arrangements for military aid to civil authorities.\n\nA resilience and emergencies professional will be responsible for working independently or in a small team, internally and externally, to research and assess how hazards and threats might impact the organisation and the people who rely on them. They consider a wide range of risks to people, business, and the environment. For example, severe weather, flooding, social disorder, industrial action, industrial accidents, failures in critical national infrastructure, or pandemics. They must research, assess and anticipate emerging threats. These may be caused by global factors such as climate change, economic and political instability, migration and demographic change. Resilience and emergencies professionals must lead and empower others to contribute to strategies that mitigate risks and achieve sustainable outcomes. To ensure their organisation and others are appropriately prepared to respond when emergencies occur, they must develop and deliver training and emergency exercises and ensure lessons are learned and captured. Whilst resilience and emergencies professionals would not typically be responsible for departmental budgets, they need an awareness of funding and financing mechanisms, costs and resourcing challenges associated with emergencies and resilience. Some resilience and emergencies professionals may be required to be on an on-call rota and may need to be able to respond to incidents and emergencies 24/7/365 as part of an on-call mechanism.",
+  "durationMonths": 40,
+  "maxFunding": 23000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Civil contingencies officer",
+    "Emergency planner",
+    "Emergency planning officer",
+    "Emergency preparedness officer",
+    "Resilience advisor",
+    "Resilience and response officer",
+    "Resilience officer"
+  ],
+  "keywords": [
+    "resilience",
+    "emergencies",
+    "professional",
+    "safety",
+    "risk"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Emergency Planning Society",
+      "level": "Full membership"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Apply, maintain and improve structures and systems used to govern and improve resilience and emergency activity (for example, monitoring and evaluation, quality assurance, change management, and stakeholder accountability).",
+      "options": []
+    },
+    {
+      "text": "Research and analyse intelligence (data, opinion and information) relating to resilience and emergencies and manage information safely and securely.",
+      "options": []
+    },
+    {
+      "text": "Engage proactively, communicate and collaborate effectively with a wide range of resilience partners to improve resilience.",
+      "options": []
+    },
+    {
+      "text": "Project manage and administrate programmes or projects to deliver resilience outcomes and track associated costs.",
+      "options": []
+    },
+    {
+      "text": "Anticipate, assess and support the prioritisation of risks, threats and potential consequences.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the analysis and development of resilience and readiness capabilities to ensure risks are reduced and the demands of an emergency response can be met.",
+      "options": []
+    },
+    {
+      "text": "Contribute to the mitigation or prevention of, or adaptation to, risks in a resilient and sustainable way.",
+      "options": []
+    },
+    {
+      "text": "Prepare the arrangements and plans needed to respond effectively to the anticipated demands and consequences of disruptive events.",
+      "options": []
+    },
+    {
+      "text": "Train individuals and teams in a response role, and exercise and validate emergency plans.",
+      "options": []
+    },
+    {
+      "text": "Support a response that limits impacts and meets the needs which result during disruptive events.",
+      "options": []
+    },
+    {
+      "text": "Work to ensure a resilient and sustainable recovery can be achieved after disruptive events for all affected.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Theories and principles linking societal and organisational resilience, security, sustainability and global change.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Governance structures and business processes and their significance in emergencies and resilience.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The role, responsibilities, culture, and key capabilities of the employing organisation, and key partners or stakeholder organisations in resilience, emergencies, and recovery.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Approaches to driving quality, managing change and improvement used in their organisation. The benefits and limitations of these approaches for improving collective resilience across partners and wider society.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Legislation, regulation and associated guidance and its role in resilience and emergencies.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How information and knowledge held by stakeholders can be used across the emergency cycle.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Sources of and types of intelligence, data, and information; and factors that affect its quality and suitability.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "A range of engagement methods and resources used for people centred working.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Theories and principles of teamwork, leadership, and partnership working and their application to working in resilience and emergencies.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The need for and challenges in data protection, information management, security, and sharing.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Risk communication and decision theory, and factors that influence individual and collective action.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Theories and models of risk.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Methods and models used to assess and prioritise risks.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Theories and principles of learning and training to inform training delivery.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Theories and principles that underpin exercise design and delivery.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Requirements for and approaches to health, safety, and wellbeing of practitioners, volunteers, and the public.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles and models for integrating risk, crisis and emergency management and associated risk management options.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Current published standards and good practice guidance relating to emergencies and resilience.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Arrangements, plans, capabilities and readiness activities within area of responsibility.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The characteristics of disruptive events (for example, potential impacts, consequences, and needs).",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Roles and systems for managing incidents.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "How decisions taken during emergency response can affect recovery outcomes.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Human factors and adaptive capacity in emergency response and resilience.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Challenges to continuity of business services during a crisis or emergency.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Theories and approaches to planning, managing, and facilitating recovery.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Needs of individuals, communities or organisations in response and recovery, and factors that may influence the time and extent of recovery.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Approaches and challenges to financing in resilience and emergencies.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply policies, legislation, regulations and guidance to ensure compliance and resilience.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Apply relevant governance structures, standards, policies, and frameworks to evidence and assure performance, impacts, and resilient outcomes.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Contribute to the debriefing process (post-exercise or post-incident).",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Contribute to the accountability process for performance, impacts, resilience outcomes, and areas for improvement to stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Support lesson learning, improvement and sustainable change.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Keep records of decisions, actions, those responsible and rationale.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Collect and analyse information in support of resilience and emergencies.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Use and improve systems, processes, or applications to gather, manage, visualise, and share information.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Scale, coordinate, or integrate activities to maximise resilience and ensure interoperability (locally, regionally, sector wide or nationally as appropriate to role and employing organisation).",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Assess the information needs across the emergency cycle.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify, engage, and communicate information with a range of stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Project manage initiatives or activities within area of responsibility.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Evaluate the risk context.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify and assess risks.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Make timely and evidence-based decisions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Facilitate the development, maintenance, or implementation of resilience and emergency capabilities (for example, early warning, communications, technical specialisms, safety, security, resource and supply).",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Assess the effectiveness and relative value (for example, economic, environmental, and societal) of risk management options.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Contribute to the development and delivery of resilience and emergency training.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Contribute to the design and delivery of emergency exercises.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply an all-risks approach.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Scope, document, review and update emergency, crisis or continuity arrangements.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Support emergency response within scope of responsibilities (in an incident or as part of an exercise).",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Assess and prioritise recovery needs.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Apply recovery plans and exit strategies to a real or simulated emergency or crisis (during an incident or as part of an exercise).",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Consider financial implications of resilience or emergency activities.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Monitor dynamic situations and the effectiveness of interventions.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Empowers and leads others.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Situation awareness; makes sense of current situation, uses foresight and sees the big picture.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Builds strong, inclusive, relationships and networks.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Adaptable and creative problem solver.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Confident to question and challenge constructively.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Decisive and takes responsibility for decisions.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Delivers results at pace.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Reflective and resilient practitioner - develops self and others.",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Act ethically.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1322-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1322-v1-1?view=epa",
+  "updated": "2024-10-15"
+}

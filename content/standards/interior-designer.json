@@ -1,0 +1,403 @@
+{
+  "reference": "ST1361",
+  "slug": "interior-designer",
+  "title": "Interior designer",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Interior designers plan the internal layout of public, commercial and residential buildings to create functional and aesthetically pleasing spaces.",
+  "summary": "This occupation is found in the design sector, typically in organisations that employ interior designers. These organisations include specialist interior design studios, architectural practices, property development companies, construction companies, care home providers and branding agencies. Interior design teams typically consist of a design director or creative director supported by one or more senior designers, designers and assistant designers. \n\nInterior design teams work to design interior spaces within all built environment and industry sectors including private residential, commercial residential (property developers), education, healthcare, retail, hospitality, food and beverage, workplace and transport. Interior designers may also work in other design related occupations such as architectural technology, furniture design, graphic design, product designer, textile design and interior styling and home staging.\n\nInterior design teams work closely with their clients and the intended building users, teams of built environment professionals such as architects, structural engineers, services engineers, project managers, cost consultants and construction teams including specialist subcontractors. The interior designer is predominantly office or studio based with some supervised visits to project building sites, suppliers and other offices. \n\nThe broad purpose of the occupation is to assist senior members of the design team to design, source and specify the specific elements required to make any interior space function appropriately and meet the needs of the people who will use that space, including analysis and definition of those requirements. In practice the successful delivery of interior design projects involves different phases, and the interior designer will be required to work on all of these. Broadly the stages are as follows: \n\n• Brief analysis & feasibility: Working with clients to establish their detailed requirements including project budget and duration.\n\n• Carrying out extensive research and site analysis to determine that the client’s requirements can be accommodated on the site. \n\n• Concept Design - creating initial concept designs to provide the client with an overview of the design direction of their project and the research carried out up to this point. In practice this divides into space planning and the preparation of architectural layouts rendered sketches and basic 3D models may also be completed during this stage. \n\n• Spatial coordination and design development. \n\n• Developing the detail of the scheme incorporating information from other consultants including architects, structural engineers and services engineers (to ensure sufficient space is allowed for mechanical and electrical plant, cabling and service routes through the structure). \n\n• Dimensioned internal plans, identifying key materials for floors, walls and ceilings are also produced within this stage. \n\n• Technical and detailed design. \n\n• Preparing the full package of detailed design drawings and specifications that allow a project to be signed off by the client and priced and programmed ready for construction. \n\n• Detailed design drawings and specifications such as general arrangement plans, demolition drawings and floor finishes drawings. \n\nAn employee in this occupation will be responsible for assisting the rest of the design team in the successful delivery of their projects, through the production of professional design documentation. Duties of an interior designer may include: \n\n• Working on projects from concept to completion.\n\n• Researching new materials and finishes.\n\n• Ordering samples and updating the material library.\n\n• Developing representations of design options for further discussion by the project team.\n\n• Contributing and assisting senior designers in the design and production of proposals.\n\n• Assisting in the presentation of design proposals to clients, taking on board feedback and amending design proposals accordingly until finalised and signed off by the design team and the client.\n\n• Ensuring orders are placed on time from suppliers, liaising with suppliers and tradespeople and managing time appropriately, to ensure the project is completed to agreed deadlines.\n\nIn their daily work, an employee in this occupation interacts collaboratively with other members of the design team, with the broader professional construction team, suppliers, tradespeople and the on-site team to deliver the finished interior spaces in accordance with the client’s requirements. Interior designers will also be expected to work alongside the wider interiors team to produce a deliverables document that outlines all the drawings required as part of a package of information that can go out for tender.",
+  "durationMonths": 36,
+  "maxFunding": 26000,
+  "assessmentMonths": 3,
+  "jobTitles": [],
+  "keywords": [
+    "interior designer",
+    "furniture interiors",
+    "designer"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Attend initial client meetings to discuss, record and analyse the client’s requirements for an interior space.",
+      "options": []
+    },
+    {
+      "text": "Review any site and project information supplied by the client and add to relevant project folder.",
+      "options": []
+    },
+    {
+      "text": "Finalise the project brief and use it to identify the ‘deliverables’ and resources required for each stage of the project.",
+      "options": []
+    },
+    {
+      "text": "Attend site visits and site surveys to determine the opportunities and constraints.",
+      "options": []
+    },
+    {
+      "text": "Produce and revise feasibility studies as part of the briefing process.",
+      "options": []
+    },
+    {
+      "text": "Ascertain sustainability goals of the project.",
+      "options": []
+    },
+    {
+      "text": "Prepare interior design concepts which includes setting the visual framework, mood, palette of materials and design detailing for the project.",
+      "options": []
+    },
+    {
+      "text": "Prepare space plan using appropriate software (General arrangement drawings).",
+      "options": []
+    },
+    {
+      "text": "Produce specifications and schedules.",
+      "options": []
+    },
+    {
+      "text": "Revise and review project specifications on an ongoing basis.",
+      "options": []
+    },
+    {
+      "text": "Continuous professional development (CPD).",
+      "options": []
+    },
+    {
+      "text": "Coordinate information with the rest of the consultant design team.",
+      "options": []
+    },
+    {
+      "text": "Develop design solutions and review coordinated information with project team and sign off with client.",
+      "options": []
+    },
+    {
+      "text": "Research and source appropriate materials, fixtures, fittings and equipment.",
+      "options": []
+    },
+    {
+      "text": "Prepare and update interior design project programme.",
+      "options": []
+    },
+    {
+      "text": "Prepare detailed technical design drawings for the project.",
+      "options": []
+    },
+    {
+      "text": "Attend meetings and acknowledge best form of contract and appropriate contractors. Issue the tender pack and the construction programme.",
+      "options": []
+    },
+    {
+      "text": "Participate in workshops to review the design proposals with the contractor.",
+      "options": []
+    },
+    {
+      "text": "Undertake quality assurance to meet specification and customer requirements. Facilitate customer inspection and final sign off of finished product.",
+      "options": []
+    },
+    {
+      "text": "Oversee delivery and installation of furniture, fixtures and equipment and prepare sample pack for client.",
+      "options": []
+    },
+    {
+      "text": "Post project completion (PPC) inspect works & prepare a schedule of defects if required. Manage post-installation client relationship.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Design processes and techniques including hand-sketched drawings and diagrams; to explore and develop design ideas and for use in client presentations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Information technology: 2D and 3D computer-aided design (CAD) using software packages, building information modelling (BIM), virtual and augmented reality software.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Design principles including balance, unity, rhythm, emphasis, contrast, scale and proportion, and details.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Evolving design trends: products, technology, sustainability, health and well-being.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Construction and manufacturing techniques including modern methods of construction, constraints and maintenance requirements.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of ergonomics and anthropometrics.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Data analysis and research techniques including qualitative and quantitative research for the sourcing of market insights, demographics, fixtures fittings & equipment (FFE), materials and finishes, building technology throughout the interior design process.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Materials including their origins, costs, characteristics, sustainability, performance, and application.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Building regulations, construction (design and management) regulations and fire safety.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Financial and economic strategies: knowledge of interior design project fee structures, project budgets, furniture fixtures & equipment (FF&E) quotes and other quotations and estimates from contractors and sub-contractors and financial record keeping.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Awareness of tailoring design principles to practice and client brand.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Different business models for design studios. Business to consumer, business to business.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Project management techniques including, planning and organising project schedules, managing orders and overseeing delivery and installation.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Approaches and styles to influence and educate clients and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Commercial awareness: day to day running and change management of the business, target markets, demographics and psychographics.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Health and safety and risk assessment: health, safety and environmental standards and legislation. Risk assessment and safe systems for design.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Project management and quality assurance principles and techniques.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The range of organisations, personnel, regulations and procedures involved in translating design concepts into completed interior spaces.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Importance of interior design on the environment, wider community and social issues and how to source and design for sustainability and social equity.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Environmental issues and sustainability: How to incorporate principles of social, economic and environmental sustainability and provide input to assess the environmental impact of projects and build resilience. How to adapt and mitigate the consequences of climate change.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Types of contractors, building contracts available and procurement routes.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Procurement route, tender process and the stages necessary to complete as part of a comprehensive interior design tender proposal.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "How to source continuous professional development (CPD) opportunities to establish measurable and achievable CPD goals that align with personal career aspirations.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Communication techniques for interacting with stakeholders including appropriate presentation techniques.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Develop and assess new design projects, client requirement and written briefs.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Generate interior design proposals of diverse scales and type, including conducting feasibility studies.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Draft and edit sketch and computer aided drawings and 3D models (plans, sections, elevations, and details) using relevant software, including computer aided design software, to enable co-ordination with other professional’s input.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Produce and coordinate design information with the consultant project team.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Conduct site visits for the development of the design.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Undertake the design process incorporating inclusivity and diversity, environmental and sustainability considerations into an interior design proposal or scheme.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop the design of projects of varying scales in line with buildability and modern methods of construction.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Evaluate materials, products, processes and techniques and their application within interior and spatial design, and where appropriate integrate alternative materials, processes and techniques.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Adapt to changing needs of the project.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Participate in technical design team meetings and accurately document key outputs, including design specifications, decision rationales, and action items.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Inspect and report defects to appropriate contractor and assist the project manager in preparing and issuing the practical completion certificate.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Influence change and promote best practice.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply problem solving tools and techniques to address design challenges such as space planning, 3D visualisation and rendering, mood and concept boards and building information modelling (BIM).",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Interpret and accurately understand third party drawn and scheduled information.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply relevant questioning techniques to ascertain desired information.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Analyse and assess project information accurately.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Proposal writing and design.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Develop and maintain own professional competence, with the willingness to learn new processes and technical skills and manage own continuous professional development (CPD).",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Analyse and apply ergonomic, anthropometric and psychological data.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Produce, discuss and refine schedules and quotations.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Present and discuss proposals and their rationale and draw conclusions with project team and client.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Use project management techniques and tools to manage projects.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Identify, research and analyse size of target market, demographic and psychographic profiles.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Use of research, analysis and presentation techniques to evaluate, plan, communicate and deliver findings.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Assess and apply principles of social, economic and environmental sustainability to projects.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Manage relationships with clients, design team professionals, project stakeholders and suppliers. Including negotiation, advising and influencing.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Keep up to date with relevant interior design trends, developments in interior design techniques and technology and contribute to wider debates within the organisation and profession.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Take personal responsibility for and promote sustainable working practices.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Promotes accessibility, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commitment to maintaining and enhancing competence of self through continuous professional development (CPD).",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Collaborate with others for example, within teams, across disciplines, and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Always maintain a high level of professional conduct including a high degree of integrity, responsibility, discretion and confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Organised and able to ensure project deadlines are met.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1361-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1361-v2-0?view=epa",
+  "updated": "2026-05-21"
+}

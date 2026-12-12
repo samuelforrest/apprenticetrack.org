@@ -1,0 +1,547 @@
+{
+  "reference": "ST0659",
+  "slug": "materials-process-engineer",
+  "title": "Materials process engineer",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Controlling and managing the complex manufacturing processes for different materials",
+  "summary": "This occupation is found in a wide variety of Thermal Process related fields including Casting, Forging, Machining, Coating, Heat treatment and Surface Finishing processes. These specialist areas are also found in a wide range of industries where materials and their processes are fundamental to the technology . Industries as diverse as Medical, Defence, Energy, Oil and Gas, Aerospace and Nuclear all incorporate the skills of Materials Process Engineers.\n\nThe broad purpose of the occupation is to perform a role which is unique to the materials/manufacturing community, controlling and managing the complex manufacturing processes and support services that are applied to products for the automotive, aerospace, medical, energy and construction sectors. They do this by collecting and organising all the information needed to understand the whole problem, exploring it from all angles, and then finding the most appropriate solution for integration into a sustainable product life cycle. A Materials Process Engineer might typically work in either the problem definition or solution provider environments, making critical decisions in the process and utilities to produce high-quality, cost-effective parts and systems, then testing and accepting the designed solutions. They provide essential support to their associated businesses providing guidance and leadership in improving company metrics of quality, delivery, new product introduction and support key financial and business decisions.\n\nIn their daily work, an employee in this occupation interacts with all departments within the companies they work for and at a range of levels within the departments depending on the project in which they are engaged. Their main focus will be with the Engineering team and they will also have strong links in support of the Operations team. However to fulfil many of the projects, links to finance, supply chain and customer support will be a day to day occurrence and as the activities broaden there will be strong communication to the wider external customer base both in a sales support activity and during technical project discussions.\n\nAn employee in this occupation will be responsible for implementing new products and processes and for many cost reduction and process improvement initiatives. They have direct responsibility for defining the methods of manufacture of complex engineering systems and the asset base and services which are used to produce high value manufactured products. In many cases weekly and monthly reports will be required at both team level and to senior members of the company.",
+  "durationMonths": 24,
+  "maxFunding": 17000,
+  "assessmentMonths": 9,
+  "jobTitles": [
+    "Process engineer",
+    "Technologist",
+    "Fellow",
+    "Product engineer",
+    "Manufacturing engineer",
+    "Materials engineer",
+    "Coastings engineer",
+    "Surface treatement engineer",
+    "Casting engineer",
+    "Subject matter expert",
+    "Senior(domain specialist)",
+    "Engineer e.g. Welding engineer"
+  ],
+  "keywords": [
+    "Materials process engineer",
+    "engineering",
+    "manufacturing",
+    "materials",
+    "processing"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Materials, Minerals and Mining",
+      "level": "C.Eng"
+    },
+    {
+      "body": "Institution of Mechanical Engineers",
+      "level": "C Eng"
+    },
+    {
+      "body": "Chartered Society of Designers",
+      "level": "Chartered Designer"
+    },
+    {
+      "body": "Institute of Metal Finishing",
+      "level": "Chartered and Incorporated Engineers"
+    },
+    {
+      "body": "Institute of Cast Metal Engineers",
+      "level": "Chartered and Incorporated Engineers"
+    },
+    {
+      "body": "NSIR",
+      "level": "CEng"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [
+    "Casting",
+    "Coatings",
+    "Welding",
+    "Brazing",
+    "Heat Treatment",
+    "Surface Treatment"
+  ],
+  "duties": [
+    {
+      "text": "Lead multiple new product introduction or process improvement engineering projects working closely with the operations and engineering teams to prioritise projects in line with ever changing business / customer priorities",
+      "options": []
+    },
+    {
+      "text": "Takes responsibility for the creation of process rules that ensure product definition will be capable of being manufactured, assembled and repaired in line with project timescales",
+      "options": []
+    },
+    {
+      "text": "Liaises directly with customers to fully establish working project requirements, status and action plans",
+      "options": []
+    },
+    {
+      "text": "Leads process improvement activities associated with new and existing manufacturing processes utilising latest techniques and practices by the collection and analysis of data using standard SPC analytical techniques",
+      "options": []
+    },
+    {
+      "text": "Performs, implements and reviews process risk and mitigation activities utilising tools such as PFMEA and value stream mapping to manage product quality and cost",
+      "options": []
+    },
+    {
+      "text": "Understand manufacturing engineering production methods, control strategies and quality issues related to the manufacture of products",
+      "options": []
+    },
+    {
+      "text": "Identify, implement and share best practices across multiple cells and sites by development of global methods and systems to support design, cost and quality targets",
+      "options": []
+    },
+    {
+      "text": "Provide expert materials advice to inform and guide commercial [team] decision making",
+      "options": []
+    },
+    {
+      "text": "Evaluate the latest technological advances and provide a critical analysis of their short and long term implications for the business",
+      "options": []
+    },
+    {
+      "text": "Accurately review customer drawings and specifications and ensure compliance when creating work instructions and other internal documentation",
+      "options": []
+    },
+    {
+      "text": "Work with all stakeholders to ensure compliance with quality, environmental and Health and Safety policies",
+      "options": []
+    },
+    {
+      "text": "Create the detailed process instructions including inspection requirements, design and procure tooling and fixtures in aid of production activities or to improve productivity",
+      "options": []
+    },
+    {
+      "text": "Deliver stable and capable processes to an agreed customer specification and that there are actions in place to support equipment improvement and associated maintenance schedules to ensure capable process continuation",
+      "options": []
+    },
+    {
+      "text": "Produce technical reports as required during interim phases and at completion of project work",
+      "options": []
+    },
+    {
+      "text": "Market and represent the company at customer technical meetings and at local/international conferences and events",
+      "options": []
+    },
+    {
+      "text": "Lead, mentor and manage teams highlighting the importance of networking, communication and taking personnel responsibility in delivering products to a customer",
+      "options": []
+    },
+    {
+      "text": "Ensure the safe and reliable operation, control of the process and close out of quality, process and business improvements in a castings environment",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Lead the end to end process for casting operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure casting is integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Ensure methods and techniques for safe and reliable operation, control and close out of quality, process and business improvements in a coatings environment",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Lead the end to end process for coating operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Ensure Coatings are integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Ensure the safe and reliable operation, control and close out of quality, process and business improvements in a welding environment",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Lead the end to end process for welding operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Ensure Welding is integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Ensure the requirements, methods and techniques for safe and reliable operation, control and close out of quality, process and business improvements in a brazing environment",
+      "options": [
+        4
+      ]
+    },
+    {
+      "text": "Lead the end to end process for brazing operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        4
+      ]
+    },
+    {
+      "text": "Ensure Brazing is integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        4
+      ]
+    },
+    {
+      "text": "Ensure the requirements, methods and techniques for safe and reliable operation, control and close out of quality, process and business improvements in a heat treatment environment",
+      "options": [
+        5
+      ]
+    },
+    {
+      "text": "Lead the end to end process for heat treatment operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        5
+      ]
+    },
+    {
+      "text": "Ensure Heat Treatment is integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        5
+      ]
+    },
+    {
+      "text": "Ensure the requirements, methods and techniques for safe and reliable operation, control and close out of quality, process and business improvements in a surface treatment environment",
+      "options": [
+        6
+      ]
+    },
+    {
+      "text": "Lead the end to end process for surface treatment operations, for example digital systems, emerging process technologies, alignment of services and specifications and methods and techniques for maintenance. Interface with operations assets and laboratory functions and understand links between business critical departments",
+      "options": [
+        6
+      ]
+    },
+    {
+      "text": "Ensure Surface Treatment is integrated in the end to end process for the product lifecycle for example product verification, design proving, material applications and methods related to conformance to customer specification",
+      "options": [
+        6
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Theories of team working",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Principles of programme management",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understanding the importance of conflict management",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Risk management theories and practice",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Principles of Quality Management Systems and implementation in factory environments",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "New product introduction and technology management - theory",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Importance of design for manufacture and assembly",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Principles and practices of engineering standards",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Principles of process risk management including Process Failure Modes and Effects Analysis (PFMEA)",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Principles of Stakeholder management",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Importance of working within a regulatory framework",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Importance of Intellectual Property, Patents and Export Control",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The function of Quality Techniques Systems and Standards",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The principles of statistical process control and application techniques (e.g PFMEA)",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Change management principles",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Principles and practices of knowledge based systems",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles of Lean Manufacturing",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Cost based engineering (including estimating, cost control, cost forecasting, investment appraisal and risk analysis)",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Principles of Operations management",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles of Leadership in Operations Management",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Principles of Supply Chain Management",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Principles of Asset Management",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The principles of effective presentations (including planning, structuring, how and when to engage with the audience,using visual aids, presenting data)",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Art of technical report writing",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Principles of mentoring people",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Fundamentals of casting process and technology",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "Fundamentals of the product life cycle",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Fundamentals of coating processes and technology",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "Fundamentals of welding processes and technology",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "Fundamentals of brazing processes and technology",
+      "options": [
+        4
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "Fundamentals of heat treatment processes and technology",
+      "options": [
+        5
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Fundamentals of surface treatment processes and technology",
+      "options": [
+        6
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Work within a team environment. This may include acting as a team leader with people management skills. They undertake risk analysis and problem solving on behalf of the team.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Communicate and present information appropriately and effectively taking account of target audience",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Apply appropriate programme management tools. Typically this would include a RACI chart, Project Plans, Load and Capacity analysis and cost analysis.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Actively listen and explain clearly and appropriately to target audience",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Mentor and support others using coaching skills and actively support continuous professional development.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use Process Failure Mode Effect Analysis tool kit appropriately",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Operate and control process equipment using continuous improvement methodologies",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply process control procedures correctly and effectively",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply appropriate negotiation techniques effectively",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Make appropriate use of statistical tools eg Minitab, excel, DMAIC",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Make appropriate use of problem solving tools eg 8D, 5 whys",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply change control tools and practices",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply risk management tools and techniques",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Demonstrate correct application of Value Stream Mapping tools",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply production control methods eg planning and project management",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Correct use of specialist equipment and process knowledge",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Correct use of product life cycle concepts",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Working collaboratively - is comfortable in working in teams and being a team leader to agreed goals",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Professional Commitment -\nCommitment to corporate values and behaviours through the demonstrating a personal , ethical and professional commitment to society, their profession and the environment, adopting a set of values and behaviours that will maintain and enhance the reputation of the profession as well as their organisation",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Commitment to leadership -\nTaking personal responsibility for their actions, managing projects including resource management within their remit and able to mentor and instruct others in associated standards and best practice",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commitment to the profession\nContributing proactively to the continuing development of engineering within their domain",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Curiosity and Innovation\nUtilising own and others creativity to Improve the industry through embracing new technology and the digital world",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "System Thinking\nSeeing whole systems and parts and how they connect recognising interdependencies and integration",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0659-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/j4khghgn/st0659-materials-process-engineer-l7-for-publication-adjustment-october-2024.pdf",
+  "updated": "2024-10-14"
+}

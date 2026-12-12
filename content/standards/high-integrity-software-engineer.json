@@ -1,0 +1,375 @@
+{
+  "reference": "ST0013",
+  "slug": "high-integrity-software-engineer",
+  "title": "High integrity software engineer",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Developing software to support safety critical industries.",
+  "summary": "This occupation is predominately found in safety critical industries where software failure may cause serious damage or danger to life including aerospace, nuclear, automotive and process control sectors. The occupation can be found in large, medium and small employers across the world. High integrity software engineers may work on specific safety critical software products. They may also work on bespoke tooling and associated integrated environments and infrastructure. Employment fields include:\n\naerospace manufacturers\n\nnuclear reactor controls manufacturers\n\nautomotive safety critical software systems\n\nindustrial process control systems\n\nThe broad purpose of the occupation is to design, develop and test, real-time safety-critical software. They develop embedded high integrity systems software and stand-alone applications used in sector specific support. They develop and test tools that support the creation of high integrity software. They support customers and suppliers by maintaining and improving software utilities and tools. They develop processes for the development and test of products. They review performance, design, test and use project management and continuous improvement techniques. They proactively find solutions to problems and identify areas for business improvement.\n\nHigh integrity software engineers are typically office-based. They may be required to work in simulation rig testing facilities, or in operational environments. \n\nIn their daily work, an employee in this occupation may interact with customers. They may also interact with system operators, other specialist engineers, technicians, partners and suppliers. They also interact with colleagues across other areas in their organisation. For example, manufacturing, project management, quality assurance, finance, human resources, procurement and safety.\n\nThey typically report to senior engineers, senior specialists or chief engineers depending on the organisation.\n\nAn employee in this occupation is responsible for working ethically and professionally. They may work to regulatory requirements for sector specific industries. They must meet statutory and company regulations. For example, health and safety, environment and sustainability, cost, quality, accuracy and efficiency. High integrity software engineers work individually and as part of a team. They are responsible for the safety and security of the product they create. Depending on the size and structure of the organisation they may manage software technicians or teams of engineers.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 9,
+  "jobTitles": [],
+  "keywords": [
+    "modelling",
+    "simulation",
+    "systems",
+    "code",
+    "coding",
+    "degree"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Royal Aeronautical Society",
+      "level": "Incorporated Engineer (IEng). This degree-apprenticeship standard aligns with the Engineering Council’s learning outcomes, indicated in ‘Accreditation of Higher Education Programmes’ (AHEP) and the competence framework detailed in UK-SPEC for Incorporated Engineer (IEng). The experience gained and responsibility held by the apprentice on completion of the degree-apprenticeship will either wholly or partially satisfy the requirements for registration at this level."
+    },
+    {
+      "body": "The Chartered Institute for IT (BCS)",
+      "level": "Registration for IT Technicians (RITTech). The experience gained and responsibility held by the apprentice on completion of the degree-apprenticeship will either wholly or partially satisfy the requirements for registration at this level."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Define and maintain the engineering plan detailing the implementation of software engineering solutions. In collaboration with multidisciplinary teams and organisational stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Identify, evaluate, derive, analyse and maintain software requirements for customer and projects.",
+      "options": []
+    },
+    {
+      "text": "Define and maintain the architecture and design of software products, tools, utilities and applications to meet project requirements.",
+      "options": []
+    },
+    {
+      "text": "Implement high integrity software design from combinations of new, modified and existing components to meet project requirements.",
+      "options": []
+    },
+    {
+      "text": "Develop, define and execute testing of high integrity software products to verify functionality and performance.",
+      "options": []
+    },
+    {
+      "text": "Analyse and review the high integrity software outputs.",
+      "options": []
+    },
+    {
+      "text": "Undertake and complete build, configure and release of the high integrity software product.",
+      "options": []
+    },
+    {
+      "text": "Verify that software processes and procedures comply with standards throughout the life cycle. These include local, national and international regulatory, legislative, customer and company standards. For example, cyber security, development, environmental, anti-bribery and corruption. Official Secrets Act, export control, safety standards.",
+      "options": []
+    },
+    {
+      "text": "Review the in-service performance of software products, processes and systems. Assess the cause of any faults or problems and propose solutions.",
+      "options": []
+    },
+    {
+      "text": "Manage stakeholders by communicating project status, technical and commercial information. For example, communicate success, risks and issues to all levels of the business.",
+      "options": []
+    },
+    {
+      "text": "Define, monitor and co-ordinate the continuous improvement of software processes and methods.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Mathematics: the mathematical techniques and analytical methods required to model software and hardware systems: algebra, calculus, geometry, Boolean Logic, trigonometry and statistics.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Software requirements development: the requirement lifecycle from concept to release; gathering, specifications, validation.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Software requirements engineering: maintenance, operating environment, identification of software security, modelling, human computer interaction, and identification of system safety.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Software architecture: operating system concepts and architectural considerations.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Software design development: structures, methodologies, techniques and validation.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Software design engineering: software functions and interconnection, flexibility, coupling and cohesion, readability, maintainability, testability, safety, security and design verification.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Modelling and simulation: creation and simulation of design models.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Software implementation development: creation of executable code.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Software implementation engineering: underlying concepts of computational thinking, abstraction, representation and modelling, language specifications including assembler, analysis, and inspection methodologies.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Testing the software solution: test environments; debugging and profiling facilities.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Test methodologies: methods used to test software; criticality.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Configuration control: configuration management methods, software build processes, tools and change control.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Software development environment: tool configurations, library functions, operating environment, compiler process and options, scripting and hardware or software integration.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "System security: statutory, regulatory, organisational and certification principles in a software product.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Principles of quality: process conformations and assurance in a high integrity software engineering environment.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Continuous improvement principles and techniques: Plan-do-check-act (PDCA), Lean, 6 Sigma, and Statistical Process Control (SPC). Lean manufacturing tools. Process mapping.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Safety requirements: statutory, regulatory, organisational and certification principles (software safety integrity levels) in a high integrity software environment.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Teamwork: conflict management, people development techniques, performance management, diversity and inclusivity.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Information technology: general data protection regulation (GDPR), digital tools for presentation of data, digital communication and collaboration packages.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Communication techniques: verbal, written and presentations.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Time management techniques.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Environment and sustainability: role of software design and implementation in the end-to-end value chain for sustainable products; optimising energy and resource consumption; relationship between obsolescence and sustainability.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Project management: project planning, management of risks, commercial awareness, financial management and resourcing.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Report writing techniques and methods. IT applications for technical reporting.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Problem solving tools and techniques: lateral thinking, root cause analysis (RCA).",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Software development techniques: Waterfall, Agile, and Hybrid.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Software integration techniques.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply analytical methods; use mathematics and associated toolsets to characterise properties and behaviour of software.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Read, interpret and use software engineering data. For example, requirements, design, code, test and release documentation.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Develop and apply algorithms. For example, produce specification, design and implementation for algorithms.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select the design approach and tools for a given software engineering application and environment.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply model-based techniques. For example, using simulations to verify the compliance to the parent requirements.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Produce system and software designs. For example, produce state machine diagrams.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Setup and configure tools and the environment. For example, verification tool to target hardware requirements, management tool to design tool, and configuration tool to development tools.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Implement functional software solutions. For example, developing software solutions that incorporate new, legacy or commercial components.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop and execute high integrity software test plans.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Analyse and review high integrity software outputs. For example, design reviews, code walkthroughs, test script reviews.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Use problem solving tools and techniques. For example: lateral thinking, root cause analysis (RCA), Kaizen, Lean manufacturing and Kanban.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply configuration management and software build processes.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Communicate with internal and external stakeholders; verbal and written.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Write reports. For example, data, technical information, drawings, outcomes and recommendations.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Present information. For example, presenting project progress and key performance indicators (KPI's) such as cost, quality, time, risk and opportunities. Presenting technical results into design reviews.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use information technology: digital tools for presentation of data, digital communication and collaboration packages.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use continuous improvement techniques and make recommendations. For example, Kaizen, Lean manufacturing and Kanban.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use project management techniques. For example, in estimating, risk, cost and budget control, time management and resource management.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify and comply with legal and statutory requirements. For example: cyber security, software certification requirements, data protection, high integrity software safety, environmental protection and sustainability.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Apply and uphold ethical principles.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply team working principles.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply software development techniques. For example, Waterfall, Agile, or Hybrid.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Apply software integration techniques. For example, networks, hardware or system integration.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Lead by example and promote health and safety.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Lead by example and promote environment, ethical and sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adapt to challenging or changing situations and be resilient to the effects.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Lead by example to promote accessibility, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Commits to their own and others' professional development.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0013-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0013-v1-2?view=epa",
+  "updated": "2025-01-13"
+}

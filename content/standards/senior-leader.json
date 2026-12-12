@@ -1,0 +1,336 @@
+{
+  "reference": "ST0480",
+  "slug": "senior-leader",
+  "title": "Senior leader",
+  "level": 7,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Business and administration",
+  "overview": "A leader who has senior management responsibility.",
+  "summary": "This occupation is found in small, medium and large organisations in the public, private or third sectors and sustainability as an area of the economy including health, finance, engineering, manufacturing, business and professional services, education, retail, leisure, technology and construction. Senior Leaders are a key component of all types of business model where there is a workforce to lead, manage and support. The broad purpose of the occupation is to provide clear, inclusive and strategic leadership and direction relating to their area of responsibility within an organisation. Typically, this involves setting, managing and monitoring achievement of core objectives that are aligned to the overall strategic objectives of their organisation’s Board (or equivalent). In a smaller organisation they are also likely to contribute to the execution and achievement of these strategic objectives. A Senior Leader influences at a higher organisational level, including sometimes at Board (or equivalent) level, and sets the culture and tone across their area of responsibility. They may work in varied environments including in an office, onsite, or remotely and demonstrate a high level of flexibility and adaptability to meet the needs of the organisation. In their daily work, an employee in this occupation interacts with internal stakeholders such as members of their team, other senior leaders or managers, support services (for example: finance, marketing, HR) and project groups and, in larger organisations, they may be part of a wider specialist team. Depending on the size of their organisation, a Senior Leader may be responsible for reporting results relating to their area of responsibility to a Board, trustees, shareholders, executive team or to other senior management within the organisation. Externally, a Senior Leader acts as an ambassador for their organisation with wide-ranging networks typically involving customers or clients, supply chains and statutory/regulatory bodies. An employee in this occupation will be responsible for \n\nSetting direction, vision, governance and providing a clear sense of purpose for their area of responsibility.\n\nProviding clear and inclusive leadership.\n\nIdentifying longer-term opportunities and risks using data from internal intelligence sources and external influences.\n\nDeveloping sustainable, ethical, innovative and supportive cultures that get the best from people and enable the delivery of results.\n\nResources that may include budgets, people, assets and facilities.\n\nStaying up to date with innovation and championing its adoption.\n\nKeeping pace with - and responding to change - by leading agile transformation.\n\nLeading and promoting sustainable business practices.\n\nResponding and managing crisis situations.",
+  "durationMonths": 24,
+  "maxFunding": 14000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Associate director",
+    "Business unit head",
+    "Chief executive officer",
+    "Chief financial officer",
+    "Chief information officer",
+    "Chief operating officer",
+    "Divisional head",
+    "Executive director",
+    "He registrar",
+    "Head of department/faculty",
+    "Warrant officer"
+  ],
+  "keywords": [
+    "senior",
+    "business",
+    "leadership",
+    "business management",
+    "senior leader",
+    "leader"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Management Institute",
+      "level": "Chartered Manager or Chartered Fellow individual member grade"
+    },
+    {
+      "body": "The Institute of Leadership",
+      "level": "Management for Fellow member grade"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Set the overall strategic direction of their area of responsibility in partnership with the Board (or equivalent), encouraging employees to buy into the organisation’s vision.",
+      "options": []
+    },
+    {
+      "text": "Lead on the development and critical review of operational policies and practices within their area of responsibility, to ensure they are aligned to the needs of the organisation and remain fit for purpose and sustainable.",
+      "options": []
+    },
+    {
+      "text": "Lead and influence agreed projects to deliver organisational strategy such as change and agile transformation programmes, diversification, new product implementation, and customer experience improvement.",
+      "options": []
+    },
+    {
+      "text": "Make decisions about organisational resource requirements (budgets, people, technology) based on strategic insight and reliable evidence.",
+      "options": []
+    },
+    {
+      "text": "Lead and respond to crisis management, assessing the risks and opportunities which could affect business/department performance, and finding solutions that meet the needs of both the organisation and its customers/stakeholders in a responsible and ethical way.",
+      "options": []
+    },
+    {
+      "text": "Lead people development including talent management, succession planning, workforce design, and coaching, and mentoring arrangements for people within their area of responsibility.",
+      "options": []
+    },
+    {
+      "text": "Promote an ethical, inclusive, innovative and supportive culture that generates continuous business improvement.",
+      "options": []
+    },
+    {
+      "text": "Report to the Board (or relevant governance/management structure) on the progress of their operational activities towards achieving business goals.",
+      "options": []
+    },
+    {
+      "text": "Cultivate and maintain collaborative relationships with key senior internal and external stakeholders to influence key decision makers as appropriate.",
+      "options": []
+    },
+    {
+      "text": "Shape the approach to external communications for their area of responsibility and ensure it aligns with any wider organisational communications strategy.",
+      "options": []
+    },
+    {
+      "text": "Proactively keep up to date with social, economic and technological trends and developments relevant to their area of responsibility and wider organisation, and promote innovation to address changing requirements and to take advantage of new opportunities.",
+      "options": []
+    },
+    {
+      "text": "Ensure that their area of responsibility is compliant with internal governance, such as any assurance framework requirements, and with external governance, such as any regulatory and statutory requirements.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How to shape organisational mission, culture and values.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Organisation structures; business modelling; diversity; global and horizon scanning perspectives; governance and accountability; technological and policy implications.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "New market strategies, changing customer demands and trend analysis.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Innovation; the impact of disruptive technologies (mechanisms that challenge traditional business methods and practices); drivers of change and new ways of working across infrastructure, processes, people and culture and sustainability.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Systems thinking, knowledge/data management, research methodologies and programme management.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Ethics and values-based leadership theories and principles.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Competitive strategies and entrepreneurialism, approaches to effective decision making, and the use of big data and insight to implement and manage change.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Financial strategies, for example scenarios, modelling and identifying trends, application of economic theory to decision-making, and how to evaluate financial and non- financial information such as the implications of sustainable approaches",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Financial governance and legal requirements, and procurement strategies.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Organisational/team dynamics and how to build engagement and develop high performance, agile and collaborative cultures.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Approaches to strategic workforce planning, for example, talent management, learning organisations, group work, workforce design, succession planning, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Influencing and negotiating strategies both upwards and outwards.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The external social and political environment and use of diplomacy with diverse groups of internal and external stakeholders.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Working with board and other company leadership structures.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Brand and reputation management.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Working with corporate leadership structures, for example, the markets it operates in, roles and responsibilities, who its stakeholders are and what they require from the organisation and the sustainability agenda.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Crisis and risk management strategies.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Coaching and mentoring techniques.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Approaches to developing a Corporate Social Responsibility programme.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The organisation’s developing communications strategy and its link to their area of responsibility.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Use horizon scanning and conceptualisation to deliver high performance strategies focusing on growth/sustainable outcomes.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Set strategic direction and gain support for it from key stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Undertake research, and critically analyse and integrate complex information.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Lead change in their area of responsibility, create an environment for innovation and creativity, establishing the value of ideas and change initiatives and driving continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Lead and respond in a crisis situation using risk management techniques.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Act as a Sponsor/Ambassador, championing projects and transformation of services across organisational boundaries such as those impacted by sustainability and the UK Net Carbon Zero by 2050 target.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Challenge strategies and operations in terms of ethics, responsibility, sustainability, resource allocation and business continuity/risk management.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply principles relating to Corporate Social Responsibility, Governance and Regulatory compliance.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Drive a culture of resilience and support development of new enterprise and opportunities.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Oversee development and monitoring of financial strategies and setting of organisational budgets based on Key Performance Indicators (KPIs), and challenge financial assumptions underpinning strategies.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Uses financial data to allocate resources.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Oversee procurement, supply chain management and contracts.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Use personal presence and \"storytelling\" to articulate and translate vision into operational strategies, demonstrating clarity in thinking such as consideration of sustainable approaches.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Create an inclusive culture, encouraging diversity and difference and promoting well-being.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Give and receive feedback at all levels, building confidence and developing trust, and enable people to take risks and challenge where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Enable an open culture and high-performance working environment and set goals and accountabilities for teams and individuals in their area.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Lead and influence people, building constructive working relationships across teams, using matrix management where required.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Optimise skills of the workforce, balancing people and technical skills and encouraging continual development.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Manage relationships across multiple and diverse stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Lead within their area of control/authority, influencing both upwards and outwards, negotiating and using advocacy skills to build reputation and effective collaboration.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Shape and manage the communications strategy for their area of responsibility.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Work collaboratively enabling empowerment and delegation.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Take personal accountability aligned to clear values.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Curious and innovative - exploring areas of ambiguity and complexity and finding creative solutions.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Value difference and champion diversity.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Seek continuous professional development opportunities for self and wider team.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0480-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/7242/st0480_senior-leader_l7_epa-plan-for-publication_23522.pdf",
+  "updated": "2026-09-02"
+}

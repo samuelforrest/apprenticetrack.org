@@ -1,0 +1,379 @@
+{
+  "reference": "ST0893",
+  "slug": "clinical-scientist",
+  "title": "Clinical scientist",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Collect, analyse and provide expert interpretation of clinical and specialist scientific data and make key judgements and decisions.",
+  "summary": "This occupation is found in the healthcare service delivery environment, although some Clinical Scientists also work in academic research, public health and teaching, or in the medical equipment industry. Clinical Scientists are registered with the Health and Care Professions Council (HCPC) and have a specific scientific knowledge in a healthcare environment. This apprenticeship standard is available to individuals in professions which would be eligible for HCPC registration as a Clinical Scientist, which is a protected title.\n\nThe broad purpose of the occupation is to collect, analyse and provide expert interpretation of clinical and specialist scientific data and make key judgements and decisions about complex facts and clinical situations. Clinical Scientists communicate scientific and clinical information to ensure that the benefits to patients are maximised and the risks minimised. Where appropriate, Clinical Scientists instruct others to take action, taking into account the wider clinical resource implications of the decision. Clinical Scientists apply their knowledge to improve patient care in all clinical contexts, through the safe application of complex science, engineering or technology. Clinical Scientists lead innovation, research and development directed towards improving human health, and participate in education and training. For example, conducting research in new diagnostic and/or treatment techniques, developing new devices or processes, implementing and translating scientific research and advances into routine clinical practice and raising awareness of their role with the general public. They have a key role in assuring the quality of clinical scientific services.\n\nClinical Scientists work across the whole patient pathway and breadth of healthcare environments in a range of scientific areas, including but not limited to:\n\n• Bioinformatics – collecting and analysing complex data systems \n• Life sciences – examining, investigating, diagnosing and treatment of disease, including decontamination science, pathology, genetics and reproductive science\n• Physical sciences and engineering – applying physical sciences and engineering to a large range of clinical services\n• Physiological sciences – evaluating the performance and functionality of the body’s organs using technologies and specialist equipment to diagnose abnormalities, and to direct, and in some cases, provide therapeutic intervention and long-term management and care. \n\nFurther information about the areas above, is available from NHS Careers and the National School of Healthcare Science at https://www.healthcareers.nhs.uk/explore-roles/healthcare-science/roles-healthcare-science .\n\nIn their daily work, an employee in this occupation interacts with a wide range of healthcare professionals in the healthcare sector including medical and nursing staff, allied health professionals and pharmacists, as well as patients, carers and relatives. They may also interact with other organisations such as professional and government bodies (Health and Safety Executive, Care Quality Commission and the Environment Agency), equipment manufacturers and their engineers, pharmaceutical and diagnostic companies and university academics.\n\nAn employee in this occupation will be responsible for making clinical decisions, if appropriate, and providing scientific advice to patients, clinicians and other healthcare professionals that affect patients in many clinical contexts. Some Clinical Scientists deliver interventions in patient treatment and may be responsible for patient management. They would normally act independently within the bounds of their knowledge and scope of practice and would report to a more senior clinical scientist, such as a Consultant Clinical Scientist, who might be their head of department. Some Clinical Scientists may also advise trusts and national bodies on policy issues. They may supervise other staff assigned to support the services being provided.",
+  "durationMonths": 36,
+  "maxFunding": 20000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Clinical scientist",
+    "Individuals undertaking this occupation must be registered with the Health and Care Professions Council as a clinical scientist (a protected title)"
+  ],
+  "keywords": [
+    "science",
+    "analyse",
+    "data",
+    "scentific",
+    "professional",
+    "health",
+    "clinical"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Work autonomously, safely and effectively within the Health and Care Professions Council (HCPC) regulated standards of proficiency for practice for clinical scientists, take professional accountability for and understand the limitations of own practice.",
+      "options": []
+    },
+    {
+      "text": "Apply knowledge, relevant guidelines and judgement to complex clinical and scientific situations to inform decision making, and make decisions, as appropriate, to ensure effective patient-centred care.",
+      "options": []
+    },
+    {
+      "text": "Collect, process, analyse and critically evaluate raw data from a variety of sources in different forms in the context of clinical science and interpret the results to formulate a response which, for clinical practice/reporting data, takes into account the prevailing clinical and specialist scientific context.",
+      "options": []
+    },
+    {
+      "text": "Develop, optimise, evaluate, validate and verify new or existing scientific, technical, diagnostic, monitoring, treatment, therapeutic procedures.",
+      "options": []
+    },
+    {
+      "text": "Instigate investigative techniques to solve problems and/or find the source of errors in a wide range of healthcare systems, devise and implement strategies to correct them and/or mitigate their effect where appropriate.",
+      "options": []
+    },
+    {
+      "text": "Utilise evidence-based practice to adapt and embed new methodologies in routine scientific or clinical practice to drive forward science improvements in healthcare.",
+      "options": []
+    },
+    {
+      "text": "Communicate and/or explain information which may be complex, contentious or sensitive, effectively to a diverse range of audiences, including colleagues, service users and the public, taking into account relevant prior knowledge to further their understanding at a level appropriate to their needs.",
+      "options": []
+    },
+    {
+      "text": "Adapt clinical and scientific practice to meet the needs of different groups and individuals.",
+      "options": []
+    },
+    {
+      "text": "Work effectively as part of a multidisciplinary team to ensure integrated patient-centred care.",
+      "options": []
+    },
+    {
+      "text": "Direct the management and further development of processes, systems and/or devices, to ensure continuous improvement, and their safe and effective use in the healthcare environment.",
+      "options": []
+    },
+    {
+      "text": "Design, implement, maintain and apply quality control and assurance techniques across clinical, scientific and technological activities across the healthcare environment, to ensure that a given intervention is fit for purpose.",
+      "options": []
+    },
+    {
+      "text": "Design, lead and undertake research and development projects and communicate results and conclusions.",
+      "options": []
+    },
+    {
+      "text": "Supervise, train and/or lead others in own area of practice as appropriate, including setting and monitoring outcomes.",
+      "options": []
+    },
+    {
+      "text": "Establish, maintain and promote a safe and sustainable working environment conducive to safe clinical and scientific practice.",
+      "options": []
+    },
+    {
+      "text": "Drive service improvements and innovation, including effective use of resources and identification and implementation of change management initiatives, to ensure sustained optimal delivery of current and future clinical scientific services.",
+      "options": []
+    },
+    {
+      "text": "Record, maintain and handle clinical and scientific results and information, ensuring accuracy, integrity and security.",
+      "options": []
+    },
+    {
+      "text": "Use continuing professional development (CPD), as required, for HCPC registration. Keep up to date and engage with current research and evidence-based practice.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The Health and Care Professions Council standards of proficiency for clinical scientists; codes of conduct for relevant professional bodies; appropriate legislation and statutory frameworks and employers’ policies and procedures.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Limits of own scope of practice, knowledge and skills, including strategies for time and resource management.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The underpinning clinical and scientific principles including the role of the profession in health promotion, health education and preventing ill health and the wider determinants of health relevant to the specialism and associated practice.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Anatomical, physiological and biochemical functions of the human body appropriate to the specialism.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The analytical methodologies and techniques appropriate to the specialism and the performance and limitations of those methodologies.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Current and emerging procedures relevant to professional practice.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Information and data searching methodologies eg literature searching, patient data searches, search algorithms.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Communication strategies within a healthcare context, including conflict management techniques, and the need to provide individuals with appropriate information.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The differing needs and rights of individuals including consent and capacity.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The structure and function of health and social care services, including the composition of the multidisciplinary team and the role of the Clinical Scientist within it, relevant to scope of practice, and the need for effective partnership working, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Leadership and management techniques and strategies appropriate to practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Accreditation, quality systems and relevant quality standards, appropriate to the specialism.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Audit methodologies, quality control and quality assurance techniques, reporting mechanisms and corrective action techniques.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Strategies and methodologies for conducting effective research, including research ethics and statistics.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Learning and development strategies, including giving and receiving feedback, appropriate to practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Scientific and clinical investigation strategies and problem-solving techniques, appropriate to practice.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Health and safety techniques relevant to areas of practice and the importance of maintaining own safety and that of patients, colleagues and the public.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Change management theory in relation to innovation and service improvement, appropriate to practice.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The concepts and limits of confidentiality, the principles of information governance and the processes and procedures for managing records and other information.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The importance of continuing personal and professional development and the role of critical reflection in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The application, implementation and security of digital technology within the healthcare environment as appropriate to the specialism.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret, apply and comply with legislation, statutory frameworks, professional codes of practice and guidance.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Work within limits of personal and professional competence, justify and take responsibility for own actions and seek advice when required. Manage time, resources and workload effectively.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Apply relevant clinical and scientific knowledge in the clinical context, to inform own decision making, and that of service users, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select and perform, if required, the appropriate analytical technique relevant to the given data set.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Assess and interpret the results of data analysis, report appropriately in accordance with the clinical and scientific context and recommend further investigations where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Identify emerging clinical, scientific, analytical, diagnostic, monitoring, treatment and therapeutic procedures, as appropriate, and adapt practice accordingly.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop, introduce or modify procedures and techniques to improve service delivery, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Compare procedures and techniques against references or baseline and take action, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Assess and evaluate new technologies prior to their routine use.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Select, and if necessary develop, the appropriate methodology(ies) to investigate the problem or source of error.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Take appropriate action to correct problem or source of error based on the results of the investigation.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Search and critically appraise scientific literature, including literature on new and emerging technologies, and other sources of information.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Implement suitable evidence gathering strategies.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Evaluate evidence to inform professional practice.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Determine existing levels of knowledge, select the appropriate methodology(ies) and approaches in accordance with individuals’ needs, and use appropriate forms of communication with a diverse range of audiences, including colleagues and service users.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Lead projects to successful completion within agreed and defined timescales eg audits, research projects",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Set, maintain and apply standards, and undertake quality control and assurance techniques.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Undertake audit and take appropriate actions to ensure quality of processes/procedures.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Present data and/or research findings to peers, in appropriate forms.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Facilitate learning and provide feedback to others, as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Undertake risk assessments to identify and manage sources of risk in the workplace.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Select the appropriate equipment and methodology(ies) to ensure safe working practices, in accordance with relevant guidelines and legislation.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Maintain an effective audit trail and initiate service improvements.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Keep accurate and comprehensive records and manage information in accordance with relevant legislation and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Reflect on and critically review practice and identify areas for personal and professional development.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Use digital systems in a manner appropriate to function and clinical scientific context.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Work in partnership with others to build sustainable professional relationships.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be open, honest, compassionate, act with integrity at all times, observe duty of candour and maintain confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be respectful, non-judgemental and engage with people in an inclusive and non-discriminatory manner.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Maintain good character as outlined in professional Code of Conduct and refrain from activities which would bring the profession or organisation into disrepute.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be adaptable and able to respond professionally to all feedback.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be prepared to challenge and/or report inappropriate behaviours and practices, using established procedures.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Take a proactive approach to own personal wellbeing, and that of others, reporting concerns as appropriate.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0893-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/yj5lj3ys/st0893_clinical-scientist_l7_epa_for-publication_24072023.pdf",
+  "updated": "2026-11-19"
+}

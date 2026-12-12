@@ -1,0 +1,386 @@
+{
+  "reference": "ST0515",
+  "slug": "manufacturing-manager",
+  "title": "Manufacturing manager",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Overseeing manufacturing processes to ensure that performance output meets customer expectations.",
+  "summary": "This occupation is found in manufacturing sectors including food and drink, consumer goods, pharmaceuticals, chemicals, automotive and aeronautical.\n\nThe broad purpose of the occupation is oversee the manufacturing process to make sure that performance output meets customer expectations and is cost-effective. This will include planning manufacturing schedules, monitoring operations and quality assurance. Manufacturing Managers may work for organisations of all sizes, overseeing an entire manufacturing plant or a specific area of production; producing one or multiple products, products of high or low value, bespoke items or items produced at scale. Production may be within a fast-paced environment, for example production of sandwiches with a short shelf life. Products may be sold to consumers in the UK and/or exported abroad. The manufacturing industry is increasing becoming more automated, making it an innovative environment to work in. \n\nManufacturing managers will spend time in the production area and an office. Manufacturing managers may be required to work shifts over a 24-hour basis, weekend shifts and be on call to deal with emergencies.\n\nIn their daily work, an employee in this occupation interacts with manufacturing personnel and managers from other departments, for example, commercial, marketing, research and design, technical, quality, human resources and engineering. They may also interact with customers. \n\nAn employee in this occupation will be responsible for management of manufacturing personnel, budgets, manufacturing equipment and the manufacturing facility – quantity and value of which will vary depending on the size and type of manufacturing. They are ultimately responsible for the manufacture of safe goods in a safe environment. They will typically report to a senior manager, for example the Operations Director or General Manager. \n\nManufacturing managers will complete core duties and duties relating to one option specific to the manufacturing sector.",
+  "durationMonths": 42,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Factory Manager",
+    "Operations Manager",
+    "Production Manager",
+    "Manufacturing Manager",
+    "Business Unit Manager and Site General Manager"
+  ],
+  "keywords": [
+    "technologies",
+    "manager",
+    "performance",
+    "chemicals",
+    "pharmaceuticals",
+    "automotive",
+    "aero",
+    "aeronautical"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Pre-production planning, including staffing for multi-disciplinary teams, raw materials and equipment to meet manufacturing goals",
+      "options": []
+    },
+    {
+      "text": "Managing production to ensure achievement of the overall operating and financial targets ensuring timely onward distribution to customers",
+      "options": []
+    },
+    {
+      "text": "Overseeing post-production quality checks and monitoring results",
+      "options": []
+    },
+    {
+      "text": "Providing reports to senior managers",
+      "options": []
+    },
+    {
+      "text": "Hiring and training of core employees and agency workers",
+      "options": []
+    },
+    {
+      "text": "Monitoring workers to ensure they meet performance and safety requirements",
+      "options": []
+    },
+    {
+      "text": "Reviewing production costs to ensure that gross margin percentage is maintained",
+      "options": []
+    },
+    {
+      "text": "Supporting commercial/procurement team in negotiations with customers and suppliers",
+      "options": []
+    },
+    {
+      "text": "Ensuring that Health and Safety (H&S) is managed effectively in their area of responsibility, by means of internal audits, toolkits, safe systems of work, risk assessments and support from managers responsible for H&S",
+      "options": []
+    },
+    {
+      "text": "Ensuring that environmental policy and procedures are implemented",
+      "options": []
+    },
+    {
+      "text": "Asset management; planning preventative maintenance and providing a business case for capital expenditure",
+      "options": []
+    },
+    {
+      "text": "Liaising and working in partnership with Union representatives",
+      "options": []
+    },
+    {
+      "text": "Ensure hygienic design of food manufacturing machinery and premises, in conjunction with engineers and food technologists",
+      "options": []
+    },
+    {
+      "text": "F&D. Ensuring food safety standards are maintained during manufacture to meet customer and regulatory requirements",
+      "options": []
+    },
+    {
+      "text": "Monitoring cleaning operations to maintain hygiene standards within food manufacturing facility",
+      "options": []
+    },
+    {
+      "text": "Leading third party food safety audits, for example food standards agency, retailer, British Retail Consortium (BRC)",
+      "options": []
+    },
+    {
+      "text": "Developing and agreeing a project plan with the Planning Manager on acceptance of customer order; responding to seasonal needs and shelf life requirements",
+      "options": []
+    },
+    {
+      "text": "Creating and maintaining a positive food safety culture with consumer safety focus",
+      "options": []
+    },
+    {
+      "text": "Participating in quality checks including taste panels",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Product and Employment Legislation – including Equal Opportunities, Employment Rights Act, Modern Slavery, Competition Law, Bribery and Corruption",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Product Supply Chain – the relationship between the supplier and customer; how to accurately forecast and schedule product demand; the impact of fraud and how traceability systems can be used to identify criminal activity",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Quality Assurance – Total Quality Management, how product safety and product safety management systems are used to meet legal requirements and codes of practice to produce safe products of the required specification",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Principles of Processing Controls and Factory Design – construction of factories including segregation, drainage, construction of walls and floors and utilisation of equipment and its impact on process control; linear workflow",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Principles of Engineering – the impact of machinery design on safety, compliance and routing of services and work in progress; use of automation and its impact on resource and profitability",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Health & Safety – Health & Safety at Work Act, health and safety risks and risk assessment practices, Control of Substances Hazardous to Health (COSHH), Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH)",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Environmental – environmental controls, Safe Disposal of Waste regulations, recycling, emissions (noise and smell)",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Markets – domestic and international dimensions which impact on the manufacture of goods, for example exchange rates, border controls, movement of goods",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Business and Financial Awareness – organisation ‘big picture’; how key functions interact; key business systems, performance data, financial statements, principles of costing and budgeting",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Managing People and Change – leadership and management tools, including delegation, motivation, union consultation and negotiation, communication, persuading and influencing, change management, time management and leadership skills",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Customer Relationship Management – tools and techniques, including product management techniques, customer requirements/value perception, customer segmentation, customer insights, complaint management in order to achieve customer excellence and ensure adherence to customer/industry standards",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Critical Thinking and Analysis – how to research, evaluate and present business information; utilising statistical/analytical skills to interpret primary/complex data which will include a diverse range from overall equipment efficiency and financial key performance indicators to customer complaints",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Problem solving techniques – for example mind mapping, root cause analysis, six thinking hats",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Continuous Improvement (CI) techniques – 6 Sigma, LEAN, Kaizen",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Crisis Management and Continuity Planning – how to lead and manage site incidents",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Management Information Systems – knowledge of management information systems to store and record data, present information and identify trends",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "F&D. Food Safety – allergen management and labelling; food safety standards: Food Safety Act, Animal Welfare Standards, European Food Regulations, Food Hygiene England Regulations; contamination and cross contamination of food by physical, chemical, micro-biological and allergenic materials and substances",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "F&D. Environment – food waste reduction, recycling, safe water source and disposal",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "F&D. Principles of Processing Controls and Factory Design – hygienic design of food manufacturing machinery and premises",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "F&D. Food processing techniques – for example thermal processing, chilling, canning, irradiation",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "F&D. Maintenance in food manufacturing environment – requirements including food grade oils, captive tools",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "F&D. Safe cleaning in a food manufacturing environment – separate storage of cleaning materials, cleaning in place procedures",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "F&D. Third party food safety audits – for example Food Standards Agency, retailer, British Retail Consortium (BRC); underpinning standards, when and how they are conducted",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "F&D. Food planning considerations and implications – including seasonal needs, shelf life requirements, cancellations, promotions, consumer trends, healthy eating",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "F&D. Organoleptic quality testing – five senses to check quality of product: smell, sight, taste, hearing, texture; customer specifications",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "F&D. Food supply chain – supplier assurance and integrity of raw materials: origin of raw materials; food fraud and raw materials vulnerability",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identifying, forecasting, planning and scheduling resource requirements",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Identifying data requirements; data analysis and interpretation",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Using information technology",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Reporting, for example manufacturing performance data",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Communicating using different techniques, for example verbal, written, visual",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Building and sustaining collaborative relationships to influence internal and external stakeholders",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Presenting information, for example in staff briefings, customer meetings, management meetings",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Managing people, for example recruiting, leading, coaching and motivating a team",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Partnership working with local and/or regional union representation",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Driving compliance with legal, customer and product standards on site",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Devising, implementing and maintaining health & safety and environmental standards to achieve a harm free culture",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Producing budget proposals; negotiating budgets with senior managers",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Planning site based projects, for example for new capital investment, construction on site, new product lines and new equipment",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Managing change",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Conducting Continuous Improvement techniques within manufacturing environment",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Problem solving/trouble shooting within manufacturing environment",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Crisis management; agreeing, leading and implementing a site based disaster recovery plan",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Responding to third party audits; managing relationships with audit personnel",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "F&D. Analysing food safety data, for example cooking/chilling temperatures, metal detection checks, storage and segregation",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "F&D. Responsive production planning to adjust to customer orders",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "F&D. Organoleptic testing of food and drink products",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "F&D. Promoting food safety culture",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ownership of work: decisive; effectively balances short term requirements with long term objectives to achieve goals; puts the customer at the heart of the decision making process to achieve ‘win-win’ commercial deals; plans and prioritises effectively",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Integrity and respect: listens to others and seeks to build understanding; embraces the diversity of colleagues and makes complex issues easy for others to understand",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Influence and persuasion: inspires others to achieve business goals; adapts language and communication medium to effectively win others over; proactively communicates clearly, concisely and on a timely basis; effectively influences key decision makers",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Responsiveness to change: flexible to changing demands; resilient under pressure",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Innovation: demonstrates curiosity to foster new ways of thinking and working; seeks out opportunities to drive forward change and improvements for the business",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0515-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2691/manufacturing-manager-epa_for-publication_11feb19.pdf",
+  "updated": "2021-04-30"
+}

@@ -1,0 +1,321 @@
+{
+  "reference": "ST0471",
+  "slug": "express-delivery-manager",
+  "title": "Express delivery manager",
+  "level": 6,
+  "version": "1.3",
+  "degree": "non-integrated",
+  "route": "Transport and logistics",
+  "overview": "Locating and delivering goods to precise and demanding delivery specifications.",
+  "summary": "The advent and rapid growth of internet-generated sales have created demand for a new breed of logistics professional with the skills needed to locate and deliver goods to precise and demanding delivery specifications – the Express Delivery Manager. This Standard sets out the knowledge, skills and behaviours needed by these senior managers in the technology-led, fast-paced, 24/7 world of express sortation operations. These are not the traditional skills of warehouse management and vehicle fleet management, but the skills of data analysis, key performance indicator-based management, real time business planning, time-critical decision making and innovation in route planning. Typical job titles include, Hub Manager, Sortation Operations Manager, and Delivery Operations Manager. Upon successful completion the apprentice will attain all of the following knowledge, skills and behaviours to become a fully competent Express Delivery Manager",
+  "durationMonths": 36,
+  "maxFunding": 22000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Hub Manager",
+    "Sortation Operations Manager",
+    "Delivery Operations Manager"
+  ],
+  "keywords": [
+    "express delivery manager",
+    "delivery manager",
+    "degree",
+    "warehouse",
+    "manager",
+    "transport",
+    "logistics"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Theories and techniques of; strategic business management and business operations, performance management and key performance indicators",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Range of sortation hub services; consolidation, brokering services, collection services and locations used as collection points, concept and processes of reverse logistics",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The importance of route optimisation and the methods used to optimise routes; bespoke and generic hardware and software used to manage deliveries and collections",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Implications of volume and of weight of goods in allocating goods to vehicles and routes",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Factors affecting profitability of delivery or collection. Analysis of route density, achievement numbers and time slot selection",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of commercial, common contract law and insurances as applied to express delivery operations",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Customs regulations applied to international movement of goods; customs bonded storage",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Laws and Regulations applying to transport operations; Operator Licencing, Transport Manager Certificate of Professional Competence, Fleet Operator Recognition Scheme",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Laws and Regulations applying to specific goods; Postal Common Operators Procedures Code, Mail Integrity Code of Practice, controls relating to dangerous or hazardous goods, foodstuffs. Data protection legislation",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The relevance and impact on business operations of legislation for safeguarding young people and vulnerable adults",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Range of Quality Standards used in the sector, the factors that determine which quality standards are used and their impact on business processes",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Determinants of consumer behaviour; ability to influence customer choice Methods of customer relationship management; techniques for building customer relationships",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Methods of communication; face to face, sharing information about service performance, impact of social media on customer communications",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Employment Law as it applies in the sector",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Theories and principles relating to; management of conflict in the workplace, disciplinary procedures and processes, management and development of people, training, coaching and mentoring",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Theories and examples of Business Transformation, principles of business innovation, continuous improvement principles",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The business models for express delivery services; employed, self- employed and mixed fleet couriers, types of contract and payment processes used by companies",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Financial implications of different business models, PAYE employment, self- employment, mixed vehicle fleets, corporate structures",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Methods used to analyse where costs occur in the business process",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Health, safety and security regulations related to goods carried and how these impact on business operations",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The potential environmental and air pollution hazards associated with express delivery, postal and courier services in urban and rural environments",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Range of potential economic contingencies and their impact on business operations",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Principles of business continuity",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Theories of risk management, the range of tools used to manage and mitigate business risk",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Techniques of dynamic risk assessment",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The cyclical and seasonal nature of express delivery demand and strategies for adapting to demand peaks and troughs",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Develop and implement business strategies and operational plans for express delivery organisations",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Develop and apply key performance indicators",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Interpret data to manage volume flows through delivery/collection process Create and manage the implementation of company policies and instructions related to collections, deliveries, failed deliveries and returns",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Manage operations to ensure correct labelling and packaging of goods",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply commercial and employment legislation in the workplace; comply with legal and regulatory requirements relating to express delivery services, deal with security breaches, and ensure compliance with Data protection legislation",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Demonstrate commercial acumen, manage contracts for sortation and delivery services, Comply with law and contracts in sortation, express delivery, and postal services",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Implement processes for audits in relation to quality standards",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Manage operations to ensure compliance with customs regulations related to bonded goods",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Apply organisation’s policies relating to safeguarding of young people and vulnerable adults",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Ensure vehicle fleet meets legislative and regulatory requirements. Implement quality standards in business operations and ensure that business processes comply with quality standards",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Understand and consistently meet customer expectations, respond to customer’s needs and identify ways to improve customer service",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop customer relationships, communicate with current clients. Share information about delivery performance with customers",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply knowledge to the writing and presentation of bids to customers for new work",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Be able to line manage people",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply performance management based on data, drive the achievement of standards and targets in the operation",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Be able to build and manage teams, demonstrate empowerment of people",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply continuous improvement techniques to sortation operations, develop innovative service propositions, and apply technology to sortation activities. Demonstrate confident presentation skills. Present complex data and information in a business format, show how reading and learning influence own performance",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use data gathered from operation monitoring to track costs in the business. Carry out activity-based costing",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Demonstrate ways to minimise business costs while meeting customer requirements",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Carry out financial analysis, data analysis and data management",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Carry out business forecasting and modelling, propose a financial plan",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Comply with regulations relating to the movement and handling of items, handling goods correctly using lifting and other equipment where appropriate. Manage operations to ensure that appropriate daily equipment or vehicle checks are carried out and rectification of reported faults takes place",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Apply dynamic risk assessment principles to sortation and delivery services. Apply methods to ensure business continuity; create a business continuity plan",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Adapt business processes to both short term and long term changes in the external business environment",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Acts as a company ambassador, shares business core values. Customer focussed, strives to improve service quality",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Authoritative, Confident, Positive",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Engages positively with colleagues and clients, is creative and innovative",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Takes personal responsibility for the environmental impacts of express delivery, postal and courier services and strives to reduce those impacts. All-rounder, Pro-active, Willing to challenge",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "People person, Empathy, Recognises good and bad behaviours. Reliable, Accurate, Process driven",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Is calm under pressure and focused on solutions not problems",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0471-v1-3",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/jzten1mz/st0471-v13-express-delivery-manager-for-publication.pdf",
+  "updated": "2026-01-09"
+}

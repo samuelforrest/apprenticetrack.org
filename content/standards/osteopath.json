@@ -1,0 +1,638 @@
+{
+  "reference": "ST1462",
+  "slug": "osteopath",
+  "title": "Osteopath",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Osteopaths are highly trained to practise autonomously from the point of registration.",
+  "summary": "This occupation is found in large and small organisations in the independent, charity and public healthcare sectors in the UK. Osteopaths are highly trained to practise autonomously from the point of registration. This means people can seek care directly from an osteopath without requiring a referral from another professional. Osteopathy is a protected title, and osteopaths are statutorily regulated by law. \n\nThe broad purpose of the occupation is to evaluate, diagnose and manage patient care needs relating to the entire musculoskeletal (MSK) system and the MSK system's relationship with other body systems. This often includes managing complex and challenging presentations, the treatment of which benefits from taking a biopsychosocial approach. Osteopaths work with people of all ages and their families and carers to provide person-centred, holistic packages of care, the nature of which varies according to the individual needs and preferences of the person being treated. Osteopathic practice includes the use of palpation and manual therapy, as well as rehabilitation exercises, self-management, screening and general health promotion advice. While holding expertise in MSK health, osteopaths often undertake post-registration education to expand their contribution to meeting the needs of specific patient groups, including children, older people and animals. They may also undertake speciality roles in orthopaedics, rheumatology, occupational health, sports medicine, pelvic health and chronic pain management. \n\nIn their daily work, osteopaths interact with patients and their families and carers and with other healthcare professionals such as doctors, midwives, and other healthcare professionals. The link with researchers and educators a well as with their professional regulator and professional body, as an integral part of their professional activity. They may develop in how they practise as an osteopath by becoming a researcher, educator or business owner. \n\nOsteopaths are responsible for practising as autonomous practitioners who exercise their professional judgement and are accountable for their professional decisions and actions. They deliver individualised, person-centred care based on holistic assessment, shared goal setting, decision making and ongoing review. They provide osteopathic care via manual therapy, therapeutic exercise and rehabilitation, and clinical advice. They are responsible for managing a patient caseload, including through effective record keeping.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Osteopath"
+  ],
+  "keywords": [
+    "Osteopath",
+    "skeleton",
+    "nursing",
+    "osteopathy",
+    "bones"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "General Osteopathic Council",
+      "level": "Osteopath"
+    }
+  ],
+  "regulatedBody": "General Osteopathic Council",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the limits of personal competence and the legal, ethical and regulatory requirements of practising osteopathy.",
+      "options": []
+    },
+    {
+      "text": "Draw on and apply osteopathic knowledge, skills and values in personal practice, including the osteopathic principles and concepts and clinical sciences that underpin holistic osteopathic practice assessment and treatment approaches.",
+      "options": []
+    },
+    {
+      "text": "Deliver individualised, person-centred osteopathic care that is founded on valid consent and confidentiality, shared goal-setting, decision-making and ongoing review and establishing and maintaining clear professional boundaries.",
+      "options": []
+    },
+    {
+      "text": "Provide osteopathic care, including through applying manual approaches to manage pain, reduced mobility and dysfunction, providing clinical and lifestyle advice, and guiding therapeutic exercise and rehabilitation.",
+      "options": []
+    },
+    {
+      "text": "Manage a patient caseload, including through effective administration and record-keeping.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively with patients and colleagues including in approaches to advertising and promoting osteopathic services.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous practitioner by exercising professional judgement and being accountable for professional decisions and actions.",
+      "options": []
+    },
+    {
+      "text": "Act as a first point of contact for individuals’ osteopathic care by working with others and making referrals to meet individuals’ needs to uphold patient safety and safeguarding.",
+      "options": []
+    },
+    {
+      "text": "Contribute to public health, health promotion, individual wellbeing, and illness prevention.",
+      "options": []
+    },
+    {
+      "text": "Practise osteopathy in ways that promote inclusivity, equality and diversity and challenge discrimination.",
+      "options": []
+    },
+    {
+      "text": "Reflect on and address on-going personal learning needs to maintain currency and quality in practising osteopathy.",
+      "options": []
+    },
+    {
+      "text": "Engage with developments in and relevant to the profession’s practice and models of service delivery, including through professional networking.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe environment for professional practice, service delivery and patient care, including through working with colleagues and managing and mitigating risks.",
+      "options": []
+    },
+    {
+      "text": "Engage in service evaluation, development and improvement to uphold the quality, value and impact of patient care.",
+      "options": []
+    },
+    {
+      "text": "Manage personal health and wellbeing and its impact on fitness to practise, seeking appropriate support when necessary.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Osteopaths’ regulatory, ethical and professional responsibilities.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The principles and standards set out in the Osteopathic Practice Standards and associated regulatory guidance.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The importance of understanding personal scope of practice and operating within the limits of personal competence at any one time.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The clinical sciences, biopsychosocial model, and osteopathic concepts, principles and guidelines that underpin the profession’s practice.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Osteopathy’s contribution to delivering patient care across the lifespan in the context of wider healthcare systems and models of care.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Approaches to delivering osteopathic care to meet individuals’ health needs, beliefs and preferences.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The role and importance of touch, palpation and the use of developed sensory motor skills within osteopathic care.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Structured approaches to critical thinking and problem solving within clinical assessment and decision making.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to deal with unfamiliar, complex and unpredictable situations within professional contexts.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to gain valid consent from individuals before assessing them and delivering care to them and what to do if consent is not given or is withdrawn.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to apply clinical knowledge and assessment skills to identify normal and abnormal clinical findings and manage specific conditions and clinical scenarios within personal scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How to identify and assess symptoms and conditions commonly presented within osteopathic care, focused on those relating to the musculoskeletal system, acute and chronic pain and biomechanical function and with an understanding of psychosocial factors impacting on individuals’ health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to undertake a holistic osteopathic assessment of individual patients’ needs through history taking and clinical observation and examination to obtain relevant clinical data.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How to obtain and record subjective and objective assessment findings within a full patient case history to inform clinical assessment and to articulate clinical decision-making.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "When and how to request appropriate clinical investigations, including diagnostic imaging and blood tests, and how to interpret the reported results to inform treatment planning.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "When and how to refer individuals to other healthcare professionals when this is in individuals’ best interests",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "How to communicate verbally and in writing with peers and other healthcare professionals to engage in collaborative, interprofessional working and to deliver safe and effective patient care.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The importance of providing clear, succinct and accurate information in making patient referrals.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Different communication and interpersonal styles and strategies, including active listening, and how to use these to build and maintain effective therapeutic relationships based on understanding, empathy, respect and trust.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "How to devise and implement osteopathic treatment plans in line with clinical assessment, diagnosis and shared decision-making and to keep their effectiveness under review.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Approaches to working in partnership with individuals to optimise their function, mobility and wellbeing, informed by their priorities and goals.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "How to select, explain, apply and adapt specific osteopathic treatment approaches in line with individuals’ needs, preferences and goals and by recognising relative and absolute contraindications.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "How to recognise, act and advise on patients’ adverse reactions to their receipt of osteopathic treatment.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Ways to support individuals to manage their own health and wellbeing, including through health promotion, illness prevention advice, and health coaching.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The role and value of social networks, communities and activities to support individuals’ health and wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Safeguarding responsibilities and how to fulfil these by acting on concerns about individuals’ safety.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The importance of maintaining professional boundaries with patients and colleagues, including to uphold trust in therapeutic relationships and the osteopathic profession.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Approaches to critically appraising research and evidence-based guidelines relating to osteopathic practice and applying relevant findings to osteopathic practice.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Processes to collect qualitative and quantitative data within osteopathic practice, including to measure and optimise patient outcomes and as part of engaging with clinical audit, service evaluation and quality improvement initiatives.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "How to undertake risk assessments and report and act on these in line with appropriate guidelines.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The importance of upholding patient confidentiality in professional activity in line with legislation, policies and local processes and procedures.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "How to produce and store clinical records in line with all legislative, regulatory and professional requirements and to demonstrate accountability for clinical decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "First aid and basic life support principles and procedures.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Health and safety legislation, policies and procedures to uphold the interests of patients, colleagues, the public and self.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "How to use population and public health data to inform the delivery of osteopathic care to meet health and wellbeing needs.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "How to manage a patient caseload and waiting list.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The professional responsibilities attached to acting as a first point of contact for patients within community-based services.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The professional responsibilities attached to duty of candour within healthcare.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Legislation, policies and guidance relating to equity, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "The professional responsibility to engage in career-long learning to maintain professional knowledge and skills and to respond to changing population health, service delivery and practice needs.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "The importance of engaging with research methodologies and osteopathy’s evolving evidence base, including as part of demonstrating the value of the profession’s contribution to meeting health and wellbeing needs.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The impact of organisational culture on personal and team wellbeing, service delivery and patient care.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Leadership theories and styles and the impact of their implementation on teams, service delivery and patient care.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Approaches to supporting others’ learning and development and their relevance and value for supporting personal professional development.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Theories and models of business development, financial management and entrepreneurialism that are relevant to setting up, delivering and developing osteopathic services.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The importance of adhering to ethical business practices to uphold safe, effective, high-quality care and the reputation of osteopathy.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "How to manage patient concerns and complaints.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Attending to personal wellbeing and resilience to fulfil professional responsibilities and to deliver safe and effective care.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Digital communication tools and technologies relevant to osteopathic care, record-keeping and service delivery, including to uphold patient confidentiality and vigilance relating to cyber-security.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Sustainability principles and practices and their relevance to osteopathic service delivery.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Engage with and adhere to the regulatory, ethical and professional responsibilities of being an osteopath.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Uphold and adhere to the principles and standards set out in the Osteopathic Practice Standards and associated regulatory guidance.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Demonstrate self awareness of personal scope of practice and competence and how to work within these parameters.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply the underpinning knowledge base and philosophy of osteopathy to deliver safe, effective, person-centred osteopathic care.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Deliver osteopathy services within broader healthcare systems and models of care and service delivery.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Deliver person-centred care in response to individuals’ health needs, beliefs, preferences and goals.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Critically apply touch, palpation and sensory motor skills to inform and deliver osteopathic care in response to individuals’ needs.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply critical thinking and problem-solving approaches within clinical assessments and decision-making.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Manage unfamiliar, complex and unpredictable situations by exercising professional judgement, assessing and managing risk, acting within personal scope of practice, and seeking guidance from others.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Gain individuals’ consent before assessing them and delivering episodes of care and manage situations in which a patient either does not give their consent or withdraws their consent.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Exercise professional judgement in applying osteopathic principles and approaches, including touch and palpation, to assess and diagnose individuals’ needs.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Assess patients’ presenting symptoms and condition and appraise and discuss the appropriateness of delivering osteopathic care to meet their individual needs.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Assess individual patients’ needs through history-taking, clinical examination and obtaining and drawing on clinical data to understand their needs, preferences and goals.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Use subjective questioning and objective examination to formulate a working diagnosis and inform decision-making on appropriate treatment approaches to meet individual patients’ needs.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop, implement and evaluate care plans in partnership with patients to meet their individual needs, preferences and goals.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Select and modify osteopathic treatment approaches to meet individuals’ needs, acting on relative and absolute contra-indications to uphold patient safety.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Communicate verbally and in writing with peers and other healthcare professionals as part of collaborative interprofessional working and to advocate for individuals’ receipt of safe and effective care.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Provide clear, accurate and succinct information on individuals’ specific needs in making appropriate patient referrals.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Select, deploy and integrate different communication approaches to build and maintain individuals’ trust and confidence in the therapeutic relationship, keeping approaches’ effectiveness under review and adapting them where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Develop, agree, implement and evaluate care plans in partnership with individuals to meet their specific needs, preferences and goals and keep plans’ effectiveness under review as an integral part of partnership-working.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Work in partnership with individuals to develop, regain or maintain their function, mobility and wellbeing, informed by their priorities and goals.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Select, explain, apply and adapt specific osteopathic treatment approaches in line with individuals’ needs, preferences and goals, recognising and acting on relative and absolute contraindications to uphold patient safety.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Identify individuals’ adverse reactions to their osteopathic treatment and take appropriate action to uphold patient safety, manage clinical risk and provide safety-netting advice.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Guide individuals on ways to improve, manage and maintain their health and prevent illness, including by providing advice, using health-coaching approaches, and supporting behaviour change.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Encourage individuals to use social networks and communities to support their own health and wellbeing, including through appropriate signposting to relevant resources and social prescribing initiatives.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Uphold individuals’ safety, including by adhering to safeguarding procedures and using formal processes to raise concerns.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Maintain appropriate professional boundaries with patients and colleagues.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Critically appraise, synthesise and apply relevant research literature, evidence-based guidelines and other information sources to inform clinical decision-making, treatment approaches and advice.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Collect data and apply appropriate outcome measures as part of engaging with clinical audit, service evaluation and quality improvement activities.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Undertake risk assessments and manage and report on their outcome to uphold others’ and own safety in line with appropriate guidelines.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Uphold patient confidentiality in all aspects of professional practice and be able to respond when fulfilling the public interest and safeguarding concerns override maintaining confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Create and store patient care records in line with all legal, regulatory and professional requirements and local protocols and procedures and as evidence of clinical decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Provide first aid and basic life support and take appropriate actions to uphold individuals’ safety in urgent and emergency situations.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Adhere to health and safety legislation, policies and procedures to uphold all parties’ safety and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Access, interpret and apply population and public health data to inform the planning and delivery of osteopathic care at a local level.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Manage a clinical caseload, prioritising individual patients in line with need and adhering to local waiting list and triaging procedures and protocols, where relevant.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Act as a first point of contact for patients within the limits of personal scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Engage with the professional responsibilities attached to duty of candour, including when things go wrong.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Actively engage with equity, diversity and inclusion legislation, policies and good practice and their implications for delivering person-centred osteopathic care and working with others.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Engage in ongoing professional learning and development through critical reflection on learning needs, gaining others’ feedback, and learning with others.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Engage with research methods, practices and developments relevant to the profession, demonstrating awareness of different approaches' value and limitations and the importance of demonstrating the profession's value and impact.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Work with others to support personal and team wellbeing, contribute to effective service delivery and uphold safe and effective patient care.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Contribute to shared models of leadership in line with role, level of practice, practice context, and professional experience.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Support others’ learning and development, including by providing constructive feedback and mentoring peers.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Apply practical approaches to business development, financial management and entrepreneurialism within osteopathic service delivery.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Engage in ethical business activity within personal scope of practice, including when developing, advertising, promoting and delivering osteopathic services.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Manage patients’ concerns and complaints when their expectations have not been met and learn from service user feedback.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Develop, apply and reflect on personal strategies to manage personal wellbeing and resilience.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Apply relevant digital communication tools and technologies safely and appropriately within osteopathic care and record-keeping, including to enhance patient access and service delivery, and maintain patient confidentiality and cyber-security vigilance.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Apply sustainability principles and practices within personal scope of practice and contributions to service delivery, review and development.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Demonstrate kindness, empathy and compassion in delivering person-centred care.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Promote and protect the interests of service users, treating all people with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Exercise self-awareness and self-management in practice, including in interactions with others and making independent decisions.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Act with professional integrity, honesty and openness, including when things go wrong.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Demonstrate engagement, curiosity and reflection within ongoing professional learning and development.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Demonstrate adaptability, resilience and responsiveness to changing needs.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Engage with and uphold the regulatory requirements of being an osteopath.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1462-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1462-v2-0?view=epa",
+  "updated": "2026-03-26"
+}

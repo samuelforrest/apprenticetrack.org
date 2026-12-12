@@ -1,0 +1,241 @@
+{
+  "reference": "ST0769",
+  "slug": "archaeological-specialist",
+  "title": "Archaeological specialist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "Planning, undertaking and leading archaeological research and investigation.",
+  "summary": "This occupation is found in the Cultural Heritage, Historic Environment and Education sectors. \n\nThe broad purpose of the occupation is to plan, undertake and lead Archaeological Research and Investigation, which may comprise surveys, excavation, post-excavation analysis and scientific analysis of archaeological materials and data. Archaeological Specialists have specialised knowledge of one or more aspects of archaeological investigation and analysis. They are responsible for the processing, reporting and preparation for long-term deposition of archaeological data and materials.\n\nIn their daily work, an employee in this occupation interacts with organisations of all sizes in the public, private and third sectors. Typically, they interact with colleagues, external stakeholders and members of the public. Archaeological Specialists work on site (outside, all weathers), in an office or in a laboratory, including operating technical equipment and carrying out physical tasks. \n\nAn employee in this occupation will be responsible for leading and undertaking Archaeological Research and Investigation, with a high level of responsibility for the delivery and quality of their own work and that of others. They are responsible for providing a specialist resource to colleagues. The size of the employer will impact the team the Archaeological Specialist is responsible for, or interacts with, but typically they will train and supervise less skilled personnel, and be responsible for the delivery of programmes and projects of all sizes and complexities, as well as communicating the results of the work internally and externally.",
+  "durationMonths": 36,
+  "maxFunding": 15000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Finds supervisor",
+    "Project officer",
+    "Finds officer",
+    "Geophysics supervisor",
+    "Materials scientist",
+    "Artefact specialist",
+    "Aerial investigation and mapping investigator",
+    "Archaeological investigator",
+    "Environment archaeologist",
+    "Aerial investigation",
+    "Mapping investigator",
+    "Heritage scientist"
+  ],
+  "keywords": [
+    "planning",
+    "leading",
+    "archaeological",
+    "research",
+    "investigation",
+    "archaeology",
+    "science"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Institute for Archaeologists",
+      "level": "Member"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Plan, lead and conduct archaeological research and investigation programmes and tasks of all complexities and sizes, including creating Written Schemes of Investigation/ Research Designs for archaeological projects, and accessing and applying knowledge of primary and secondary data relevant to the project. Archaeological research and investigation may comprise surveys, excavation, post-excavation analysis and scientific analysis of archaeological materials and data, including electronic and spatial (such as GIS) data.",
+      "options": []
+    },
+    {
+      "text": "Make independent and authoritative identifications of archaeological materials or data in a specialist area, by applying advanced knowledge and understanding.",
+      "options": []
+    },
+    {
+      "text": "Provide specialist advice and resources to colleagues and external stakeholders, using specialist knowledge to address problems and plan tasks of all sizes and complexities.",
+      "options": []
+    },
+    {
+      "text": "Apply current academic research, theoretical knowledge and research agendas to the relevant archaeological specialism, in order to solve problems, initiate change and develop archaeological research frameworks and agendas.",
+      "options": []
+    },
+    {
+      "text": "Apply advanced practical skills and/or technical knowledge to a specialist archaeological area.",
+      "options": []
+    },
+    {
+      "text": "Collect and record archaeological materials/ data, including electronic and spatial data, to high standards.",
+      "options": []
+    },
+    {
+      "text": "Analyse archaeological materials/ data and synthesise and critically assess the results, evaluating their significance to sectoral knowledge.",
+      "options": []
+    },
+    {
+      "text": "Process, store and prepare archaeological materials/ data for long-term deposition.",
+      "options": []
+    },
+    {
+      "text": "Plan, produce, and supervise the production of, reports and publications to high standards.",
+      "options": []
+    },
+    {
+      "text": "Communicate results of research and investigation to specialist and non-specialist audiences.",
+      "options": []
+    },
+    {
+      "text": "Be responsible for quality assurance for archaeological investigation and research projects of all sizes and complexities.",
+      "options": []
+    },
+    {
+      "text": "Be compliant, and where necessary responsible for, health and safety for archaeological research and investigation programmes, including where specialist knowledge is required.",
+      "options": []
+    },
+    {
+      "text": "Supervise and train others in archaeological research and investigation.",
+      "options": []
+    },
+    {
+      "text": "Maintain their own, and others, compliance with legislation and codes of practice relevant to the archaeological specialism.",
+      "options": []
+    },
+    {
+      "text": "Contribute to and initiate advances in Historic Environment body of knowledge and practice, including participation in specialist networks and peer groups.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How to recognise and understand archaeological site types, periods, artefacts and ecofacts and site formation processes.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Methods of archaeological investigation, how and why archaeological materials/ data are recovered",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Relevant primary and secondary data and sources relating to Archaeology",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understanding of how established techniques and methodologies can be practically employed in the research area of their specialism, and how they are used to create and interpret knowledge.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Critical awareness of current academic research within the specialism, and regional, national and international research agendas",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Requirements of formal publication, including standards for writing, editing and style",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Fundamentals of relevant Health and Safety legislation and their employer’s Health and Safety Policy and Procedures and operational procedures.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Legal requirements, professional standards, relevant procedures and guidelines relevant to archaeological investigation and the processing, publication and storage of data and materials",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Roles of clients, stakeholders and project team members within an archaeological investigation and how to ensure effective relationships and communications between them",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Research, access and apply relevant primary and secondary data relating to Archaeology",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Contextualise and synthesise data and results within relevant frameworks.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Maintain and develop reference materials and databases, categorising and classifying data, including electronic data, appropriately.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select, secure, check and calibrate suitable equipment and reference resources",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Evaluate the relevance of research methodologies, techniques and background information to the investigation in question",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Work effectively both independently and within a team",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Work accurately and efficiently to conduct work to high standards within defined project objectives",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Communicate clearly and effectively through written documentation",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Ability to employ supervisory techniques effectively",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be receptive to feedback, commit to quality and continuous professional development, including independent learning.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Know the limits of their own understanding, abilities and responsibilities, how to practice within them, and when and how to seek expert assistance",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be capable of conceptual thought, independent decision-making and professional judgement in order to solve problems and plan and complete complex tasks",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work effectively individually and as part of a team including professional collaboration and cross-disciplinary dialogue",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be approachable and able to communicate with all levels of their own and other organisations, as well as the general public",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Apply an awareness of professional judgement and ethical behaviour. Be sensitive to and aware of the cultural, historic and spiritual context of objects and structures",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Take reasonable care for the health and safety of themselves and of others who may be affected by their acts or omissions at work",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0769-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3286/st0769_archaeological-specialist-degree-_l7_addressing-feedback_090719.pdf",
+  "updated": "2021-03-25"
+}

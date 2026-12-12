@@ -1,0 +1,255 @@
+{
+  "reference": "ST0892",
+  "slug": "medical-statistician",
+  "title": "Medical statistician",
+  "level": 7,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Provide statistical leadership to a multi-disciplinary team.",
+  "summary": "This occupation is found in a wide range of industries including the Pharmaceutical, Health Care, Medical Device Technology, Biotechnology, Food and Environmental Safety, Regulatory and Academic sectors. The name Medical Statistician and biostatistician are synonymous. For simplicity and alignment to terminology used in numerous universities Medical Statistician is used for this apprenticeship. The broad purpose of the occupation is to provide statistical leadership to a multi-disciplinary team, to ensure research studies are designed, conducted, analysed, interpreted and reported in a way which is statistically valid, such that conclusions are trustworthy and reliable. Research studies are conducted in a wide variety of settings, often designed to test potential new treatments for diseases or to investigate new healthcare interventions. Studies collect data, which is then analysed in order to provide evidence based decisions on whether the new treatment/intervention is advantageous to the patient’s condition (e.g. extending life, reducing symptoms or slowing disease onset), whilst ensuring that any unwanted side effects of the treatment are acceptable for the improvement gained. Once enough evidence is gathered, the new treatment/intervention is submitted to a regulatory body for review, with the hope it is approved to be given to patients outside of the research study setting. In their daily work, an employee in this occupation interacts with with regulatory bodies, ethics committee’s senior management, study directors, scientists and doctors, data managers, clinical teams, project managers and medical writers to ensure the work they conduct is statistically valid. The role requires good problem solving skills, applying statistical theory to ensure appropriate conduct, and meaningful, reproducible and appropriately interpreted results. The role of a Medical Statistician is primarily office-based spending their time designing studies, monitoring studies, analysing data, writing reports and contributing to team discussions in meetings. The role may also involve some travel to company sites, conferences, scientific and regulatory meetings, workshops and seminars. In an academic setting a Medical Statistician will also have some interaction with students. An employee in this occupation will be responsible for writing/reviewing statistical sections of protocols (including trial design, randomisation schema, study endpoints and sample size), review and input into study collection materials (electronic Case Report Forms, vendor devices), statistical analysis plans (SAPs) (including specifying the format and structure of planned analysis outputs), contributing to grant applications and creating reports for groups such as data monitoring committees. The occupation also involves programming in a statistical package, such as SAS&#174;, R or other appropriate software, creating summaries and graphical representations and performing analyses of data. They ensure statistical model assumptions based on statistical theory have been met and the analyses applied are appropriate. They provide statistical leadership and oversight of a study to a study team as well as managing their own day-to-day workload to ensure project deliverables are met. They interpret the analyses performed, and contribute to study reports and publications such as manuscripts, posters and slide presentations, to ensure results are appropriately disseminated. A Medical Statistician will also be responsible for keeping abreast of current methodological developments in medical research through reading of journals and attendance at conferences, including publishing their own methodology research and sharing knowledge through statistical tutorials for statistics colleagues and also non-statistical specialists.",
+  "durationMonths": 30,
+  "maxFunding": 17000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Medical Statistician",
+    "Biostatistician",
+    "Statistician"
+  ],
+  "keywords": [
+    "Engineering",
+    "Medical",
+    "Statistican",
+    "health",
+    "science"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Lead on the statistical design of medical trials and research projects.",
+      "options": []
+    },
+    {
+      "text": "Calculate appropriate sample size in medical research to answer the medical research question of interest.",
+      "options": []
+    },
+    {
+      "text": "Produce technical writing in medical research",
+      "options": []
+    },
+    {
+      "text": "Plan, oversee and perform data collection and selection of endpoints/variables in medical research for the therapeutic/disease area of interest.",
+      "options": []
+    },
+    {
+      "text": "Select and apply statistical methods applicable for medical research and interpret results",
+      "options": []
+    },
+    {
+      "text": "Carry out data visualisation for reporting of medical research:",
+      "options": []
+    },
+    {
+      "text": "Critically review medical scientific literature and contribute to ongoing medical research publications",
+      "options": []
+    },
+    {
+      "text": "Lead, support and advise on statistical aspects of trials or studies.",
+      "options": []
+    },
+    {
+      "text": "Effectively communicate the results from both basic and advanced statistical methods used in medical research",
+      "options": []
+    },
+    {
+      "text": "Develop self and others through demonstration of best practice by effective coaching, mentoring, teaching and training.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Statistical knowledge of methods that are commonly used in medical research and enable effective analysis of data in research studies.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Project management techniques and strategies (meeting timelines, managing budgets and contingency planning).",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Statistical knowledge that enables effective research study design (for example: the drug development process; Study design - parallel group, cross-over, adaptive, placebo controlled, active comparator, open label; Methods allied to different trial objectives – superiority, non-inferiority and equivalence; Randomisation and blinding; Methods for data presentation; Estimands; Missing data strategies; Multiple testing and alpha control methods; Simulation; Sample size and power calculations; Complex innovative designs (CID)).",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Strategic approaches to risk and compliance in relation to study design and data collection and interpretation.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Communication and influencing techniques and strategies, both written and oral (including presenting).",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Leadership and management techniques and strategies, including coaching and mentoring techniques.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The structure and function of a multidisciplinary team and the role of the Medical Statistician within it, and how to achieve effective partnership working.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Learning and development strategies, to enable personal and professional development, including giving and receiving feedback and critical reflection.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of continuing personal and professional development and the role of critical reflection in maintaining fitness to practice.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Awareness of key regulatory authorities and documentation relevant to the study they are working on (International Council for Harmonisation (ICH) of Technical Requirements for Pharmaceuticals for Human Use Guidelines; European Medicines Evaluation Agency (EMEA); Pharmaceutical and Medical Devices Agency (PMDA); Food and Drug Administration (FDA); The National Institute for Health and Care Excellence (NICE); Medicines and Healthcare products Regulatory Agency (MHRA); Therapeutic area specific guidance; Good Clinical Practice (GCP); Good Laboratory Practice (GLP);Good Manufacturing Practice (GMP).",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Ethics in clinical and non-clinical research.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Methods to safely store and handle data in line with national and international data protection and cyber security regulations.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret, apply and comply with legislation, statutory frameworks, professional codes of practice and guidance, including quality control.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Select and perform the appropriate statistical technique that are commonly used in medical research relevant to the given data set and objective.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use statistical software (SAS® and R or other appropriate software) to perform the required statistical methods that are commonly used in medical research.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use statistical software (SAS® and R or other appropriate software) to create appropriate graphical and tabular representations of the data to aid interpretation that are commonly used in medical research (such as summary tables, individual data listings, histograms, boxplots, scatter plots, line charts, bar charts, frequency tables).",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Assess and interpret the results of data analysis and communicate these to peers in written and verbal discussion (such as written medical statistical reports and oral presentations).",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Adapt communication technique when communicating statistical concepts to different audiences including people from a non-scientific background.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Critique technical documents affecting projects they are working on, written by other professionals (e.g. medical writers, study directors, project managers, medical consultants).",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Provide statistical input into the preparation of technical documents, e.g. study protocols, statistical analysis plans (including specifying the format and structure of planned regulatory required analysis outputs), study reports, regulatory submissions and grant applications.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Identify issues that can affect projects, finding solutions that meet the commercial demands of the business environment.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Lead projects to completion within agreed and defined timescales and project parameters.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Work within limits of personal and professional competence, justifying and taking responsibility for own actions and seeking advice when required.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Search and critically appraise scientific literature, including literature on new and emerging methods and techniques relevant to medical statistics.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Evaluate new statistical methodologies relevant to medical statistics.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Facilitate learning and provide feedback to others as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Critically review own practice and identify areas for personal and professional development.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Collaborate with other professionals to deliver mutually agreed outcomes.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Contribute to the wider statistical community (including their own organisation), through sharing knowledge, such as peer review, authorship and co-authorship of papers for publication or presentation at conference.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be open, honest, compassionate, act with integrity at all times, observe duty of candour and maintain confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be respectful, non-judgemental and engage with people in an inclusive and non-discriminatory manner.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Maintain good ethical character as outlined in professional GCP/GLP/GMP regulations (Code of Conduct with a “Subject first attitude”) and refrain from activities which would bring the profession or organisation into disrepute.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be adaptable and able to respond professionally to all feedback.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be prepared to challenge and/or report inappropriate behaviours and practices, using established procedures.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Take a proactive approach to own personal wellbeing, and that of others, reporting concerns as appropriate.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0892-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/5086/st0892_medical-statistician_l7_ap-for-publication_05052021.pdf",
+  "updated": "2026-09-03"
+}

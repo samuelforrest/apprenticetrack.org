@@ -1,0 +1,453 @@
+{
+  "reference": "ST0953",
+  "slug": "game-programmer",
+  "title": "Game programmer",
+  "level": 7,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Digital",
+  "overview": "Program reliable and efficient software.",
+  "summary": "This occupation is found in the games and interactive entertainment industries where programmers create software designed for entertainment. This includes organisations which develop games for games consoles, desktop computers, mobile devices, websites and TVs. This is a core and options apprenticeship standard, which means that apprentices must complete the core, and one option out of Game software programmer or Game technology programmer. Companies which employ Game software programmers range from large, international studios employing hundreds of staff, to small indie studios made up of a few developers. Game technology programmers are often employed by hardware developers (e.g. console manufacturers), middleware providers (e.g. game engine developers) as well as large game studios, and would include specialists like server programmers in mobile game development companies.\n\nThe broad purpose of the occupation is to program reliable and efficient software within the constraints of real-time graphical environments running on contemporary gaming platforms. Such programmers lead the development of technical systems which feed directly or indirectly into the player experience of a game. These technical systems could range from gameplay mechanics (e.g. programming a system of different attack moves and their effect on enemies) to asset pipelines (e.g. engineering tools which process geometry data in order to support a character customisation system) and custom technologies (e.g. a new graphics rendering system for displaying realistic-looking dragon scales). They collaboratively plan and coordinate the delivery of their work within a larger team and provide technical insight to a broad spectrum of creative disciplines. They create and maintain appropriate technical standards and stay informed of the latest technical requirements for gaming platforms, exploring new technologies and their potential application within the business. They diagnose and fix problems in complex systems that involve many interacting factors, initiating changes to software architectures to support an evolving design. Game software programmers work on a specific gaming title and their audience are the consumers of that product (gamers). Game programmers select and apply game engines and tools to realise a game design. They are responsible for the development of bespoke asset pipelines and work collaboratively with other developers to maximise the collaborative value of the team’s effort to the player experience. Game technology programmers work on the technologies that underpin videogames and their audience are other game developers. Game technology programmers design and create libraries, engines and tools which target specific hardware architectures or gaming platforms. They initiate and lead the development of standardised technologies and work collaboratively with a wide user-base to inform and improve their design and documentation. \n\nIn their daily work, an employee in this occupation interacts with a diverse creative community of developers, providing technical authority and insight to Game programmers, Designers, Producers, Artists, Animators, Audio engineers, Quality Assurance (QA) staff and Project managers. They may also interact with external stakeholders, such as publishers, platform holders and external QA. They work independently and collaboratively as required, reporting to Development directors, Technical directors, Producers, and senior staff. This applies to both options. \n\nAn employee in this occupation will be responsible for leading the design and development of bespoke technical systems which affect the allocation of significant project resources. They are responsible for planning and coordinating the delivery of work for themselves and junior programmers and provide technical insight and leadership to a range of creative disciplines within a larger team. They create and maintain technical standards across the organisation and its clients. This includes technical requirements needed to submit titles to console platforms. They lead research into new technologies, identifying potential opportunities for their application. They work under limited direct supervision, responsible for the quality and accuracy of their own work and sometimes the work of others. They ensure work is completed within agreed timescales and within budgets. As their work includes communicating with external stakeholders, they must present a professional image of their employer and themselves. This applies to both options.",
+  "durationMonths": 24,
+  "maxFunding": 19000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Developer relations engineer",
+    "Game programmer",
+    "Game server programmer",
+    "Gameplay engineer",
+    "Gameplay programmer",
+    "Mobile game developer",
+    "Rendering / graphics engineer",
+    "Software development engineer"
+  ],
+  "keywords": [
+    "games",
+    "gaming",
+    "ICT",
+    "Digital",
+    "programmer",
+    "Digital design",
+    "Digital production",
+    "coding"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Game software programmer",
+    "Game technology programmer"
+  ],
+  "duties": [
+    {
+      "text": "Lead the development of technical systems governed by the principles and constraints of real-time graphical environments for contemporary gaming platforms (e.g. games consoles, desktop computers, tablets and phones).",
+      "options": []
+    },
+    {
+      "text": "Engineer robust, performance-driven software using programming languages, game engines and frameworks appropriate to the requirements of the projects being developed (for example C++, C#). Conceptualise and address performance bottlenecks and optimize complex software systems and resource pipelines.",
+      "options": []
+    },
+    {
+      "text": "Diagnose and fix errors in complex technical systems that involve many interacting factors, making use of automated testing systems to optimise workflows.",
+      "options": []
+    },
+    {
+      "text": "Lead the development of technical systems which feed directly or indirectly into the player experience, working iteratively to continuously adjust and refine their work. Initiate and implement modifications to software architectures to support future changes in design.",
+      "options": []
+    },
+    {
+      "text": "Plan and co-ordinate the delivery of work for themselves and junior programmers within a larger team, using appropriate version control and project management tools to manage software changes and track progress within the context of a wider development methodology.",
+      "options": []
+    },
+    {
+      "text": "Provide technical insight to a broad spectrum of creative disciplines from Game Programmers, Designers, Producers, Artists, Animators, Audio Engineers, QA staff, Project Managers, Analysts, Community Managers and Marketing to communicate technical constraints and opportunities.",
+      "options": []
+    },
+    {
+      "text": "Create and maintain technical standards across the project, organisation and its clients and stay informed of the latest technical requirements for gaming platforms. Undertake reviews of code, documentation, testing processes and methodologies to maintain good technical practice across the business.",
+      "options": []
+    },
+    {
+      "text": "Lead research into new technologies and identify opportunities for their potential application within the business.",
+      "options": []
+    },
+    {
+      "text": "Practice continuous self-learning to keep up to date with latest industry developments, and support their effective communication within the organisation.",
+      "options": []
+    },
+    {
+      "text": "Select and apply industry-standard game engines and tools to realise game design, employing industry-standard tools to accelerate the development process and avoid unnecessary replication of effort and resources.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Initiate and lead the development of bespoke asset pipelines, which affect the allocation of significant project resources, beyond the extent of their own tasks.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Work collaboratively with other developers to maximise the combined value of the team’s effort to the player experience.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Design and create libraries, engines and tools which target specific hardware architectures or gaming platforms, applying both high and low-level approaches to their development and optimisation.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Initiate and lead the development of standardised core technologies, software systems and workflows which affect the allocation of significant resources for the users of those technologies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Work collaboratively with a wide user-base to support their use of technologies and inform and improve their design and documentation.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "How to approach the development of interactive, real-time applications for gaming platforms, including an awareness of industry-standard programming languages, application programming interfaces (APIs), tools, engines and frameworks.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The syntax and structure of an industry-standard programming language (above and beyond visual programming languages) used for the development of games (for example C++, C#).",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The fundamental graphical and mathematical principles that underpin the operation of real-time graphics in two and three-dimensions.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The characteristics of modern hardware platforms and how they support the efficient function of interactive, real-time graphical applications.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to balancing quality and performance requirements to achieve, monitor and maintain acceptable frame rates and memory footprints for a real-time interactive application.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to use tools to identify and optimise performance bottlenecks in real-time applications.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The role of debugging tools, crash reports, automated testing and continuous integration workflows in creating robust software.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The role of staged deployment, monitoring and analytics in releasing, tracking and refining games.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Common principles of good software design applied in the games industry including contrasting approaches and priorities (e.g. object-oriented vs. data-oriented)",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How a complete asset pipeline for a game operates, including the technical requirements, processing stages and tools involved in bringing assets into the game.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to use version control and project management tools to plan and coordinate the delivery of development tasks.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Common development methodologies and how they are applied in game development.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The broad range of roles involved in the game development process, and the different strengths and perspectives that multi-disciplinary teams bring to the creative process.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Where to find information on the latest technological innovations for the games industry.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The role of rapid prototyping and agile approaches in innovation.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The organisation’s standards with respect to coding, documentation and issue tracking, and how they relate to wider practice in the software industries.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Publisher’s technical requirements for target platforms, where to obtain them and the tools and systems available to support developers to meet those requirements.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The business stakeholders in a project and how multi-disciplinary development teams can generate value within the context of different business models.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Relevant data protection laws including GDPR.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Security approaches to prevent products being compromised, and everyday good practice in security including password policies, phishing and use of VPNs.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The relative merits of different game engines, third-party frameworks and tools, and when to use them to speed up the development process.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K22",
+      "text": "How to balance the requirements and availability of team resources (for example staff time, software licencing) with respect to the engineering and maintenance of a game’s asset pipeline.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K23",
+      "text": "The range of different disciplines involved in the development process and their typical skillsets and expectations in terms of technologies, tools and asset formats.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "The specialist operation of a specific hardware architecture or gaming platform and how to engineer efficient solutions which target its specific capabilities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "How to balance the requirements and availability of team resources (staff time, software licencing) with respect to providing the maximum benefit to their users.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "How to use externally facing support portals and project tracking tools in order to effectively track and document technologies for sharing with a wide user-base.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Program interactive, real-time applications for gaming platforms using an industry-standard programming language, incorporating APIs, tools, engines or frameworks appropriate to employer requirements.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Implement and adapt contemporary real-time algorithms in two and three-dimensional games.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use profiling tools and techniques to achieve, monitor and maintain an acceptable real-time framerate for an interactive game.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Track memory usage and identify opportunities for reducing requirements.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Write code informed by the characteristics of modern hardware platforms (e.g. shader programming, multi-threading).",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use debugging tools and automated testing systems to develop robust code bases.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Use continuous integration workflow within the deployment lifecycle as part of a multi-disciplinary software team.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Write robust, well-tested, maintainable code which is easy to adapt to changing requirements.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Use an industry-standard version control system.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Use an industry-standard project management system from the perspective of a developer.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Adapt or extend existing tool chains to support new features and/or optimise workflows.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply industry-standard development methodologies within day-to-day working practice.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Manage complex relationships with diverse stakeholders and communicate information effectively to different audiences.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Provide technical leadership and direction with respect to the workflow of other team members.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Research, document and articulate the opportunities and threats presented by new industry technologies.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Follow studio coding best-practices and participate in keeping them relevant and up to date.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Give and receive feedback in code reviews in an objective and professional manner.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Develop games and/or prototypes using an industry-standard or in-house game engine.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S19",
+      "text": "Make justified choices about the implementation of different features and tools and their effect on the overall workload of the team.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S20",
+      "text": "Write software which contributes to the player experience while balancing the extensibility and performance requirements for an evolving game design.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Work as part of interdisciplinary teams.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "Create innovative game mechanics for which solutions are unknown.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S23",
+      "text": "Develop reusable technologies targeting specific hardware architectures or gaming platforms.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Make justified decisions about the implementation of different features and their effect on quality and workload for their technology’s user base.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Work as part of a user-focused product team, incorporating multi-disciplinary input from outside of the team, for example from game software programmers, artists, game designers and audio engineers.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Communicate and evangelise technology solutions to promote engagement and uptake among the user-base.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Profile and optimise code created by their technology users.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Reliable, objective and capable of independent working.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Initiative and personal responsibility to overcome challenges and take ownership for project solutions.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Respect for other disciplines and an understanding of the role of diverse experiences and backgrounds in a successful creative process.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commitment to continuous professional development; maintaining their knowledge and skills in relation to technology developments, and sharing best practice in their organisation around all aspects of game development.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Maintains awareness of trends and innovations in the subject area, utilizing a range of academic literature, online sources, community interaction and conference attendance.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Acts with integrity with respect to ethical, legal and regulatory ensuring the protection of personal data, safety and security.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "A strong work ethic and commitment in order to meet the standards required.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0953-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0953-v1-2?view=epa",
+  "updated": "2023-02-22"
+}

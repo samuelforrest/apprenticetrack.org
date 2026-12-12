@@ -1,0 +1,453 @@
+{
+  "reference": "ST0860",
+  "slug": "infrastructure-asset-management-professional",
+  "title": "Infrastructure asset management professional",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Lead the asset management function within an organisation.",
+  "summary": "This occupation is found in a range of industries that manage physical assets including energy and utilities, manufacturing, petrochemical, buildings, and transport. They may be employed by asset owning companies, outsourced services companies, or asset management consultants. Companies may range in size from small to large.\n\nPhysical assets are defined as an item, thing or entity that has value to a business or service. Examples include buildings, bridges, digital hardware, flood defences, gas fiscal metering, pipelines (water/gas), plant (cranes), rail track, reservoirs, roads, retail space, runways, and wind turbines. ISO 55000 defines asset management as ‘the co-ordinated activity of an organisation to realise value from assets.\n\nThe broad purpose of the occupation is to lead the asset management function within an organisation. This involves formulation and leading the development of the asset management policy, strategy, plans, and objectives to ensure physical assets are managed in a way to achieve the organisation’s objectives, including resolving multiple competing goals and clarification of risk appetite. They ensure the necessary resources, competence, asset management information, suppliers and culture are in place to achieve this, along with audit and assurance.\n\nInfrastructure asset management professionals lead the creation of short, medium and long term asset investment plans using optimisation and prioritisation developed through testing plans against multiple business scenarios. They oversee the asset investment business cases and define and establish the parameters for asset investment decision making, risk quantification, and mitigation plans. They will evaluate and report on performance and drive continuous improvement. A key part of the role is to lead stakeholder engagement. They will work primarily in the office.\n\nIn their daily work, an employee in this occupation interacts with the wider business and executives in the organisation. In order to support their work, they will liaise with external and internal stakeholders. These could include senior executives, investment groups, policy teams, capital delivery, and customer services to ensure the asset management function aligns with customer, stakeholder, and organisational requirements. They are likely to routinely come into contact with representatives from other organisations or external bodies such as clients, funding agencies, regulators, and suppliers.\n\nAn employee in this occupation will be responsible for ensuring asset management complies with legal frameworks and legislation, including public health, health & safety, economic and environmental. They need to ensure they and others keep up to date with asset management requirements and best practice. They typically work to deadlines without supervision, being self-managing. They will have established a budget. They are likely to lead teams and be responsible for organisational functions.",
+  "durationMonths": 24,
+  "maxFunding": 20000,
+  "assessmentMonths": 6,
+  "jobTitles": [],
+  "keywords": [
+    "asset",
+    "infrastucture",
+    "management",
+    "professional",
+    "development"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Asset Management",
+      "level": "Member"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Formulate and lead the development of organisation asset management policy, strategy, plans, and objectives including resolving of multiple competing organisational goals.",
+      "options": []
+    },
+    {
+      "text": "Manage the implementation of organisation asset management policy, strategy, plans, objectives.",
+      "options": []
+    },
+    {
+      "text": "Formulate the asset management resource strategy, including the development of capabilities (resources, competencies, logistics etc.) and supply chain dependencies.",
+      "options": []
+    },
+    {
+      "text": "Create and implement asset data and information strategy and standards to ensure consistency and/or effectiveness of asset management information across asset portfolio and its life-cycles.",
+      "options": []
+    },
+    {
+      "text": "Create and implement plans to ensure effective, ethical, and sustainable lifecycle plans, from demand identification, through creation, and operation and maintenance, to disposal, of the assets and systems of assets with the overall asset portfolio.",
+      "options": []
+    },
+    {
+      "text": "Define, establish, implement, and review frameworks for risk quantification and proactive asset decision making balancing performance, risk, and cost across the asset life cycle with risk appetite and tolerance boundaries.",
+      "options": []
+    },
+    {
+      "text": "Set and manage strategic mitigation plans to ensure long term resilience of asset systems.",
+      "options": []
+    },
+    {
+      "text": "Lead and support a culture of collaboration between stakeholders and across disciplines to achieve asset management objectives.",
+      "options": []
+    },
+    {
+      "text": "Initiate the audit and assurance of the asset management activity.",
+      "options": []
+    },
+    {
+      "text": "Evaluate and report on the effectiveness of the asset management activity and drive continuous improvement.",
+      "options": []
+    },
+    {
+      "text": "Report on asset and/or service performance, delivery of asset management plans, emerging risks to external or internal stakeholders for example regulators, investors, and shareholders.",
+      "options": []
+    },
+    {
+      "text": "Lead the creation of long-term investment plans using appropriate optimisation and prioritisation methods taking into account complexity and business significance.",
+      "options": []
+    },
+    {
+      "text": "Assure the delivery of programmes and portfolios of work to meet the objectives of the asset management strategy and plans.",
+      "options": []
+    },
+    {
+      "text": "Oversight and acceptance of asset investment business cases across the asset portfolio, in line with organisational decision framework and governance.",
+      "options": []
+    },
+    {
+      "text": "Develop robust proposals for clients and internal stakeholders for the development and delivery of management of the portfolios of assets.",
+      "options": []
+    },
+    {
+      "text": "Procure and manage projects, products, and services from external suppliers, setting of objectives for suppliers and performance measurement of suppliers in line with organisations asset management approach. Use Through Life Service providers to support the process for specific asset groups.",
+      "options": []
+    },
+    {
+      "text": "Engage and manage customers and stakeholder (clients, shareholders, regulators and/or investors) relationships across diverse organisational contexts.",
+      "options": []
+    },
+    {
+      "text": "Lead on research, development, and innovation activities within the business to enable the achievement of asset management objectives.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Communication and influencing techniques and strategies, both written and oral.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Decision making principles and techniques used in Infrastructure asset management.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Learning and development strategies, including personal and professional development.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Change management models and the link to organisational culture.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How culture and organisation structure impact the delivery of required performance.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Asset management standards such as ISO55000, British Standard Institute (BSI), Publicly Available Specification (PAS) 55.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Stakeholder mapping and engagement approaches.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Asset life cycle activities such as acquire/create, operate, maintain, and renew/dispose.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Sustainability development goals and impact on asset investments.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Principles of maintenance and reliability engineering.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Portfolio management models and approaches.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Procurement and supply chain strategies and delivery management.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The use of horizon scanning techniques in the infrastructure asset management environment.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Performance monitoring of asset life cycle activities.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Techniques to critically analyse asset management non-conformities such as causes and effects; Failure Mode Event/Effects Critically Analysis (FMEA/FMECA), and Root cause analysis.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The application of contingency plans in the infrastructure asset management environment.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Risk management and its application to infrastructure asset management: risk assessment, quantification, mitigation, and impact.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The application of system engineering and infrastructure models, tools, and frameworks e.g., Defra 4R’s approach to resilience.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The importance of prioritisation and multi criteria optimisation techniques and tools (prescriptive analytics).",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The application of decision-making frameworks.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Application of uncertainty analysis on outcomes and outputs.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understanding of balance sheets, profit and loss, and the difference between companies.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Asset and project costing and valuation techniques; cost estimation (maintenance, operation, renewal, disposal), depreciation, whole life costing, and social, environmental, safety and reputational cost.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The requirements for an integrated infrastructure asset and investment management enterprise-wide approach and the high-level user case.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Information technology systems and processes such as asset registers, work management systems, word processing, spreadsheets, email, presentation.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Critical data analysis and interpretation techniques; and data presentation techniques (charts, diagrams, and tables).",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Range of asset and investment management tools.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The sources and types of funding for infrastructure asset management activities.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Problem solving techniques and their application.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Regulatory, legislative and policy/standards requirements such as data protection, cyber security, Environmental emissions limits, Pressure Systems Safety Regulations (PSSR), Construction, Design and Management Regulations (CDM), and Control of Major Accident Hazards (COMAH).",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Principles of policy and strategic development in Infrastructure asset management.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The different stages of projects including the principles of planning, scheduling, and sequencing.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The ways of managing, influencing, and controlling outcomes through the application of project management techniques.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Different, inclusive leadership styles and models, how to develop diverse teams and support people using coaching and mentoring.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Commissioning and facilitating research and development activities.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply a consistent approach to asset risk management, risk assessed inspection, and maintenance programmes.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Use quantitative methods in the research, critical analysis and interpretation of complex data.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Adapt communication technique when communicating with others.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Specify and influence data and information requirements.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Use decision making principles and techniques in the infrastructure asset management environment.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Optimise and prioritise projects and programmes in a portfolio of work in the infrastructure asset management environment.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Lead and manage the optimum delivery of life cycle activities and resources.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Apply systems engineering models, tools, and frameworks within the infrastructure asset management environment.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop and evaluate options within a decision-making framework.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Monitor and report on the performance of asset and infrastructure asset management.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Procure, build, and manage relationships with the supply chain.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Lead, commission, and facilitate research and development activities, innovation, change and organisational development.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Apply leadership skills.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Develop and promote proposals and business cases.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify and manage stakeholder needs and expectations.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Identify learning requirements and improvement opportunities for self and others.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Lead and encourage collaboration across the asset management life cycle stages.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Implement and create infrastructure asset management strategies and plans.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Challenge and provide feedback: colleagues and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Use horizon scanning techniques in the asset management environment.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Manage team resources to deliver the infrastructure asset management resource strategy.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Create long term investment plans aligned with organisational objectives.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Create, implement, and monitor Infrastructure asset management policy and strategic plans.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage the balance between quality, costs, and time.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply contingency planning in Infrastructure asset management plans.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Demonstrate fiscal rigour in Infrastructure asset management plans.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Use project management and planning techniques. Monitor progress towards project goals and identify corrective actions.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Takes accountability and ownership of their tasks and workload.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Role models collaborative and inclusive working across organisational and cultural boundaries, driving diversity.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Seeks continuous professional development opportunities for self and wider team.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Acts in a professional manner with integrity and confidentiality.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Champions infrastructure asset management and influences its development.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Committed to compliance with legislation, asset management standards and company policies.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0860-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0860-v1-0?view=epa",
+  "updated": "2024-04-05"
+}

@@ -29,7 +29,7 @@ type Option = { value: string; label: string };
 
 // A real <select>, so phones show their own picker (the iOS wheel, Android's sheet) and
 // desktops their own menu. Styled to match the other inputs; the menu itself is the system's.
-function FilterSelect({
+export function FilterSelect({
   label,
   value,
   options,

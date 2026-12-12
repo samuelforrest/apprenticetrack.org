@@ -1,0 +1,737 @@
+{
+  "reference": "ST0618",
+  "slug": "speech-and-language-therapist",
+  "title": "Speech and language therapist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Speech and language therapy provides treatment, support and care for children and adults.",
+  "summary": "This occupation is found in a variety of contexts, including the NHS, local authorities, voluntary, community, and social enterprise sector (VCS) organisations, the education and justice sectors and in independent practice. Speech and language therapists are regulated by the Health and Care Professions Council and are uniquely qualified to provide speech, language, communication and eating, drinking and swallowing therapies. They work in many settings, including hospitals, nursing homes, in the community, within charities, schools, and people's’ homes. There are opportunities throughout their career to specialise and move into leadership, training and research roles.\n\nThe occupation's broad purpose is to apply evidence-based science to improve outcomes and quality of life for people with speech, language, communication needs (SLCN), voice, fluency, and/or eating, drinking and swallowing difficulties. Communication and eating and drinking difficulties can have a significant impact on someone’s life from birth to death. There is huge variety in roles; some speech and language therapists work with children to identify and develop their communication difficulties so they can reach their full potential, whereas others work with adults with conditions that affect their communication and/or swallowing, such as stroke, dementia or Parkinson’s, or support those with learning disabilities to communicate. Others might carry out research, work in specialist medical units, or provide advice on communication aids, for example, to children with cerebral palsy. \n\nIn their daily work, an speech and language therapist interacts with babies, infants, children, young people and adults. Speech and language therapists frequently work as part of a team, alongside other health, education and social care professionals, including nurses, Allied Health Professionals (AHPs), social workers, doctors, teachers and teaching assistants, educational and clinical psychologists, families/carers and volunteers. Speech and language therapists provide person-centred care, recognising and valuing the key contribution of the person and their family/carers in developing appropriate support\n\nThe speech and language therapist will play a central role in the health, well-being and participation of people with a range of developmental, and/or acquired conditions which may include end of life care and learning disabilities.\n\nSpeech and language therapists are autonomous professionals, responsible and accountable for their actions. They are also responsible for ensuring their knowledge and skills remain current, through evidence-based practice and maintaining professional competence. The speech and language therapist will also play a role in supporting other people’s’ learning, including future entrants to the profession, demonstrate leadership qualities, and may manage and lead colleagues/services.",
+  "durationMonths": 48,
+  "maxFunding": 26000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Speech and language therapist",
+    "Speech therapist"
+  ],
+  "keywords": [
+    "speech",
+    "language",
+    "nursing",
+    "medicine",
+    "health",
+    "communication",
+    "dysphagia",
+    "sceince"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Royal College of Speech and Language Therapists",
+      "level": "Speech and language therapists"
+    }
+  ],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Use advanced communication to transform the communication abilities of individuals, groups and communities and to negotiate, mediate and influence.",
+      "options": []
+    },
+    {
+      "text": "Work appropriately with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practice and apply the key concepts of the knowledge base relevant to speech, language and communication needs (SLCN) and eating, drinking and swallowing interventions in line with local, national and professional body guidelines.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Promote public health and prevent ill health.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding, signs of abuse and relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required of them by the Health and Care Professions Council, including but not limited to the Standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The importance of valid consent.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The scope of a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The ethical and legal implications of withholding and withdrawing feeding and nutrition and the impact of social, psychological and medical factors to service users’ communication difficulties and/or swallowing status.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The centrality of home language(s) to a service user’s identity, family life and community, culture and/or religion, by working to maintain, develop or enhance a client’s home language.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The duty to make reasonable adjustments in practice.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "That regard to equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The principles of information and data governance and the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "That the concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The need to provide service users or people acting on own behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The possible contribution of social, psychological and medical factors to service users’ communication difficulties and/or swallowing status.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The role of the speech and language therapist in taking the lead responsibility on speech and language communication and swallowing within a multi-professional forum.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "That the need to work with others includes health, social care and educational professionals.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "The importance of working in partnership with service users and their families.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The principles and practices of other health and care professionals and systems and how they interact with own profession.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "That leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "The roles of other professions in education, health and social care and understand how they may relate to the role of speech and language therapist.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "The structure and function of education, health and social care services and systems in the UK.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The theoretical basis of, and the variety of approaches to, assessment and intervention taking account of the need to modify approaches in line with cultural, religious and linguistic needs.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Educational theory and practice and the relationship between language and literacy in relation to speech and language therapy, including sound awareness and school readiness skills.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Linguistics and phonetics, psycholinguistics, sociolinguistics and all levels of typical processing and the differences for individuals whose home language is not English.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Biomedical and medical sciences as relevant to the development and maintenance of communication and swallowing.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Psychology as relevant to lifespan development and change, typical and impaired communication, and psychological and social wellbeing.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Sociology in relation to the practice of speech and language therapy, including its application to educational, health and workplace settings and within multi-cultural societies.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Therapeutic contexts, models and processes, relevant to the practice of speech and language therapy.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Developmental and acquired disorders of speech, language, communication and swallowing.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "The diversity of client’s cultural background, including awareness of cultural groups, protected characteristics, and social class.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "A range of research methodologies relevant to own role.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "The value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Health education and how it relates to communication and swallowing.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "The influence of situational contexts on communicative functioning and swallowing status.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "The need to maintain the safety of themself and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Relevant health and safety legislation and local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "The role of the profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "How social, economic and environmental factors, wider determinants of health, can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage in safeguarding processes where necessary.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and / or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Recognise that relationships with service users, carers and others should be based on mutual respect and trust, and maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Exercise a duty of care.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Recognise that they are personally responsible for, and must be able to, justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and/or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use research, reasoning and problem-solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases, which may be unconscious), on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Make and support reasonable adjustments in own and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Communicate in English to the standard equivalent to level 8 of the International English Language Testing System, with no element below 7.5. This requirement is stricter for speech and language therapists than for all other HCPC registered professions, as communication in English is a core professional skill.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Work with service users and/or own carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Use information, communication and digital technologies appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Use digital record keeping tools, where required.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Work in partnership with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Demonstrate leadership behaviours appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Act as a role model for others.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Promote and engage in the learning of others.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Work in partnership with service users and carers in planning and evaluating assessments, treatments and interventions to meet their needs and goals.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Engage in evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Demonstrate awareness of the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Gather appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Analyse and critically evaluate the information collected.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Select and use appropriate assessment techniques and equipment.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Undertake or arrange investigations as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Critically evaluate research and other evidence to inform own practice.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Engage service users in research as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Formulate specific and appropriate management plans including the setting of timescales.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Administer, record, score and interpret a range of published and self-generated assessment tools to describe and analyse service users’ abilities and needs using, where appropriate, phonetic transcription, linguistic analysis, instrumental analysis and psycholinguistic assessment.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Apply knowledge of communication impairment, linguistics, phonetics, psychology and biomedical sciences to the identification, assessment and differential diagnosis of a range of communication and swallowing impairments.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Evaluate the effects of communication difficulties and swallowing status on the psychosocial wellbeing of service users, their families and carers.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Use knowledge of speech and language therapy to assess and work with people with the following impairments:– acquired speech and language impairments– developmental or acquired cognitive impairments– developmental speech and language disorders– dysfluency– dysphagia– voice disorders or voice modification needs.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Assess and plan interventions in the service user’s home language with the assistance of professional interpreters, and with reference to professional clinical guidelines and evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Demonstrate awareness of relevant health and safety legislation and comply with all local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Select appropriate personal protective equipment and use it correctly.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Establish safe environments for practice, which appropriately manages risk.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Empower and enable individuals, including service users and colleagues, to play a part in managing own health.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Engage in occupational health, including being aware of immunisation requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Collaborate with colleagues and other organisations to constructively challenge and influence relevant policies and legislation locally and nationally to articulate the SLT contribution, convey key messages and be an advocate for communities and the profession.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Respect diversity, individual differences, cultural beliefs and customs.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be non-judgemental and respect people’s autonomy and rights to make their own decisions about their speech, language, communication and eating, drinking and swallowing needs, adopting a person -centred and co-production approach.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be responsive and empathetic to the individual context of each person and their family.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Act in a manner consistent with HCPC Standards of Conduct, Performance and Ethics.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Practise with openness, honesty, integrity.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0618-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0618-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

@@ -1,0 +1,303 @@
+{
+  "reference": "ST0649",
+  "slug": "bioinformatics-scientist",
+  "title": "Bioinformatics scientist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Specialists who use computational, data analytical and data mining techniques which are applied to a range of problems in the life sciences.",
+  "summary": "Bioinformaticians are scientists - specialists who use computational, data analytical and data mining techniques which are applied to a range of problems in the life sciences, for example, in pharmaceutical companies in the process of drug discovery and development. Roles require scientists who understand life sciences, and who can work computationally with diverse and large volumes of data derived from different life science activities - and role names and descriptions often reflect this by using slightly different names for what is broadly the same computational skill-set. For example, bioinformatics, computational biology, computational toxicology, Health informatics, Medical informatics, Agri-informatics. This range of titles reflect the importance of life-science-specific knowledge coupled with the underlying (and sometimes specifically-adapted) data science, statistics and computational skills. Broadly, bioinformatics is: Research, development, or application of computational tools and approaches for expanding the use of life science, (inc. biological, chemical or health) data, including those to acquire, store, organise, archive, analyse, or visualise such data; in such a way that aids development and application of data-analytical and theoretical methods, mathematical modelling and computational simulation techniques to the study of such biological systems. A bioinformatician is often part of a collaborative group or team of scientists, drawing together life scientists, statisticians and computational infrastructure specialists. Consequently, the bioinformatician must be able to work across these disciplinary boundaries.",
+  "durationMonths": 30,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Bioinformatician"
+  ],
+  "keywords": [
+    "computational",
+    "data",
+    "analytical science services",
+    "life sciences",
+    "bioinformatics",
+    "science"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "A topic aligned with the life science field, and the core experimental platform/data generating technologies in the chosen field.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How research is conducted in bioinformatics and within the broader context of interdisciplinary life sciences.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The technical limitations and the underlying biological and experimental assumptions that impact on data quality.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Details of omic-scale/big-data-driven life science making use of core platform technologies.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The responsibilities of working in production/industry environments managing scientific data – including regulated environments (good practice, and IP/confidentiality requirements).",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Current approaches for modelling and warehousing of life science data.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Requirements for responsible, legal or ethical access and use of biological data, including general data protection (GDPR) considerations, identifiable personal genomic & healthcare data, and geographic biodiversity-related data concerns.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Ontologies and their use.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Retrieval and manipulation of biological data, including data mining, from public repositories.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Techniques to integrate, interpret, analyse and visualise biological data sets.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Bioinformatics analysis methodologies and expertise in common bioinformatics software packages, tools and algorithms – including workflow management tools.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Common bioinformatics programming languages; algorithm design, analysis and testing.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The use of suitable version control tools, software sustainability practices and open source software repositories.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Licensing limitations on the use of bioinformatics software and data such as open source, commercial and academic usage restrictions.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Database design and management, including information security considerations and big-data technologies.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Relevant big-data and high performance computing platforms including Linux/Unix, local and remote High Performance Computing (HPC), and cloud computing.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Application of statistics in the contexts of bioinformatics and life science data analysis.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Statistical and mathematical modelling methods, and key scientific and statistical analysis software packages.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "General data science approaches to life science problems, such as machine learning and artificial intelligence (AI).",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The importance of data governance, curation, information architecture and ensuring interoperability.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Differences in the knowledge-base of diverse audiences, and the most appropriate means of effectively communicating scientific and technical information.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Communication models and techniques which can be employed in a collaborative research environment to effect change at individual, team and organisational level eg.  active listening skills, teamworking, influencing and negotiation skills.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Work with multi-disciplinary colleagues to design life-science experiments that will generate data suitable for subsequent bioinformatics analysis.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Provide guidance to experimental scientists on data generation methodology and handling to ensure the quality of data produced.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Recognise and critically review the format, scope and limitations of different biological data.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Define the required metadata to be collected for specific datatypes and analytical approaches.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Design and implement appropriate data storage formats and associated database structure.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Choose appropriate computational infrastructure and database solutions - including internal or external/cloud resources.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Store and analyse data in accordance with ethical, legal and commercial standards, including checking who has access.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Curate biological data using suitable metadata, ontologies and/or controlled vocabularies.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Make use of suitable programming languages and/or workflow tools to automate data handling and curation tasks.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Maintain a working knowledge of a range of public data repositories for biological data.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Prepare data for submission to appropriate public bioinformatics data repositories as required, being aware of IP and/or ethical and legal issues.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Carry out data pre-processing and quality control (QC) to prepare datasets for bioinformatics analysis.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Determine the best method for bioinformatics analysis, including the selection of statistical tests, considering the research question and limitations of the experimental design.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify and define appropriate computing infrastructure requirements for the analysis of such biological data.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply a range of current techniques, skills and tools (including programming languages) necessary for computational biology practice – and;",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Contribute to (where appropriate, lead) research to develop novel methodology.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Build and test analytical pipelines, or write and test new algorithms as necessary for the analysis of biological data.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Document all data processing, analysis and implementation of new methods in accordance with good scientific practices and industry requirements for regulatory process and IP.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Interpret the results of bioinformatics analysis in the context of the experimental design and, where necessary, in a broader biological context through integration with complementary (often public) data.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Obtain data sets from private and/or public resources – considering any legal, privacy or ethical aspects of data use.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Carry out the analysis of biological data using appropriate programmatic methods, statistical and other quantitative and data integration approaches – and visualise results.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Communicate and disseminate bioinformatics analysis and results to a range of audiences, including multi-disciplinary scientific colleagues, non-scientific members of management, external collaborators and stakeholders, grant/funding bodies and the public as required.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Supervise and mentor colleagues and peers to develop bioinformatics knowledge relevant to their specific life science subject experience.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Communicate orally and in writing, and collaborate effectively with interdisciplinary scientific colleagues, and management functions to monitor and manage people, processes or teams.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Manage their own time through preparation and prioritisation, time management and responsiveness to change.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Professional standards in the workplace in relation to: ethics and scientific integrity, legal compliance and intellectual property, respect and confidentiality, and health and safety.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "The need to continuously develop their knowledge and skills in relation to scientific developments that influence their work, ensuring they continue to provide relevant analyses, including emerging techniques where appropriate.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "The ongoing need for awareness of technical advances in the broader scientific field that may present opportunities for personal and / or organisational development.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "The wider context (policy, economic, societal, technological, legal, cultural and environmental) in which scientific research operates, recognising the implications for professional practice.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "The need to be enthusiastic, self-confident, self-aware, empathic, reliable and consistent to operate effectively in the role.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "The requirement to persevere, have integrity, be prepared to take responsibility, to challenge areas of concern, to lead, mentor and supervise.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0649-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/2520/st0649_bioinformatics-scientist-degree_l7_ap-for-publication_14122018.pdf",
+  "updated": "2026-09-01"
+}

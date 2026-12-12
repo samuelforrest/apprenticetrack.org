@@ -1,0 +1,531 @@
+{
+  "reference": "ST0489",
+  "slug": "storyboard-artist",
+  "title": "Storyboard artist",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Creative and design",
+  "overview": "To use storyboards to visualise the narrative, planning shots and drawing panels to demonstrate the staging/action, and maintain continuity between scenes of a production.",
+  "summary": "This occupation is found in the creative media industries. Storyboard artists will typically be employed by a range of small to large production companies working within the British and International animation, film, television, visual effects, games and advertising industries. A storyboard is a series of sequential art that conveys the story and character in a visual media such as film, television or games. Its purpose is to communicate the visual story to colleagues, clients and stakeholders.\n\nThe Storyboard Artist is a highly skilled and creative individual who is required during the first phase of production, called pre-production; storyboards are sequences from script/brief/screenplays translated into a series of illustrations. The broad purpose of the occupation is to use storyboards to visualise the narrative, planning shots and drawing panels to demonstrate the staging/action, and maintain continuity between scenes of a production. An employee in this occupation will be responsible for preparing storyboards for production, including indications of dialogue, character performance and camera moves, and they could be asked to produce their work either as rough drawing or cleaned-up (more defined) drawings. Traditionally storyboards are drawn on paper from pen or pencil, however, with the integration of computers these may be created digitally; with either method the Storyboard Artist has to conceptualise and imagine the scenes to be drawn.\n\nA key duty of the role is presenting the drawings and storyboards to colleagues, clients and stakeholders. The presentation of a storyboard is part of the overall pre-production process, it is used to demonstrate the film or content before signed off to proceed to the next stage of production; and it moves through the workflow from pre-production to production.\n\nStoryboard Artists need to know and understand how the camera moves, how to frame the subject, types of shot such as wide, extreme close up and worms eye view. They also need to know and understand the key errors to avoid, such as dead centre compositions, tilted oblique angles and splitting the screen in half with horizontal lines.\n\nIn their daily work, an employee in this occupation interacts with the Director and, possibly, with the scriptwriter, Producer, client or Storyboard Supervisor, to visualise and tell the story. They are usually based in either an office environment, or work remotely from their own offices/place of work working on commercials, television series, games, short form work and feature films.\n\nThis role may include out of hours or irregular working patterns when collaborating on international projects.\n\nDuties\n\nManage story board work on designated projects\n\nInterpret a creative brief or script to create storyboards\n\nVisualise the story and convey this in drawings\n\nPrepare drawings for storyboards or other preparatory visualisations\n\nPresent storyboards to colleagues and clients\n\nWork effectively with creative colleagues and clients\n\nManage own working practices in the creative industries\n\nManage the media content/assets created\n\nManage and market yourself and your services to productions\n\nManage own development",
+  "durationMonths": 18,
+  "maxFunding": 15000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Storyboard Artist"
+  ],
+  "keywords": [
+    "story",
+    "artist",
+    "storyboard",
+    "drawing",
+    "crafts",
+    "design",
+    "art",
+    "production"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Manage story board work on designated projects",
+      "options": []
+    },
+    {
+      "text": "Analyse and interpret a creative brief or script to create storyboards within production parameters",
+      "options": []
+    },
+    {
+      "text": "Visualise the story and convey this in drawings",
+      "options": []
+    },
+    {
+      "text": "Prepare drawings for storyboards or other preparatory visualisations",
+      "options": []
+    },
+    {
+      "text": "Present storyboards to colleagues and clients",
+      "options": []
+    },
+    {
+      "text": "Work effectively with creative colleagues and clients",
+      "options": []
+    },
+    {
+      "text": "Manage own working practices in the creative industries",
+      "options": []
+    },
+    {
+      "text": "Manage the media content/assets created",
+      "options": []
+    },
+    {
+      "text": "Manage and market yourself and your services to productions",
+      "options": []
+    },
+    {
+      "text": "Manage own development",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Understand the end-to-end production workflow and the process from pre-production to delivery, and how the stages of production and departments interact",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Know and understand the language of film and story structure",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understand the importance of thumb nailing quick sketch layouts and choosing the appropriate elements from the script to focus on in each panel",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Who to consult and work with to ensure that drawings meet design information whilst remaining within production limits",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "How to read, analyse and interpret a creative brief or script, usually provided by the director, production designer or department head",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Understand and decode long-standing visual conventions - how and why we see things the way we do and the psychological & emotional impact on the viewer",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understand the technical requirements of the production, such as screen ratio and frame rate",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understand the process to scope the intended production process, assess and determine the resource requirements including outsourcing",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand and consider the constraints applying to the production such as budgetary or design",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understand the conventions of the production pipeline such as complying with shot, naming protocols etc.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understand the uses of shot composition, contrast, scale and perspective and how the camera moves",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understand how to show action succinctly and maintain continuity",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understand the key character poses and expressions that effectively illustrate the brief or script",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Understand how to use false (forced) perspectives",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Understand the use and effects of light, colour and shape to convey structural information and mood",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Understand how to use simple symbols and lines to denote movement in the shot",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Understand how to use expression and pose to portray emotion or motive, sometimes in exaggerated form",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understand the processes and art of a particular department throughout the production such as animation, camera and rigging",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Understand the different types of method and medium for producing drawings and associated information",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Understand the importance of different painting and drawing media styles, and how to use these appropriately and efficiently",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Understand the importance of carrying out checks relating to content and presentation of drawings, associated graphical information and specifications",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understand how to effectively present storyboards, ideas and information to ensure that your proposals stand out",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Understand the content and structure of effective proposals and presentations and which information clients/colleagues require",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Understand the purpose and benefits of summarising important features and key points, and how to do this effectively in both a written and oral format",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Understand the effect your voice tone, pace, volume and body language can have on your audience and their understanding of your key points during oral presentations",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Know and understand the purpose, benefits and ways of evaluating the success of presentations",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Understand the particular operational and technical standards of a department and the challenges they face, such as camera",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to manage conflict regarding creative suggestions e.g. between the director and Head of Story or the Storyboard Supervisor",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "How clear, timely communication can contribute to productive working relationships",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Understand the implications of your decisions on the production budgets and resources with which you are involved",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Understand how your role and responsibilities may need to change to handle the different requirements of different pieces of work",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "How to work within the constraints of a given production such as financial or resourcing constraints",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How to adapt workflow or pipelines and plan solutions to deal with the unexpected; use technical and conceptual knowledge to create ways forward",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Understand how to maintain record systems of drawings and associated information",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Understand how to use the specialist technology and software used for production workflows; and how this varies from small to large companies, and studio to studio",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Understand the importance of organising and naming media asset files correctly",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Understand the importance of maintaining data security and following your organisation’s guidelines and file structures",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Know and understand the legal and regulatory requirements which apply to content production such as copyright, intellectual property rights, safeguarding",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Understand how to market yourself and your services including making, following up and maintaining contact with potential clients",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Know and understand how to maintain your professional ethics and practices, and keep abreast of new developments within the media industry and reputational risk",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Understand the benefits of a professional online presence and the options to achieve this; including promotional websites, blogs and use of social media to manage and market yourself",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Know how to recognise the difference between creative and business decisions",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Understand the different theoretical and methodological perspectives that affect the Film, TV, Animation, Games and Commercials industries",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Understand how to further develop own storytelling, live action and animation knowledge",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Understand why it is important to seek feedback on own working practices",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Determine and manage relevant aspects of a production which are part of the pre-production phase",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Analyse and interpret a script or creative brief to identify the specifications for drawings and other visual information required during pre-production",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Assess and select methods, media and the relevant scale for producing suitable drawings",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Take and give direction and be able to implement feedback quickly and effectively",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Design and plan the sequences, scenes, shots and action that are needed to communicate the narrative",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Ensure that your plans take into account the following conditions; shot composition, timings, transitions, camera moves, sound track, scratch dialogue, music, sound effects, special effects, pacing and rhythm",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Ensure that your visual story meets the proposed design constraints, technical requirements, facilities and production process for the production",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Adapt narratives to meet the different design, technical and production requirements as required",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Adapt style and make changes to drawings as required",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Create tonal, atmospheric work that maybe required to generate a colour script",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Use effective drawing techniques which meet the production style, and which convey artistic and technical requirements for others",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Consult with appropriate experts when specialist skills are required to ensure the relevant technical information is clearly expressed in the drawings and other material",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Visualise a 2D board into a 3D environment",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Ensure the drawings and associated material are complete, accurate and comply with design information and industry technical conventions",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Ensure that there are sufficient drawings to present to the decision makers for the production",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Ensure that drawings clearly show the visual effect, at key stages, intended by the decision makers for the production; such as the director",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Produce drawings that accurately relate to the associated graphical information and specifications",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Present information in a way that emphasises the full range of benefits associated with your proposal and concept for the production",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Include the information that is of most interest to your audience and which portrays your proposal and concept in the best way",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Use language which clearly conveys the topic, and which is appropriate to the audience",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Respond carefully to questions, making sure you provide the information the audience is asking for",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Evaluate the success of your presentation and identify changes that will improve your presentation technique in the future",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Work collaboratively to build rapport and trust with the production team to ensure the production is on schedule and on budget",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Establish and manage complex relationships with multiple colleagues, customers, suppliers and professional networks",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Liaise with the director and other colleagues at regular intervals to facilitate the creative process and delivery of required outcomes",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Manage your own time and contribution making sure your work has a positive effect on others involved",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Analyse and advise when changes requested by others will have an adverse effect on production budget, timescales, end result or other parts of the workflow and communicate this in an appropriate manner",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Maintain a high degree of accuracy and attention to detail in line with delivery requirements for productions",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Operate within and adhere to, agreed organisational policies, standards and procedures",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Assess, select and use the industry standard software package required by the particular production",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Prepare and store files in line with production requirements to enable the next stage of production to run efficiently",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Undertake final archiving and subsequent data restoration from archives",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Network and market yourself appropriately, keeping up to date with forecasted productions",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Establish, follow-up and regularly maintain business contacts within the industry",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Ensure that you have systems in place that help identify work opportunities at an early stage",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Proactively develop and maintain own professional competence, with the willingness to learn new processes and technical skills, and manage own continuing professional development (CPD)",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Seek constructive feedback from relevant people about your performance, evaluating the feedback to identify development needs",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Evaluate own skills and knowledge to determine future development needs",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Continue to update own skills relating to use of new tools, software, data and other related technology",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Creative thinking- Initiative and innovation in the ability to analyses problems, problem solve, to provide creative solutions and opportunities for the production",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Critically analyses, interprets and evaluates complex information, concepts and theories to produce modified conceptions",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adaptability- Adapts positively to changing work priorities and patterns, ensuring productions deadlines continue to be met",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Flexibility - the capacity to work both independently and collaboratively as part of a team",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Resilience - displays tenacity and proactivity in the way they go about their role",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Integrity, honesty and reliability, with good time keeping and the ability to meet production deadlines",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0489-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/dytnqpv3/st0489-storyboard-artist-level-7-ap-for-publication-19112025.pdf",
+  "updated": "2025-12-09"
+}

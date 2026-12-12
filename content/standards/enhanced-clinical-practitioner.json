@@ -1,0 +1,419 @@
+{
+  "reference": "ST0895",
+  "slug": "enhanced-clinical-practitioner",
+  "title": "Enhanced clinical practitioner",
+  "level": 6,
+  "version": "1.2",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Provide a high standard of health care using judgment, skills, and knowledge.",
+  "summary": "This occupation is found in the health and care sector. Enhanced Clinical Practitioners are qualified health and social care professionals who are working at an enhanced level of practice with specific knowledge and skills in a field of expertise. They manage a discrete aspect of a patient’s care within their current level of practice, which will be particular to a specific context, be it a client group, a skill set or an organisational context. This is in contrast to Advanced Clinical Practitioners who have developed their knowledge and skills to an advanced level of practice and would manage the whole episode of a patient’s clinical care, from the time they first present, through to the end of the episode.\n\nEnhanced Clinical Practitioners work as part of a multi-disciplinary clinical team across a wide range of settings, including hospitals, community clinics, individual’s homes and in dental and general practices. Specific examples of settings in which Enhanced Clinical Practitioners work include critical care units providing complex interventions to critically ill patients, GP premises providing specialist services for patients in the community and Children and Families Services units within a local council providing therapeutic interventions to children, young people and their families.\n\nThe broad purpose of the occupation is to provide a high standard of complex, enhanced care for patients, using enhanced levels of clinical judgement, skills and knowledge. Enhanced Clinical Practitioners will consult with patients, their family, carers and the multi-professional team to undertake assessments of patient need and devise and evaluate complex care plans related to their field of expertise, for example renal care, critical care, child psychotherapy, diabetes. They critically evaluate and analyse clinical problems using their expertise and clinical knowledge, seeking out and applying relevant evidence, enhanced clinical assessments, diagnostics, interventions, and equipment to make clinical decisions.\n\nEnhanced Clinical Practitioners deliver complex clinical care in the context of continual change, challenging environments, different models of care delivery, innovation and rapidly evolving technologies using critical analysis and their underpinning knowledge to manage complex interventions. They teach and advise patients and their families/carers on how to manage their condition or support the multi-disciplinary team to do so. They participate in clinical audits and research projects and implement changes as required, including the development and updating of practice protocols/guidelines and procedures. They will work within national and local protocols where these exist. They continuously update their knowledge and enhance their clinical practice and provide support, mentoring and supervision of others. They recognise and work within the boundaries of their practice, knowing when and who to refer patients to. They may delegate work to other members of the multidisciplinary team and take accountability for the delegated activity.\n\nIn their daily work, an employee in this occupation interacts with:\n\nPatients, service users and carers in settings such as hospitals, clinics, dental practices, general practices, patient/client homes, care homes, community clinics\n\nOther health and social care professionals for example, doctors, members of the dental team, registered nurses, care workers, social workers, allied health professionals, pharmacists, healthcare scientists, advanced clinical practitioners, consultant clinical practitioners and clinical academics\n\nStudents and other learners\n\nService leaders and managers\n\nStakeholder groups and third sector organisations\n\nRepresentatives from pharmaceutical and equipment companies\n\n An employee in this occupation will be responsible for: \n\nMaintaining and continuously updating their existing knowledge, skills and expertise to inform their enhanced clinical judgement \n\nCritically evaluating and analysing complex clinical interventions to make evidence-based decisions on how to manage the delivery of complex clinical care for a defined population, which may include individuals from diverse cultural, social and belief systems. They often manage a caseload, sometimes providing interventions as part of a dedicated clinical pathway.\n\nCaring for people with complex care needs using their existing knowledge and expertise, enhanced clinical assessments, diagnostics, interventions and equipment. They must have the confidence and ability to think critically, and to apply a depth of knowledge and highly developed skills to provide enhanced evidence-based care\n\nWorking as part of a wider health and care team whilst being able to work alone when seeing people in their own homes in the community or in a clinical facility. They provide complex clinical care in the context of continual change, challenging environments, different models of care delivery, an older and more diverse population, vulnerable children and young people, mental health needs and innovation and rapidly evolving technologies\n\nEngaging and involving patients, families and carers in co-production of strategies to manage their own health and wellbeing\n\nNegotiating boundaries and playing an important proactive clinical leadership role in multidisciplinary teams to support the integration of health and social care services\n\nManaging their own personal health and well-being, providing support and supervision for others and recognising the boundaries of their practice in order to respond to the impact and demands of their practice\n\nDelegating work to other members of the multidisciplinary team and taking accountability for that delegated activity",
+  "durationMonths": 18,
+  "maxFunding": 7000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Dietitian (gastroenterology)",
+    "Educational audiologist",
+    "Enhanced dental technician",
+    "Mental health enhanced liaison practitioner",
+    "Physiologist (paediatric respiratory)",
+    "Registered nurse (critical care)"
+  ],
+  "keywords": [
+    "care",
+    "health and science",
+    "health",
+    "science",
+    "clinical",
+    "health professional"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Be an accountable professional acting in the best interests of people, putting them first and providing complex clinical care that is evidence-based, person-centred, safe and compassionate.",
+      "options": []
+    },
+    {
+      "text": "Use existing knowledge and expertise and enhanced levels of clinical judgement to independently undertake complex and holistic assessments.",
+      "options": []
+    },
+    {
+      "text": "Act independently to plan, deliver, monitor and evaluate complex care using enhanced clinical assessments, diagnostics, and interventions.",
+      "options": []
+    },
+    {
+      "text": "Act as an expert resource within their own organisation and for external agencies.",
+      "options": []
+    },
+    {
+      "text": "Develop, deliver and evaluate education and training opportunities for others within own scope of practice.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively in challenging environments and situations with patients, their families/carers and the multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "text": "Promote and encourage innovative clinical practice to support a culture of excellence within the wider health and care team.",
+      "options": []
+    },
+    {
+      "text": "Lead and manage unpredictable and unplanned clinical situations.",
+      "options": []
+    },
+    {
+      "text": "Participate in resource management, strategic service development, planning and service improvement.",
+      "options": []
+    },
+    {
+      "text": "Lead, monitor, develop and appraise staff and learners.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Tools and techniques used to systematically search, select and present evidence.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Techniques to critically appraise evidence such as local and national quality standards and frameworks and ways to relate this to own practice.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Requirements of their on-going professional registration and code of conduct in relation to their scope of practice such as when and how to escalate or refer in line with defined scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to appraise the relevance of available tools and techniques to the clinical situation and own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Legislation, clinical frameworks, contemporaneous evidence-based practice guidelines, outcomes from clinical audit and algorithms to support decision making.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Anatomy and physiology and pathophysiology to support complex holistic patient assessment including the underlying psychological, social and long-term impact of illness.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Tools and techniques to critically evaluate clinical information to inform decision making and care management planning.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Underpinning anatomy and complex applied physiology, disease, toxicities, treatments and interventions which guide the selection of specialist diagnostics.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Methods to support complex intervention decision making aligned to national and international guidelines.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Principles and theories of co-production, health coaching, peer support and self-management used to build knowledge, skills and confidence to enable patient self-management.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Diverse sources of information and evidence to underpin decision making and techniques to interpret and assimilate a diverse range of information and evidence.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Principles and theories of coaching used in supporting others in complex clinical decision making and care delivery.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Principles and theories of leadership and role modelling.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Tools and procedures for conducting a training needs analysis.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Teaching, learning and assessment theories, techniques, innovations and models relevant to the educational activity including ways to facilitate a positive learning environment.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Models, tools and frameworks for receiving and providing constructive feedback.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles of different communication strategies and theories, communication modes (written, digital, verbal, non-verbal) and clinical communication tools.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Models and theories for negotiating and mediating, such as de-escalation and diffusing strategies.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Communication strategies and tools used to share complex information with different audiences and individuals.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Principles of change management and co-production to support clinical innovation in the workplace.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Local and national approaches and planning processes to support quality improvement.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Service evaluation, research and audit techniques to support quality improvement processes within area of enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The role and impact of reflection in improving clinical practice and best-practice methods for clinical supervision.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Signs and pathophysiology of deterioration or distress in mental, physical, cognitive and behavioural health in own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Protocols and systems used to plan, prioritise and direct resources within area of enhanced clinical practice and how to escalate to and engage others when working at the boundaries of scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Evidence-based strategies to manage clinical risk in enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Principles of psychological well-being, the importance of maintaining own and others well-being and counselling techniques used within own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Employer policy and procedures for resource management and reporting.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Strategies to plan and prioritise resources and manage immediate and longer-term service requirements.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Local, regional, and national strategic priorities for patient populations within area of specialist practice.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Principles of mentoring and preceptorship and how these differ from counselling, coaching and teaching.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Local appraisal policy and systems and own responsibility in relation to appraisal of others.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Conduct systematic literature searches to source evidence to inform enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Critically appraise evidence and use findings to plan and provide enhanced patient-centred clinical care.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Provide enhanced clinical care in line with professional registration, code of conduct and defined scope of practice, being responsible and accountable for own decisions, actions and omissions.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select available tools, technologies and techniques needed to perform complex and holistic assessments.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Assimilate, synthesise and apply complex information to promote and advocate best interests of others, upholding the principles of safeguarding and evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Undertake holistic patient-centred assessments using available tools, technologies and techniques.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Analyse the data arising from the assessment process to inform clinical decision-making.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Identify, request and interpret specialist diagnostics within own scope of practice to inform the delivery and management of specialist care for patients and families.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop, implement and evaluate an enhanced care management plan which may include interventions and referral to other members of the multidisciplinary team or other agencies.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Prepare and support patients and families to manage their own health and care as independently as possible.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Interpret, assimilate and draw conclusions using diverse sources of information and evidence to inform clinical reasoning.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Direct others to sources of information and evidence, coaching and supporting them in applying information and evidence in complex clinical decision making.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Provide leadership within scope of own role and positive role-modelling for others in the multidisciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify training and education needs of others in the workplace.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Plan and facilitate the delivery of practice-based education, training and assessment activities.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Evaluate the effectiveness of training and education activities.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Use communication strategies suitable for a variety of situations including sensitive and distressing topics.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use strategies to manage conflict and challenge.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Discuss complex information with patients, their families, the multi-disciplinary team and other agencies.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Challenge ineffective systems and processes and support others to identify the need for change within their area of enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Contribute to quality improvement plans and strategies to support a culture of continuous quality improvement within area of enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Participate in quality improvement activities, such as audit, service evaluations and research projects within area of enhanced clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Reflect on own and others’ practice using clinical supervision processes.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Identify and act on evidence of unexpected change or patient deterioration within own scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Manage self and others in unpredictable and complex environments, instigating clinical interventions where protocols may not be available.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Identify and manage risk to patient safety and others in an unpredictable and complex environment.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Counsel patients, family, carers and others to manage psychological well-being of self and others.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Contribute to efficient resource management within the workplace.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Plan, prioritise and deliver enhanced clinical care within a defined resource.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Contribute to the drafting of business cases or project proposals.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Provide mentorship, opportunity for peer-learning and constructive feedback to guide, support, motivate and develop others in the multidisciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Contribute to the appraisal of individuals in the multidisciplinary team.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity, respecting individual's diversity, beliefs, culture, needs, values, privacy and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show respect and empathy for those you work with.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reliable and consistent.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0895-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/djpijax2/st0895_enhanced_clinical_practitioner_l6_ap_v12_publication_07102025.pdf",
+  "updated": "2026-09-01"
+}

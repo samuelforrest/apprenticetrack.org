@@ -1,0 +1,233 @@
+{
+  "reference": "ST0246",
+  "slug": "solicitor",
+  "title": "Solicitor",
+  "level": 7,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Progressing legal matters and transactions, applying legal knowledge and commercial judgement to produce solutions which meet clients' needs.",
+  "summary": "This occupation is found in law firms (private practice), central or local government, legal departments within organisations (in-house), the Crown Prosecution Service and law centres\n\nThe broad purpose of the occupation is to represent and defend the rights and interests of clients and provide advice and assistance to clients on a range of legal matters. Depending on the area of law and the type of organisation they chose to work in in this can include:\n\n• Giving expert advice on legal transactions such as buying and selling property or making a will\n\n• Representing clients in civil and criminal proceedings\n\n• Assisting clients to understand or enforce the legal rights and obligations which arise in a particular transaction or agreement, for example in an insurance contract or an employment contract\n\n• Ensuring individual rights are protected and they are treated fairly \n\n• Advising businesses on commercial matters and transactions\n\nA solicitor’s work can be divided into contentious an non-contentious legal work. Contentious work concerns resolving disputes, usually in a court or tribunal. Non-contentious legal work deals with the legal aspects of a client’s business or a personal matter, for example managing a company merger, or making a will.\n\nIn their daily work, an employee in this occupation interacts with the general public, clients, government agencies and other organisations such as the Courts Service, Police depending on their areas of practice. They may work in a large team and supervise others workloads and as a line manager. They may work in a small firm with little or no supervisory requirements. \n\nAn employee in this occupation will be responsible for leading and resolving legal matters and transactions working within the legal, professional and ethical frameworks administered by the Solicitors Regulation Authority (SRA)",
+  "durationMonths": 72,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Banking solicitor",
+    "Catastrophic injury solicitor",
+    "Charity solicitor",
+    "Civil liberties solicitor",
+    "Civil litigation solicitor",
+    "Clinical negligence solicitor",
+    "Competition law solicitor",
+    "Corporate tax solicitor",
+    "Criminal solicitor",
+    "Dispute resolution solicitor",
+    "Employment solicitor",
+    "Family solicitor",
+    "Immigration solicitor",
+    "Insolvency solicitor",
+    "Private client solicitor",
+    "Property litigation solicitor",
+    "Public law solicitor",
+    "Real estate solicitor",
+    "Residential property solicitor",
+    "Social welfare law solicitor",
+    "Tax solicitor",
+    "Environmental solicitor"
+  ],
+  "keywords": [
+    "legal services",
+    "law",
+    "law agent",
+    "solictor",
+    "legal",
+    "judge",
+    "client",
+    "finance",
+    "accounting"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Solicitors Regulation Authority",
+      "level": "Solicitor"
+    },
+    {
+      "body": "Law Society of England and Wales",
+      "level": "Solicitor"
+    }
+  ],
+  "regulatedBody": "Solicitors Regulation Authority (SRA)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Progress legal matters and transactions.",
+      "options": []
+    },
+    {
+      "text": "Apply legal knowledge and commercial judgement to produce solutions which meet clients' needs and address their commercial or personal circumstances.",
+      "options": []
+    },
+    {
+      "text": "Undertake research on legal matters.",
+      "options": []
+    },
+    {
+      "text": "Interview and advise clients and stakeholders on legal matters and transactions.",
+      "options": []
+    },
+    {
+      "text": "Advocate and negotiate on behalf of clients on legal matters and transactions.",
+      "options": []
+    },
+    {
+      "text": "Draft and review legal documents.",
+      "options": []
+    },
+    {
+      "text": "Communicate complex concepts to technical and non-technical audiences using a range of tools and approaches.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain effective and professional relationships with clients and other stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Manage workloads and prioritise work effectively to meet timelines.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Core legal principles and rules to practise effectively as set out in the Solicitors Regulation Authority Statements of Functioning Legal Knowledge. This includes for example property law, contract law, criminal law, business law and special rules relating to property transactions, criminal proceedings and the resolution of disputes in proceedings relating to contract disputes and negligence claims.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Solicitors Regulation Authority Standards and Regulations, Principles and Code of Conduct.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Approaches to effective questioning and active listening.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Approaches to legal research including identifying relevant sources, analysing, assessing information and identifying evidence gaps.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Approaches to interpreting and evaluating information.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Approaches to recording and presenting information accurately and clearly.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Approaches to developing options, strategies and solutions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Approaches to identifying the client including their commercial and personal circumstances, needs, objectives, priorities and constraints.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Approaches to developing and providing advice informed by appropriate and factual legal analysis.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Principles of drafting documents from scratch and using precedents which address all legal and factual issues, complying with all formalities and using clear, accurate and succinct language.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The requirements for effective spoken and written advocacy in court and outside of formal court hearings.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Approaches to negotiation.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Principles of workflow and case management, for example, case management systems and software packages.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Principles of risk assessment.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Obtain relevant facts by effective questioning and active listening.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Find, analyse, and assess documents to extract relevant information including recognising when additional information is needed , interpreting and evaluating information obtained, recording and presenting information accurately and clearly.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Recognise when legal research is needed and use appropriate methods and resources including identifying, finding and assessing the relevance of sources of law, interpreting, evaluating and applying research results, recording and presenting findings of research accurately and clearly.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Develop strategies and solutions including an understanding of a client’s commercial and personal circumstances, their needs, objectives, priorities and constraints.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Provide advice which is informed by appropriate and factual legal analysis and identifying the consequences of different options.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Draft documents from scratch and use precedents which address all legal and factual issues, complying with all formalities and using clear, accurate and succinct language.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Undertake effective spoken and written advocacy in court and outside of formal court hearings including: effective preparation by identifying and mastering relevant facts and legal principles, organize facts to support an argument or position, present a reasoned argument in a clear, logical, succinct persuasive way, make appropriate references to legal authority, comply with formalities, deal with witnesses appropriately, respond effectively to questions or opposing arguments, identify strengths and weaknesses from different parties’ perspectives.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Negotiate solutions to clients’ issues including: identify all parties’ interests, objectives and limits, developing and formulating best options for meeting parties’ objectives, presenting options for compromises persuasively, responding to options presented by the other side, developing compromises between options or parties.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Plan and manage legal cases and transactions including applying relevant processes and procedures to progress matters effectively, assessing, communicating and managing risk, bringing a transaction or case to a conclusion.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Ethics - Act honestly and with integrity, in accordance with the law and the Solicitors Regulation Authority’s Standards and Regulations, Principles and the Code of Conduct including considering the principles of equity, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Professionalism and Judgement - Maintain the level of competence and legal knowledge needed to practise effectively, taking into account changes in their role or practice context and developments in the law and working within the limits of their competence and the supervision which they need, drawing on a detailed knowledge and understanding of their field(s) of work in order to practise effectively.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0246-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0246-v2-0?view=epa",
+  "updated": "2026-05-01"
+}

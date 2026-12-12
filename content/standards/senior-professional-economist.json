@@ -1,0 +1,281 @@
+{
+  "reference": "ST0796",
+  "slug": "senior-professional-economist",
+  "title": "Senior professional economist",
+  "level": 7,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Legal, finance and accounting",
+  "overview": "Design, implement, and lead programmes of economic analysis to support decision-making.",
+  "summary": "This occupation is found in both the public and private sectors. Senior professional economists (SPEcs) may work in industries such as energy, telecommunications, banking, finance, and pensions. They may also work as consultants within specialist consulting firms.\n\nThe broad purpose of the SPEc role is to design, implement, and lead programmes of economic analysis that support decision-making and improve outcomes for clients and stakeholders.\n\nSPEcs deliver high-quality economic advice and analysis to both internal and external stakeholders. They communicate their findings in a variety of formats, tailored to the needs and levels of understanding of their audience. They use economic models to demonstrate relationships between key variables and may develop business cases for board approval, setting out the economic impacts of different courses of action.\n\nSPEcs apply advanced economic knowledge and skills across a wide and often unpredictable range of contexts. They provide advice on the impacts of policy decisions and propose measures to mitigate risks or maximise benefits. Their work may support major spending programmes, investment decisions, commercial activities such as mergers and acquisitions, and legal proceedings. For example, they may assess the likely outcomes of investment in a new factory or the effects of proposed government legislation.\n\nIn their daily work, a SPEc interacts with a wide range of stakeholders, including lawyers, senior leaders, board members, local leaders, Permanent Secretaries, and Ministers. They also work closely with finance professionals and other specialists such as social researchers, statisticians, operational researchers, scientists, and engineers.\n\nSPEcs draw on the expertise of colleagues and specialists, including statisticians and corporate financiers, to inform and strengthen their advice. They frequently engage with stakeholders, manage projects, contribute to team activities, and undertake leadership responsibilities. Depending on the nature of the organisation and project, they may commission work from others, oversee analysis, and conduct their own desk-based research.\n\nThey work independently as well as collaboratively, often leading teams and influencing others through their expertise. In larger organisations, they may manage or coach junior staff. In smaller organisations, they may work with greater autonomy and less professional oversight, and may be managed by a non-economist.\n\nA SPEc is responsible for developing and implementing programmes of analysis that underpin policy and business decisions. They design and carry out research across a range of areas, such as assessing the value of non-market goods and services or evaluating the impacts of climate change in specific contexts. They operate in complex environments and must understand the wider strategic context in which their advice is used.\n\nThey take a critical approach to analysing, interpreting, and evaluating complex data. They have a strong understanding of a broad range of economic methodologies and select the most appropriate techniques for the task, including econometrics and data science methods.\n\nSPEcs develop specialist knowledge and are recognised as experts in their field. They demonstrate thought leadership and often specialise in particular areas of economics. They manage client relationships on a day-to-day basis, identify opportunities where analysis can add value, and communicate their conclusions with conviction and impact. They may also manage research or programme budgets and typically have substantial autonomy over their work.",
+  "durationMonths": 24,
+  "maxFunding": 11000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Economic adviser",
+    "Economic consultant",
+    "Financial economist",
+    "Industrial economist",
+    "International economist",
+    "Labour economist",
+    "Macroeconomist",
+    "Senior economist",
+    "Senior professional economist",
+    "Trade economist",
+    "Agricultural economist",
+    "Climate change economist",
+    "Development economist",
+    "Energy economist",
+    "Environmental economist"
+  ],
+  "keywords": [
+    "Economic",
+    "professional",
+    "programmes",
+    "banks",
+    "design",
+    "implement"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Society of Professional Economists",
+      "level": "Full Membership"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Analyse stakeholder needs and manage their expectations.",
+      "options": []
+    },
+    {
+      "text": "Anticipate analytical requirements and proactively scope potential work programmes for clients and colleagues.",
+      "options": []
+    },
+    {
+      "text": "Analyse problems using economic techniques.",
+      "options": []
+    },
+    {
+      "text": "Improve analytical techniques to address economic questions, setting new standards for model performance, such as more accurate or more extensive predictions.",
+      "options": []
+    },
+    {
+      "text": "Develop new techniques, or adapt existing ones, when faced with novel analytical questions.",
+      "options": []
+    },
+    {
+      "text": "Create or commission appropriate economic models to inform advice and decision-making, including policy and business decisions.",
+      "options": []
+    },
+    {
+      "text": "Review and critically evaluate published information, such as literature reviews, reports, statistics, and databases, relevant to the task or project.",
+      "options": []
+    },
+    {
+      "text": "Structure, clean, and manipulate data and, where appropriate, design and oversee data collection and transformation. Evaluate results, testing for robust statistical and economic conclusions.",
+      "options": []
+    },
+    {
+      "text": "Evaluate weaknesses in the quality of evidence bases, identify data gaps, and develop approaches to addressing them.",
+      "options": []
+    },
+    {
+      "text": "Contextualise and adapt analysis, considering relevant wider political, social, economic, and environmental issues.",
+      "options": []
+    },
+    {
+      "text": "Build relationships with others and collaborate effectively to deliver high-quality economic analysis that influences and informs decision-making.",
+      "options": []
+    },
+    {
+      "text": "Develop and implement strategies to communicate complex economic ideas, arguments, and solutions to senior stakeholders and clients, and provide technical advice and support to technical and non-technical colleagues with influence and impact, using the most effective styles and tools for their needs.",
+      "options": []
+    },
+    {
+      "text": "Deliver value-for-money outputs, taking account of trade-offs between the quality of analysis, impact, resources, and time.",
+      "options": []
+    },
+    {
+      "text": "Lead approaches to the quality assurance of economic analysis.",
+      "options": []
+    },
+    {
+      "text": "Deliver economic analysis services using digital technology safely and securely to protect the organisation from cyber security risks and reputational harm, with an awareness of the benefits and risks to the organisation and its clients.",
+      "options": []
+    },
+    {
+      "text": "Source, handle, and store confidential and sensitive information and digital data safely and securely.",
+      "options": []
+    },
+    {
+      "text": "Maintain professional knowledge and development, including developments in data science; digital tools, including software packages such as Excel, SPSS, STATA, R, and SAS; and techniques such as behavioural insights.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Economic theory, including micro-economic and macro-economic theories, and approaches to their application in analysing and solving complex problems in diverse contexts.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Advanced econometric techniques, such as micro-econometric methods, time series analysis, and panel data analysis, recognising their limitations and the appropriate contexts for their use.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Data quality and robustness, including approaches to assessing the robustness and quality of economic statistics, model-generated data, and external information.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Data visualisation and presentation, including advanced approaches to data visualisation and presentation, and approaches to the use of digital tools and channels to communicate complex information effectively.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Appraisal and evaluation techniques, such as cost-benefit analysis, cost-effectiveness analysis, multi-criteria decision analysis, and non-market valuation.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Features of economic models and policy implications, including competing economic models and their implications for policymaking, such as market failures, rationales for intervention, and business strategies.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Quality assurance in analysis, including approaches to developing and implementing quality assurance techniques to identify and mitigate risks to the quality of economic analysis.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The wider context affecting economic analysis, including political, economic, social, technological, legal, and environmental factors, the broader economics of biodiversity and climate change, and approaches to assessing their impact on stakeholders and analytical outcomes.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Strategic business objectives, including how to formulate and implement high-level business objectives and strategies to anticipate and meet the demands for economic analysis.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Apply micro-economic and macro-economic theories and modelling, including econometrics, to inform recommendations for decision-makers.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Analyse policy or other questions by selecting the most appropriate analytical method, including consideration of key economic approaches where appropriate, such as non-market valuation methods, the counterfactual, opportunity cost, risk and uncertainty, and the estimation of discount rates and costs of capital.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Use digital tools and technologies, such as coding, Artificial Intelligence, and software packages, safely and securely, as relevant to the role.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Document, use, record, and store data and information relating to individuals securely and in line with legal and regulatory requirements, and local and national policies, including the safe use of digital technologies.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Carry out data analysis, including cleansing and manipulating data, identifying data limitations, and explaining them to stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use data visualisation techniques to explain concepts and implications to stakeholders to aid their understanding and facilitate decision-making.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Communicate economic principles and concepts to technical and non-technical stakeholders, present trade-offs and uncertainties and articulate these clearly, and frame advice, drawing on knowledge of stakeholders' positions, for maximum impact.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Research and critically assess available information sources, and judge their validity and usefulness in responding to economic challenges.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Critically assess economic analysis produced by others and suggest improvements.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Design and implement quality assurance processes, following organisational best practice and drawing on sources of external expertise.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Research and anticipate new trends, opportunities, technologies, and challenges that may influence outcomes of interest to clients.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Build and maintain relationships with stakeholders, including developing and utilising internal and external professional networks.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Deploy project management techniques, including managing delivery risks.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Promote compliance with regulations, legislation, and policies that support and promote equity, diversity, and inclusion in the workplace.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Identify, analyse, and communicate how impacts may vary across different social groups, including those with protected characteristics.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Demonstrates ethical conduct when carrying out analysis, including attributing sources and ideas to their originators, and provides honest advice on all relevant aspects of an issue while avoiding bias.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Is proactive when solving problems, and seeks ideas for improvements and opportunities to apply analysis within the relevant organisational context.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Advocates for analysis and uses professional judgement to reach conclusions, even when evidence is incomplete.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Works collaboratively, including understanding others' points of view and adapting approaches accordingly, seeks to reconcile different views, builds trust with colleagues and clients, and shares ideas and work with other professionals.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Respects and appreciates diversity by listening to others' points of view, however challenging, inviting and considering feedback, and demonstrating awareness of the impact of language and non-verbal behaviour on others.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Takes a rigorous approach to analysis that strives for accuracy and detail in analytical outputs.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Leads others to deliver economic analysis outcomes.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0796-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0796-v2-0?view=epa",
+  "updated": "2026-09-15"
+}

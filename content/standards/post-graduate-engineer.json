@@ -1,0 +1,699 @@
+{
+  "reference": "ST0456",
+  "slug": "post-graduate-engineer",
+  "title": "Post graduate engineer",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Developing innovative solutions to complex technical engineering problems",
+  "summary": "The engineering sector is key to the UK economy and generates just over one quarter of total UK GDP. Engineering employers are projected to need over 180k people with engineering skills each year to 2022 and to help meet this requirement we need to double the number of graduates entering the industry. Our universities currently produce about 25k engineering and technology first degrees each year. The Post Graduate Engineer Standard will be critical in meeting the sector’s future skills needs. They will work in an area that covers a wide range of generic engineering disciplines which could include for example: software, integrated systems, mechanical, electrical, electronic, electromechanical, fluid power components/systems and materials.",
+  "durationMonths": 30,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Research and Development Engineer",
+    "Design and Development Engineer",
+    "Systems Integration Engineer",
+    "Quality Assurance/Compliance Engineer",
+    "Test / Qualification Engineer",
+    "Manufacture / Production Engineer",
+    "Maintenance / Test Engineer",
+    "Product Support (inc logistics) Engineer",
+    "Decommissioning/ Disposal Engineer",
+    "Supply Chain/Procurement",
+    "Engineering Business Manager"
+  ],
+  "keywords": [
+    "chartered engineer",
+    "engineering apprenticeships",
+    "postgraduate engineering",
+    "degree",
+    "emerging technologies"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [
+    "Research and Development Engineer",
+    "Design and Development Engineer",
+    "System Integration Engineer",
+    "Quality Assurance/Compliance Engineer",
+    "Test/Qualification Engineer",
+    "Manufacture/Production Engineer",
+    "Product Support (including logistics) Engineer",
+    "Decommissioning/Disposal Engineer",
+    "Supply Chain/Procurement",
+    "Engineering Business Manager",
+    "Maintenance/Test Engineer"
+  ],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The theoretical knowledge to solve problems in existing and emerging technologies, applying and developing analytical techniques",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understanding of business and commercial needs/constraints",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Knowledge and understanding of own competencies capabilities and limitations, ability to work within these and highlight when work goes outside of these",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understanding of financial responsibilities and authorisation processes",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understanding of technical sign off responsibilities, who within their organisation needs to be involved in the sign off of product/processes",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Understand the unpredictability of research projects and the need to adapt and adjust daily planning needs to accommodate new developments.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understand how to analyse and interpret data, both quantitative and qualitative, in order to inform research and development decisions/strategies",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understand the requirements and limitations (Customer, environmental, safety, cost, timescale), and how to propose design and development solutions that best address these",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand design concepts and principles relating to the development of products, services and specifications",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understand systems architecture, design installations, including material applications and systems methodology as applicable",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understand the applications of diagnostic methods, monitoring and test equipment required for systems integration",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understand, in-depth the legal and regulatory requirements and the responsibilities of all those involved in the product lifecycle",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understand Safety Management Systems (SMS) as applied to the business",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Have sufficient knowledge of product regulatory compliance and how to test for compliance on safety and all regulatory requirements",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Understand environmental test and the effects of forces and conditions on the performance and reliability of the product",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Understand manufacturing engineering production methods and quality issues relating to the manufacture of products",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Understand manufacturing engineering requirements, such as Process Failure Modes and Effects Analysis (PFMEA)",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understand the operating principles and limitations of equipment under maintenance/test",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Understand how to produce maintenance/test schedules for both scheduled and unscheduled maintenance/test activities",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Understand the product being assessed for repair using available technical data and support from subject matter experts as appropriate.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Understand legislative and regulatory requirements relating to the product",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understand all relevant regulations and guidelines in relation to the decommissioning of products or processes",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Understand the health, safety and environmental requirements of the decommissioning process",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Understand the implications of non-compliance and the impact this will have on a business and/or environment.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Understand how to investigate, implement and evaluate new product introduction\n(NPI) strategies.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Understand the principles of risk management and how lessons learnt can be implemented to ensure project risk is recognised and minimised through the project life cycle",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Understand all internal processes, regulatory requirements in order to meet customers’ requirements",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Safe working practices, an understanding of technical governance and quality management",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Compliance with legislation and codes, but be able to seek improvements",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Practical competence to deliver innovative products and services",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Technical responsibility for complex engineering systems",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Accountability for project(s)/programme(s), finance and personnel management",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Management of trade-offs between technical and socio-economic factors",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "The skill sets necessary to develop other technical staff",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Adapt and adjust daily planning needs to accommodate new developments as a result of the unpredictability of research projects.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Analyse and record data to aid the design of future research and produce useful findings for other academics, funders, policy makers and practitioners.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Prepare materials (work piece, tooling, fixtures, etc.) such as set up equipment for experiments, carry out research, run samples and experiments, and interpret\nresults to obtain data for research.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Contribute to research by acquiring and interpreting research data, ensuring that the methodology and purpose are defined in advance and contribute to the\ndevelopment of new techniques, models and methods.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Undertake research, collate, organise and edit material for inclusion in reports and other documents, ensuring that data results are presented in a professional and concise manner.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Plan and allocate work and responsibilities over the short-medium term, with an awareness of longer term issues.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Plan in advance to meet details for project reports, journal publications and to support presentations and papers for conferences.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Design and develop solutions to common or well-articulated engineering situations, problems, issues and working as part of a team apply engineering design concepts and principles to develop products, services and specifications",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Validate that the design will satisfy the requirements of the product or service",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Provide design and development inputs to resolve technical & performance issues, problems for a platform, product or service",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make trade-offs between requirements (Customer, environmental, safety, cost, timescale) and articulate the impact of these",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Support and/or perform cost / benefit analysis for all options proposed depending on the complexity of the product or service",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Critique own and others design proposals",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Plan and review the outcome of the design and development activities and action changes to recover where outcomes are not as predicted",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Improve designs, solutions and processes through experimenting, incorporating user feedback and working with others to seek out improvement ideas",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Interpret the systems architecture, design installations, including material applications and methods as applicable",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Monitor, test and use diagnostic methods required to support integration",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Identify issues with system integration, test environment and design proving problems present at the design phase of products",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Identify possible opportunities for improving systems practices, processes and/or procedures take the technical lead to identify and implement solutions to complex system problems",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Create integration architecture deliverables working in conjunction with business projects, translating user requirements to solutions",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Work with manufacturing specialists to ensure design can translate to manufacturing processes and systems",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Establish clear and precise criteria for assuring the quality of engineering products or processes, defining audit and monitoring processes",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Ensure that the specified quality assurance methods and procedures are implemented correctly, upholding the safety and quality culture within the organisation",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Obtain accurate information from valid sources on the engineering product or process being quality assured obtain accurate information from valid sources on the engineering product or process being quality assured",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Assess accurately the quality of the engineering products or processes and produce detailed reports",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Ensure that information on quality is recorded and provided to the appropriate people",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Recommend improvements to quality product and processes to the appropriate people",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Carry out interviews for post holder or nominated positions",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Manage audits on vendor organisations",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Develop formal test plans to ensure test requirements are achieved",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Ensure that the capabilities of current test facilities is clearly understood to be able to determine the ability of the test equipment to support the testing requirements (including calibration and measurement uncertainty)",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Determine the tests required to support and inform reliability predictions",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Be conversant with product and development life cycles and how test fits into and supports the broader development and manufacturing environment",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Be conversant with national and international standards relevant to test development and test execution in both the civil and military environments as\nappropriate",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Be able to accurately and impartially observe, record and provide accurate and impartial technical reports, project progress reports, test data analysis and metrics",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Liaise with internal and external customers to provide technical guidance on test specifications, standards and results.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Provide technically effective and cost effective test proposals and solutions to product development, production and product customer(s) where applicable",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Demonstrate technical competence to develop and lead the implementation of continuous improvement activities at all stages of the manufacturing/production\nprocess",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Ensure that the full design intent is accurately converted into clear manufacturing instructions.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Ensure the engineering integrity of bills of material (BOM) and configuration control are maintained",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Act as the focal point for manufacturing engineering and quality issues relating to the manufacture of product",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Develop and deploy performance and process metrics which are consistent across the production groups.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Compile programme schedules for a defined production area and assist with the definition of tooling/process requirements for the introduction of new and existing products.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Be responsible for the introduction of new products, and/or modifications to existing product manufacture and its associated tooling",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Use and apply the manufacturing engineering requirements, such as Process Failure Modes and Effects Analysis (PFMEA)",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Assume technical authorship of defined manufacturing engineering and business processes, and associated procedures",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Generate reports to demonstrate impact of all production/process modifications implemented to include, improvements in yield and cycle time",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Ensure the impacts on cost, quality, programme and risk targets are understood in the implementation of new production processes",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Monitor, organise and perform the maintenance activities to minimise the down time of the equipment and/or components",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Ensure the equipment and/or components perform within operational standards, using approved data and techniques",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Ensure all the specific safety precautions and procedures are observed during the course of the test/maintenance activity including isolation of other systems as\nnecessary to protect themselves, others and the equipment",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Ensure that all maintenance and repair activities are performed in a safe manner which will lead to the reinstatement of the system/equipment/component to its\nfunctional condition",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Obtain, specify, write and use the appropriate documentation required to support maintenance and test.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Ensure serviceable and appropriate spares, tooling and equipment are available to support scheduled and unscheduled maintenance activities",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Ensure instances where maintenance activities cannot be fully met are reported so that limitations on the release of the system/equipment/component for continued use can be determined.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Dispose of all waste materials in accordance with safe working practices, approved procedures and environmental requirements",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Assess the product to be repaired using available technical data and support from subject matter experts as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Interpret technical product data and communicate this effectively to customers and operators at the appropriate level",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Apply diagnostic analysis, tools and techniques in a logical manner and provide options and solutions",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Utilise software analytics in the diagnostic process and provide customer / operator feed back",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Produce reports to inform reliability and maintainability processes and product reliability analysis",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Obtain accurate details for engineering products or processes to be decommissioned and review engineering their decommissioning requirements",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Identify decommissioning options for products or processes ensuring that they comply with all relevant regulations and guidelines and conditions are suitable to\nimplement these",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Identify the health, safety and environmental requirements of the decommissioning process",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Specify decommissioning methods and procedures to be implemented",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Plan and manage the decommissioning of engineering product or process",
+      "options": []
+    },
+    {
+      "id": "S74",
+      "text": "Identify potential decommissioning risks and produce associated contingency plans and solve decommissioning problems that occur",
+      "options": []
+    },
+    {
+      "id": "S75",
+      "text": "Assess and evaluate the results/outcomes of the decommissioning of engineering products or processes and ensure lessons learnt re incorporated into future\nprocesses",
+      "options": []
+    },
+    {
+      "id": "S76",
+      "text": "Recommend engineering products or processes for decommissioning and evaluating the advantages and disadvantages of decommissioning these",
+      "options": []
+    },
+    {
+      "id": "S77",
+      "text": "Advise colleagues and stakeholders on current decommissioning information, providing advice and guidance as necessary",
+      "options": []
+    },
+    {
+      "id": "S78",
+      "text": "Verify the decommissioned status of the engineering product or process",
+      "options": []
+    },
+    {
+      "id": "S79",
+      "text": "Ensure that the requirements defined within the technical specifications for suppliers are achievable",
+      "options": []
+    },
+    {
+      "id": "S80",
+      "text": "Investigate the implications of non-compliance and ensure impact assessments are undertaken and recovery actions plans are established.",
+      "options": []
+    },
+    {
+      "id": "S81",
+      "text": "Identify opportunities for process improvement, waste elimination and cost reduction across the supply chain",
+      "options": []
+    },
+    {
+      "id": "S82",
+      "text": "Provide technical support to the supplier",
+      "options": []
+    },
+    {
+      "id": "S83",
+      "text": "Provide technical support and advice to internal stakeholders and support sourcing decisions, commodity teams planning and provide the supplier point of view in reviews internally",
+      "options": []
+    },
+    {
+      "id": "S84",
+      "text": "Manage supplier technical relationships to ensure projects are delivered on time and proactive risk management is in place and risk.",
+      "options": []
+    },
+    {
+      "id": "S85",
+      "text": "Work with the supply chain team to understand capabilities, capacities and commitments and agree appropriate timescales for transfers based on these",
+      "options": []
+    },
+    {
+      "id": "S86",
+      "text": "Manage supplier design data queries and change requests.",
+      "options": []
+    },
+    {
+      "id": "S87",
+      "text": "Support new product introduction (NPI) strategies and transfer plans through NPI\nprogram life from a technical engineering perspective.",
+      "options": []
+    },
+    {
+      "id": "S88",
+      "text": "Ensure that engineering integrity is achieved, engineering procedures are complied with",
+      "options": []
+    },
+    {
+      "id": "S89",
+      "text": "Co-ordinate a cross functional and multidiscipline engineering team to deliver all work packages within time and cost budgets to required quality on assigned\nprograms",
+      "options": []
+    },
+    {
+      "id": "S90",
+      "text": "Develop a strong and positive technical relationship with all internal and external customers.",
+      "options": []
+    },
+    {
+      "id": "S91",
+      "text": "Effectively manage resource to achieve plans and to drive improvements to enhance productivity",
+      "options": []
+    },
+    {
+      "id": "S92",
+      "text": "Inject knowledge and expertise to the team and customer to ensure robust and timely solutions are developed for technical and programme issues.",
+      "options": []
+    },
+    {
+      "id": "S93",
+      "text": "Ensure rigorous application of risk management and lessons learnt to ensure project risk is understood and minimised through the project life cycle.",
+      "options": []
+    },
+    {
+      "id": "S94",
+      "text": "Ensure all internal process, regulatory and customer requirements are met.",
+      "options": []
+    },
+    {
+      "id": "S95",
+      "text": "Lead the engineering technical/manufacturing team to ensure that lessons learnt are addressed and a robust trouble free product is developed",
+      "options": []
+    },
+    {
+      "id": "S96",
+      "text": "Ensure that product strategies are in place to provide discriminating technologies for future products if appropriate",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Knowledge and understanding: Demonstrating commitment to continue personal development, refreshing and expanding Engineering knowledge keeping up-to-date with emerging technologies",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Design and development of processes, systems, services and products: Contributing proactively to the continuing development of Engineering within their domain",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Responsibility, management or leadership: Taking personal responsibility for their actions, managing projects, including resource management within their remit and able to mentor and instruct others in associated standards and best practice",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Communication and inter-personal skills: Being able to demonstrate a range of communication styles and methods. Understanding the importance of networks within and across functions, handling conflict, giving and using feedback effectively. Able to understand the different needs for business relationships and their associated communication requirements.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Professional commitment: Demonstrating a personal, ethical and professional commitment to society, their profession and the environment, adopting a set of values and behaviours that will maintain and enhance the reputation of the profession as well as their organisation and fulfilling requirements with respect to maintenance of personal records for Professional Registration.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0456-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1210/postgraduate_engineer.pdf",
+  "updated": "2017-03-31"
+}

@@ -1,0 +1,686 @@
+{
+  "reference": "ST0820",
+  "slug": "clinical-associate-in-psychology-cap",
+  "title": "Clinical associate in psychology (CAP)",
+  "level": 7,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Provide high quality, evidence based psychological interventions to inform practice.",
+  "summary": "This is a new occupation, developed for implementation in England, introduced as part of a programme of work to provide greater access to psychologically informed mental health and wellbeing services. Clinical Associates in Psychology fill an identified skills gap between assistant psychologist and Health and Care Professions Council (HCPC) registered practitioner psychologists. They are able to practice autonomously with appropriate support, working within their scope of practice, under the supervision of an appropriately registered HCPC practitioner psychologist. Where the term ‘patient’ is used in the standard it covers service users, clients or any individuals in receipt of psychological support and interventions.\n\nThe broad purpose of the occupation is to provide high quality, evidence based psychological interventions to inform practice, with formulations derived from specialist psychological measurement and assessment tools to work with populations across the lifespan from different backgrounds, cultures and beliefs. They work with specific populations and therefore provide a more proscribed range of activities than HCPC registered practitioner psychologists.\n\nClinical Associates in Psychology:\n\nare accountable professionals delivering psychological assessments, formulations, interventions and research within their scope of practice\n\nuse applied service research and evaluation to inform interventions\n\nmay work with and communicate with patients in their own home, their workplace, the community, hospital, secure environments, education or in any settings where their needs are supported and managed\n\nmay work with individuals and groups with complex and long-term needs\n\nact as a psychological resource providing support, guidance and supervision using psychological models to the wider health, social care and professional teams\n\nprovide training to others to inform psychological interventions\n\nuse psychological measurement tools to evaluate psychological treatments and improve the quality of clinical practice\n\ncomplement the work of HCPC registered practitioner psychologists\n\noften deliver treatment interventions developed with a HCPC registered practitioner psychologist who will review their practice through supervision.\n\nprovide a range of psychological treatments working within their scope of practice, whilst the supervising HCPC registered practitioner psychologist retains overall clinical responsibility for their work\n\nundertake research\n\nreport to a HCPC registered practitioner psychologist in terms of psychological assessment, formulation and intervention.\n\nClinical Associates in Psychology work alongside existing psychological practitioners such as Assistant Psychologists, as well as Psychological Wellbeing Practitioners and High Intensity Therapists (Improving Access to Psychological Therapies-IAPT). Unlike practitioners within the IAPT portfolio (e.g. Psychological Wellbeing Practitioners and High Intensity Therapists), their work is informed, but not wholly determined, by problem-specific treatment protocols. For example, Clinical Associates in Psychology would draw upon the developing evidence-base to inform the management of psychological distress associated with multiple long-term conditions such as depression and physical impairment in dementia. They use applied service research and evaluation to formulate interventions which further sets this role apart from Assistant Psychologists, Psychological Wellbeing Practitioners and High Intensity CBT Practitioners.\n\nIn their daily work, an employee in this occupation may interact with:\n\nhealth and care professionals in a variety of service including nurses, social workers, allied health professionals (AHPs) and medical colleagues as part of a multidisciplinary team\n\nprison services, probation officers, youth justice workers, the police, courts and tribunals\n\nprofessionals in education settings such as schools and colleges\n\noccupational health teams\n\nsport and exercise professionals\n\npublic health professionals\n\nthe psychology team, alongside assistant psychologists and trainee practitioner psychologists, while reporting to a HCPC registered practitioner psychologist regarding psychological assessment, formulation and intervention\n\nClinical Associates in Psychology may work outside of normal hours depending on the service requirements.\n\nAn employee in this occupation will be responsible for providing psychological assessment and interventions within their scope of practice across a range of service settings, such as in the workplace, community, hospital, or prison and including individual or group settings. Scope of practice is determined by a range of factors and defines the procedures, actions and processes that a CAP is qualified to deliver.\n\nClinical Associates in Psychology are responsible for:\n\nplanning, delivering and evaluating psychological interventions which may include more long-term and complex presentations\n\nworking with individuals or groups with long-term and complex needs\n\nacting as a psychological resource to the team\n\nmanaging their own caseload while undertaking their own clinical programmes of work, within their scope of practice\n\nseeing patients in their own homes, workplace, secure settings or in the community\n\nperforming assessments as well as planning and evaluating their own psychological interventions\n\nconducting risk management assessments and evaluations\n\ntheir own learning and development using reflection and feedback to analyse their own capabilities\n\nensuring that resources are managed effectively\n\nparticipating in the delivery of audit and service improvement projects\n\nengaging in their own Continuing Professional Development (CPD) to maintain and update their psychological scope of practice\n\nmeeting their clinical psychology supervisor on a weekly basis in accordance with British Psychological Society (BPS) standards for accredited practice.",
+  "durationMonths": 18,
+  "maxFunding": 16000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Clinical associate in psychology (cap)"
+  ],
+  "keywords": [
+    "Clinical associate",
+    "psychology",
+    "mental health",
+    "Assistant psychologist",
+    "psychologist"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "British Psychological Society",
+      "level": "Level 7"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Be an accountable professional acting in the best interests of patients, by providing personalised psychological interventions that are evidence-based, compassionate and empowering.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively through creating and maintaining clinical records.",
+      "options": []
+    },
+    {
+      "text": "Conduct psychological assessment to identify the priorities and requirements for personalised, evidence-based psychological interventions.",
+      "options": []
+    },
+    {
+      "text": "Develop psychological formulations to inform the delivery of effective personalised care and to enhance the range of psychological interventions that other professionals may utilise in their practice.",
+      "options": []
+    },
+    {
+      "text": "Provide a range of psychological treatments to individuals and groups appropriate to the needs of patients in the context in which they experience distress.",
+      "options": []
+    },
+    {
+      "text": "Provide a range of psychological interventions when working with complex and chronic needs within scope of practice, selecting and implementing interventions where an established evidence-base is absent.",
+      "options": []
+    },
+    {
+      "text": "Choose appropriate psychological measurement tools for ongoing evaluation of psychological treatments that make a significant contribution to the continuous enhancement and quality improvement of clinical practice.",
+      "options": []
+    },
+    {
+      "text": "Provide support and guidance as part of the multidisciplinary teams.",
+      "options": []
+    },
+    {
+      "text": "Provide training to others in order to inform psychological interventions across a range of service settings.",
+      "options": []
+    },
+    {
+      "text": "Undertake research and service development activities to inform change in the area of work.",
+      "options": []
+    },
+    {
+      "text": "Provide psychological models of clinical supervision to the broader range of professionals they work with within their scope of practice.",
+      "options": []
+    },
+    {
+      "text": "Conduct risk assessments and risk formulations.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Understand British Psychological Society (BPS) Professional Code of Conduct, local and national policies and procedures that define scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Understand how to assess limits of professional boundaries and capacity and understand when to seek appropriate supervision/advice on practice and whom to refer to so as to ensure best care.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understand the principles of clinical supervision and how this provides a safe and supportive environment to reflect, review and discuss personal and professional responses to work.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Understand principles of handling confidential information and knowing how and when to share this information for appropriate professional purposes and only with appropriate individuals, and as necessary with consent.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understand how to maintain knowledge of contemporary evidence-based practice through appropriate continued professional development.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": ":Understand and recognise professional duty to challenge and report discriminatory behaviour.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Understand responsibility for fulfilling and maintaining local and national information governance policies.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Understand the need to maintain accurate clinical records and why all entries in clinical and practice records are dated, timed and signed.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Understand policy and practice with regard to incident reporting within your organisation.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Understand how to communicate confidential information.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Understand the need for recording of patient consent, including verbal consent where appropriate, and the necessity of ensuring that consent is given for sharing of information for professional purposes.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Understand how individual life experiences and life-events may be relevant, when taking an individual history for the purposes of specialist psychological assessment, to enable personalised psychological interventions.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Understand cognitive functioning, possessing knowledge of causes and other factors which may determine performance, when conducting an assessment.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Understand how to conduct both individualised psychological and cognitive assessments, utilising behavioural observation and measurement, use of self and other observation data, and incorporating data from formal and informal carers.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Understand fundamentals of psychometric principles to guide the use of standardised assessment tools with specific populations.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Understand how to analyse and appraise the range of cognitive-behavioural and other psychological assessment methods used within applied clinical practice to underpin assessment.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Understand how to analyse outputs from specialist psychological assessments across a broad range of patient needs.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Understand formulation is derived from and integrates psychological, biological, emotional, interpersonal, social cultural and interpersonal factors.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Understand that formulations draw upon psychological theory, providing a clinical framework describing an individual’s problem and/or needs, whilst providing a rationale for how problems have developed and are maintained.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Understand a range of psychological hypotheses to explain the development and maintenance of distress in patients.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Understand that formulation informs treatment and can inform the work of others in a multidisciplinary team.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Understand how to analyse and appraise the range of cognitive-behavioural and other psychological assessment methods used within applied clinical practice to underpin diagnosis and/or formulation.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Understand the need to take into account the preferences of the person with complex and chronic conditions, and that of their caregivers when planning a psychological intervention.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Understand mental health issues by maintaining awareness of prevalence, incidence and impact of common mental health myths, misconceptions and stereotypes on patients.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Understand the importance of therapeutic alliance in embedding positive behaviour change and maintain awareness that mental health stigma and discrimination are major barriers to effective psychological interventions in the management of psychological problems.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Understand the appropriateness of the range of evidence-based psychological models and protocols when addressing individualised patient need.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Critically appraise a range of psychological models and interventions to inform treatment planning and appropriate choice of treatment protocols.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Understand how to analyse and appraise key theoretical concepts of psychological models of treatment both at individual and group level recognised in evidence-based national guidelines.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "Understand how psychological interventions may impact upon self-management strategies and action plans already in place.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Understand that working with people requires setting appropriate intervention goals and agreeing these with patients, their families and their caregivers.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Understand that it is necessary for psychological interventions to minimise harm, maximise benefits and result in improvement of overall quality of life indices.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Understand how to interpret evidence-based psychological treatment choices with individuals, groups and other healthcare colleagues, when managing complex and chronic needs.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Understand how lifespan development affects an individual’s performance and that it is necessary to adjust psychological interventions based on this understanding to enable patients to access and benefit from psychological interventions.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Understand how to implement, plan and manage psychological interventions when working with complex and long term needs.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Understand and critically appraise best evidence and existing practice to inform clinical decision making where there is no agreed consensus on treatment protocols and evaluate outcome.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Understand the range of behavioural change models including health belief models to synthesise best practice in the absence of a strong evidence base, or existence of clinical practice guidelines.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Understand, appraise and discriminate the selection of appropriate measurement tools from a range of possible options in the context of individual and service level change.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Understand how to conduct an individualised psychological evaluation utilising behavioural observation and measurement.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Understand the use of valid and reliable measurement tools for the purposes of self and other observation of outcome and evaluation of treatment, incorporating evaluation from formal and informal carers.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Understand fundamentals of psychometric principles to guide the use of standardised evaluation with specific populations to identify appropriate quality improvement strategies.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Understand how to communicate to non-psychology colleagues, a range of psychological hypotheses explaining the development and maintenance of distress in patients.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "Understand, how to support and guide contributions from multidisciplinary team members in order to provide safe, integrated and effective psychological practice. Understand the importance and impact of team and organisational dynamics and culture in service delivery and development.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "Understand the principles of leadership theory to influence best psychological practice when working in teams.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "Understand impact of multiple perspectives within the context of multidisciplinary teams.",
+      "options": []
+    },
+    {
+      "id": "K45",
+      "text": "Understand psychological practice requirements and safe practice and how to convey this to the broader clinical workforce in line with the evidence-base.",
+      "options": []
+    },
+    {
+      "id": "K46",
+      "text": "Understand different learning styles and how this can affect the success of training delivery.",
+      "options": []
+    },
+    {
+      "id": "K47",
+      "text": "Understand the range of tools and techniques that can be used to support learning, set goals and evaluate learning.",
+      "options": []
+    },
+    {
+      "id": "K48",
+      "text": "Understand different training approaches using psychological theory and research to bring about changes in the delivery of treatments.",
+      "options": []
+    },
+    {
+      "id": "K49",
+      "text": "Understand the impact of teaching others to enhance reflective practice in the context of a range of service settings.",
+      "options": []
+    },
+    {
+      "id": "K50",
+      "text": "Understand how research is conducted and implemented at an appropriate level to inform effectiveness in clinical practice.",
+      "options": []
+    },
+    {
+      "id": "K51",
+      "text": "Understand the range of legal, ethical, professional, financial and organisational policies and procedures that apply to clinical research activities.",
+      "options": []
+    },
+    {
+      "id": "K52",
+      "text": "Understand the importance and impact of organisational culture in service delivery and development.",
+      "options": []
+    },
+    {
+      "id": "K53",
+      "text": "Understand a range of quantitative and qualitative research methodologies relevant to situation and service context.",
+      "options": []
+    },
+    {
+      "id": "K54",
+      "text": "Understand a range of research approaches drawing on specialist psychological tools to collect data to evaluate own practice as well as to enhance service delivery.",
+      "options": []
+    },
+    {
+      "id": "K55",
+      "text": "Understand knowledge of evidence-based practice through supporting others in planning audit, evaluation and research of their work.",
+      "options": []
+    },
+    {
+      "id": "K56",
+      "text": "Understand models of clinical supervision and requirements for practice in line with the evidence-base and professional codes of conduct.",
+      "options": []
+    },
+    {
+      "id": "K57",
+      "text": "Understand clinical supervision provides opportunities for others to review and modify their practice, maintain high professional standards of competence and to enhance the delivery of individualised care.",
+      "options": []
+    },
+    {
+      "id": "K58",
+      "text": "Understand the appropriate boundaries of professional competency in offering support and supervision to others and recognise the requirement to seek regular supervision for own practice.",
+      "options": []
+    },
+    {
+      "id": "K59",
+      "text": "Understand the evidence base including contemporary approaches to assessing and managing risks in different contexts.",
+      "options": []
+    },
+    {
+      "id": "K60",
+      "text": "Understand how to assess risk in relation to psychological distress and to ensure that risk formulations are integrated with interventions.",
+      "options": []
+    },
+    {
+      "id": "K61",
+      "text": "Understand contingency management and the use of risk indicators in mitigating against crises.",
+      "options": []
+    },
+    {
+      "id": "K62",
+      "text": "Understand the appropriateness of crisis interventions that are safe, effective and compassionate and follow a rights-based approach consistent with service standards.",
+      "options": []
+    },
+    {
+      "id": "K63",
+      "text": "Understand the identification of, reporting and reflection upon critical incidents and serious adverse events influencing and changing clinical practice.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Work within the scope of practice of the role and within the bounds of professional competence, in line with employer’s requirements around values, conduct and ethics.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "In all clinical and professional activities, act in accordance with the BPS Professional Code of Conduct, identifying and challenging discriminatory behaviour.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Actively participate in clinical and professional supervision in order to develop individual scope of practice within legal and ethical boundaries to manage risk and enhance clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Take responsibility for continuous self-reflection, seeking and responding to support and feedback to develop professional knowledge and skills.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Communicate effectively, share information and check understanding using clear language and appropriate, written materials, making reasonable adjustments where appropriate in order to optimise people’s understanding.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Recognise and accommodate sensory impairments during all communications and the use of personal communication aids.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Implement, produce and maintain clear, legible and contemporaneous patient records regarding direct and indirect patient contacts and wider working within teams adhering to professional and ethical standards.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Act on the duty to comply with service and national standards of clinical record-keeping.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Assess individuals and/or families using a variety of approaches and a range of psychological assessment methods to assess baseline and change post-intervention.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Analyse outputs from specialist psychological and cognitive assessments across a broad range of patient needs and disseminate reports to influence own practice and that of others within the multidisciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Implement best practice by conducting assessments and treatment interventions according to evidence-based practice where there are limited treatment protocols to guide practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Take account of how conflicting and sometimes contradictory information from carers and other healthcare professionals, in emotive and challenging situations and contexts, may impact on the outcome of assessment.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Formulate individual distress to explain how psychological difficulties and presentations are influenced by potentially conflicting sociocultural and attitudinal factors.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Create, implement and appraise formulations based upon multiple sources of clinical and other data to inform the management of psychological interventions and where no protocols or treatment guidance exists.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Develop collaborative formulations with patients so as to sense-check understandings and influence delivery of evidenced-based individualised psychological interventions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Share formulations with others in a multidisciplinary team to promote patient engagement and to anticipate treatment obstacles and to prevent disengagement.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply a range of psychological interventions consistent with assessment and diagnosis/formulation.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Explain the rationales to individuals, groups and other professional colleagues, for evidence-based psychological treatment models and protocols.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Deliver psychological treatments appropriate to the level of patient need and provide treatment at an appropriate level of frequency and duration in the context of distress and complexity.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Recognise and respond to individual distress using evidence-based psychological treatment models and protocols.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Analyse and appraise the appropriateness of the range of psychological models and protocols when addressing individualised patient need.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Analyse and appraise principles of psychological interventions at individual and group level and evaluate episodes of treatment drawing upon evidence-based models and protocols to inform treatment planning and implementation.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Plan and implement evidence-based treatment protocols specific to individual or group need for managing complexity and chronicity of presentations.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Generate evidence-based psychological interventions taking into account a range of potentially conflicting clinical data.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Actively engage patients in treatment regimes to address and resolve emotive contexts and circumstances.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Apply psychological interventions that are consistent with self-management strategies and action plans for people with complex and chronic needs.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Apply evidence-based psychological interventions addressing complex and/or long-term needs consistent with psychological models of change.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Implement evidence-based psychological interventions for people with complex and/or long-term needs with appropriate intervention goals agreed with patients, their families and their caregivers.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Plan and implement evidence-based psychological treatment models and protocols while providing an individual patient rationale.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Accurately measure and evaluate outcomes in a range of care settings, by selecting the appropriate measurement tools from a range of possible options in the context of individual and service level change.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Engage in all stages of audit and evaluation activity, leading to the continuous enhancement and quality improvement of clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Implement a range of psychological measurement tools with individuals, families, or services to evaluate treatment, individual, service or organisational change.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Provide guidance, support and facilitation to multidisciplinary team members in the delivery of psychologically enhanced approaches.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Act as a psychological resource within the multidisciplinary team to demonstrate how psychological theories and models can facilitate practice innovations.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Apply psychological theory and research to address emotive and challenging situations, taking account of conflicting and contradictory information from carers and other healthcare professionals.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Work as part of a multidisciplinary community team or in specialised clinical settings and liaise with relevant external agencies to facilitate and enable psychological interventions.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Work collaboratively to identify and meet the learning and development needs of health or care professionals.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Communicate new learning approaches and provide constructive feedback to challenge and overcome barriers to implementation of best psychological practice.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Communicate to others the core concepts of psychological theory, research and practice in order to enhance their delivery of psychological interventions.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Provide training for others to inform and support psychological models of change.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Provide training within teams to enhance delivery of clinical and research practice interventions appropriate to the health and psychological needs of patients across a range of service settings.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Engage in research activity to identify service gaps and problems so that new approaches and solutions can be implemented to solve clinical and service problems.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Communicate clinically relevant research material to a range of practitioners.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Apply and analyse a range of research approaches including both qualitative and quantitative methods in clinical practice.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Act as a wider resource within teams to inform clinical and research practice, critically appraise, interpret and implement the outcomes of research methodologies such as service evaluation and clinical audit.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Evaluate and audit clinical practice through conducting service evaluations to inform change through dissemination of findings ensuring best use of publicly funded resources.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Act as a wider psychological resource by offering support and clinical supervision to identify psychological issues in a safe, supportive and professional manner.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Provide a supportive, safe space to enable a clinical supervisory process for a broader mental health workforce supporting better psychological treatment outcomes.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Act appropriately following employment procedures when serious concerns are raised in clinical supervision about the conduct, competence, or health of a practitioner.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Enable support and clinical supervision of team members to promote the implementation of models of psychological change enhancing treatment outcomes.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Apply and review risk assessments and formulations when working with complex patients within scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "To effectively communicate decision making processes which have informed the psychological management of risk. Implement and respond appropriately to risk, using appropriate guidance and support, maintaining compliance with service policy and values.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Assess and identify appropriate practice in relation to critical incident and severe adverse events.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat patients with dignity, respecting individuals’ diversity, beliefs, culture, needs, values, privacy and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show respect and empathy for those worked with and have the courage to challenge areas of concern and work to evidence-based best practice.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reliable and consistent, show discretion, resilience and self-awareness and demonstrate professional and clinical competence.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0820-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/cnonjpfy/st0820_clinical_associate_in_psychology_l7_for-publication-27012025.pdf",
+  "updated": "2026-09-03"
+}

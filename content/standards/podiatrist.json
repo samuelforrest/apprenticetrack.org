@@ -1,0 +1,682 @@
+{
+  "reference": "ST0493",
+  "slug": "podiatrist",
+  "title": "Podiatrist",
+  "level": 6,
+  "version": "2.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Diagnose and treat foot, ankle and leg problems.",
+  "summary": "Podiatrists (also known as chiropodists) are registered healthcare professionals who specialise in the lower limb (feet, ankles, legs), and provide high quality clinical care to people of all ages. A podiatrist’s job is to provide preventative advice, care, assessment, diagnosis and treatment of a range of problems affecting the lower limb. Keeping mobile and retaining independence affects the quality of people’s lives. Podiatrists aim to reduce the impact of disability and dysfunction and support rehabilitation.\n\nThey play a pivotal part in reducing the risk of amputation, infection, pain, deformity and hospital admissions. They will undertake a range of podiatry interventions including wound care, routine skin and nail care, nail surgery, scalpel work, or care for long term conditions.\n\nThey provide musculoskeletal assessment covering force management to help maintain tissue viability together with foot and ankle pain. They instigate a treatment plan to improve or enhance movement or reduce pain. They also prescribe functional insoles for the management of foot / lower limb conditions together with gait re-education where indicated.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Podiatrist"
+  ],
+  "keywords": [
+    "podiatrist",
+    "degree",
+    "feet",
+    "diagnose",
+    "foot",
+    "ankle",
+    "leg",
+    "nursing",
+    "medicine"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Health and Care Professions Council (HCPC)",
+  "options": [],
+  "duties": [
+    {
+      "text": "Practise safely and effectively within the scope of practice and within the legal and ethical boundaries of the profession.",
+      "options": []
+    },
+    {
+      "text": "Look after own health and wellbeing, seeking appropriate support where necessary.",
+      "options": []
+    },
+    {
+      "text": "Practise as an autonomous professional, exercising professional judgement.",
+      "options": []
+    },
+    {
+      "text": "Practise in a non-discriminatory and inclusive manner recognising the impact of culture, equality and diversity.",
+      "options": []
+    },
+    {
+      "text": "Communicate effectively, maintaining confidentiality and records appropriately.",
+      "options": []
+    },
+    {
+      "text": "Work appropriately with others.",
+      "options": []
+    },
+    {
+      "text": "Reflect on, review and assure the quality of own practice.",
+      "options": []
+    },
+    {
+      "text": "Draw on appropriate knowledge and skills to inform practice and apply the key concepts of the knowledge base relevant to the profession.",
+      "options": []
+    },
+    {
+      "text": "Establish and maintain a safe practice environment.",
+      "options": []
+    },
+    {
+      "text": "Promote public health and prevent ill health.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The importance of continuing professional development throughout own career.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The importance of safeguarding, signs of abuse and relevant safeguarding processes.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "What is required of them by the Health and Care Professions Council, including but not limited to the Standards of conduct, performance and ethics.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "That relationships with service users, carers and others should be based on mutual respect and trust.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The importance of valid consent.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The importance of capacity in the context of delivering care and treatment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The scope of a professional duty of care.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The importance of own mental and physical health and wellbeing strategies in maintaining fitness to practise.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to take appropriate action if own health may affect own ability to practise safely and effectively, including seeking help and support when necessary.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The need for active participation in training, supervision and mentoring in supporting high standards of practice, and personal and professional conduct, and the importance of demonstrating this in practice.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Equality legislation and how to apply it to own practice.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The duty to make reasonable adjustments in practice.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The characteristics and consequences of barriers to inclusion, including for socially isolated groups.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "That regard to equality, diversity and inclusion needs to be embedded in the application of all HCPC standards and across all areas of practice.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "When disclosure of confidential information may be required.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The principles of information and data governance and be aware of the safe and effective use of health, social care and other relevant information.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The need to ensure confidentiality is maintained in all situations in which service users rely on additional communication support, such as interpreters or translators.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "That the concepts of confidentiality and informed consent extend to all mediums, including illustrative clinical records such as photography, video and audio recordings and digital platforms.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The characteristics and consequences of verbal and non-verbal communication and how these can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The need to support the communication needs of service users and carers, such as through the use of an appropriate interpreter.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The need to provide service users or people acting on own behalf with the information necessary in accessible formats to enable them to make informed decisions.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The need to empower service users to manage own foot health and related issues.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles and practices of other health and care professionals and systems and how they interact with their own profession.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "The need to build and sustain professional relationships as both an autonomous practitioner and collaboratively as a member of a team.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The qualities, behaviours and benefits of leadership.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "That leadership is a skill all professionals can demonstrate.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "The need to engage service users and carers in planning and evaluating diagnostics, and therapeutic interventions to meet their needs and goals.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The value of reflective practice and the need to record the outcome of such reflection to support continuous improvement.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The value of multi-disciplinary reviews, case conferences and other methods of review.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The value of gathering and using data for quality assurance and improvement programmes.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The structure and function of the human body, together with knowledge of physical and mental health, disease, disorder and dysfunction relevant to their profession.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "The role(s) of other professions in health and social care and how they may relate to the role of chiropodist/podiatrist.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "The structure and function of health, care and social care systems and services in the UK.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "The theoretical basis of, and the variety of approaches to assessment and intervention.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "In the context of chiropody and podiatry:– anatomy and human locomotion– behavioural sciences – foot health promotion, education and support– histology– immunology – pharmacology – physiology – psychology– podiatric orthopaedics and biomechanics – podiatric therapeutic sciences – local pathology.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "A range of research methodologies relevant to their role.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "The value of research to the critical evaluation of practice.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "The need to maintain the safety of themself and others, including service users, carers and colleagues.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Relevant health and safety legislation and local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "K41",
+      "text": "Appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "K42",
+      "text": "The correct principles and applications of disinfectants, methods for sterilisation and decontamination, and for dealing with waste and spillages.",
+      "options": []
+    },
+    {
+      "id": "K43",
+      "text": "The role of the profession in health promotion, health education and preventing ill health.",
+      "options": []
+    },
+    {
+      "id": "K44",
+      "text": "How social, economic and environmental factors (wider determinants of health) can influence a person’s health and well-being.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify the limits of own practice and when to seek advice or refer to another professional or service.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Recognise the need to manage own workload and resources safely and effectively, including managing the emotional burden that comes with working in a pressured environment.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Keep own skills and knowledge up to date.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Maintain high standards of personal and professional conduct.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Engage in safeguarding processes where necessary.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Promote and protect the service user’s interests at all times.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Respect and uphold the rights, dignity, values, and autonomy of service users, including own role in the assessment, diagnostic, treatment and/or therapeutic process.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Maintain high standards of care in all circumstances.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Obtain valid consent, which is voluntary and informed, has due regard to capacity, is proportionate to the circumstances and is appropriately documented.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Exercise a duty of care.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Apply legislation, policies and guidance relevant to own profession and scope of practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Recognise the power imbalance which comes with being a health care professional, and ensure it is not used for personal gain.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify own anxiety and stress and recognise the potential impact on own practice.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Develop and adopt clear strategies for physical and mental self-care and self-awareness, to maintain a high standard of professional effectiveness and a safe working environment.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Recognise that they are personally responsible for, and must be able to, justify their decisions and actions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use own skills, knowledge and experience, and the information available, to make informed decisions and / or take action where necessary.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Make reasoned decisions to initiate, continue, modify or cease treatment or the use of techniques or procedures, and record the decisions and reasoning appropriately.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Make and receive appropriate referrals, where necessary.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Exercise personal initiative.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Demonstrate a logical and systematic approach to problem solving.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Use research, reasoning and problem-solving skills when determining appropriate actions.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Respond appropriately to the needs of all different groups and individuals in practice, recognising this can be affected by difference of any kind including, but not limited to, protected characteristics, intersectional experiences and cultural differences.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Recognise the potential impact of own values, beliefs and personal biases (which may be unconscious) on practice and take personal action to ensure all service users and carers are treated appropriately with respect and dignity.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Make and support reasonable adjustments in owns and others’ practice.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Actively challenge barriers to inclusion, supporting the implementation of change wherever possible.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Adhere to the professional duty of confidentiality.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Recognise and respond in a timely manner to situations where it is necessary to share information to safeguard service users, carers and/or the wider public and recognise situations where it is necessary to share information to safeguard service users, carers and/or the wider public.",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Use effective and appropriate verbal and non-verbal skills to communicate with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Communicate in English to the required standard for the profession.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Work with service users and / or own carers to facilitate the service user’s preferred role in decision-making, and provide service users and carers with the information they may need where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Modify own means of communication to address the individual communication needs and preferences of service users and carers, and remove any barriers to communication where possible.",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Use information, communication and digital technologies appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Recognise the need to provide advice to the service user on self-treatment where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S34",
+      "text": "Keep full, clear and accurate records in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S35",
+      "text": "Manage records and all other information in accordance with applicable legislation, protocols and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S36",
+      "text": "Use digital record keeping tools, where required.",
+      "options": []
+    },
+    {
+      "id": "S37",
+      "text": "Work in partnership with service users, carers, colleagues and others.",
+      "options": []
+    },
+    {
+      "id": "S38",
+      "text": "Contribute effectively to work undertaken as part of a multi-disciplinary team.",
+      "options": []
+    },
+    {
+      "id": "S39",
+      "text": "Identify anxiety and stress in service users, carers and colleagues, adapting own practice and providing support where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S40",
+      "text": "Identify own leadership qualities, behaviours and approaches, taking into account the importance of equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S41",
+      "text": "Demonstrate leadership behaviours appropriate to own practice.",
+      "options": []
+    },
+    {
+      "id": "S42",
+      "text": "Act as a role model for others.",
+      "options": []
+    },
+    {
+      "id": "S43",
+      "text": "Promote and engage in the learning of others.",
+      "options": []
+    },
+    {
+      "id": "S44",
+      "text": "Engage in evidence-based practice.",
+      "options": []
+    },
+    {
+      "id": "S45",
+      "text": "Gather and use feedback and information, including qualitative and quantitative data, to evaluate the responses of service users to own care.",
+      "options": []
+    },
+    {
+      "id": "S46",
+      "text": "Monitor and systematically evaluate the quality of practice, and maintain an effective quality management and quality assurance process working towards continual improvement.",
+      "options": []
+    },
+    {
+      "id": "S47",
+      "text": "Participate in quality management, including quality control, quality assurance, clinical governance and the use of appropriate outcome measures.",
+      "options": []
+    },
+    {
+      "id": "S48",
+      "text": "Evaluate care plans or intervention plans using recognised and appropriate outcome measures, in conjunction with the service user where possible, and revise the plans as necessary.",
+      "options": []
+    },
+    {
+      "id": "S49",
+      "text": "Demonstrate awareness of the principles and applications of scientific enquiry, including the evaluation of treatment efficacy and the research process.",
+      "options": []
+    },
+    {
+      "id": "S50",
+      "text": "Use a variety of approaches to assessment and intervention in practice.",
+      "options": []
+    },
+    {
+      "id": "S51",
+      "text": "Change own practice as needed to take account of new developments, technologies and changing contexts.",
+      "options": []
+    },
+    {
+      "id": "S52",
+      "text": "Gather appropriate information.",
+      "options": []
+    },
+    {
+      "id": "S53",
+      "text": "Analyse and critically evaluate the information collected.",
+      "options": []
+    },
+    {
+      "id": "S54",
+      "text": "Select and use appropriate assessment techniques and equipment.",
+      "options": []
+    },
+    {
+      "id": "S55",
+      "text": "Undertake and record a thorough, sensitive, and detailed assessment.",
+      "options": []
+    },
+    {
+      "id": "S56",
+      "text": "Undertake or arrange investigations as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S57",
+      "text": "Conduct appropriate assessment or monitoring procedures, treatment, therapy or other actions safely and effectively.",
+      "options": []
+    },
+    {
+      "id": "S58",
+      "text": "Critically evaluate research and other evidence to inform own practice.",
+      "options": []
+    },
+    {
+      "id": "S59",
+      "text": "Engage service users in research as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S60",
+      "text": "Formulate specific and appropriate management plans including the setting of timescales.",
+      "options": []
+    },
+    {
+      "id": "S61",
+      "text": "Conduct neurological, vascular, biomechanical, dermatological and podiatric assessments in the context of chiropody and podiatry.",
+      "options": []
+    },
+    {
+      "id": "S62",
+      "text": "Use a systematic approach to formulate and test a preferred diagnosis.",
+      "options": []
+    },
+    {
+      "id": "S63",
+      "text": "Use basic life support skills and to deal safely with clinical emergencies.",
+      "options": []
+    },
+    {
+      "id": "S64",
+      "text": "Interpret the signs and symptoms of systemic disorders as they manifest in the lower limb and foot with particular reference to cardiovascular disorders, dermatological disorders, developmental disorders, diabetes mellitus, infections, malignancy, neurological disorders, renal disorders, rheumatoid arthritis and other arthropathies.",
+      "options": []
+    },
+    {
+      "id": "S65",
+      "text": "Carry out the following techniques safely and effectively: – administer relevant prescription only medicines, interpret any relevant pharmacological history and recognise potential consequences for service user treatment – apply local anaesthesia techniques – carry out suitable or relevant debridement of intact and ulcerated skin – carry out surgical procedures for skin and nail conditions – make and use chair-side foot orthoses – manage dermatological and nail disorders – prescribe foot orthoses – use appropriate physical and chemical therapies.",
+      "options": []
+    },
+    {
+      "id": "S66",
+      "text": "Demonstrate awareness of relevant health and safety legislation and comply with all local operational procedures and policies.",
+      "options": []
+    },
+    {
+      "id": "S67",
+      "text": "Work safely, including being able to select appropriate hazard control and risk management, reduction or elimination techniques in a safe manner and in accordance with health and safety legislation.",
+      "options": []
+    },
+    {
+      "id": "S68",
+      "text": "Select appropriate personal protective equipment and use it correctly.",
+      "options": []
+    },
+    {
+      "id": "S69",
+      "text": "Establish safe environments for practice, which appropriately manages risk.",
+      "options": []
+    },
+    {
+      "id": "S70",
+      "text": "Apply appropriate moving and handling techniques.",
+      "options": []
+    },
+    {
+      "id": "S71",
+      "text": "Position or immobilise service users correctly for safe and effective interventions.",
+      "options": []
+    },
+    {
+      "id": "S72",
+      "text": "Empower and enable individuals (including service users and colleagues) to play a part in managing own health.",
+      "options": []
+    },
+    {
+      "id": "S73",
+      "text": "Engage in occupational health, including being aware of immunisation requirements.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Treat people with dignity, respecting individual's diversity, beliefs, culture, needs, values, privacy and preferences.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show respect and empathy for those you work with, have the courage to challenge areas of concern and work to evidence based best practice.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be adaptable, reflective, reliable and consistent, show discretion, resilience, self-awareness and demonstrate leadership.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0493-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0493-v2-0?view=epa",
+  "updated": "2026-03-25"
+}

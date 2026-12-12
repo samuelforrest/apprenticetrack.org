@@ -1,0 +1,441 @@
+{
+  "reference": "ST0523",
+  "slug": "first-officer-pilot",
+  "title": "First officer pilot",
+  "level": 6,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Transport and logistics",
+  "overview": "Support aircraft captains and commanders during flights.",
+  "summary": "The first officer, also known as co-pilot, works in a variety of aircraft e.g. commercial, military, passenger or freight. The role of the first officer is to support the aircraft Commander and to assist them in the safe and efficient conduct of the flight. In the event of the incapacitation of the Commander, the First Officer will assume the authority and responsibility for the aircraft and its crew, passengers and load. During normal operations, the Commander and the First Officer will alternate in performing the roles of ‘pilot handling’ and ‘pilot monitoring’. In these situations, the ‘pilot monitoring’ will conduct radio communications and monitor the duties of the ‘pilot handling’. At all times they are to ensure the safety and security of the passengers and crew. Apprentices will need to achieve either a frozen Air Transport Pilot Licence (Aeroplane) or a Multi-Crew Pilot Licence followed by Aircraft Type Conversion Training and supervised Line Training prior to taking an end-point assessment\n\nFirst officers are responsible to their employers for ensuring the safety and efficiency of every flight by\n\nBeing fully aware of the planned route, contents of briefing sheets, the forecast meteorological conditions and runway states at the destination and alternate aerodromes\n\nSupporting the Commander in the maintenance of high standards of crew discipline and conduct\n\nMonitoring all aspects of the flight, checking that correct procedures and techniques are used, cross-checking all flight instrument indications, especially attitude, altitude / height, speed and heading and volunteering advice, information and assistance to the Commander, to contribute favourably to the safe and efficient conduct of the flight\n\nComplying with UK ANO (Air Navigation Order) and the UK AIP (Aeronautical Information Publication)\n\nComplying with UK Ops regulations\n\nComplying with ICAO (International Civil Aviation Organisation) standards and recommended practices\n\nConfirming the aircraft is following its planned navigation route and maintaining a safe terrain clearance\n\nComplying with all flight time limitations, company occurrence reporting and rest requirements applicable to their activities\n\nReporting to the Commander any incident or defect that could endanger the safe operation of the aircraft\n\nDuring any emergency or abnormal situation, carrying out the drills and procedures as laid down in the appropriate Company Manual",
+  "durationMonths": 24,
+  "maxFunding": 27000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Pilot",
+    "First officer pilot"
+  ],
+  "keywords": [
+    "flight",
+    "plane",
+    "aircraft",
+    "transportation",
+    "operations",
+    "maintenance",
+    "pilot"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Be fully aware of the planned route, contents of briefing sheets, the forecast meteorological conditions and runway states at the destination and alternate aerodromes",
+      "options": []
+    },
+    {
+      "text": "Support the Commander in the maintenance of high standards of crew discipline and conduct",
+      "options": []
+    },
+    {
+      "text": "Monitor all aspects of the flight, checking that correct procedures and techniques are used, cross-checking all flight instrument indications, especially attitude, altitude / height, speed and heading and volunteering advice, information and assistance to the Commander, to contribute favourably to the safe and efficient conduct of the flight",
+      "options": []
+    },
+    {
+      "text": "Comply with UK ANO (Air Navigation Order) and the UK AIP (Aeronautical Information Publication)",
+      "options": []
+    },
+    {
+      "text": "Comply with EASA (European Aviation Safety Agency) Ops regulations",
+      "options": []
+    },
+    {
+      "text": "Comply with ICAO (International Civil Aviation Organisation) standards and recommended practices",
+      "options": []
+    },
+    {
+      "text": "Confirming the aircraft is following its planned navigation route and maintaining a safe terrain clearance",
+      "options": []
+    },
+    {
+      "text": "Complying with all flight time limitations, company occurrence reporting and rest requirements applicable to their activities",
+      "options": []
+    },
+    {
+      "text": "Reporting to the Commander any incident or defect that could endanger the safe operation of the aircraft",
+      "options": []
+    },
+    {
+      "text": "During any emergency or abnormal situation, carrying out the drills and procedures as laid down in the appropriate Company Manual",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The UK CAA license and instrument rating requirements for the aircraft and role",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The standards required for personal presentation and fitness for duty within their organisation (including uniform standard)",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How to implement pre-flight planning and respond to en-route and terminal conditions",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to prepare a new flight plan or retrieve an existing flight plan",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Know and understand the checks necessary to establish pre-flight airworthiness and air-readiness",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "How to liaise effectively with Air Traffic Control (ATC) and airport ground staff",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The procedure for checking flight instruments and operating automatic flight control systems",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The procedure for checking and operating aircraft propulsion units, systems and controls",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The procedure for checking and operating navigation equipment, radio aids, surveillance equipment and radar appropriate to the flight",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "How to carry out start procedures and comply with Standard Operating Procedures (SOPs) during site manoeuvring",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The organisations service routines for the specific flight/route/sector",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The airline SOPs and how to maintain control, smoothly and safely during all stages of flight",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Automated systems affecting flight control and navigation",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "How weather conditions and their effect, impact on the implementation of the flight plan, including wind, clouds, precipitation, visibility, ice accretion, air masses and fronts",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to evaluate, respond to and manage abnormal situations",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The organisations procedures for releasing the aircraft",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The organisations procedures to be carried out after the last flight of the day",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The procedures for recording and reporting malfunctions and faults",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Aviation procedures and practices required for the completion of aircraft and safety documentation",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The refuelling procedures for the aircraft type",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Know the limitations and performance of the aircraft as laid down in the relevant Flight Manual and/or Operations Manual",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The importance of legislation, procedures and regulations relating to an aviation environment in order to apply and deliver organisational compliance requirements within own area of responsibility",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The UK ANO (Air Navigation Order) and the UK AIP (Aeronautical Information Publication)",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The UK Ops regulations",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Know and understand the ICAO (International Civil Aviation Organisation) standards and recommended practices",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Know and understand the importance of Regulatory line checks and License Proficiency Checks",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "How to maintain the security of aircraft, crew and payload",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Requirements for maintaining aviation security in own area of authority and action to take in the event of a breach of security",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The health and safety legislation in aviation both in relation to own role and organisation, including how to monitor on-board aircrew",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "The requirements and importance of personal fitness and actions which must be taken if unfit for duty",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "The organisation’s safety management systems and safety culture",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "The purpose of the organisation including its vision, objectives and brand / organisational standards, how they compare to its competitors and how own role, and the team, help to achieve them",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "How to achieve customer satisfaction within their organisation and sphere of influence",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Ensure personal preparation and presentation standards are upheld in accordance with professional and organisational regulations and standards",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Prepare and check/validate a flight plan",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Establish the airworthiness and air readiness of the aircraft",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Check and operate flight instruments and systems",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Check and operate radar and radio aids",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Check and operate aircraft propulsion systems",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Check and operate navigation and communication equipment",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Accurately report defective equipment",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Collect information to aid decision making",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Communicate clearly and professionally with ATC and airport ground staff",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Handle the aircraft on the ground in accordance with relevant SOPs",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Secure and seal the aircraft in accordance with company regulations and procedures",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Close down aircraft engines, systems and equipment in accordance with regulations and procedures",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Communicate effectively with colleagues, cabin crew, ground operational teams and customers at appropriate times to ensure service efficiency, safety and security",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Implement agreed flight plan, making appropriate judgements to respond to en-route and terminal conditions",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Maintain control, stability and safety during all stages of the flight, following airline SOPs",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Manage and monitor automated systems",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Monitor weather conditions during the flight and control the aircraft in response",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Respond appropriately to all abnormal situations e.g. engine failure, disruptive passenger, forced landing, fire, decompression at altitude",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Handle and control the aircraft in a smooth and safe manner when responding to abnormal situations",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Release the aircraft in accordance with SOPs",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Accurately record malfunctions, faults and maintenance requirements",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Complete pre and post flight documentation",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Supervise the refuelling of the aircraft",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Consult with the Commander and inform crew members clearly what action is required in response to emergency situations",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Ensure self and team monitor and apply the compliance, legislation, procedures and regulations commensurate to\nyour role",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Identify risks and non-compliance, ensuring corrective actions are taken or situations are escalated in accordance with organisation’s procedures",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Monitor aviation security in own area of responsibility",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Identify and address / report actual or potential hazards pre-flight, in-flight or post-flight as required",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Record and report safety and security incidents, including self-reporting when required",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Drive the team to maintain brand / organisational standards at all times, and identify and address any potential risks according to organisational procedures",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be vigilant, alert and proactive in promoting a safe, reliable, secure and compliant working culture within the first officer role",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Promote a customer focused culture within the aircraft and when representing the aircraft operator",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Lead by example and command the\noperation of the aircraft and the team by communicating in a calm, decisive manner",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be visible and approachable, treating customers, colleagues and other stakeholders with courtesy and respect at all times",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Work confidently using initiative and resilience to proble m solve and escalate when required as per your aircraft operator’s procedures",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Display loyalty, integrity and accountability to the aircraft operator",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Be commercially aware to deliver an agile, efficient and professional aviation service",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Appreciate situational awareness in complex, three dimensional and fast moving aviation situations",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0523-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1endku1b/st0523_first_officer_pilot_l6_epa_v11_adjustment_for-publication25062024.pdf",
+  "updated": "2026-12-01"
+}

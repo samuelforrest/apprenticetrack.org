@@ -1,0 +1,391 @@
+{
+  "reference": "ST0714",
+  "slug": "environmental-health-practitioner",
+  "title": "Environmental health practitioner",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Health and science",
+  "overview": "Promoting a safe and healthy environment for the public and businesses, through education and enforcement.",
+  "summary": "This occupation is found in the public sector, typically in local authorities, but also in third-party and private businesses. The majority will be employed in local government and in private industry although they may also carry out their duties in a wider range of settings including: central government, consultancies, the NHS, armed services, public health protection, not for profit businesses and charities. They will work in a range of departments in which they will apply their professional knowledge and skills on a range of areas, such as environmental protection, food safety, health and safety at work, housing standards and public health. This occupation could be based locally, regionally, nationally or internationally.\n\nThe broad purpose of the occupation is to act as advisers, educators, consultants and enforcement officers, enabling people to live and work in safe, healthy environments. By undertaking a risk-based approach, Environmental Health Practitioners (EHPs) will promote a safe and healthy environment for the public and businesses, through education and enforcement. For example, inspecting food premises and workplaces for food safety and health and safety compliance, monitoring air quality, undertaking emergency interventions, investigating food fraud, safety and noise control at large events, dealing with rogue landlords, investigating food poisoning outbreaks, licensing tattoo parlours and investigating accidents at work. They work in a range of environments and will spend much of their time out in the community with businesses and the public. They may have to work evenings and weekends to meet the job needs. EHPs may specialise in one of the following areas, or deal with them all:\n\nEnvironmental protection including noise, nuisance, air, water and land pollution\n\nFood safety: auditing, inspection and education\n\nHealth and safety at work: auditing, inspection and education\n\nPrivate sector housing including standards: houses in multiple occupation (HMOs), licensing, inspecting\n\nPublic health including infectious disease control, smoke free legislation\n\nPort health: sampling, inspecting and controlling imported foods\n\nTraining eg. delivering food safety/health and safety courses/mentoring\n\nIn their daily work, an employee in this occupation interacts with a variety of stakeholders including:\n\nthe public\n\nclients\n\nlocal and/or national businesses\n\nelected members\n\nproperty owners\n\nlocal and national government agencies and departments\n\npartners, such as the police and fire service.\n\nTypically working remotely or from an office base, EHPs will spend much of their time out in the community with businesses and the public. They work in a range of settings from residential situations to highly dangerous conditions, mainly in commercial and industrial settings. EHPs will work in situations where there is potential for conflict. They will provide expert, professional and technical advice to other council departments, external organisations, members of the public and businesses. They will attend council committees, courts of law, tribunals, public meetings etc. related to the prime objectives of the role.\n\nAn employee in this occupation will be responsible for working independently with a high level of autonomy and as part of a wider team. EHPs will plan, organise and prioritise their own case load, typically reporting to a line manager. They will work largely unsupervised and will be expected to exercise initiative and professional judgement, often being required to make quick decisions. They will work to ensure that outcomes and objectives are achieved within desired timescales. They may be responsible for the following resources: safety equipment, sampling equipment, measuring equipment, photographic and video equipment and electronic equipment. This includes the management of any chains of evidence collected. They will also be responsible for sensitive and personal information. EHPs may be expected to supervise technical staff and students. EHPs should demonstrate a commitment to their own continuing professional development.",
+  "durationMonths": 48,
+  "maxFunding": 22000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Environmental health officer",
+    "Environmental health practitioner",
+    "Environmental health professional",
+    "Safety auditor",
+    "Food inspector",
+    "Housing officer",
+    "Public protection officer"
+  ],
+  "keywords": [
+    "safe",
+    "healthy",
+    "environment",
+    "education",
+    "health",
+    "social care"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "The Chartered Institute of Environmental Health",
+      "level": "Membership"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Provide informed professional technical / specialist advice and guidance to a range of stakeholders on environmental health matters including health and safety, food safety, private sector housing, environmental protection and public health",
+      "options": []
+    },
+    {
+      "text": "Communicate with a range of stakeholders using a range of methods and tools",
+      "options": []
+    },
+    {
+      "text": "Collaborate with partner agencies to ensure effective environmental health interventions",
+      "options": []
+    },
+    {
+      "text": "Inspect and audit premises, vehicles, processes etc and carry out other forms of intervention",
+      "options": []
+    },
+    {
+      "text": "Identify hazards, assess risks to human health and communicate solutions on a range of environmental health matters",
+      "options": []
+    },
+    {
+      "text": "Lead investigations across the range of environmental health matters and take appropriate follow up action in line with statutory requirements",
+      "options": []
+    },
+    {
+      "text": "Obtain and analyse scientific data and interpret results in accordance with relevant standards to determine corrective action",
+      "options": []
+    },
+    {
+      "text": "Identify instances of non-compliance with environmental health legislation and determine the most appropriate action which may include enforcement",
+      "options": []
+    },
+    {
+      "text": "Identify and investigate complaints relating to environmental health",
+      "options": []
+    },
+    {
+      "text": "Apply a range of analytical and problem-solving techniques to resolve environmental health issues",
+      "options": []
+    },
+    {
+      "text": "Assess, interpret, issue and monitor relevant licence and registration requirements including environmental permits",
+      "options": []
+    },
+    {
+      "text": "Act as a consultee in relation to planning and licensing applications",
+      "options": []
+    },
+    {
+      "text": "Act as an advocate for promoting and improving the health, safety and wellbeing of the public",
+      "options": []
+    },
+    {
+      "text": "Maintain accurate records and produce reports, including the preparation of evidence for court, where appropriate",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The complex political and corporate environment in which the organisation operates and own role in this",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The legislative framework and technical application of relevant Acts, regulations, guidance and codes of practice eg. the Environment Act, Environmental Protection Act, the Health and Safety at Work Act, Public Health Acts, Building Act, Food Hygiene Regulations, Housing Acts, Police and Criminal Evidence Act, data protection legislation, anti-social behaviour legislation etc",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The role of the environmental health service in leading on and contributing to the wider public health agenda and the health, safety and wellbeing of local communities",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The procedures and practices involved with carrying out evidence and risk-based inspections, audits and investigations",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "The full range of statutory and non-statutory interventions to control, mitigate and reduce risk",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The procedures and practices involved in taking a range of enforcement actions",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The procedures and practices involved with granting permits, licences and authorisations",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "How to liaise and communicate appropriately with a variety of sources including clients, partner agencies, the public and the media",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The relevance and interpretation of complex/scientific reports, technical guidance, analytical data, research and other forms of evidence",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The concepts of hazard analysis and risk assessment and their practical application in environmental health",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Concepts relating to the natural world, its key biological and ecological systems and how this may affect and be affected by humans; sustainability of resources and their impact on climate and health",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The human world and communities; human made structures, industry and services",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How social, cultural, emotional and psychological factors influence environmental health and the health of the public",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Concepts of health and disease and how these are measured and assessed",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Environmental stressors and how they impact on different environments and communities",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The impact of lifestyle choices on the health of individuals and communities",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The principles of environmental microbiology",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Theories of epidemiology of a range of communicable and non-communicable diseases and their practical application in environmental health",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Anatomy and physiology and how human function can be affected by biological, toxicological and mechanical effects",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The concepts and principles of leadership and application to own practice",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "A range of quantitative and qualitative data gathering methods and how to appraise and select the optimum method",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "The limits of own scope of practice and when to seek advice from others",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Principles of safeguarding and how to apply them to self and others",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles of collecting evidence for monitoring, investigations and enforcement purposes including seizure and detention powers, formal sampling procedures and exhibit referencing",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Techniques to investigate and resolve complaints",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Provide specialist, professional and technical environmental health advice and guidance to a range of stakeholders such as residents, businesses, property owners, government agencies and partners",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Plan, undertake and lead inspections, audits and other forms of investigations across the breadth of environmental health matters",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Evaluate applications and grant relevant licences and permits eg. environmental permits, HMOs, caravan sites, skin piercing, tattooists etc",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Negotiate with and influence a range of stakeholders in relation to a range of environmental health matters",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Identify, evaluate and communicate environmental health risks and risk management solutions to a range of stakeholders",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Ensure all activities are undertaken in accordance with relevant legislation, guidance and codes of practice",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Infer and apply a range of legislation related to environmental health, eg. the Environment Act, Environmental Protection Act, the Health and Safety at Work Act, Food Safety Act, Housing Act, Public Health Act, Police and Criminal Evidence Act, data protection legislation, anti-social behaviour legislation etc",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Employ a range of research, analytical and problem-solving techniques to resolve environmental health issues through creative and critical thinking, devising practical solutions and applying problem solving strategies",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Critically evaluate and analyse evidence and information",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Formulate judgements and decisions based on the evidence available and applied knowledge eg. on acceptable levels of pollution emissions, water data, acceptable levels of noise etc",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Manage objective measurement and analysis of scientific information to determine the appropriate course of action eg. noise measurement, air emissions etc",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Appraise, implement and communicate relevant interventions eg. enforcement actions",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Produce accurate records and reports and where appropriate, recommend interventions, including the collection and handling of evidence with a view towards legal proceedings",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Assess and deal effectively with difficult and confrontational situations",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Participate in health promotional activities in high priority environmental health areas eg. shisha, smoking, obesity, food safety etc",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Implement effective decision making, exercising discretion, initiative and independence within the scope of own role",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Communicate and influence effectively with a diverse range of stakeholders including spoken and written communication skills, presentation skills, giving advice and guidance / mediating / negotiating and persuading, handling private and sensitive information (eg. data protection)",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Use a range of standard IT packages to undertake for example, word processing activities, produce reports and input / analyse data",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Work as part of a multi-disciplinary and/or multi-organisational team and collaborate to achieve successful outcomes",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Lead activities relating to environmental health matters",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Carry out sampling and collect evidence for monitoring, investigations and/or enforcement purposes in accordance with legislation and current guidance",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Examine and assess compliance with conditions",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Plan, organise and prioritise workload to meet deadlines",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be positive, creative and innovative within complex environments in professional practice",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Be adaptive to a changing operational and political environment",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be collaborative with a diverse range of stakeholders",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be self-motivated and committed to leading own professional development",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be assertive in appropriate situations to communicate and influence effectively",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Show discretion in professional practice",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Be resilient and self-aware",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Operate with dignity and respect, maintaining impartiality/fairness/equality",
+      "options": []
+    },
+    {
+      "id": "B9",
+      "text": "Champion own organisation’s values and goals",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0714-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3397/st0714_environmental-health-practitioner_l6_ap-for-publication_minor-amend_.pdf",
+  "updated": "2026-09-03"
+}

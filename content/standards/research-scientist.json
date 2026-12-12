@@ -1,0 +1,221 @@
+{
+  "reference": "ST0759",
+  "slug": "research-scientist",
+  "title": "Research scientist",
+  "level": 7,
+  "version": "1.1",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Planning, leading and conducting scientific experiments and analysing results.",
+  "summary": "This occupation is found in a wide range of industries including Pharmaceutical, Clinical Trials, Personal Care, Analytical, Manufacturing, Water/Environmental, Energy, Agricultural, Food Science, FMCG, Petro-Chemical, Nuclear, Aerospace, Oil, Gas, Materials, Renewable, Bio medical, NHS, Diagnostics and MOD/Defense. The broad purpose of the occupation is someone who is primarily involved in planning, leading and conducting experiments and analysing results, either with a definite end use, for example to develop new products, processes or commercial applications, or to broaden scientific understanding in general. They provide scientific and technical leadership, giving a clear sense of purpose and driving strategic intent. They can expect to lead on business critical projects - managing the design and implementation of such projects both internally and externally, disseminating findings to internal and external stake-holders and making strategic recommendations based upon the findings of the project. They take into account new scientific methods and breakthroughs, identifying longer-term opportunities and risks. They will be able to effectively collaborate with both industry and academia, working in multidisciplinary teams, to apply results of research and develop new techniques, products or practices. They are responsible for developing ethical, innovative research practices and programmes with the ability to deliver results. They are a role model, with responsibility for those in senior positions and significant organisational budgets. In their daily work, an employee in this occupation interacts with a wide range of individuals and teams. This is due to the varied work and leadership roles that the individual undertakes through their work. This means that these varied interactions require them to communicate across businesses and industries and lead on ensuring scientific information is communicated in efficient ways, examples of these varied interactions are;\n\nInternal - Direct Reports/teams, Project Teams, Line Managers, Senior Managers, Company Boards, Global Heads of Departments, Teams in other International Regions, Manufacturing Sites, Legal Teams, Sales and Marketing teams, Data Management, Securities Teams, Quality Control and Design Teams\n\nExternals - Compliance, Legislation (court/legal) , Regulatory Bodies, Professional Bodies, Universities and Educational Bodies, Customers, External Partners, NGOs, Contract Research Organisations, Sector forums, Patient groups, Media, Technical Specialists, Suppliers andSector skills councils,\n\nThe working environment may also be varied and change from day to day due to the diverse nature of the projects and work that the individual may be working on, but can include;\n\nLab Based, Manufacturing Plants, Field based - External sites(out side), office based, home based, Customer sites, Conferences and education facilities. An employee in this occupation will be responsible for autonomously managing their own work programs and time while maintaining their own CPD and continuing to develop and update the knowledge and skills of others (coach develop/lead). They are responsible for direct line management of research teams or leading peer groups and collections of scientists in programs/experimentation's to achieve required goals. They report to senior level management/heads of functions while also being accountable for reporting to board members within the company, clients and research councils. They will be responsible for budgetary control of their projects and advising on wider company impacts of research around production costs and profitability of research results.\n\nThey will be responsible for managing different streams of work and leading on/designing and carrying out trails of process and procedures and Translation of science to action. Alongside also designing , developing, implementing and evaluating these business changes.\n\nThe volumes and breath of this may vary due to the size of the organisation. With smaller companies also requiring their research scientists to be responsible for acquiring business through communication with customers and leading in this area.",
+  "durationMonths": 30,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [],
+  "keywords": [
+    "research",
+    "science",
+    "experiments",
+    "researching",
+    "analysis",
+    "Research Scientist"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Registered Scientist",
+      "level": "Science Council for Registered Scientist (RSci) Upon successful completion of the apprenticeship and upon receipt of the apprenticeship certificate, individuals are eligible to apply for RSci through a shortened application route. Individuals also need to be a member of a professional body that is licensed by the Science Council to be awarded this status. Further information is on the Science Council’s website."
+    },
+    {
+      "body": "Chartered Biologist",
+      "level": "Royal Society of Biology"
+    },
+    {
+      "body": "Chartered Chemist",
+      "level": "Royal Society of Chemistry"
+    },
+    {
+      "body": "Chartered Physicist",
+      "level": "Institute of Physics"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Lead, ensure and be responsible for science based projects. Manage/support, plan, design the running of appropriate activities and make decisions for improvements and next steps",
+      "options": []
+    },
+    {
+      "text": "Lead experiments and ensuring that the appropriate processes are carried out",
+      "options": []
+    },
+    {
+      "text": "Combine and compare data from diverse and complex sources (e.g. Literature, experimental data, external/internal contributors) to draw conclusions within a wider context",
+      "options": []
+    },
+    {
+      "text": "Develop new and existing products, services and methods for organisational needs (e.g. development of a new active ingredient or measurement methodology using new equipment)",
+      "options": []
+    },
+    {
+      "text": "Lead on the development of, and drive strategic plans within a scientific context and input to/suggest wider organisational strategy linked to their role",
+      "options": []
+    },
+    {
+      "text": "Effectively lead and manage communications (e.g. complex scientific information and organisational goals) with key stakeholders and other interested parties at all levels including specialist and non-specialist audiences, both internal and external to the organisation.",
+      "options": []
+    },
+    {
+      "text": "Advise on the development, critique and implement policies and protocols relating to health, safety, security and ethics.",
+      "options": []
+    },
+    {
+      "text": "Achieve goals in accordance with budget and finance targets and take account for financial implications within a wider commercial and organisational context",
+      "options": []
+    },
+    {
+      "text": "Make decisions based on an understanding of the organisational and the wider business market (e.g. legal, technical, environmental, political and economic)",
+      "options": []
+    },
+    {
+      "text": "Carry out all data handling, processing and analysis, ensuring integrity with consideration of commercial practices and guidance including documentation, reproducibility regulated process and IP",
+      "options": []
+    },
+    {
+      "text": "Provide leadership and specialist support and organise others in the work place to ensure projects meets the requirements of the organisational goals",
+      "options": []
+    },
+    {
+      "text": "Develop others through demonstration of best practice within the organisation by effective coaching, mentoring, teaching and training",
+      "options": []
+    },
+    {
+      "text": "Identify and implement change management initiatives to meet the demands of technical and organisational requirements",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Subject specific knowledge: A deep and systemic understanding of a named / recognised scientific subject as found in an industrial setting, such as biology, chemistry or physics, found in the nuclear, food manufacture, pharmacology or energy production sectors, at a level that allows strategic and scientific decision making, while taking account of inter relationships with other relevant business areas / disciplines.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Management, leadership and effective communication. Organisation objectives and where their role contributes to the success achievement of these objectives. How to communicate effectively with a wide range of senior leaders across different departments, up and down the supply chain, within their own team. Advanced mixed media communication, such as presentations, report writing (technical and non-technical) negotiation and influencing. Leadership within a team of multi discipline specialists at different levels across the organisation, ensuring a shared vision and commitment to success. Effective project management as used in their employer’s environment with regard to quality, cost and time. The employers organisational structure and where their own role fits.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Ethics, regulation and registration: All current relevant national and international regulations needed to carry out the role. This will include scientific regulation, health and safety and laboratory safe practice, anti-bribery and anti-corruption. Ethical scientific practice and the employers processes and procedures surrounding professional conduct. How to identify, record, mitigate and manage risk. The impact of failure and how to manage risk on the business. The benefits of equality of diversity in the workplace.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Research methodologies: Methodologies appropriate to the sector and how to formulate and apply a hypothesis. Appropriate application of scientific process. The unpredictability of research projects and the need to adapt and adjust daily planning needs to accommodate new developments.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Data analysis and evaluation: Statistical analysis techniques, numerical modelling techniques and how they are applied in context. How to interpret and categorise data to make informed and objective decisions against the goals and targets of the project. How to evaluate and interpret the data and associated analysis against company objectives.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Data management: How to safely store and handle data in line with national and international data protection and cyber security regulations that apply to the role. How to manage and store data in line with employer processes and security approach. How to create an appropriate data management plan.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Entrepreneurial and enterprise: How to consider a multi solution approach to the objective in the key stages of a project. Market analysis awareness (SWOT / PESTLE / feasibility studies) and how to assess the impact of the project on the business. Intellectual property rights as they apply to the role and specific projects. Value for money and the ability to use market analysis to make go / no go decisions.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Development of self and others: The importance of continuing professional development and how to maintain their own specialist knowledge in an ever evolving environment. How to effectively coach and mentor colleagues, peers or team members to address identified skills gaps, using appropriate methods. How to upskill non-technical colleagues to enable them to complete their own role as needed.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Application of Scientific Knowledge: Apply a range of advanced, new and emerging practical and experimental skills appropriate to the role (e.g. chemical synthesis, bio analysis, computational modeling).",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Data Collection and Reporting: Capture and evaluate data critically drawing a logical conclusion, e.g. Case Report Forms, Data Management Plans, Data Review Plans, edit checks and User Acceptance Testing Plans.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Commercial and Business Issues: Identify issues, including intellectual property and the commercial demands of the business environment. Understand the scientific objectives of work undertaken and its relevance to the organisation.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Communication Skills: Write extended reports and critique others' work across a range of documentation, e.g. protocols, consent forms and scientific reports. Deliver oral presentations and answer questions about their work and/or the work of their team. Utilise interpersonal skills, communication and assertiveness to persuade, motivate and influence. Discuss work constructively and objectively with colleagues customers and others; respond respectfully to and acknowledge the value of alternate views and hypothesis.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Project Management and Leadership: Generate effective project plans to include management of scope, schedules, budget and risk. Organise resources, budgets, tasks and people. Co-ordinate team activities to meet project requirements and quality processes. Adapt scientific strategy/delivery to be consistent with requirements. e.g. client, regulatory, ethical, geographic.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Critical Thinking: Conceptualise, evaluate and analyse information to solve problems.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Research and dissemination: Frame research questions and methodology drawing from current sources e.g., literature and databases. They can produce intellectual insight and innovations in their own discipline to be shared with colleagues, peers and wider stakeholders internal and external to the business.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Developing others: Apply a range of coaching and mentoring techniques with colleague’s peers and team members, selecting the correct method to suit the situation and the person being coached / mentored.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Team Working: Collaboration, influence, and respect for others.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Flexibility and Adaptability: Responsiveness to change, adjusting to different conditions, technologies, situations and environments.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Integrity and Reliability: Respect for the confidentiality of individuals and company information. An intrinsic ethical stance to all aspects of day to day activities. Reputation of trust internally and externally.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Management of Expectations of senior management, study sponsors, vendors, investigational sites and key opinion leaders.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Accountability: For self and others to ensure that actions are in the best interest of affected parties.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Planning, Prioritisation and Organisation: Effective time management.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Continuing Professional Development (CPD): Accountability of own and others development needs, undertaking CPD. Curiosity of science and proactively develops knowledge to ensure that scientific and business decisions are based on strong science.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/nnknlta4/st0759_research-scientist_v11_l7_epa_-publication_21102025.pdf",
+  "updated": "2025-10-22"
+}

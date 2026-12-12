@@ -1,0 +1,2534 @@
+{
+  "reference": "ST1418",
+  "slug": "specialist-community-public-health-nurse-nmc-2022",
+  "title": "Specialist community public health nurse (NMC 2022)",
+  "level": 7,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "Assessing the health needs of individuals, families, workplaces and the wider community.",
+  "summary": "This occupation is found in the public, independent and private sectors. Health visitors and school nurses are employed in the NHS, local authorities, community interest companies, social enterprises and schools. Occupational health nurses are employed by any type of employer in the public, private and voluntary sectors.\n\nThe broad purpose of the occupation is to make sure work in partnership with people to prevent ill health, protect health and promote safety and wellbeing. Using a formidable evidence base they will lead, influence and collaborate with other agencies, organisations and professionals to improve and embed sustainable changes to the overall health, safety and wellbeing of people at home, within communities, in schools and in the workplace. SCPHNs play a key role in the safeguarding of those people who are most vulnerable in society, and are ambitious for the public health of the communities they serve. They actively pursue sustainable development goals that promote everyone’s right to a healthy life.\n\nSCPHN health visitors (HV) are uniquely placed to reach every infant and child in their own home, and be connected to their whole family and community. They build trusting relationships with children, carers and families, to positively influence their future health outcomes. They identify their health needs and strengths and deliver timely, effective, evidence-based interventions in partnership with them. They provide a universal service that ensures support for infants, children and families is personalised, effective, timely and proportionate. The needs and the welfare of the infant and child are at all times central to their work. Health visitors use their professional autonomy to adapt and tailor their response to the health, safety and wellbeing needs of individuals, families and communities within diverse and changing contexts. They are sensitive to different cultural perspectives and use in-depth knowledge of local communities to develop strong community relationships and to connect families with the community resources that best meet their needs. Health visitors are advocates for fairness, equity and social justice and will challenge discriminatory practices and behaviours. They understand the impact of the wider determinants of health and are committed to addressing health inequalities through prevention and early intervention, and the promotion and improvement of health. They lead services that are person-centred and evidence driven, with creativity and resourcefulness, and evaluate the impact of their interventions to continuously improve the quality of care and outcomes for infants, children and families. They maximise the positive impact of health visiting services by working within a collaborative system, planning and coordinating care and maintaining continuity across different services and agencies. They embrace and champion new technologies and are skilled in leading changes in service delivery\n\nSCPHN school nurses (SN) are autonomous practitioners who uphold the rights of school-aged children and young people at all times. Working collaboratively across health, education and other agencies, and as an integral part of a broader public health service, school nurses advocate for optimum health for all school-aged children and young people, seeking to ensure that services are fair, inclusive, equitable, anti-discriminatory and positively influence health and wellbeing. Using a variety of advanced communication skills, school nurses build mutually trusting relationships with school-aged children and young people, and parents, carers and families. Importantly, school nurses actively listen to school-aged children and young people, taking account of what matters to them and always putting the needs, welfare and safety of school-aged children and young people first. School nurses provide culturally appropriate support and early interventions which aim to promote positive choices and reduce risk-taking behaviours. They focus on and support the holistic needs of school-aged children and young people. They understand the wider determinants of health and are committed to addressing health inequalities across the life course, through health education, health promotion and evidence-based age and maturity appropriate interventions. They know their community and its assets and lead services that are person-centred and evidence driven to ensure positive health outcomes for school-aged children and young people. They collaborate and work effectively with teams and other professionals across a range of sectors and agencies.\n\nSCPHN occupational health nurses (OHN) lead and work in a range of work environments and sectors. They lead services to enhance the health, safety and wellbeing of people in their workplaces and beyond. Working autonomously, they promote and protect the health of the workforce, ensuring a healthy balance between work and wellbeing. As a distinct group of public health professionals, they help to prevent work-related ill health and disease by advising on the creation of workplaces that are safe, efficient and inclusive. Occupational health nurses collaborate with other professionals, sector experts, employers and employees to lead workplace health initiatives that are responsive to the needs of individuals and organisations. They are able to use and analyse data effectively combining their specialist nursing skills with broader understanding and experience of the distinct sector they work in to embed health initiatives in the wider organisational planning for the benefit of people and communities and in addressing inequalities. Applying their professional judgement and business acumen, occupational health nurses create innovative strategies for inclusive workplaces that enable people of varied abilities to be productively employed. They champion the need for workplace health, safety and wellbeing strategies that recognise the impact of health on work and the value of work to health. Recognising the value of a diverse working population, occupational health nurses embed person-centred approaches to health that address the needs of a varied workforce. They are change agents who influence at strategic and sector level, thinking globally but acting locally, to create a healthy workforce for the present and the future.\n\nSCPHN public health nurses (PHN) are specialists in public health who do not have a predetermined field of SCPHN practice. They may work in roles across a wide range of sectors and settings, applying their specialist public health knowledge and skills to the people, communities and populations they serve. They take a life course and whole population approach to make a valuable contribution to the wider society’s health, safety and wellbeing and in addressing health inequalities. They advocate for people fostering therapeutic relationships that build confidence and trust. They may provide public health information, support and provide timely interventions to people. Equally they may offer public health advice and support to voluntary or third sector organisations within the wider community. They proactively collaborate with interdisciplinary and inter-agency teams and services to ensure that people who require wider public health support, care and interventions have fair and equitable access to public health resources, that promote their health, safety and wellbeing, prevent ill health and protect those who are vulnerable.",
+  "durationMonths": 18,
+  "maxFunding": 14000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Health visitor",
+    "Occupational health nurse",
+    "School nurse",
+    "Specialist community public health nurse"
+  ],
+  "keywords": [
+    "health",
+    "science",
+    "nurse",
+    "medicine",
+    "community",
+    "midwife",
+    "nursing",
+    "care"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": "Nursing and Midwifery Council (NMC)",
+  "options": [
+    "Health Visitor",
+    "Occupational Health Nurse",
+    "School Nurse"
+  ],
+  "duties": [
+    {
+      "text": "Undertake autonomous specialist community public health nursing practice.",
+      "options": []
+    },
+    {
+      "text": "Transform specialist community public health nursing practice through evidence, research, evaluation and translation.",
+      "options": []
+    },
+    {
+      "text": "Promote human rights and address inequalities of infants, children, parents, carers and families through assessment, surveillance and intervention.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Improve population health by: enabling, supporting and improving health outcomes of infants, children, parents, carers and families across the life course.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Advance public health services and promote healthy places, environments and cultures for infants, children, parents, carers and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Lead and collaborate through investment to action and dissemination for infants, children, parents, carers and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "text": "Promote human rights and address inequalities of school-aged children, young people and their families through assessment, surveillance and intervention.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Improve population health by: enabling, supporting and improving health outcomes of school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Advance public health services and promote healthy places, environments and cultures for school-aged children, young people and their families.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Lead and collaborate through investment to action and dissemination for school-aged children, young people and their families.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "text": "Promote human rights and address inequalities for people and communities within and outside the workplace through assessment, surveillance and intervention.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Improve population health by: enabling, supporting and improving health outcomes of people and communities within and outside the workplace across the life course.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Advance public health services and promote healthy places, environments and cultures for people and communities within and outside the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "text": "Lead and collaborate through investment to action and dissemination for people and communities within and outside the workplace.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The links between global and national socio-economic and political strategies and policies and public health.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "The relevant legal, regulatory and governance requirements, policies and ethical frameworks to the specialist community public health practice, differentiating between the devolved legislatures of the UK.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Legislation, guidance and advice regarding sustainable development goals, including environmental factors and other pollutants that affect the health and wellbeing of people now and in the future.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "How to make professional judgements and decisions, and work in complex, unfamiliar and unpredictable environments.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Stigma and the potential for bias.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "The need for reasonable adjustments for people, groups and communities, influencing public health policy change and best practice.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The advanced numeracy, literacy, digital and technological skills required to meet the needs of people, communities and the wider population, to ensure safe and effective specialist public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The impact and benefits of local and national health and other policies on the health and wellbeing of people, communities and populations.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How to identify, evaluate and proficiently use multiple sources of evidence and research relevant to people, communities and populations to inform specialist community public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "The research, evidence and policy that impact on public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Data reliability, statistics and informatics.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "How to identity whether data and information available is sufficient to inform public health priorities and national intervention strategies and how to refine data sets or recognise the need for further study.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "How to critically appraise epidemiological research.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The evidence base theory and principles of public health and nursing practice and how it supports innovative approaches to influence people’s motivation, choices and behaviours.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "How to critically appraise the evidence that informs new innovations in public health programmes, including genomics, and evaluate early success measures and impact on population health outcomes.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "How to share outcomes and lessons learned from audit, research and evaluation in specialist public health nursing practice locally and nationally and across sectors through professional and peer reviewed processes.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "The factors that may lead to inequalities in health outcomes and health inequity.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K18",
+      "text": "The importance of compassionate leadership in applying human rights, equality, diversity and inclusion, to improve the health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K19",
+      "text": "The legal, ethical, moral and spiritual needs and challenges that may be faced when promoting population health.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K20",
+      "text": "How complexity and comorbidity impact on people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K21",
+      "text": "The opportunities individuals have to educate themselves on the risks to themselves and others of the abuse of tobacco, alcohol and other substances and potentially addictive behaviours.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K22",
+      "text": "How to conduct, interpret and evaluate health assessment and screening, surveillance and profiling checks and interventions, and immunisation and vaccination programmes for people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K23",
+      "text": "The importance of equitable and accessible services for all through improved health literacy communication and networking.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K24",
+      "text": "The importance of consulting with, listening to and supporting people, communities and populations when assessing, planning and co-producing public health interventions.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K25",
+      "text": "Models, evidence and concepts to plan, conduct and evaluate population level interventions to address specific public health issues.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K26",
+      "text": "The determinants of health in order to develop culturally responsive and inclusive public health interventions with people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K27",
+      "text": "How to lead on identifying vulnerable people, families, communities and populations and the action that can be taken to support, safeguard and protect them.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K28",
+      "text": "The determinants of health, intergenerational cycles of deprivation and health inequalities that affect the mental, physical, cognitive, behavioural, social, and spiritual health and wellbeing of children, parents, carers and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K29",
+      "text": "Healthy development and wellbeing of infants and children.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K30",
+      "text": "The mental health of parents, families, infants and children during the perinatal period and the early identification of perinatal mental ill health.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K31",
+      "text": "Infant mental health and infant distress.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K32",
+      "text": "Person-centred interventions that promote healthy relationships and minimise risks of domestic violence, child maltreatment and other forms of abuse within the family.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K33",
+      "text": "The developmental impact of parental conflict on children.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K34",
+      "text": "Signs of abuse and neglect across the life course.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K35",
+      "text": "Trends in global and national strategies and programmes for preventative interventions and promotion of health.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K36",
+      "text": "How to apply genomics into their SCPHN practice to support prevention and early intervention in the health of the population across the life course.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K37",
+      "text": "The importance of community assets and resources to support positive health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K38",
+      "text": "How to empower people, communities and populations to connect effectively with local initiatives, support networks, community assets, programmes and resources that support their health and wellbeing.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K39",
+      "text": "Social prescribing to support individual, community and population health outcomes.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K40",
+      "text": "Behavioural, psychological and social sciences and how these can be applied to people across the life course, and to communities and populations, to enhance collaborative, strength-based therapeutic relationships.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K41",
+      "text": "The importance of medicines management with respect to administration, optimisation and reconciliation, and the positive impact of correct medicines management on people’s current and future health outcome.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K42",
+      "text": "How to assess the health status and health literacy of populations across the life course and their related determinants of health.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K43",
+      "text": "How to use culturally appropriate, evidence-based approaches to assess, support and monitor the health and wellbeing of people, and when to refer to specialist services.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K44",
+      "text": "The importance of populations, places, communities and determinants of health to inform key areas of specialist public health practice.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K45",
+      "text": "How to lead on and contribute to policy and reporting into environmental, social-structural factors, and individual behaviours that impact on the health of people across the life course.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K46",
+      "text": "How to use data and observation to evaluate the effectiveness and acceptability of services that seek to improve health outcomes of their intended users and identify trends or a need for improvement.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K47",
+      "text": "Infant and child anatomy, physiology, genetics, genomics and development.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K48",
+      "text": "Holistic health assessments and programmed health and development reviews, working in partnership with parents and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K49",
+      "text": "Early signs of atypical patterns of development, or significant anomalies that may result in disability or emotional, physical or developmental health needs or risks.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K50",
+      "text": "Advanced level communication and interpersonal skills to establish trusting relationships which are respectful of families’ capabilities, priorities and values.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K51",
+      "text": "The importance of working in partnership with families to continually assess, and appraise the impact of known strengths, changing circumstances and relationships on child and family health and wellbeing.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K52",
+      "text": "Early emotional development, theories and models of attachment and the impacts of positive and enduring parental-child relationships.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K53",
+      "text": "The effects of trauma on child development and how they adjust to those effects.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K54",
+      "text": "The anatomy, neurodevelopment, physiology and epigenetics relevant to infant nutrition, including the implications of infant feeding, weaning and early food behaviour for optimum child and maternal health, child physical and socioemotional development and future behaviour patterns.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K55",
+      "text": "Risks to healthy weight in childhood.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K56",
+      "text": "The benefits of children learning life skills in the home environment.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K57",
+      "text": "How to support parents and families who receive a life changing or life limiting diagnosis during pregnancy and in the early years, and how to use a strength based and empowering approach to respond to their needs, which may be complex.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K58",
+      "text": "The range of appropriate and effective resources available to support children, parents and families with additional needs due to mental and/or physical ill health, learning disabilities or physical disability, and/or those living with multiple, complex, long term conditions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K59",
+      "text": "Opportunities for local grants, financial support and other local community assets and services available to support children, parents and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K60",
+      "text": "How to advise parents, carers and families on symptom identification and relief, enabling them to manage minor illnesses and injuries safely and effectively, and in knowing when to seek support for further treatment where necessary.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K61",
+      "text": "Child, adolescent and adult sexual and reproductive health and contraception.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K62",
+      "text": "The support available to bereaved parents, children and families in the event of miscarriage, stillbirth or parental death.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K63",
+      "text": "Strategies and initiatives that improve home, community and workplace cultures and environments to enhance the health and wellbeing of people and communities in the places they live, learn and work.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K64",
+      "text": "New and assistive technologies that support and influence people’s choices for their own health and wellbeing, and assist with access to services.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K65",
+      "text": "How to develop and present business cases to create investment for change and value for money.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K66",
+      "text": "The importance of leading and supporting a culture of learning and continuous professional development for colleagues, and with interdisciplinary and interagency teams.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K67",
+      "text": "Individual abilities and learning needs when applying the standards of education and training for pre- and post-registration nursing, midwifery and nursing associate students, in order to educate, supervise and assess effectively.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K68",
+      "text": "How to identify sustainable development goals, the risks to the environment and the impact on the health and wellbeing of people.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K69",
+      "text": "The importance of sharing information regarding communicable diseases and approaches necessary for communicable disease surveillance, infection prevention and control, including immunisation and vaccination programmes.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K70",
+      "text": "How to assess and manage major incidents and outbreaks including contamination and communicable disease across local or wider boundaries.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K71",
+      "text": "How to identify, critically analyse and manage new and enduring hazards and risks to health at local, national and global levels.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K72",
+      "text": "How to plan for emergencies and pandemic threats to population health taking account of the direct and wider risk, impacts and hierarchy of controls on health and wellbeing and service provision.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K73",
+      "text": "Child safety, risk behaviours and the differentials of risk in relation to the child’s age, stage of development and home environment.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K74",
+      "text": "The parents’ and carers’ need for autonomy and control and the wide range of attitudes, values, beliefs, expectations, faiths, cultures and approaches to parenting.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K75",
+      "text": "How to assess community health needs and assets, through community profiling and how to synthesise and apply data and information using informatics, and other techniques.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K76",
+      "text": "The importance of sustainable and innovative health visiting strategies that contribute to place-based complex interventions and improve public health outcomes for children and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K77",
+      "text": "The importance of leading public health services that promote and improve the health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K78",
+      "text": "How to assess service requirements.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K79",
+      "text": "How to monitor and report on the outcomes of strategy and policy implementation and make recommendations for improvement including changes to commissioning.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K80",
+      "text": "How to triangulate information obtained from audit, continuous improvement activity, governance, risk management and performance monitoring to evaluate the efficacy of service provision.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K81",
+      "text": "How a culture of critical reflection and continuous professional development promotes team and interdisciplinary learning.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K82",
+      "text": "The importance of alliances and partnerships that support equality, diversity and inclusion, collaboration and sharing of new ideas and innovations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K83",
+      "text": "Advanced communication skills, including the use of digital and other modalities support communication in virtual and remote environments.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K84",
+      "text": "Techniques that can be used to influence, challenge, and persuade peers and senior stakeholders in relation to public health strategies and policies that affect people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "K85",
+      "text": "Flexible approaches to child health promotion programmes that enable co-design and collective decision making.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K86",
+      "text": "How to collaborate on development of services for children with high impact health and care.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K87",
+      "text": "The importance of involving, escalating, reporting and making decisions with interdisciplinary and interagency teams on the immediate and continuing risk of domestic violence, child maltreatment and other forms of abuse to the safety of infants, children and families and collaborating on actions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K88",
+      "text": "The importance of consistency and continuity of care for infants, parents and carers, and a smooth transition between midwifery and health visiting services during the antenatal period and first days of the infant’s life.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "K89",
+      "text": "The relationship between school, life, mental and physical health and ill health.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K90",
+      "text": "Interventions that are holistic, inclusive and responsive to the needs of school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K91",
+      "text": "The impact of intergenerational cycles of dependency and adversity on school-aged children and young people, and how protective factors, early help, and interventions improve health outcomes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K92",
+      "text": "How to identify vulnerability and inequality within the school-aged population, and identify those needing support and those at risk.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K93",
+      "text": "How to safeguard and prioritise support for school-aged children and young people most at risk, and escalate concerns.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K94",
+      "text": "How to provide specialist expertise for safeguarding and child protection pathways.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K95",
+      "text": "The challenges and potential conflicts that may arise when applying safeguarding and child protection pathways to individual school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K96",
+      "text": "How to assess the risk for vulnerability in school-aged children and young people and families that are impacted by changes to their circumstances.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K97",
+      "text": "The potential impact of stigma, bias and assumptions that people may make about school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K98",
+      "text": "The validated tools that can be used to deliver holistic health assessments and programmed development reviews that aim to improve individual, community and population health outcomes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K99",
+      "text": "The biopsychosocial, moral and spiritual development of school-aged children and young people at all key phases in the life course.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K100",
+      "text": "How age and biopsychosocial development influence communication skills in the school-aged population.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K101",
+      "text": "How biopsychosocial influences in adolescent years impact on behaviour, life skills and transition to adulthood and recognise adolescence as a distinct stage of the life course.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K102",
+      "text": "The impact of key transition periods and events for school-aged children and young people including starting and leaving school, change of care provider, illness and bereavement.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K103",
+      "text": "The range of evidence-based interventions that support young people’s safe transition to adulthood.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K104",
+      "text": "How to optimise positive behaviours in parents, carers, families and peers and, the evidence-based interventions that can promote trust and self-efficacy to improve health and wellbeing for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K105",
+      "text": "The opportunities for local grants, financial support and other local community assets and services.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K106",
+      "text": "The action to take to prevent and minimise the risk of adverse childhood experiences and how to use protective factors to support and guide school-aged children and young people, parents and carers.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K107",
+      "text": "School aged children and young people’s emotional literacy, cognitive ability, wellbeing and resilience skills.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K108",
+      "text": "Early signs of low mood and anxiety in school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K109",
+      "text": "How evidence-based interventions help school aged children and young people consider the impacts of and risks associated with specific behaviour choices related to social media, alcohol/substances, violence, exploitation and gang culture.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K110",
+      "text": "The effects of trauma on children and young people’s development and adjustment and how to use culturally appropriate, evidence-based, trauma-informed approaches to assess, support and monitor.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K111",
+      "text": "The ways community and population profiling can be used to identify and assess health and wellbeing needs and priorities for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K112",
+      "text": "How collaborative cultural and community developments can improve health and wellbeing in the school-aged population.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K113",
+      "text": "Local health education, health promotion and safety campaigns aligned to key public health priorities for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K114",
+      "text": "The impact of the school environment, its culture and relationships on school-aged children and young people and the effect on their health, wellbeing and achievement.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K115",
+      "text": "The impact of socio-economic disadvantage including digital poverty.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K116",
+      "text": "Lived experiences which may impact on school aged children and young people’s behaviour, health and wellbeing.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K117",
+      "text": "The parents’ and carers’ need for autonomy and control and the wide range of attitudes, values, beliefs, expectations, faiths, cultures and approaches to parenting.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K118",
+      "text": "The data, information and intelligence related to home, school and community environments and how this intelligence can be widely reported to positively influence policy and strategy to improve health and wellbeing.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K119",
+      "text": "Services available support for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K120",
+      "text": "How to advocate for school-aged children and young people in public health services, and ensure their voice is heard to ensure co-production, co-design and development at universal, targeted and specialist service levels.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K121",
+      "text": "Regional and national public health initiatives to protect and promote the health and wellbeing of school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K122",
+      "text": "How the lived experience and lived existence of school-aged children and young people and other sources of evidence can influence and inform current and future specialist practice, policy decisions and school nursing service design.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K123",
+      "text": "The need to promote visibility of school nursing services and ensure accessibility through engagement with school aged children and young people, parents, carers, families, school staff, other professionals and voluntary sector organisations.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K124",
+      "text": "The design school nursing services which recognise and respect children and young people’s privacy and dignity.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K125",
+      "text": "The opportunities, benefits and risks for school nursing services when communicating with school-aged children and young people face to face and via social media and virtual platforms.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "K126",
+      "text": "The impact of socio-economic and political issues on work and health.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K127",
+      "text": "The relationship between worklessness and health and their association with health inequalities that affect people, families and communities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K128",
+      "text": "The relationship between work, life, mental and physical health and ill health.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K129",
+      "text": "The individuals who may be vulnerable or at risk of direct and indirect abuse or harm within or outside the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K130",
+      "text": "Emerging health issues, and support available for individuals to access for health and care services and other agencies that balance individual health and wellbeing with employment obligations.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K131",
+      "text": "Evidence of the impact and value of occupational health services for employees, organisations and the wider population.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K132",
+      "text": "Health and safety legislation and case law.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K133",
+      "text": "The principles of occupational hygiene, engineering controls and ergonomics to advise on the creation and maintenance of healthy work environments.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K134",
+      "text": "How disease, illness and impairment act as barriers to gaining, sustaining and returning to work and the impact of this on people and all areas of life.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K135",
+      "text": "How inclusive strategies enable innovative, person-centred approaches for employees who may need adaptations and adjustments to their work due to health and wellbeing reasons.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K136",
+      "text": "How to develop strategies to support and enable employees with multiple or long-term conditions to have sustainable, productive and fulfilling work.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K137",
+      "text": "The work adjustments available to employees and employers which consider the impact of diagnoses, therapies, interventions, medications and treatments.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K138",
+      "text": "Organisational disaster planning and preparedness to support business continuity and optimise the ongoing safety and health of people.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K139",
+      "text": "How to develop sustainable, data-driven occupational health strategies embedded as part of the business improvement cycle.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K140",
+      "text": "The use of inclusion and innovation in job design to lead, improve and innovate ways to address health hazards by elimination, mitigation and control.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K141",
+      "text": "Safe, appropriate and economically viable approaches to waste management for food, hazardous chemicals, biological and clinical waste, that take into consideration infection control measures and the impact of environmental pollution on health and wellbeing.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K142",
+      "text": "The importance of the environmental impact of work processes and products.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K143",
+      "text": "The hierarchy of control used to manage risks to health, safety and wellbeing in the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K144",
+      "text": "The impact of new and emerging technology on workability now and in the future.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K145",
+      "text": "The workplace adjustments that enable wider participation of people in work, and how to effectively use assistive technologies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K146",
+      "text": "The impact of job redesign, the need for skills development and/or redeployment on the health and wellbeing of people.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K147",
+      "text": "The effect of worklessness on the health and wellbeing of people, families and communities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K148",
+      "text": "Assistive technologies and their potentially varied impact on individual people’s work and health.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K149",
+      "text": "How to use organisational and workforce profiling data to secure resources for the development and delivery of occupational and employee health, safety and wellbeing.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K150",
+      "text": "Systems that allow data collection, information retrieval and dissemination protocols for enhancing occupational health nursing practice.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K151",
+      "text": "National and international public health agendas and strategies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K152",
+      "text": "Types of information that can be used to quantify and qualify the positive impact of occupational health interventions on workplace and business targets and outcomes.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "K153",
+      "text": "The factors that influence identity and support school-aged children and young people to develop their identity.",
+      "options": [
+        3
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Practice with a high level of autonomy, entrepreneurship and innovation as a specialist community public health nurse.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Be an effective ambassador, role model and compassionate leader, and a positive influence on the profession.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Drive and influence their own field of SCPHN practice.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select and apply relevant legal, regulatory and governance requirements, policies and ethical frameworks to their specialist community public health practice, differentiating between the devolved legislatures of the UK.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Lead on the application of legislation, guidance and advice regarding sustainable development goals, including environmental factors and other pollutants that affect the health and wellbeing of people now and in the future.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Influence and promote health as a fundamental human right and as a shared value through engagement, inclusion and participation.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Make professional judgements and decisions, and work in complex, unfamiliar and unpredictable environments, proactively identifying actions and solutions to problems that may have many interacting factors.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Lead and promote public health provision that is person-centred, anti-discriminatory, culturally competent and inclusive.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Demonstrate critical awareness of stigma and the potential for bias, taking action where necessary to educate others and resolve issues arising from both.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Recognise the need for and lead on action to provide reasonable adjustments for people, groups and communities, influencing public health policy change and best practice.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Demonstrate the advanced numeracy, literacy, digital and technological skills required to meet the needs of people, communities and the wider population, to ensure safe and effective specialist public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Assess the impact and benefits of local and national health and other policies on the health and wellbeing of people, communities and populations.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Identify, evaluate and proficiently use multiple sources of evidence and research relevant to people, communities and populations to inform specialist community public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Identify gaps in research, evidence and policy that impact on public health nursing practice and influence how to address these.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Utilise and effectively participate in new areas of research across interdisciplinary and interagency teams related to public health priorities and interventions.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Use reliable data, statistics and informatics to lead on and support policies and programmes that improve the health outcomes of people, communities and populations.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Identify where insufficient information and data is available to inform public health priorities and national intervention strategies and how this may be addressed by refining data sets or in recognising the need for further study.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Critically appraise epidemiological research and demonstrate its use in evidence-based specialist public health nursing practice.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Synthesise and apply knowledge from research, evaluation, audit and global innovation that leads to improvements in the health of people, communities and populations and addresses health inequalities.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Apply the evidence base theory and principles of public health and nursing practice to support innovative approaches to influence people’s motivation, choices and behaviours.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Critically appraise the evidence that informs new innovations in public health programmes, including genomics, and evaluate early success measures and impact on population health outcomes.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S22",
+      "text": "Share outcomes and lessons learned from audit, research and evaluation in specialist public health nursing practice locally and nationally and across sectors through professional and peer reviewed processes.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Critically analyse the factors that may lead to inequalities in health outcomes and health inequity and take appropriate action to mitigate their impact on people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S24",
+      "text": "Demonstrate compassionate leadership in applying human rights, equality, diversity and inclusion, to improve the health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S25",
+      "text": "Appreciate the legal, ethical, moral and spiritual needs and challenges that may be faced when promoting population health, helping to mitigate barriers that enable people and families to live to their full potential.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S26",
+      "text": "Assess the impact of complexity and comorbidity and their impact on people, communities and populations, in order to share knowledge and lead on person-centred public health approaches.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S27",
+      "text": "Develop, promote and support opportunities to educate individuals on the risks to themselves and others of the abuse of tobacco, alcohol and other substances and potentially addictive behaviours.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S28",
+      "text": "Conduct, interpret and evaluate health assessment and screening, surveillance and profiling checks and interventions, and immunisation and vaccination programmes for people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S29",
+      "text": "Ensure equitable and accessible services for all through improved health literacy communication and networking.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S30",
+      "text": "Consult with, listen to and support people, communities and populations when assessing, planning and co-producing public health interventions.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S31",
+      "text": "Use models, evidence and concepts to plan, conduct and evaluate population level interventions to address specific public health issues.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S32",
+      "text": "Apply understanding of determinants of health to develop culturally responsive and inclusive public health interventions with people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S33",
+      "text": "Lead on identifying vulnerable people, families, communities and populations and take action to support, safeguard and protect them, and coordinate timely care and other responsive support when needed.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S34",
+      "text": "Critically analyse and apply evidence-based knowledge of the determinants of health, intergenerational cycles of deprivation and health inequalities that affect the mental, physical, cognitive, behavioural, social, and spiritual health and wellbeing of children, parents, carers and families.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S35",
+      "text": "Provide support to parents, carers and families in understanding what is needed to secure healthy development and wellbeing of infants and children.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S36",
+      "text": "Continually assess and skilfully adapt to different environments and complex situations in order to identify and advocate for those families most at risk, while at all times safeguarding the welfare of the child and others at risk.",
+      "options": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "S37",
+      "text": "Play a significant role in promoting mental health for parents, families, infants and children during the perinatal period and in the assessment and early identification of perinatal mental ill health.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S38",
+      "text": "Provide care and support to infants, children, parents and families where appropriate and facilitate access to specialist mental health services according to the level of need.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S39",
+      "text": "Promote infant mental health and early identification of infant distress, providing support to families to enable them to prioritise and respond to their infant’s needs.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S40",
+      "text": "Initiate appropriate evidence-based person-centred interventions to promote healthy relationships and minimise risks of domestic violence, child maltreatment and other forms of abuse within the family and the developmental impact of parental conflict on children.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S41",
+      "text": "Use professional judgement to observe, recognise and respond to signs of abuse and neglect across the life course, recognising that individual safeguarding needs will differ.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S42",
+      "text": "Recognise, critically evaluate and monitor trends in global and national strategies and programmes for preventative interventions and promotion of health to inform specialist public health practice locally, nationally and globally.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S43",
+      "text": "Recognise and accommodate any future developments in the application of genomics into their SCPHN practice to support prevention and early intervention in the health of the population across the life course.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S44",
+      "text": "Appreciate and use community assets and resources to support positive health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S45",
+      "text": "In partnership with people, adopt a life course approach when assessing the public health needs of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S46",
+      "text": "Empower people, communities and populations to connect effectively with local initiatives, support networks, community assets, programmes and resources that support their health and wellbeing.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S47",
+      "text": "Use social prescribing to support individual, community and population health outcomes.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S48",
+      "text": "Enhance collaborative, strength-based therapeutic relationships.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S49",
+      "text": "Appreciate the importance of medicines management with respect to administration, optimisation and reconciliation, and the positive impact of correct medicines management on people’s current and future health outcome.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S50",
+      "text": "Assess the health status and health literacy of populations across the life course and their related determinants of health.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S51",
+      "text": "Use culturally appropriate, evidence-based approaches to assess, support and monitor the health and wellbeing of people, and appropriately refer to specialist services if necessary.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S52",
+      "text": "Critically apply knowledge of populations, places, communities and determinants of health to inform key areas of specialist public health practice.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S53",
+      "text": "In partnership with communities, develop and implement plans for local communities and populations to positively affect public health outcomes.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S54",
+      "text": "Lead on and contribute to policy and reporting into environmental, social-structural factors, and individual behaviours that impact on the health of people across the life course.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S55",
+      "text": "Use data and observation to evaluate the effectiveness and acceptability of services that seek to improve health outcomes of their intended users, and be able to identify trends or a need for improvement.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S56",
+      "text": "Undertake programmed health assessment and development reviews.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S57",
+      "text": "Use validated tools to deliver holistic health assessments and programmed health and development reviews, working in partnership with parents and families to promote health and identify emergent and existing concerns including vulnerability and inequality, and facilitate and prioritise support and/or early intervention for the child and family as appropriate.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S58",
+      "text": "Assess for early signs of atypical patterns of development, or significant anomalies that may result in disability or emotional, physical or developmental health needs or risks, and deliver evidence-based anticipatory guidance or targeted intervention tailored to individual and family circumstances and needs.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S59",
+      "text": "Apply advanced level communication and interpersonal skills to establish trusting relationships which are respectful of families’ capabilities, priorities and values.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S60",
+      "text": "Work in partnership with families to continually assess, and appraise the impact of known strengths, changing circumstances and relationships on child and family health and wellbeing and adapt support accordingly, acknowledging the needs of the family as a whole and prioritising support on the basis of immediate and continuing risk and need.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S61",
+      "text": "Work in partnership with families to promote, educate and support sensitive, responsive relationships between parents and their children through the application of specialist knowledge of early emotional development, theories and models of attachment and the impacts of positive and enduring parental-child relationships.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S62",
+      "text": "Evaluate the effects of trauma on child development and how they adjust to those effects, and work in partnership with children and families who are affected by trauma to strengthen their resilience.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S63",
+      "text": "Critically apply specialist knowledge of the anatomy, neurodevelopment, physiology and epigenetics relevant to infant nutrition, including the implications of infant feeding, weaning and early food behaviour for optimum child and maternal health, child physical and socioemotional development and future behaviour patterns.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S64",
+      "text": "Using a strength-based approach support children and families to identify risks to healthy weight in childhood promoting family nutrition and supporting them to make optimum and available choices, referring to other services according to need and risk.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S65",
+      "text": "Work in partnership with families to support positive, nurturing child and family relationships, and in promoting the benefits for children learning life skills in the home environment.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S66",
+      "text": "Support parents and families who receive a life changing or life limiting diagnosis during pregnancy and in the early years, and in partnership with them use a strength based and empowering approach to respond to their needs, which may be complex.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S67",
+      "text": "Facilitate access to a range of appropriate and effective available resources to support children, parents and families with additional needs due to mental and/or physical ill health, learning disabilities or physical disability, and/or those living with multiple, complex, long term conditions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S68",
+      "text": "Support children, parents and families to develop motivation and self-advocacy when raising awareness of opportunities for local grants, financial support and other local community assets and services.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S69",
+      "text": "Advise parents, carers and families on symptom identification and relief, enabling them to manage minor illnesses and injuries safely and effectively, and in knowing when to seek support for further treatment where necessary.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S70",
+      "text": "Provide evidence-based support and advice on child, adolescent and adult sexual and reproductive health and contraception.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S71",
+      "text": "Provide, evidence-based support to bereaved parents, children and families in the event of miscarriage, stillbirth or parental death and refer to additional support as appropriate.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S72",
+      "text": "Critically appraise and apply strategies and initiatives that improve home, community and workplace cultures and environments to enhance the health and wellbeing of people and communities in the places they live, learn and work.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S73",
+      "text": "Critically appraise the use of new and assistive technologies that support and influence people’s choices for their own health and wellbeing, and assist with access to services.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S74",
+      "text": "Demonstrate professional business and financial acumen when developing and presenting business cases to create investment for change and value for money.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S75",
+      "text": "Tailor nationwide programmes or commission new services that promote healthy cultures, environments and behaviours for local implementation and evaluate their effectiveness.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S76",
+      "text": "Lead and support a culture of learning and continuous professional development for colleagues, and with interdisciplinary and interagency teams.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S77",
+      "text": "Recognise individual abilities and learning needs when applying the standards of education and training for pre and post-registration nursing, midwifery and nursing associate students, in order to educate, supervise and assess effectively.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S78",
+      "text": "Promote and lead effective public health workplace cultures that benefit people, communities, and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S79",
+      "text": "Advance public health through identifying sustainable development goals and prepare to take action on risks to the environment and its impact on the health and wellbeing of people.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S80",
+      "text": "Share information regarding communicable diseases and approaches necessary for communicable disease surveillance, infection prevention and control, including immunisation and vaccination programmes.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S81",
+      "text": "Plan for emergencies and pandemic threats to population health taking account of the direct and wider risk, impacts and hierarchy of controls on health and wellbeing and service provision.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S82",
+      "text": "Work in partnership with parents and carers to promote child safety, reduce risk behaviours and enhance awareness of the differentials of risk in relation to the child’s age, stage of development and home environment.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S83",
+      "text": "Respect parents’ and carers’ need for autonomy and control with sensitivity to a wide range of attitudes, values, beliefs, expectations, faiths, cultures and approaches to parenting, using a transparent approach whilst simultaneously safeguarding the welfare of the children at all times.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S84",
+      "text": "Demonstrate sensitivity and respect for privacy in assessing whether the child or family’s home situation and environment is appropriate for facilitating and encouraging open discussion and disclosure of personal issues.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S85",
+      "text": "Evaluate community health needs and assets, and advance practice through community profiling, the synthesis and application of data and information, use of informatics, and other techniques.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S86",
+      "text": "Develop sustainable and innovative health visiting strategies that contribute to place-based complex interventions and improve public health outcomes for children and families, reporting outcomes and areas for improvement in line with local and national governance and audit requirements.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S87",
+      "text": "Lead public health services that promote and improve the health and wellbeing of people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S88",
+      "text": "Lead teams that are effective in delivering public health services, both on their own and in collaboration with others.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S89",
+      "text": "Assess service requirements influencing and leading on policy development and strategic planning to address population health needs incorporating approaches for prevention and risk management.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S90",
+      "text": "Monitor and report on the outcomes of strategy and policy implementation and make recommendations for improvement including changes to commissioning.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S91",
+      "text": "Evaluate the efficacy of service provision by triangulating information obtained from audit, continuous improvement activity, governance, risk management and performance monitoring.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S92",
+      "text": "Compassionately lead and support a culture of critical reflection and continuous professional development that promotes team and interdisciplinary learning.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S93",
+      "text": "Build alliances and partnerships that support equality, diversity and inclusion, collaboration and sharing of new ideas and innovations and be able to agree shared goals and priorities.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S94",
+      "text": "Use a range of advanced communication skills with people, communities, peers and interdisciplinary and interagency colleagues, including use of digital and other modalities to support communication in virtual and remote environments.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S95",
+      "text": "Communicate simple and complex public health information in a variety of formats, tailored for different community and population audiences.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S96",
+      "text": "Use a range of techniques to influence, challenge, and persuade peers and senior stakeholders in relation to public health strategies and policies that affect people, communities and populations.",
+      "options": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S97",
+      "text": "Lead creative, flexible approaches to engage parents and carers in child health promotion programmes, providing advice and support to enable co-design and collective decision making.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S98",
+      "text": "Lead discussions and collaborate on the development of services for children with high impact health and care needs and ensure workforce readiness for implementation.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S99",
+      "text": "Involve, escalate, report and make decisions with interdisciplinary and interagency teams on the immediate and continuing risk of domestic violence, child maltreatment and other forms of abuse to the safety of infants, children and families and collaborate on all necessary actions.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S100",
+      "text": "Lead interdisciplinary and interagency discussions and make decisions regarding the referral, transfer, support and management of children and families where there are complex mental or physical health needs and/or concerns.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S101",
+      "text": "Work in partnership with midwives and other interdisciplinary and interagency teams and services during the antenatal period and first days of the infant’s life to ensure consistency and continuity of care for infants, parents and carers, and a smooth transition between midwifery and health visiting services.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S102",
+      "text": "Work in partnership with school nurses to ensure the transition of support for the child and family from the health visitor to the school nursing service is positive, seamless and effective.",
+      "options": [
+        1
+      ]
+    },
+    {
+      "id": "S103",
+      "text": "Proactively promote, support and improve the health and wellbeing of school-aged children and young people, recognising the rights of the child at all times.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S104",
+      "text": "Evaluate the relationship between school, life, mental and physical health and ill health and lead on proactive approaches to promote and protect health and wellbeing of school-aged children and young people in and outside of school.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S105",
+      "text": "Lead evidence-based interventions that are holistic, inclusive and responsive to the needs of school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S106",
+      "text": "Evaluate the impact of intergenerational cycles of dependency and adversity on school-aged children and young people, and how protective factors, early help, and interventions improve health outcomes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S107",
+      "text": "Apply an evidence-based approach to identify vulnerability and inequality within the school-aged population, identifying those needing support and those at risk.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S108",
+      "text": "Safeguard and prioritise support for school-aged children and young people most at risk, escalating concerns and provide specialist expertise for safeguarding and child protection pathways.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S109",
+      "text": "Safely manage challenges and potential conflicts when applying safeguarding and child protection pathways to individual school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S110",
+      "text": "Assess the risk for vulnerability in school-aged children and young people and families that are impacted by changes to their circumstances, to maximise access and support from relevant services.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S111",
+      "text": "Foster positive relationships and facilitate inclusion, recognising the potential impact of stigma, bias and assumptions that people may make about school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S112",
+      "text": "Use of validated tools to deliver holistic health assessments and programmed development reviews that aim to improve individual, community and population health outcomes.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S113",
+      "text": "Critically analyse and apply specialist knowledge of the biopsychosocial, moral and spiritual development of school-aged children and young people at all key phases in the life course.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S114",
+      "text": "Evaluate how age and biopsychosocial development influence communication skills in the school-aged population, using advanced communication techniques to facilitate positive, trusting relationships with school aged children and young people, parents, carers and families.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S115",
+      "text": "Evaluate how biopsychosocial influences in adolescent years impact on behaviour, life skills and transition to adulthood, recognising adolescence as a distinct stage of the life course.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S116",
+      "text": "Assess the impact of key transition periods and events for school-aged children and young people including starting and leaving school, change of care provider, illness and bereavement, and apply appropriate intervention to support their development of self-managing behaviours.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S117",
+      "text": "Use a range of evidence-based interventions to support young people’s safe transition to adulthood.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S118",
+      "text": "Optimise positive behaviours in parents, carers, families and peers and, through evidence-based interventions, promote trust and self-efficacy to improve health and wellbeing for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S119",
+      "text": "Support school-aged children and young people, parents and families to develop motivation and self-advocacy when raising awareness of opportunities for local grants, financial support and other local community assets and services.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S120",
+      "text": "Use evidence-based observations, assessment and apply professional judgement when taking action to prevent and minimise the risk of adverse childhood experiences and build on protective factors to support and guide school-aged children and young people, parents and carers.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S121",
+      "text": "Demonstrate knowledge and understanding of school aged children and young people’s emotional literacy, cognitive ability, wellbeing and resilience skills when observing, assessing and making decisions on the appropriate intervention.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S122",
+      "text": "Use professional judgement to assess for early signs of low mood and anxiety in school-aged children and young people, and provide early interventions to support emotional and mental health and wellbeing.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S123",
+      "text": "Evaluate how evidence-based interventions help school aged children and young people consider the impacts of and risks associated with specific behaviour choices related to social media, alcohol/substances, violence, exploitation and gang culture.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S124",
+      "text": "Evaluate the effects of trauma on children and young people’s development and adjustment and use culturally appropriate, evidence-based, trauma-informed approaches to assess, support and monitor, using professional judgement when making decisions to refer to specialist services.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S125",
+      "text": "Use community and population profiling to identify and assess health and wellbeing needs and priorities for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S126",
+      "text": "Lead, support and advocate for collaborative cultural and community developments that improve health and wellbeing in the school-aged population.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S127",
+      "text": "Lead, co-design, provide and evaluate local health education, health promotion and safety campaigns aligned to key public health priorities for school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S128",
+      "text": "Recognise the impact of the school environment, its culture and relationships that school-aged children and young people form and their effect on their health, wellbeing and achievement.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S129",
+      "text": "Raise awareness of the impact of socio-economic disadvantage including digital poverty, and work with others to facilitate policy changes that support school aged children and young people to achieve their potential.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S130",
+      "text": "Evaluate lived experiences which may impact on school aged children and young people’s behaviour, health and wellbeing, ensuring that their needs, rights and safety remain paramount and central to all planning interventions.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S131",
+      "text": "Respect parents’ and carers’ need for autonomy and control with sensitivity to a wide range of attitudes, values, beliefs, expectations, faiths, cultures and approaches to parenting, using a transparent approach whilst simultaneously safeguarding the welfare of school-aged children and young people at all times.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S132",
+      "text": "Synthesise data, information and intelligence related to home, school and community environments, and apply professional judgement to determine how this intelligence can be widely reported to positively influence policy and strategy to improve health and wellbeing.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S133",
+      "text": "Evaluate existing services to identify gaps in available support for school-aged children and young people and develop strategies to maximise support and access to relevant services according to age and maturity.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S134",
+      "text": "Advocate for school-aged children and young people in public health services, ensuring their voice is heard, supporting co-production, co-design and development at universal, targeted and specialist service levels.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S135",
+      "text": "Design and lead the delivery and evaluation of evidence based school nursing services, educational campaigns and co-produced interventions aligned to regional and national public health initiatives to protect and promote the health and wellbeing of school-aged children and young people.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S136",
+      "text": "Influence, advocate for and make decisions for the safety and wellbeing of school-aged children and young people at interagency meetings and hearings.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S137",
+      "text": "Capture the lived experience and lived existence of school-aged children and young people and evaluate how this and other sources of evidence influences and informs current and future specialist practice, policy decisions and school nursing service design.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S138",
+      "text": "Lead and promote visibility of school nursing services and ensure accessibility through engagement with school aged children and young people, parents, carers, families, school staff, other professionals and voluntary sector organisations.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S139",
+      "text": "Design school nursing services which recognise and respect children and young people’s privacy and dignity.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S140",
+      "text": "Critically analyse the opportunities, benefits and risks for school nursing services when communicating with school-aged children and young people face to face and via social media and virtual platforms.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S141",
+      "text": "Work in partnership with relevant professionals and services to ensure the transition of support for school-aged children and young people to adult services mitigates risks and is positive, seamless and effective.",
+      "options": [
+        3
+      ]
+    },
+    {
+      "id": "S142",
+      "text": "Appraise the impact of socio-economic and political issues on work and health to implement occupational health interventions.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S143",
+      "text": "Critically examine the relationship between worklessness and health and their association with health inequalities that affect people, families and communities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S144",
+      "text": "Lead an occupational health service that is open, holistic, inclusive and responsive to wider socio-economic and health concerns including but not limited to safeguarding and abuse within and outside the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S145",
+      "text": "Evaluate the relationship between work, life, mental and physical health and ill health to lead on proactive organisational approaches to promote and protect health and wellbeing within and outside the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S146",
+      "text": "Identify individuals who may be vulnerable or at risk of direct and indirect abuse or harm within or outside the workplace, appropriately escalating and referring to other professionals and agencies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S147",
+      "text": "Lead the development, delivery and evaluation of inclusive, multifunctional occupational health services that meet the diverse needs of employees and organisations, adopting a life course approach.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S148",
+      "text": "Identify emerging health issues, and signpost to available support for access to health and care services and other agencies to balance individual health and wellbeing with employment obligations.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S149",
+      "text": "Use evidence to justify the impact and value of occupational health services for employees, organisations and the wider population.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S150",
+      "text": "Interpret, inform and provide impartial advice on health and safety legislation and case law.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S151",
+      "text": "Critically analyse and apply the principles of occupational hygiene, engineering controls and ergonomics when advising on the creation and maintenance of healthy work environments.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S152",
+      "text": "Evaluate how disease, illness and impairment act as barriers to gaining, sustaining and returning to work and the impact of this on people and all areas of life.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S153",
+      "text": "Influence and provide impartial advice on the design of inclusive, adaptive and supportive workplaces.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S154",
+      "text": "Develop inclusive strategies that enable innovative, person-centred approaches for employees who may need adaptations and adjustments to their work due to health and wellbeing reasons.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S155",
+      "text": "Develop evidence-informed strategies to support and enable employees with multiple or long-term conditions to have sustainable, productive and fulfilling work.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S156",
+      "text": "Provide specialist, personalised occupational health advice on work adjustments to employees and employers which considers the impact of diagnoses, therapies, interventions, medications and treatments.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S157",
+      "text": "Contribute to organisational disaster planning and preparedness to support business continuity and in optimising the ongoing safety and health of people.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S158",
+      "text": "Develop sustainable, data-driven occupational health strategies with short, medium and long term aims to improve employee health and wellbeing, embedded as part of the business improvement cycle.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S159",
+      "text": "Focus on inclusion and innovation in job design to lead, improve and innovate ways to address health hazards by elimination, mitigation and control.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S160",
+      "text": "Lead on the organisational response to safe, appropriate and economically viable approaches to waste management for food, hazardous chemicals, biological and clinical waste, taking into consideration infection control measures and the impact of environmental pollution on health and wellbeing.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S161",
+      "text": "Recognise and act on the importance of the environmental impact of work processes and products, and collaborate on reducing and controlling emissions and other pollutants that may impact on safety, health and wellbeing and the environment.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S162",
+      "text": "Critically examine and apply the hierarchy of control to manage risks to health, safety and wellbeing in the workplace.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S163",
+      "text": "Anticipate and appraise the impact of new and emerging technology to improve workability now and in the future.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S164",
+      "text": "Facilitate workplace adjustments that enable wider participation of people in work, effectively using assistive technologies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S165",
+      "text": "Evaluate the impact of job redesign and the potential need for skills development and/or redeployment on the health and wellbeing of people.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S166",
+      "text": "Critically examine the effect of worklessness on the health and wellbeing of people, families and communities.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S167",
+      "text": "Critically appraise and use assistive technologies, recognising their potentially varied impact on individual people’s work and health.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S168",
+      "text": "Triangulate and appraise organisational and workforce profiling data to secure resources for the development and delivery of occupational and employee health, safety and wellbeing.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S169",
+      "text": "Create systems to allow data collection, information retrieval and dissemination protocols for enhancing occupational health nursing practice.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S170",
+      "text": "Develop and manage a safe and effective occupational health nursing service, which promotes innovative, evidence-informed workplace protocols and strategies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S171",
+      "text": "Influence organisational policy and strategy for employee health and wellbeing which embraces and reflects national and international public health agendas and strategies.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S172",
+      "text": "Critically apply business acumen to develop, promote and report on evidence-based occupational health and wellbeing initiatives that take account of economic and non-economic resources.",
+      "options": [
+        2
+      ]
+    },
+    {
+      "id": "S173",
+      "text": "Evaluate, synthesise and communicate data and information to quantify and qualify the positive impact of occupational health interventions on workplace and business targets and outcomes.",
+      "options": [
+        2
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act in accordance with the NMC Code.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Show leadership, act professionally and be professionally curious.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be self-reflective and aware.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Be open and flexible.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Be positive, resilient, proactive and influential.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1418-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1418-v2-0?view=epa",
+  "updated": "2026-09-10"
+}

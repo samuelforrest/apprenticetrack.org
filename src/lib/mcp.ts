@@ -10,6 +10,8 @@ import { site } from "@/config/site";
 import { getGuide, getGuides } from "@/lib/guides";
 import { getExportedRoles } from "@/lib/export";
 import { getRoles } from "@/lib/roles";
+import { standardMarkdown } from "@/lib/agent-markdown";
+import { getStandard, getStandardSummaries } from "@/lib/standards";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import { TESTS, testPath } from "@/lib/tests";
 import type { Role } from "@/lib/types";
@@ -20,6 +22,7 @@ const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree
 - Use get_role for the full details of one role, including entry requirements and the description.
 - Use list_filters to see valid sectors and the most common locations.
 - Use list_guides and get_guide for the course lessons: advice on applying, online tests, interviews and assessment centres.
+- Use search_courses and get_course to research apprenticeship courses (standards): what you'd learn (knowledge, skills and behaviours), specialisms, job titles, length, and the listed roles on each.
 
 Always give the user the role's url and remind them to confirm details on the employer's official page (applyUrl) before applying, because listings can change.`;
 
@@ -177,6 +180,65 @@ export function createServer() {
       return {
         content: [{ type: "text" as const, text: `# ${guide.title}\n\n${guide.body}\n\nSource: ${site.url}/course/${guide.slug}` }],
       };
+    },
+  );
+
+  server.registerTool(
+    "search_courses",
+    {
+      title: "Search apprenticeship courses",
+      description:
+        "Search every Level 6 and 7 apprenticeship course (the official standards) by keyword, e.g. a job title, skill or subject. Returns each course's slug for get_course, its overview, length, specialisms and how many listed roles train towards it.",
+      inputSchema: z.object({
+        query: z.string().optional().describe("Words to match against course titles, job titles, keywords and specialisms, e.g. 'cyber' or 'quantity surveyor'"),
+        level: z.union([z.literal(6), z.literal(7)]).optional(),
+      }),
+      annotations: READ_ONLY,
+    },
+    async ({ query, level }) => {
+      const terms = (query ?? "").toLowerCase().split(/\s+/).filter(Boolean);
+      const courses = getStandardSummaries()
+        .filter((c) => (!level || c.level === level))
+        .filter((c) => {
+          const haystack = [c.title, c.reference, c.route, c.overview, ...c.jobTitles, ...c.keywords, ...c.options].join(" ").toLowerCase();
+          return terms.every((t) => haystack.includes(t));
+        })
+        .sort((a, b) => b.openRoles - a.openRoles || a.title.localeCompare(b.title))
+        .slice(0, 30);
+      return json({
+        count: courses.length,
+        courses: courses.map((c) => ({
+          slug: c.slug,
+          reference: c.reference,
+          title: c.title,
+          level: c.level,
+          subjectArea: c.route,
+          overview: c.overview,
+          typicalMonths: c.durationMonths,
+          specialisms: c.options,
+          jobTitles: c.jobTitles,
+          openRoles: c.openRoles,
+          url: `${site.url}/courses/${c.slug}`,
+        })),
+      });
+    },
+  );
+
+  server.registerTool(
+    "get_course",
+    {
+      title: "Get an apprenticeship course",
+      description:
+        "Everything about one course by its slug (from search_courses), as Markdown: the job, duties, every knowledge, skill and behaviour (KSB) with its specialism, professional recognition, open roles and universities.",
+      inputSchema: z.object({ slug: z.string().describe("e.g. 'digital-and-technology-solutions-professional'") }),
+      annotations: READ_ONLY,
+    },
+    async ({ slug }) => {
+      const course = getStandard(slug);
+      if (!course) {
+        return { content: [{ type: "text" as const, text: `No course with slug "${slug}". Use search_courses to find valid slugs.` }], isError: true };
+      }
+      return { content: [{ type: "text" as const, text: standardMarkdown(course) }] };
     },
   );
 

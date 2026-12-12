@@ -1,0 +1,189 @@
+{
+  "reference": "ST0585",
+  "slug": "data-scientist",
+  "title": "Data scientist",
+  "level": 6,
+  "version": "1.1",
+  "degree": "integrated",
+  "route": "Digital",
+  "overview": "Working in a team to find ways to improve an organisation's processes.",
+  "summary": "Data Science is a broad and fast-moving field spanning maths and statistics, software engineering and communications. Data Scientists blend experience and knowledge from a wide range of fields and organisations, and continuously seek to expand their range of technical skills. Data Scientists find information in diverse datasets to address complex problems and improve organisational processes. They are inquisitive, they explore and visualise data of all kinds, find and present ‘stories’ within the data in a meaningful way to a range of technical and non-technical audiences. They make recommendations to inform strategic and operational decision making through sourcing, accessing and manipulating data, and engineering data processes. They identify and address data biases, and handle private data ethically and appropriately, complying with (inter)national privacy regulations. They use the insights gathered about the data they have analysed to inform and achieve organisational goals. They achieve desired outcomes by planning, organising and managing resources effectively. Data Scientists are dynamic and adaptable, addressing varied problems with varied techniques. They actively explore innovative ways to use existing and new statistical, algorithmic, predictive, machine learning and artificial intelligence tools and techniques, to find significant and valuable patterns in data and transform this into information for their organisation. They gather new sources of data, and combine datasets to increase their value. Using a scientific approach, they perform statistical analysis, build and validate models from the data, use programming practices, and maintain data, tools and processes to implement robust and valuable data solutions. Data Scientists have an impact at a strategic and operational level by building and maintaining strong collaborative relationships with key stakeholders, subject matter experts and colleagues at all levels. They engage with the wider Data Science community to share ideas, techniques and experiences. They can work in any sector, public or private, and will often work in a multi-disciplinary team with domain experts, Data Architects, Data Engineers, Analysts, and Technology Professionals.",
+  "durationMonths": 36,
+  "maxFunding": 19000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Data Scientist",
+    "Informatics",
+    "Data Engineer"
+  ],
+  "keywords": [
+    "data",
+    "data scientist",
+    "degree",
+    "software engineering",
+    "problem-solving"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The context of Data Science and the Data Science community in relation to computer science, statistics and software engineering. How differing schools of thought in these disciplines have driven new approaches to data systems.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How Data Science operates within the context of data governance, data security, and communications. How Data Science can be applied to improve an organisation’s processes, operations and outputs. How data and analysis may exhibit biases and prejudice.  How ethics and compliance affect Data Science work, and the impact of international regulations (including the General Data Protection Regulation.)",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "How data can be used systematically, through an awareness of key platforms for data and analysis in an organisation, including:",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Data processing and storage, including on-premise and cloud technologies.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Database systems including relational, data warehousing & online analytical processing, “NoSQL” and real-time approaches; the pros and cons of each approach.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Data-driven decision making and the good use of evidence and analytics in making choices and decisions.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to design, implement and optimise analytical algorithms – as prototypes and at production scale – using:",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Statistical and mathematical models and methods.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Advanced and predictive analytics, machine learning and artificial intelligence techniques, simulations, optimisation, and automation.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Applications such as computer vision and Natural Language Processing.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "An awareness of the computing and organisational resource constraints and trade-offs involved in selecting models, algorithms and tools.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Development standards, including programming practice, testing, source control.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The data landscape: how to critically analyse, interpret and evaluate complex information from diverse datasets:",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Sources of data including but not exclusive to files, operational systems, databases, web services, open data, government data, news and social media.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Data formats, structures and data delivery methods including “unstructured” data.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Common patterns in real-world data.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Identify and clarify problems an organisation faces, and reformulate them into Data Science problems. Devise solutions and make decisions in context by seeking feedback from stakeholders. Apply scientific methods through experiment design, measurement, hypothesis testing and delivery of results.  Collaborate with colleagues to gather requirements.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Perform data engineering: create and handle datasets for analysis. Use tools and techniques to source, access, explore, profile, pipeline, combine, transform and store data, and apply governance (quality control, security, privacy) to data.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Identify and use an appropriate range of programming languages and tools for data manipulation, analysis, visualisation, and system integration. Select appropriate data structures and algorithms for the problem.  Develop reproducible analysis and robust code, working in accordance with software development standards, including security, accessibility, code quality and version control.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Use analysis and models to inform and improve organisational outcomes, building models and validating results with statistical testing: perform statistical analysis, correlation vs causation, feature selection and engineering, machine learning, optimisation, and simulations, using the appropriate techniques for the problem.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Implement data solutions, using relevant software engineering architectures and design patterns. Evaluate Cloud vs. on-premise deployment.  Determine the implicit and explicit value of data. Assess value for money and Return on Investment.  Scale a system up/out. Evaluate emerging trends and new approaches. Compare the pros and cons of software applications and techniques.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Find, present, communicate and disseminate outputs effectively and with high impact through creative storytelling, tailoring the message for the audience. Use the best medium for each audience, such as technical writing, reporting and dashboards.  Visualise data to tell compelling and actionable narratives.  Make recommendations to decision makers to contribute towards the achievement of organisation goals.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop and maintain collaborative relationships at strategic and operational levels, using methods of organisational empathy (human, organisation and technical) and build relationships through active listening and trust development.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Use project delivery techniques and tools appropriate to their Data Science project and organisation. Plan, organise and manage resources to successfully run a small Data Science project, achieve organisational goals and enable effective change.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "An inquisitive approach: the curiosity to explore new questions, opportunities, data, and techniques; tenacity to improve methods and maximise insights; and relentless creativity in their approach to solutions.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Empathy and positive engagement to enable working and collaborating in multi-disciplinary teams, championing and highlighting ethics and diversity in data work.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Adaptability and dynamism when responding to varied tasks and organisational timescales, and pragmatism in the face of real-world scenarios.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Consideration of problems in the context of organisation goals.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "An impartial, scientific, hypothesis-driven approach to work, rigorous data analysis methods, and integrity in presenting data and conclusions in a truthful and appropriate manner.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "A commitment to keeping up to date with current thinking and maintaining personal development. Including collaborating with the data science community.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0585-v1-1",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/wasakwhs/st0585_data-scientist-integrated-degree_l6_ap-for-publication_241025.pdf",
+  "updated": "2024-04-24"
+}

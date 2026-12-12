@@ -1,0 +1,186 @@
+{
+  "reference": "ST0410",
+  "slug": "senior-and-head-of-facilities-management",
+  "title": "Senior and head of facilities management",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Construction and the built environment",
+  "overview": "Delivering a variety of integrated facilities management operational services across multiple sites.",
+  "summary": "FM practitioners work in the private, public or third sector and all sizes of organisation. Specific job roles at this level may include: Senior facilities manager; Head of facilities; Head of estates; Head of FM operations. This role is accountable for the delivery of a variety of integrated FM operational services (e.g. cleaning, catering) across multiple sites or a portfolio of property assets and FM services, nationally or regionally. They are accountable for setting the FM strategy and budgets, overseeing the financial and operational performance of the FM function, managing client relationships, building the FM client base, business growth and developing the organizational capability of the FM workforce. They may be employed in-house by an FM company or this function might be outsourced and they may provide FM services in any industry sector.",
+  "durationMonths": 42,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Senior Facilities Manager",
+    "Head of facilities",
+    "Head of estates",
+    "Head of FM operations"
+  ],
+  "keywords": [
+    "degree",
+    "facilities management",
+    "service",
+    "managment",
+    "managing",
+    "estates"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Requirements of strategic asset management; requirements of an occupancy strategy; option appraisal techniques; ergonomics",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Service delivery requirements; service delivery models & their implications; analysis & interpretation of data (trends in FM services & delivery models; quantitative & qualitative analysis)",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Drivers to compliance; relevant legislation; calculating cost & consequences of compliance and non-compliance; risk management techniques; governance requirements; how to establish monitoring arrangements; risk evaluation; development of risk mitigation plans",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Functionality & limitations of management information solutions; how to validate & extract information from data sources; flow of information within an organization; ISO 41001 (international FM standard); “smart building” technology, data analysis and operation; strategic quality management approaches",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Scope of FM; trends in FM & FM profession; strategic planning techniques; contribution of FM to the success of an organization and the economy; FM delivery plans for a range of contexts; stakeholder management",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Characteristics & uses of programme management theories and techniques (schedule, scope, contract, financial, risk, time, cost, quality, resource and integrative management); strategic impact of change on FM services and teams",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "How to analyse the links between organizational strategies and plans; FM-related risks and BCP requirements",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "FM resource, capacity and succession planning; FM technical leadership and management; HR-related legislation affecting the FM function; employee relations",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "How income is generated in FM; interpretation of financial reports; business planning technique; setting & managing budgets; how to evaluate financial performance; use of capital and revenue budgets",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "FM procurement policy and practices and their implementation within an overall procurement framework; types of contract (local, organization- wide, formal, informal); contract management techniques",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Compliance requirements and their impact on FM; relationship between CSR activities & FM business objectives",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Manage portfolios of FM property assets strategically (develop property management strategy; evaluate, monitor and control premises, fabric & building services; identify value creation opportunities)",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Lead on FM service delivery and identify opportunities for innovation that create value (evaluate scope and effectiveness of FM service delivery; determine its feasibility; evaluate effectiveness of FM service delivery and innovation)",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Scope and evaluate the extent and nature of FM compliance requirements and recommend actions that address the shortfalls (assess risks and implications of non-compliance; differentiate compliance-related accountabilities; monitor and report on compliance performance)",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Evaluate FM management information systems to develop FM knowledge and enable quality management (evaluate effectiveness of FM information systems; make recommendations for improvement; develop FM quality management strategy, policies, plans and procedures)",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Develop and implement FM strategy and policy for a portfolio of FM services (analyse internal & external environment; ensure policies are ethical, sustainable and aligned with the strategy; evaluate effectiveness of FM stakeholder arrangements)",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Apply change and programme management techniques in an FM context (scope need for change; assess strategic impact of change; develop change management plans; evaluate effectiveness of change)",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Develop and evaluate FM business continuity plans (BCP) (scope and role of FM in BCP; test & evaluate effectiveness of BCP plans)",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Lead and develop the FM workforce to manage assets and deliver services (manage teams to achieve FM objectives; evaluate personal effectiveness; plan & resource teams)",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Develop and implement FM operational business plans and budgets (evaluate commercial impact of decisions; analyse implications of improvements; address FM function budget variances)",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Procure FM-related goods and services and manage FM supplier and/or contract performance, driving through efficiency and value for money in the supply chain (evaluate effectiveness of procurement arrangements; evaluate supplier proposals; agree contracts; monitor contracts; manage supplier performance)",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Develop and evaluate a Corporate Social Responsibility (CSR) plan aligned with the corporate FM strategy (evaluate social, economic, environmental & ethical responsibilities; implement & evaluate CSR plan; promote CSR activities; encourage innovation in CSR in FM function)",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Work in partnership with others for the common good",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Anticipating and responding to others’ needs and influencing them to enhance performance",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Aim for a higher level of excellence",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Work for the greater good and not sacrifice high standards for immediate gain or personal benefit",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Foster the growth of themselves and others, inspiring them to exceed their personal and professional goal",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Approach work in an orderly way",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Exceed customer expectations and add value",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0410-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/1708/st0410-senior-head-of-facilities-management-assessment-plan-for-publishing.pdf",
+  "updated": "2018-03-27"
+}

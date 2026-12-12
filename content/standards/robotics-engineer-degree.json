@@ -1,0 +1,358 @@
+{
+  "reference": "ST1317",
+  "slug": "robotics-engineer-degree",
+  "title": "Robotics engineer - degree",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Specify, design, build, program and test robotic systems or solutions intended to do automated jobs.",
+  "summary": "This occupation is found in technology or engineering functions across a range of public and private sectors such as manufacturing, retail, healthcare and transportation, all of which range in size from large to small operations. Robotics engineers will normally operate with a considerable degree of autonomy and will lead teams that develop and deploy robotic systems. They work in accordance with applicable laws, regulations, standards and ethics. \n\nThe broad purpose of the occupation is to specify, design, build, program and test robotic systems or solutions intended to do automated jobs in industries including manufacturing, construction, logistics, aerospace and medicine, as well as robots that interact with people and operate autonomously in public spaces and warehouses.\n\nIn their daily work, an employee in this occupation interacts with a multidisciplinary project team that can consist of process engineers, mechanical engineers, electrical engineers, software engineers, communication engineers, industrial psychologists, shop floor staff, safety engineers and other key stakeholders depending on the nature of the project. An employee in this occupation would typically report to a project manager and would have significant interaction with customers and stakeholders. The work locations could vary between office, shop floor, or other remote locations where the robotic systems are deployed. \n\nAn employee in this occupation will be responsible for the design, development, integration, programming and deployment of robotic systems with considerations to project timescales, milestones, safety regulations, ethical issues, sustainability, cost, reliability, maintenance, and implementation.",
+  "durationMonths": 48,
+  "maxFunding": 27000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Application engineer",
+    "Design engineer",
+    "Manufacturing engineer",
+    "Mechatronic engineer",
+    "Process engineer",
+    "Production engineer",
+    "Research engineer",
+    "Robotics engineer"
+  ],
+  "keywords": [
+    "robot",
+    "engineer",
+    "build",
+    "design",
+    "testing",
+    "automation"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Engineering and Technology (IET)",
+      "level": "Incorporated Engineer (IEng)"
+    },
+    {
+      "body": "Institution of Mechanical Engineers (IMechE)",
+      "level": "Incorporated Engineer (IEng)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Plan and lead research activities to determine feasibility and applicability of automation solutions.",
+      "options": []
+    },
+    {
+      "text": "Identify constraints and capture technical requirements for robotics projects.",
+      "options": []
+    },
+    {
+      "text": "Design processes and parts using computer-aided design.",
+      "options": []
+    },
+    {
+      "text": "Design sustainable robotic systems to fulfil customer and technical requirements and relevant standards.",
+      "options": []
+    },
+    {
+      "text": "Create robotic systems that allow for ethical and safe interaction with human users.",
+      "options": []
+    },
+    {
+      "text": "Develop and integrate human-robot interfaces that allow intuitive and immersive operation of robots by non-robotic-expert users.",
+      "options": []
+    },
+    {
+      "text": "Analyse and optimise robot system performance using computer simulations.",
+      "options": []
+    },
+    {
+      "text": "Build, integrate and test functional robot systems.",
+      "options": []
+    },
+    {
+      "text": "Collect and analyse data from robot sensors and cameras.",
+      "options": []
+    },
+    {
+      "text": "Integrate and programme robots to perform practical tasks for different working environments.",
+      "options": []
+    },
+    {
+      "text": "Investigate and diagnose the root cause of faults and implement appropriate solutions.",
+      "options": []
+    },
+    {
+      "text": "Undertake hazard identification, safety risk assessment and risk mitigation for automated processes.",
+      "options": []
+    },
+    {
+      "text": "Verify system safety compliance through liaison with accredited safety engineers.",
+      "options": []
+    },
+    {
+      "text": "Research new ways to use robots and artificial intelligence.",
+      "options": []
+    },
+    {
+      "text": "Demonstrate finished products to customers and explain operating procedures.",
+      "options": []
+    },
+    {
+      "text": "Write technical reports and generate presentations on project progress, risks and issues.",
+      "options": []
+    },
+    {
+      "text": "Understand and account for human emotions such as trust, fear and acceptance in the design and implementation of new systems.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Principles of mechanical designs: material selection, manufacturing processes, robot types and configurations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Principles of engineering mathematics required to model robotic systems using advanced mathematical techniques.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles of electronic engineering: networks and electronic circuit design.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Principles of robotics control: kinematics, dynamics, robotics programming structure and control algorithms.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Robot and computer program design, structure, concepts, compilers and logic, and programming languages for robotics applications.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of software engineering: object-orientated programming, software architecture, and version control.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Principles of safety: safety standards, hazard identification, risk assessment and risk mitigation.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Communication techniques, protocols and interface methods for the integration of robotic systems.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Principles of computer and machine vision for robotics applications: 3D computer vision and point clouds.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Human Factors principles for robotics applications: ergonomics, safety design, trust, acceptance, situational awareness, and workload.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Principles of human-robot interaction: user-centred design, human-robot interface, human-computer interaction, human-robot collaboration and robot ethics.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Artificial intelligence and machine learning algorithms and techniques for robotics applications.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Autonomous systems design principles and techniques: perception, decision making, locomotion, robot ethics and navigation and mapping.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "System thinking for sustainability in robotics applications: energy management, waste reduction, and circular economy around the lifecycle of a project.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Industrial research and strategy techniques: factory planning, scheduling, processes, lean production and supply chain.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Project management principles: planning, scheduling, budgeting, risk management and resource management.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Communication techniques: oral, written, and presentations.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Principles of robot sensors and how to select and install robot sensors in robotics systems.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Data analysis techniques: how to select and use measurement devices and how to interpret data.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Critical thinking and problem-solving techniques",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Communicate and provide guidance to others through design models, reports, drawings, specifications, presentations, digital media and discussions.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Manage different, competing interests within and outside the organisation, for example using negotiation skills.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Seek input from others to manage relationships.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Apply analytical and critical thinking skills for technology solutions development.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Apply structured problem-solving techniques to systems and situations.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Plan, lead and conduct industrial research using literature and other media.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Design robotic processes with considerations to human factors, sustainability, efficiency, and safety through modelling and using simulation tools.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Produce robot design at component and system level using Computer Aided Design (CAD) and robot simulation.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Generate and present business cases to support design decisions and to illustrate potential return on investment (ROI).",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Manage the planning, budgeting and organisation of tasks, people and resources through the use of management systems, work to agreed quality standards, project programmes and budgets, within legal, contractual and statutory requirements.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Select appropriate components and vendors for robot system development.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Manage project risks through risk identification, assessment, mitigation, and monitoring.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Assess robot system safety compliance through hazard identification, safety risk assessment and risk mitigation, and liaison with certified safety engineers when required.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Generate robot programmes to perform tasks.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply system engineering techniques and software development methodologies and models in robot system development.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Develop and test robotic systems through the integration of off-the-shelf or bespoke components as appropriate.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Evaluate the suitability of robotic systems for human-robot interaction concerning human factors, safety, and ethics.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Install and integrate sensors and instrumentation in robotic systems.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Perform measurements and analyse data using measurement devices and analytical software",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act as a role model and advocate for health and safety across the team.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act in a professional and ethical manner.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Commit to their own and support others’ professional development.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Lead by example to promote innovation.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Lead by example to promote accessibility, equality, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Adapt and show resilience to challenging or changing situations.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Act as a role model and advocate environmental and sustainable practices.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1317-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1317-v1-2?view=epa",
+  "updated": "2024-11-18"
+}

@@ -1,0 +1,398 @@
+{
+  "reference": "ST0025",
+  "slug": "manufacturing-engineer",
+  "title": "Manufacturing engineer",
+  "level": 6,
+  "version": "1.2",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Helping take products from design to manufacture, ensuring that they are launched on time, at cost and to the right quality.",
+  "summary": "This occupation is found in a range of sectors that involve manufacturing, for example automotive, maritime, aerospace, food and drink and in wider manufacturing sectors.\n\nThe broad purpose of the occupation is to turn materials, components, or other commodities into a final product often on an assembly, production or process flow line. Manufacturing engineers select the most effective and efficient technologies and processes to manufacture a product. For a new, modified facility or product they would be involved in the design of the optimal manufacturing process and the design and layout of the manufacturing facility including discrete work areas or cells. They would identify equipment and resource requirements and also develop an operational plan for production, which may include considering manpower planning, logistics, procurement and supply chain requirements. They would also be involved in the installation and commissioning of new plant or equipment. For existing manufacturing facilities, they are involved in the monitoring of equipment, ensuring it is maintained for optimal performance. They investigate and resolve production problems and identify opportunities for improvements to increase productivity and efficiency. They ensure the facility, and its people, are safe and explore ways to reduce the impact of production on the environment including taking into account any sustainability key performance indicators (KPIs) whilst maintaining product quality and adherence to relevant compliance or regulatory requirements.\n\nIn their daily work an employee in this occupation interacts with a range of other engineers, functions and managers both within their own organisation and their supply chain. They may spend their working day in a variety of locations such as in manufacturing work areas but with time also spent in an office environment.\n\nAn employee in this occupation will operate with a great deal of autonomy and will be responsible for ensuring that projects or programmes of work are launched, produced or delivered on time. They will be responsible for collecting, storing or supplying data in line with organisational requirements such as production volumes, quality, equipment efficiency, resource plans, health and safety and financial data. They will also be responsible for keeping up to date with current and developing trends in the manufacturing sector including developments in technology.",
+  "durationMonths": 42,
+  "maxFunding": 27000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Current manufacturing engineer",
+    "Industrial engineer",
+    "Integrated manufacturing engineer",
+    "Manufacturing engineer",
+    "Manufacturing excellence engineer",
+    "Manufacturing process engineer",
+    "Manufacturing programmes engineer",
+    "Process engineer",
+    "Production engineer"
+  ],
+  "keywords": [
+    "model development",
+    "automotive",
+    "degree",
+    "Manufacturing engineer",
+    "engineer",
+    "manufacturing"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Institute of Engineering and Technology (IET)",
+      "level": "Incorporated Engineer (IEng)"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Lead a safety culture in their defined work area at all times, ensuring their own safety and the safety of others.",
+      "options": []
+    },
+    {
+      "text": "Ensure that manufacturing engineering projects comply with legislation, compliance testing, regulatory requirements, and sustainability requirements.",
+      "options": []
+    },
+    {
+      "text": "Be proactive and take responsibility for identifying, developing and maintaining own personal and professional development.",
+      "options": []
+    },
+    {
+      "text": "Work independently or as part of a team to provide specialist manufacturing engineering leadership.",
+      "options": []
+    },
+    {
+      "text": "Determine the type and level of technical data analysis and information required to complete the manufacturing engineering project or task outcome.",
+      "options": []
+    },
+    {
+      "text": "Plan, organise and manage resources such as people, equipment, components and data to monitor progress, identify risks and any relevant mitigation to meet project or task outcomes.",
+      "options": []
+    },
+    {
+      "text": "Lead and deliver manufacturing projects or programmes of work to the agreed requirements, including schedule, quality and budget.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain effective working relationships with stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Determine the appropriate problem solving and diagnostic tools and techniques to be used. Lead the problem-solving activity to enable development and modifications or updates to manufacturing facilities, systems or equipment.",
+      "options": []
+    },
+    {
+      "text": "Identify and lead improvement activities such as supporting automation, digital transformation and other technological developments.",
+      "options": []
+    },
+    {
+      "text": "Produce validated designs, developments, modifications or updates to manufacturing facilities, systems or components through computer aided design, modelling, “live” testing or using virtual simulation software to industry standards.",
+      "options": []
+    },
+    {
+      "text": "Ensure all project or work programme documentation has been completed correctly and accurately to ensure it meets organisational compliance, industry standards or Key Performance Indicators (KPIs) and traceability requirements.",
+      "options": []
+    },
+    {
+      "text": "Produce technical documentation with applicable supporting data or information, as required, to inform project outcomes and decision making.",
+      "options": []
+    },
+    {
+      "text": "Identify and share good practice and work collaboratively.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Safety and security legislation, regulations and standards associated with the manufacturing engineering environment. Cyber security and statutory safety standards.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Hazards, risks and safe systems of work in a manufacturing engineering environment.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Principles and applications of mechanics in a manufacturing environment: motion, energy and force to ensure that systems and components function safely, efficiently and reliably.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Factors that determine material, resource, equipment and component selection. For example, quality, efficiency, performance, workforce and layout.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Verbal communication techniques. Giving and receiving information. Matching style to audience. Barriers in communication and ways to overcome them.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Principles of mathematics and scientific methods including analytical techniques. Evaluating statistical data, complex numbers and matrices required in a manufacturing environment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Principles of electrical, electronic systems, components, schematic and circuit diagrams, control and digital engineering relevant to manufacturing environments.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Data collection, storage, and presentation techniques.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Project commercials: delays, changes and impacts.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Techniques used for improving and enhancing manufactured products, commodities, systems or components: safety, reliability, quality, performance and sustainability.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "Problem solving tools and techniques for establishing performance characteristics, for example: Define, Measure, Analyse, Improve and Control (DMAIC), Failure Mode Effect Analysis (FMEA), Plan-Do-Check-Act (PDCA), Fishbone diagrams.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Workplace training and development techniques: personal and professional development. Coaching and transfer of knowledge.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Processes and procedures used to optimise safety, efficiency, performance, productivity and sustainability.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "Quality management and assurance processes.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Management of change (MOC) processes: requesting change, determining viability, planning, implementing and evaluating changes to a product, system or component. Use of data to support change. Adherence to MOC, risks and limitations of MOC approval.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Principles of Computer Aided Design (CAD) and the application in a manufacturing environment.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Principles and applications of simulation software in a manufacturing environment.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Project management techniques for project delivery: planning, cost and budget control, risk, and quality.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Current and emerging technology in a manufacturing environment: mechanical and electrical integration, digitalisation, artificial intelligence, Internet of Things, manufacturing systems, robotics, 3D printing, awareness of cloud computing and cyber security.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Maintenance management strategies of plant machinery, systems and equipment. For example, planned and preventative maintenance.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Collaboration working methods with stakeholders: best practice, quality and performance measures, issue resolution.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Manufacturing processes and technologies, for example small or batch manufacturing, machining, casting, molding, automation, continuous flow, and high and low volume manufacturing.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Teamwork and leadership: negotiation techniques, conflict management and development techniques.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Written communication techniques. Plain English principles. Manufacturing engineering terminology. Report writing, presentations, data analysis documentation.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Equity, diversity, and inclusion in the workplace. Unconscious bias.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Environmental and sustainability legislation, regulations and standards associated with the manufacturing engineering environment. Carbon zero, recycling and reusability targets.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Project documentation: ownership, company procedures, selection and appropriate use.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Pre-operation checks required on plant and equipment.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Translate conceptual ideas or technical requirements into developmental outcomes, operational designs, or specifications for manufacturing projects or programmes of work.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Select, use and apply approved problem-solving methods to solve problems and determine solutions or actions.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Collate, store, use and present data and supporting documentation.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Interpret and produce technical documentation such as schematic and circuit diagrams, engineering drawings or 3D CAD models, simulation models, engineering reports, test reports, fault reports or data analytics.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Observe, record and draw accurate and auditable conclusions from data evidence.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Manage assigned projects or programmes of work, taking into account factors such as planning, safety, quality, cost, performance and sustainability.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Apply processes for project or programme management such as escalation, audit or risk management and risk mitigation.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Comply with statutory and organisational safety and security standards and requirements, supporting safety risk assessments and mitigate any risks identified within the design, manufacture, development or test activity.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Identify and use manufacturing processes, resources and technologies to turn the materials, components or other commodities into a finished product or system.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Apply quality management and assurance processes to identify and rectify faults, inaccuracies, discrepancies or unexpected results during the manufacturing engineering process.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Carry out pre operations checks of engineering manufacturing systems and equipment before use.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Manage continuous improvement activities using techniques such as Six Sigma, 5s, Kaizen, Lean, Kanban, Statistical Process Control or Value Stream Mapping.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Create, maintain and review project documentation. Record and action any non-conformities.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Communicate with others verbally for example, colleagues and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Communicate in writing for example technical reports, documents and presentations.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Collaborate with colleagues and stakeholders. Manage differing and competing interests with stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Identify and complete opportunities for personal and professional development including keeping up to date with current and emerging technology.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply and promote policies and practices to support equity, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Consider management of change (MOC) requirements when undertaking manufacturing projects or programmes of work.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Comply with environmental and sustainability legislation, regulations and standards associated with the manufacturing engineering environment. Uses resources efficiently, for example waste minimisation.",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Ensure equipment is managed and maintained.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Optimise processes and procedures, such as relating to safety, efficiency, performance, productivity and sustainability.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Ensure that all systems or equipment has been correctly configured, checked and tested for safe operation, efficiency and reliability.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Promotes a healthy and safe working environment.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Take responsibility for the compliance and quality of work in their area and enable others to meet these standards.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Agile and resilient in dealing with new and changing situations.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Supportive of the needs and concerns of others, especially where this relates to diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Committed to maintaining and enhancing competence of self and others through Continued Professional Development (CPD).",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Acts in an ethical and professional manner.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Leads by example and promotes sustainable approaches.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0025-v1-2",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0025-v1-2?view=epa",
+  "updated": "2025-10-13"
+}

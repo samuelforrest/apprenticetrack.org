@@ -1,0 +1,157 @@
+{
+  "reference": "ST0047",
+  "slug": "construction-site-management",
+  "title": "Construction site management",
+  "level": 6,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Construction and the built environment",
+  "overview": "Ensuring that a construction project is completed safely, within an agreed timeframe and budget.",
+  "summary": "The main duties and tasks of a Construction Site Manager are:\nTo ensure that safe systems of work are in place on their site and that all staff and operatives on site adhere to those systems and safe standards of behaviour\nTo manage productivity on site so that the project is completed on time\nTo manage the activity on site in a way that adheres to contract and cost constraints\nTo ensure that the site has minimal impact on the environment and local community\nTo manage interfaces between the various stakeholders associated with the site\nTo ensure that the project is completed to the specification and quality demanded by th",
+  "durationMonths": 36,
+  "maxFunding": 18000,
+  "assessmentMonths": null,
+  "jobTitles": [
+    "Construction Site Manager",
+    "Assistant Construction Site Manager",
+    "Site Manager",
+    "Sub Agent",
+    "Assistant Site Manager",
+    "Construction Planner"
+  ],
+  "keywords": [
+    "construction site",
+    "construction project",
+    "degree",
+    "construction industry",
+    "construction"
+  ],
+  "professionalRecognition": [],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Understand the environmental impact of construction activities and how to minimise negative impacts during all stages of the project",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Review threats and opportunities for the construction industry and appraise and evaluate the influence of current legal, political and social issues on the industry.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Understand the project management cycle including the planning, budgeting, project funding and payment processes so as to lead to effective project delivery.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Demonstrate knowledge and understanding of the construction process and of the materials and technology that comprise best practice",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Understand obligations for Health, Safety and Welfare issues on site, how to identify potential hazards and manage the risks",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Apply knowledge of the construction process to the examination and selection of procurement processes.  Evaluate different leadership styles in relation to particular projects.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Demonstrate knowledge of common defects in buildings and understand quality required",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Be able to set and review objectives, identify resources and their limitations and plan activities and work methods to ensure project completion on time.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Be able to identify and manage risks of health, safety and welfare in line with legislation, hazards and safe systems of work.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Be able to identify the standards required by clients and other stakeholders and implement effective procedures for managing, recording and improving quality.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Be able to manage construction activities in a way that contributes to sustainable development and implements best practice.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Be able to manage legal and contractual matters relating to the site and work within commercial and legal constraints to ensure effective project outcomes.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Be able to investigate problems, causes and effects and determine solutions.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Be able to identify, obtain and process information required to manage projects.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Be able to manage risk and plan for its mitigation to minimise its impact.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Be able to manage and appraise team members and specialist contractors, build teams, advise on development and resolve conflicts to ensure effective teamwork.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Be able to identify areas for improvement, and implement innovative solutions.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Be able to effectively manage and supervise specialist contractors and operatives during the construction phase.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Be able to identify and rectify common defects in construction activities.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Be able to work within own level of competence and know when to seek advice from others and when to be able to advise clients.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Work within a PCI’s rules and regulations of professional competence and conduct and demonstrate integrity and professionalism in all activities.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Be able to plan and manage effective meetings, present information to a variety of audiences and demonstrate effective interpersonal skills.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Identify own development needs and take appropriate action to meet those needs",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0047-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/3440/st0047_construction_site_management_-l6_ap_for_publication_02092019.pdf",
+  "updated": "2022-08-04"
+}

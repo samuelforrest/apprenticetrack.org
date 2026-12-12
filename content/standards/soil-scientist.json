@@ -1,0 +1,363 @@
+{
+  "reference": "ST1362",
+  "slug": "soil-scientist",
+  "title": "Soil scientist",
+  "level": 7,
+  "version": "1.0",
+  "degree": "non-integrated",
+  "route": "Health and science",
+  "overview": "To gather, interpret and evaluate information about the chemistry, biology and physics of soil.",
+  "summary": "This occupation is found in a range of sectors including agriculture, horticulture, construction and landscaping. Sectors can include agriculture, government agencies, construction and regeneration, landscaping, teaching and research, habitat creation and restoration, woodland planting, peatland restoration, sports amenity, ecological and environmental consultancies, Agtech start-up companies, amongst others. Soil scientists may work in a range of contexts. They could monitor and analyse soil to support farmers to understand and manage soil health and classify land to inform the most appropriate land use and land management options. They may provide guidance to horticulturists and landscapers on soil substrates and growing media. Alternatively, they could provide advice on the impact that earthworks, construction works or demolition works would have on a soil; analysing soil, rock and groundwater prior to major projects or could work in a laboratory setting. There is an increasing need for soil scientists to work across multiple disciplines with other natural science specialists and engineers. Consultancy can include soil mapping and soil surveying experts, who use digital equipment alongside traditional tools such as pit digging, to assess the soil types in an area and support researchers, farmers and town planners and habitat restoration (including peatland) and ecoservice creation. Environmental consultants provide advice on topics including sustainable materials and waste management, biodiversity, flood management and ecosystem management. Government agencies or non-profit organisation might require soil experts to inform policy, write guidance or investigate complaints in order to support enforcement action. A soil scientist might be employed in a range of settings and could lead soil management activities in relation to major infrastructure projects in a large organisation. Alternatively, they may be employed by a specialised organisation or work for smaller dedicated consultancy-based businesses, charities or Non-Governmental Organisations. \n\nThe broad purpose of the occupation is to gather, interpret and evaluate information about the chemistry, biology and physics of soil. Soil scientists are expected to understand and monitor soil functions and assess how soil properties change over time in response to other environmental changes. Using the information obtained from analysis, they consult, inform and influence on diverse issues such as agricultural production, biodiversity, climate change, environmental quality and protection, human health and land remediation. A soil scientist is required to be competent in techniques including working within or commissioning services from a laboratory, soil classification, Geographic Information System mapping (GIS), restoration techniques and soil management for a variety of soil types. The soil scientist will lead and support field work and site visits and will carry out site surveys. They could be required to work outdoors in all weather, although may be desk-based depending on the particular role. Due to the multidisciplinary nature of soil science, they are likely to be working in interdisciplinary teams. They will be required to communicate at all levels and will document their findings and recommendations. They will also be required to articulate and present results to scientific and non-scientific audiences and develop soil resource plans. They will be required to work in accordance with current legislation and authoritative guidance and also work to a high level of health and safety and environmental protection. Soil scientists may also contribute to business development activities. In their daily work, an employee in this occupation interacts with a range of stakeholders. These could include clients and developers, farmers, landowners, construction managers, government agency representatives, local authorities and planners and the research sector. They are likely to work with clients, developers and suppliers to develop an agreed specification, workplan and budget. Internal stakeholders may include other natural sciences specialists, project managers and cost consultants, designers, communications functions and policymakers. \n\nIn their daily work, an employee in this occupation interacts with a range of stakeholders. These could include clients and developers, farmers, landowners, construction managers, government agency representatives, local authorities and planners and the research sector. They are likely to work with clients, developers and suppliers to develop an agreed specification, workplan and budget. Internal stakeholders may include other natural sciences specialists, project managers and cost consultants, designers, communications functions and policymakers. \n\nAn employee in this occupation will be responsible for project planning, taking into account many interacting factors and managing the production of reports to ensure that work is completed to the required standards and is delivered on time, within budget and is delivered to meet the project requirements. They will be required to effectively communicate soil information with project teams, stakeholders and decision makers. Soil scientists exercise broad autonomy and judgement across their work. They will also be required to support the development of delivery teams which would include identifying and integrating multi and interdisciplinary working. They will provide technical advice and support in relation to soils and will promote the implementation of best practice and innovative techniques, technologies and processes. They will identify opportunities for continuous improvement. Soil scientists are required to operate safely and in accordance with governmental and organisational initiatives, policies and procedures including Health and Safety and environmental regulations. They are required to demonstrate integrity, leadership and respect.",
+  "durationMonths": 24,
+  "maxFunding": 21000,
+  "assessmentMonths": 3,
+  "jobTitles": [],
+  "keywords": [
+    "chemistry",
+    "soil",
+    "biology",
+    "physics",
+    "evaluate",
+    "interpret",
+    "Soil Scientist"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "British Society of Soil Science",
+      "level": "technical membership. The apprenticeship will align with the requirements for membership with British Society of Soil Science. Those enrolling for the apprenticeship will be able to apply for Early Careers membership of the Society which will automatically change to technical membership upon demonstration of successful completion of the apprenticeship."
+    },
+    {
+      "body": "SocEnv (Society for the Environment)",
+      "level": "Registered Environmental Practitioner - REnvP This standard meets the requirements of Registered Environmental Practitioner – REnvP.  Upon receipt of the apprenticeship certificate, individuals are eligible to apply for REnvP through a shortened application route.  Individuals also need to be a member of a professional body that is licensed by the Society for the Environment to be awarded this status. Further information is on the SocEnv website."
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Establish the context of the problems faced by the client taking account of the soil policy context and any regulations, authoritative legislation, guidance and procedures that may apply.",
+      "options": []
+    },
+    {
+      "text": "Conduct a desk based assessment to collect and critically assess available soil data, to inform proposed approach.",
+      "options": []
+    },
+    {
+      "text": "Design appropriate soil survey and analysis methodologies.",
+      "options": []
+    },
+    {
+      "text": "Conduct field-based surveys to collect soil data.",
+      "options": []
+    },
+    {
+      "text": "Commission soil surveys, testing and analysis.",
+      "options": []
+    },
+    {
+      "text": "Interpret and critically evaluate information and data relating to the chemistry, biology and physics of soil and synthesise the data to consider soil functions and changes over time.",
+      "options": []
+    },
+    {
+      "text": "Critically evaluate secondary data and information including soil maps and Geographic Information System Mapping (GIS).",
+      "options": []
+    },
+    {
+      "text": "Review data and statistics and design statistically valid comparisons using appropriate data analysis and data science techniques.",
+      "options": []
+    },
+    {
+      "text": "Design and develop soil resource management plans.",
+      "options": []
+    },
+    {
+      "text": "Collaborate with clients and stakeholders.",
+      "options": []
+    },
+    {
+      "text": "Evaluate findings from data and statistics to draw conclusions with reference to implications of soil management approaches, advise and recommend the most suitable actions.",
+      "options": []
+    },
+    {
+      "text": "Provide technical advice, presentations and reports to scientific and non-scientific audiences.",
+      "options": []
+    },
+    {
+      "text": "Promote and oversee the implementation of best practice and innovative techniques, technologies and processes.",
+      "options": []
+    },
+    {
+      "text": "Manage end to end projects to ensure delivery to specification, on budget and in accordance with relevant technical, quality, health and safety and environmental legislation and authoritative guidance.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Soil characteristics including how soils differ, soil nutrients, the soil formation process (pedogenesis), geology, topography, types and structure considering the combination and interaction of soil chemical, physical and biological properties.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "How to carry out a soil survey (pedology) including classifying soils to a specified standard, considering health and safety, external soil data, relevant legislation, social, economic and environmental factors.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "Nutrient management and neutrality, carbon accounting and greenhouse gas emission assessment and monitoring, pollution assessments and control, flood risk and natural capital accounting.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Substrates and amendments used to benefit soils including composts, and remediation in contaminated soils.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Soil-water-air-plant-animal interactions and interfaces including how soil health and resilience is built.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Soil function and the value of soil ecosystem goods and services for both businesses and the wider environment.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Soil health including soil degradation and considerations for construction, agricultural and horticultural management.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Land management implications including contamination, compaction, soil sealing and remediation and considerations for construction, agricultural and horticultural management.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "The interactions between soil and climate change including organic matter depletion and soil carbon.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Existing UK policy, guidance, legislation and strategies, basic protection measures for soils and its place within an international context and the UN Sustainable Development Goals.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How different soils respond to different types of management practices.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The formation and creation of artificial or engineered soils and how they can be used.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Land management economics including the cost of getting it wrong: for horticulture, forestry, construction and soil use for habitat creation.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The global political environment and its impact on soil management.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The wider ecological and archaeological environment and its impact on soil management.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Land drainage design and sustainable drainage systems (SuDS) for different environments and drainage system and catchment hydrological modelling.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Secondary data and information including soil maps, Geographic Information System Mapping (GIS).",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Levels of authority and the circumstances in which escalation or referral to other colleagues or stakeholders is required.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Working with clients including project management and understanding the brief.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Developing and implementing soil resource and research plans, sustainable soil management plans, budgets (financial and non-financial), time management, commercial awareness, health and safety (including risk assessments and method statements) and quality standards.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "How to commission soil surveys, testing and analysis.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Opportunities for introducing innovative techniques across projects or the wider business.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Critical awareness of stakeholder engagement, mapping, drivers, engagement opportunities and building collaborative relationships.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Approaches to soil science research questions and the methodologies and techniques required to deliver valid and reliable results.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Methods used to review, analyse and draw conclusions from data (including how to apply statistically valid comparisons and understand the reliability of data) strategies to present conclusions to clients and other audiences and influence stakeholders.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Interpret the relationships between soil and landscape, land use and climate.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Initiate, evaluate, and select the most effective soil sampling and survey technique to meet the project objectives and landscape context.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Critique Agricultural Land Classification reports.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Select and apply relevant and effective data collection and interpretation, including before and after analysis, for the required purpose including Earth Observation (EO) data, Geographic Information System Mapping (GIS) and soil maps.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Based on the client brief, develop project scope and identify outcomes, deliverables and key performance indicators, including sustainability.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Select and justify cost effective soil testing methods that achieve project outcomes and ensure accuracy.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Consider the interrelationship between the soil science project, the wider geo-political environment and current regulations and guidelines.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Design and implement soil experiments, resource and research plans, analysis methodologies, and survey approaches including land access and statistical analysis.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Undertake digital modelling of soil and use soil data to strengthen the applicability of models.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Analyse and handle confidential information securely.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Manage the delivery of the project plans including budget, tenders for services, obtaining relevant permits, timelines and address any risks and concerns.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Develop, maintain and monitor compliance with health and safety requirements including Risk Assessment and Method Statements (RAMS).",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Take a systematic approach to identify interacting factors of soil investigations and the key stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Analyse soil information to draw robust conclusions and identify the limitations of the results and the context within which they apply.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Produce verbal and written specialist technical reports, following standard policies and procedures, based on the evidence collected.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Communicate soil information to meet the needs of various stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply a systematic approach to solving problems that involve interacting factors and provide sustainable solutions.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Present project outcomes and justify the fit with objectives.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Identify opportunities to implement best practice and innovative techniques and promote their application into the project or across the organisation.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Work proactively and collaboratively with team members and stakeholders from all backgrounds.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act professionally, demonstrating integrity, empathy and working ethically.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Committed to ethical reporting and when making recommendations, including trade-offs.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Committed to using innovative approaches and new practices.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Works within limits of responsibility and internal policies and procedures.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Respect confidentiality on work related and personal matters.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Be adaptable, reliable and objective.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Take responsibility for personal development, demonstrating commitment to learning, self-improvement and to continual development of technical skills.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1362-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1362-v1-0?view=epa",
+  "updated": "2023-10-27"
+}

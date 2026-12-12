@@ -1,0 +1,510 @@
+{
+  "reference": "ST1441",
+  "slug": "railway-operations-manager",
+  "title": "Railway operations manager",
+  "level": 6,
+  "version": "2.0",
+  "degree": "non-integrated",
+  "route": "Transport and logistics",
+  "overview": "Oversees the efficient and safe operation of rail services.",
+  "summary": "This occupation is found in the rail industry in the United Kingdom; the infrastructure (track, signalling, bridges, tunnels, stations, and depots) and rail services (trains). Railway operations managers are employed in train operating companies (TOCs), freight operating companies (FOCs) and rail infrastructure operators, including Network Rail, managing key operational areas, including, control, safety, performance, operating capacities, signalling, depots and stations. Because of the diverse operational requirements associated with this occupation, a railway operations manager may be required to work in person at various locations and sites, as well as remote working, with shift work sometimes required, particularly where infrastructure and rail services operate during unsociable hours. \n\nThe broad purpose of the occupation is to contribute to safe, efficient, and effective operation of the rail infrastructure and rail services by leading and managing operational teams. Railway operations managers typically liaise with internal and external stakeholders, lead teams of technical experts, lead planning and risk management activities and ensure operational compliance with industry legislation and regulations. Railway operations managers will be required to make decisions that will directly influence the management of the infrastructure and rail services, with a focus on continuous improvement being at the core of this approach. \n\nIn their daily work, an employee in this occupation interacts with a wide variety of internal and external stakeholders. Primarily they will be required to work with members of their immediate team to ensure safe operation of the infrastructure and rail services, for example, signallers, train drivers, station operations staff. Typical stakeholders outside of their immediate team could include other operations managers, customers and trade union officials. Although managing an operational team is a key aspect of this occupation there may also be times when it is necessary to work independently. Railway operations managers must be able to demonstrate business and commercial acumen, collaborating with stakeholders & industry bodies as well as front line staff to achieve organisational objectives. Railway operations managers will also need to effectively engage with their operational teams to guide the principles of broader business implications including recruitment, policies, and training for the wider rail workforce. \n\nAn employee in this occupation will be responsible for maintaining safe and compliant railway operations while also ensuring performance targets are achieved. Managing operational risks will be a key factor in achieving this which may require a wide range of performance data and information to be analysed. In addition, the outcomes of these analysis activities will be used when reviewing and validating solutions against existing services, business requirements and contracts, and customer standards. Railway operations managers may sometimes encounter degraded travel conditions, unexpected incidents or emergency situations that can be extremely challenging and require the railway operations manager to analyse the situation and identify and communicate appropriate solutions.",
+  "durationMonths": 36,
+  "maxFunding": 19000,
+  "assessmentMonths": 5,
+  "jobTitles": [
+    "Customer experience controller",
+    "Driver manager",
+    "Duty customer experience manager",
+    "Guard manager",
+    "Local operations manager",
+    "Rostering manager",
+    "Route control manager",
+    "Seasons control manager",
+    "Signalling manager",
+    "Station control room manager",
+    "Station manager",
+    "Duty service delivery manager",
+    "Senior train service manager"
+  ],
+  "keywords": [
+    "railway operations manager",
+    "railway services",
+    "railway",
+    "transport",
+    "rail"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Chartered Institution of Railway Operators",
+      "level": "Member"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Ensure safety of rail operations and compliance with relevant legislation and regulations.",
+      "options": []
+    },
+    {
+      "text": "Ensure operational compliance with relevant rail policies, plans, procedures, and systems.",
+      "options": []
+    },
+    {
+      "text": "Manage rail incidents and other significant events.",
+      "options": []
+    },
+    {
+      "text": "Manage factors that impact the environment and sustainability.",
+      "options": []
+    },
+    {
+      "text": "Manage rail security.",
+      "options": []
+    },
+    {
+      "text": "Manage workforce competency and professional development requirements, ensuring compliance with regulations.",
+      "options": []
+    },
+    {
+      "text": "Recruit, train, appraise, mentor and be responsible for the day-to-day management of direct workforce",
+      "options": []
+    },
+    {
+      "text": "Contribute to strategic rail management.",
+      "options": []
+    },
+    {
+      "text": "Develop and maintain internal controls that monitor and manage financial risk to safeguard the organisations assets, personnel and mitigate liabilities.",
+      "options": []
+    },
+    {
+      "text": "Lead the creation and collation of contingency plans to ensure operational resilience.",
+      "options": []
+    },
+    {
+      "text": "Record, report and manage train service performance to minimise disruption.",
+      "options": []
+    },
+    {
+      "text": "Lead on or contribute to problem solving and continuous improvement activities.",
+      "options": []
+    },
+    {
+      "text": "Responsibility: Provide products and services which have been properly maintained.",
+      "options": []
+    },
+    {
+      "text": "Engage with Trade Unions and employee representatives to achieve organisational objectives.",
+      "options": []
+    },
+    {
+      "text": "Liaise with external stakeholders",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "Statutory and rail specific legislation and regulations: The Railways and Transport Safety Act, Railways (Accident Investigation and Reporting) Regulations, Railway and Other Guided Transport Systems (Safety) Regulations (ROGS) and Health and Safety at work act (HASAWA)",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "National and local operating procedures.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The Rail Safety and Standards Board (RSSB) Rule Book instructions.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "The rail accident investigation branch (RAIB): their purpose, role and objectives within railway operations.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Office of rail and road (ORR): their role within railway operations.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Appendices definitions and descriptions, such as general and sectional.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "The principles of risk management including identification, assessment, mitigation and monitoring.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "Organisational rail policies, plans, procedures and systems including audits.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Principles of safety investigations, such as, the different levels of investigations, designated competent person (DCP), recommendations and local actions. Initiate and facilitate safety investigations.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Different types of rail incidents and significant events.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "The principles of reviewing rail incidents and significant events, including lessons learned reviews.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "Role and responsibilities during rail incidents and significant events, including emergency plans, escalation procedures and engagement with cross sector contacts, such as emergency services.",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "Roles and responsibilities of Tactical Incident Commander (TIC), Rail Incident Commander (RIC) and Train Operation Liaison Officer (TOLO) Station Incident Officer (SIO).",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "National security level and how it is applied locally.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "Local security issues: crime, trespass and vandalism.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "Environmental and sustainability requirements and guidance: wildlife regulations, animal encroachment, animal welfare and disposal, movement of goods, energy utilisation, vegetation management and waste streams.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Organisational Competency Management Systems (CMS).",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "Principles of checking, assessing and verification of competencies relating to employees and contractors. Differences between responsibility and accountability.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "Workplace training and development techniques: coaching and mentoring.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "Workplace management techniques: conducting appraisals and providing feedback.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "The principles of workforce planning, such as, analysing, forecasting, planning workforce supply and demand, gap analysis and recruitment.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Continuous professional development (CPD) requirements and learning needs of self and their team.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "The principles of equity, diversity, and inclusion in the workplace.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "The principles of strategic management, such as Porters 5 Forces Analysis, Stakeholder Mapping, PESTEL Analysis, SWOT Analysis.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Organisational strategic goals and objectives and functional constraints.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "The principles of financial management, including risk and liability within railway operations.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Revenue generation streams and costs within railway operations.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "Operational requirements and the concept of operational resilience.",
+      "options": []
+    },
+    {
+      "id": "K29",
+      "text": "The principles of contingency planning and approaches to their development and revision.",
+      "options": []
+    },
+    {
+      "id": "K30",
+      "text": "Degraded conditions and working methods in railway operations, such as failure of signals, severe weather.",
+      "options": []
+    },
+    {
+      "id": "K31",
+      "text": "Key performance indicators (KPIs) and metrics relating to train service performance.",
+      "options": []
+    },
+    {
+      "id": "K32",
+      "text": "Continuous improvement principles and techniques such as plan-do-check-act (PDCA), Lean, 6 Sigma, process mapping.",
+      "options": []
+    },
+    {
+      "id": "K33",
+      "text": "Problem solving principles and techniques such as Root Cause Analysis, Fishbone Diagram, Brainstorming.",
+      "options": []
+    },
+    {
+      "id": "K34",
+      "text": "Service disruption in railway operations.",
+      "options": []
+    },
+    {
+      "id": "K35",
+      "text": "Preventative and reactive maintenance requirements of the railway operations environment, such as rolling stock, tracks, infrastructure, stations.",
+      "options": []
+    },
+    {
+      "id": "K36",
+      "text": "Procurement of products and services: organisational approach and subsequent maintenance.",
+      "options": []
+    },
+    {
+      "id": "K37",
+      "text": "Trade unions and employee representatives: structure and the role they play within their organisation and wider railway operations environment.",
+      "options": []
+    },
+    {
+      "id": "K38",
+      "text": "Written communication techniques. digital and paper. Plain English principles. Industry terminology.",
+      "options": []
+    },
+    {
+      "id": "K39",
+      "text": "Verbal communication techniques. Giving and receiving information. Matching style to audience. Industry terminology.",
+      "options": []
+    },
+    {
+      "id": "K40",
+      "text": "Customer portfolio and service level agreements (SLAs) including existing and new customers.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Comply with statutory and rail specific regulations and legislation.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Manage and monitor workforce compliance with statutory and rail specific regulations and legislation, including health and safety.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Comply with national and local operating procedures.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Manage risks through risk identification, assessment, mitigation and monitoring.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Implement organisational rail policies, plans procedures and systems monitoring compliance.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Conduct audits and identify follow up actions.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Manage safety investigations.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Manage information received regarding incidents and significant events.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Review incidents and significant events and identify lessons learnt",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Create, review and manage emergency plans to respond to rail incidents and significant events.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Identify, lead, respond and implement solutions to rail security issues.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Apply environmental and sustainability requirements and guidance, ensuring team compliance.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Manage performance of employees and contractors including managing competency and appraisals",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Coach and mentor colleagues.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Apply principles of workforce planning for example forecasting and recruitment.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Manage and facilitate learning and CPD for self and their team.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Apply and promote policies and practices to support equity, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Apply the principles of strategic management which contributes and supports the organisations own strategic objectives",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Apply financial management principles.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Prioritise and deploy resources",
+      "options": []
+    },
+    {
+      "id": "S21",
+      "text": "Create and revise contingency plans to ensure the achievement of operational requirements.",
+      "options": []
+    },
+    {
+      "id": "S22",
+      "text": "Apply degraded conditions working methods.",
+      "options": []
+    },
+    {
+      "id": "S23",
+      "text": "Collect and analyse data and information and identify rail service performance issues.",
+      "options": []
+    },
+    {
+      "id": "S24",
+      "text": "Manage rail service performance.",
+      "options": []
+    },
+    {
+      "id": "S25",
+      "text": "Apply continuous improvement principles and techniques.",
+      "options": []
+    },
+    {
+      "id": "S26",
+      "text": "Identify and implement solutions for rail service issues.",
+      "options": []
+    },
+    {
+      "id": "S27",
+      "text": "Manage the impact of rail service disruptions and mitigate the impact",
+      "options": []
+    },
+    {
+      "id": "S28",
+      "text": "Manage preventative and reactive maintenance schedules of railway infrastructure, buildings and equipment.",
+      "options": []
+    },
+    {
+      "id": "S29",
+      "text": "Manage procurement activities, for example initial purchases and subsequent maintenance.",
+      "options": []
+    },
+    {
+      "id": "S30",
+      "text": "Communicate and manage relationships with Trade Union and employer representatives to achieve collective objectives.",
+      "options": []
+    },
+    {
+      "id": "S31",
+      "text": "Communicate in writing, digital and paper including technical reports",
+      "options": []
+    },
+    {
+      "id": "S32",
+      "text": "Communicate with others verbally for example, colleagues and stakeholders.",
+      "options": []
+    },
+    {
+      "id": "S33",
+      "text": "Manage customer portfolio and service level agreements (SLAs).",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Prioritises health & safety for themselves and others.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Respond and adapt to work demands and situations.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Act as a role model and advocate for environmental and sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Committed to maintaining and enhancing competence of self and others through CPD.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Encourage a diverse and inclusive culture.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Acts in a professional manner.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1441-v2-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1441-v2-0?view=epa",
+  "updated": "2026-11-10"
+}

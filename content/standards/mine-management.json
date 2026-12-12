@@ -1,0 +1,381 @@
+{
+  "reference": "ST1309",
+  "slug": "mine-management",
+  "title": "Mine management",
+  "level": 6,
+  "version": "1.0",
+  "degree": "integrated",
+  "route": "Engineering and manufacturing",
+  "overview": "Lead and manage underground mining operations.",
+  "summary": "This occupation is found in underground mining operations across the whole of the UK mining sector. The occupation is relevant to small and large operations, and applicable regardless of the mineral produced. The employers range in size from large multi-nationals, employing more than 10,000 people to small privately owned operations who employ fewer than 10 people. Apprentices will have transferrable skills that can be used across organisations, these organisations are not limited to mine operations, but can expand to include key suppliers, specialist consultants and those with the responsibilities for other services such as mines rescue (required under Regulation 53 of the Mines Regulations 2014) \n\nThe broad purpose of the occupation is to lead and manage underground mining operations, in a way that is safe, sustainable, ecologically, and socially acceptable, recognising the essential part that these raw materials have on maintaining and improving the fabric of society and everyday lives. This includes ensuring the operation is managed in line with strict regulatory requirements using appropriate technical mining competencies. Underground mine management is managing the extraction of minerals from mines for commercial purposes.&#160;\n\nIn their daily work, an employee in this occupation interacts with a range of internal departments and individuals. These can include safety managers, production managers, development managers, transport and infrastructure managers, product preparation or processing managers, finance managers, HR managers, owners or directors, shafts and winding engineers, engineering managers and mechanical engineering or electrical engineering functions. The occupation can also include interaction with specialist roles (for example geotechnical engineering, ventilation engineering, geologists and surveyors), ensuring that necessary support and advice is available and utilised as part of the mine planning and safe operating process. The apprentice may also be required to interact with various external organisations, such as suppliers (including specialist service organisations), trade organisations, engineering service providers, engineering manufacturers, regulators, and the emergency services. In this role the apprentice would be both office and site based within the mine on a frequent basis. \n\nAn employee in this occupation will be responsible for the management of a highly regulated major hazard sector for people, projects, operations, and the hazards which are unique to an underground environment to deliver long term organisational business success, with the professional recognition of their ability to deliver impact, whilst acting in a sound ecological and socially acceptable way.",
+  "durationMonths": 48,
+  "maxFunding": 24000,
+  "assessmentMonths": 6,
+  "jobTitles": [
+    "Engineer manager",
+    "Head of operations",
+    "Head of technical services",
+    "Mine manager",
+    "Operations engineering manager",
+    "Operations manager",
+    "Operations superintendent",
+    "Planning manager",
+    "Principal mining engineer",
+    "Production manager",
+    "Production superintendent",
+    "Shift manager",
+    "Shift superintendent",
+    "Technical services manager"
+  ],
+  "keywords": [
+    "mines",
+    "mining",
+    "engineering",
+    "managament",
+    "manufacturing",
+    "underground mines"
+  ],
+  "professionalRecognition": [
+    {
+      "body": "Incorporated Engineer (IEng)",
+      "level": "Institute of Minerals, Mining and Metallurgy"
+    }
+  ],
+  "regulatedBody": null,
+  "options": [],
+  "duties": [
+    {
+      "text": "Lead in securing the safety and health of all persons and operations at the site through the exercise of management, supervision, inspection, leadership, teamwork, the application of technical mining competencies and suitable and sufficient risk assessment to ensure regulatory compliance with the Safety at Work Act, Mines Regulations 2014 and other relevant legislation and guidance.",
+      "options": []
+    },
+    {
+      "text": "Identify and implement changes within their function that supports the achievement of organisational objectives in line with a suitable change management process.",
+      "options": []
+    },
+    {
+      "text": "Ensure the life of mine plan is adequately developed, incorporating stakeholder input and ensuring that the plan considers the sustainability of the operation, giving adequate consideration of sequencing, resourcing, engineering, and capital required to deliver in an ecologically sound, environmentally sustainable way.",
+      "options": []
+    },
+    {
+      "text": "Manage the delivery of the organisational objectives to meet defined operational, technical, financial and time parameters.",
+      "options": []
+    },
+    {
+      "text": "Complete vetting and reviews of others employed in the organisation to ensure only suitably qualified and competent persons are appointed to the management structure and those persons maintain their professional currency.",
+      "options": []
+    },
+    {
+      "text": "Ensure that a range of information is recorded in sufficient detail to demonstrate that any management duties are effectively being discharged.",
+      "options": []
+    },
+    {
+      "text": "Ensure that the facilities and equipment used as part of the mining and preparation process are adequately scoped using where appropriate the latest technologies to ensure that they allow for safe construction and remain safe whilst in operation or undergoing maintenance activities.",
+      "options": []
+    },
+    {
+      "text": "Plan and manage schemes that ensure that equipment is installed to an agreed standard and is commissioned and recorded as part of the planned maintenance scheme prior to use, and then subjected to a defined inspection and maintenance regime to ensure it remains safe for use.",
+      "options": []
+    },
+    {
+      "text": "Ensure that the product is produced to the required customer specification and quality.",
+      "options": []
+    },
+    {
+      "text": "Manage the planning, implementation and testing of robust and effective emergency arrangements and ensure that relevant persons are trained to implement the emergency arrangements.",
+      "options": []
+    },
+    {
+      "text": "Consult and engage with communities or other interested parties to ensure they are engaged and informed of the mining operation and that the environment is protected.",
+      "options": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K1",
+      "text": "The mining life cycle including the key regulations, standards and guidance that influence the design, construction and operations and closure of mining operations.",
+      "options": []
+    },
+    {
+      "id": "K2",
+      "text": "Physical geology on the mine environment, including the physical properties of rock, soil and mineral deposits and the impact of weathering, plate tectonics and geomorphic features.",
+      "options": []
+    },
+    {
+      "id": "K3",
+      "text": "The impact of structural geology, including features such as dip, faulting, rock strength and the principles of elasticity.",
+      "options": []
+    },
+    {
+      "id": "K4",
+      "text": "Design principles of mines and layout including geology and geomechanics, layout, size and position of mine entries and roadways, and the systems and equipment used for extraction and mine support.",
+      "options": []
+    },
+    {
+      "id": "K5",
+      "text": "Stress analysis in the mine environment, including the means of measuring pre-mining stress, induced mining stress and stress redistribution.",
+      "options": []
+    },
+    {
+      "id": "K6",
+      "text": "Types of support systems, considering the design, intended life, suitability of support systems and strata reinforcement.",
+      "options": []
+    },
+    {
+      "id": "K7",
+      "text": "Rock mechanics and the impact on mine design and the surrounding environment.",
+      "options": []
+    },
+    {
+      "id": "K8",
+      "text": "The influence and requirements of mechanical and electrical engineering principles and procedures have on the safe, efficient operation of the mine.",
+      "options": []
+    },
+    {
+      "id": "K9",
+      "text": "Mine surveying techniques for measuring and mapping of mine workings, including the recording of information and the use of analytical measures to verify the results.",
+      "options": []
+    },
+    {
+      "id": "K10",
+      "text": "Mineral preparation, processing, and waste management techniques including the use of separation techniques, methods of concentrating and further refining, the handling and transport of bulk solids and the safe, sustainable disposal of mineral waste and tailings.",
+      "options": []
+    },
+    {
+      "id": "K11",
+      "text": "How to design the operation to extract the reserves in a legislatively compliant, economic, ecological, sustainable, and socially acceptable manner.",
+      "options": []
+    },
+    {
+      "id": "K12",
+      "text": "The influence and requirements of legislation on the principles of risk management and the methods that are used to deal with major and occupational hazards, operational, safety, health, financial and environmental risks. The evaluation and implementation of appropriate control measures to reduce risk to As Low as Reasonably Practicable (ALARP).",
+      "options": []
+    },
+    {
+      "id": "K13",
+      "text": "The principles of major hazard control, and the impact that preventative and mitigating control failure had have on elevating the propensity for mine disasters.",
+      "options": []
+    },
+    {
+      "id": "K14",
+      "text": "The principles of scenario planning to recognise the factors that influence the implementation of mine emergency plans including suitable considerations for self-escape and the use of mines rescue. The use of data collected through simulated exercises to improve the planned response.",
+      "options": []
+    },
+    {
+      "id": "K15",
+      "text": "The factors controlling the planning and deployment of automated and digital technologies in mine environments to improve operational efficiency, productivity, safety and sustainability.",
+      "options": []
+    },
+    {
+      "id": "K16",
+      "text": "The different stages of projects including the principles of planning, scheduling, and sequencing to ensure effective life of mine plans. The ways of managing, influencing, and controlling outcomes. through the application of project management techniques.",
+      "options": []
+    },
+    {
+      "id": "K17",
+      "text": "Underground mining management principles, including the role that mine ventilation systems and ventilation techniques have on the release and presence of toxic, noxious, and explosive gasses through the mining process. The generation and control of inhalable and respirable dust and increased levels of heat and humidity.",
+      "options": []
+    },
+    {
+      "id": "K18",
+      "text": "The mine environment and the impact that it has on operational performance, safety, and long-term health of employees.",
+      "options": []
+    },
+    {
+      "id": "K19",
+      "text": "The principles of mine closure and legacy risk management.",
+      "options": []
+    },
+    {
+      "id": "K20",
+      "text": "The impact of a mining operation through its life cycle using the principles of asset integrity, environmental and social impact assessment methodologies and the application of current industry best practice to support an environmentally robust and sustainable operation.",
+      "options": []
+    },
+    {
+      "id": "K21",
+      "text": "Financial and economic strategies, including budgets, financial management and accounting. The influence of commodity prices, feasibility studies, financial reports incorporating cash flow, capital, profit and loss.",
+      "options": []
+    },
+    {
+      "id": "K22",
+      "text": "Approaches to costing and procurement, contracting, sales, marketing, and the route to market, including consideration of any legal requirements.",
+      "options": []
+    },
+    {
+      "id": "K23",
+      "text": "Communication techniques, including written, verbal, nonverbal and digital, and different types of interpersonal skills including questioning and listening.",
+      "options": []
+    },
+    {
+      "id": "K24",
+      "text": "Different, inclusive leadership styles and models, how to develop diverse teams and support people using coaching and mentoring.",
+      "options": []
+    },
+    {
+      "id": "K25",
+      "text": "Approaches to stakeholder, customer, and supplier management.",
+      "options": []
+    },
+    {
+      "id": "K26",
+      "text": "Time management, how to set SMART targets, prioritise activities and undertake forward planning in a business environment.",
+      "options": []
+    },
+    {
+      "id": "K27",
+      "text": "Data analysis techniques used to examine complex and interacting issues, to assist in developing appropriate solutions solving and support the decision-making process.",
+      "options": []
+    },
+    {
+      "id": "K28",
+      "text": "How to develop and implement operational strategy and plans including approaches to identify and classify mineral reserves.",
+      "options": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "S1",
+      "text": "Specify the system for supporting the excavation, using information such as the characteristics of the geology, rock formations, data from modelling and measurements taken.",
+      "options": []
+    },
+    {
+      "id": "S2",
+      "text": "Undertake the mine design process, incorporating elements such as mine layout, roadway design, scheduling, resourcing and ventilation. Determine the impact that these decisions have on the safe, efficient, and sustainable operation of the mine.",
+      "options": []
+    },
+    {
+      "id": "S3",
+      "text": "Undertake mine surveys and use the information to evaluate mine development against the agreed layout and design.",
+      "options": []
+    },
+    {
+      "id": "S4",
+      "text": "Collect, analyse and use data from mining and asset management systems to review the impact of the operation, using outputs to improve safety, sustainability and the efficiency and effectiveness of mining systems.",
+      "options": []
+    },
+    {
+      "id": "S5",
+      "text": "Develop and implement operational mine plans that have SMART targets and are supported by key performance indicators.",
+      "options": []
+    },
+    {
+      "id": "S6",
+      "text": "Use project management and planning techniques. Allocate resource requirements. Monitor progress towards project goals and identify corrective actions.",
+      "options": []
+    },
+    {
+      "id": "S7",
+      "text": "Identify and utilise risk assessment techniques appropriate for the identified hazards such as major mining hazards with the use of Bowtie methodology. Use these techniques to identify and implement key controls and use safety performance indicators to monitor the effectiveness of those controls.",
+      "options": []
+    },
+    {
+      "id": "S8",
+      "text": "Plan and manage emergency arrangements, including simulated exercises. Determine the effectiveness of those emergency arrangements, and to inform potential improvements.",
+      "options": []
+    },
+    {
+      "id": "S9",
+      "text": "Undertake ventilation surveys such as measuring airflow, heat and dust to identify how the mine environment is being maintained.",
+      "options": []
+    },
+    {
+      "id": "S10",
+      "text": "Identify the statutory and company requirements for monitoring and maintaining records and plans and complete a suitable audit and evaluation to ensure compliance.",
+      "options": []
+    },
+    {
+      "id": "S11",
+      "text": "Manage and adapt budgets and control expenditure. Review and produce financial reports that provide analysis and draw conclusions on financial risk and evaluation of short and long term mine strategies.",
+      "options": []
+    },
+    {
+      "id": "S12",
+      "text": "Review quality control standards and ensure that these are effectively and consistently applied and where necessary take corrective action.",
+      "options": []
+    },
+    {
+      "id": "S13",
+      "text": "Communicate with colleagues, stakeholders and other interested parties using a range of different methods and techniques, challenging, influencing, and negotiating where appropriate.",
+      "options": []
+    },
+    {
+      "id": "S14",
+      "text": "Build teams, empower, mentor, coach, motivate and delegate to others, providing clear guidance and ensuring inclusivity.",
+      "options": []
+    },
+    {
+      "id": "S15",
+      "text": "Developing others; taking account of diversity, equality and inclusivity.",
+      "options": []
+    },
+    {
+      "id": "S16",
+      "text": "Work collaboratively with all stakeholders, including regulators (Health and Safety Executive), customers, suppliers, and trade unions.",
+      "options": []
+    },
+    {
+      "id": "S17",
+      "text": "Manage and lead others including conflict management.",
+      "options": []
+    },
+    {
+      "id": "S18",
+      "text": "Plan and manage own time.",
+      "options": []
+    },
+    {
+      "id": "S19",
+      "text": "Use evidence-based tools, qualitive and quantitative analysis techniques to demonstrate an ethical approach to problem solving and making decisions that improve the safety, operational and environmental performance of the underground operation.",
+      "options": []
+    },
+    {
+      "id": "S20",
+      "text": "Specify the machinery and equipment to support the overall safety and production.",
+      "options": []
+    }
+  ],
+  "behaviours": [
+    {
+      "id": "B1",
+      "text": "Act as a role model and advocate for health and safety across the team.",
+      "options": []
+    },
+    {
+      "id": "B2",
+      "text": "Act as a role model and advocate environmental, ethical, and sustainable practices.",
+      "options": []
+    },
+    {
+      "id": "B3",
+      "text": "Collaborate and promote teamwork across disciplines.",
+      "options": []
+    },
+    {
+      "id": "B4",
+      "text": "Adapt and is resilient to challenging or changing situations.",
+      "options": []
+    },
+    {
+      "id": "B5",
+      "text": "Lead by example to promote accessibility, diversity and inclusion.",
+      "options": []
+    },
+    {
+      "id": "B6",
+      "text": "Commit to their own and support others’ professional development.",
+      "options": []
+    },
+    {
+      "id": "B7",
+      "text": "Take responsibility for their own actions and challenge the behaviours and actions of others.",
+      "options": []
+    },
+    {
+      "id": "B8",
+      "text": "Recognise the limits of their capabilities and authorisation and work to those limits.",
+      "options": []
+    }
+  ],
+  "standardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1309-v1-0",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1309-v1-0?view=epa",
+  "updated": "2022-12-07"
+}
