@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "Free degree apprenticeship course",
   description:
     "A free course on getting a degree apprenticeship: choosing a route, CVs and cover letters, online tests, interviews and assessment centres. No sign-up.",
-  alternates: { canonical: "/course" },
+  alternates: { canonical: "/course", types: { "text/markdown": "/course.md" } },
 };
 
 // Module titles carry their number ("1. …") for the lesson pages; here the number has its own circle.

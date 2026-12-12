@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     canonical: "/",
     types: {
       "application/rss+xml": [{ url: "/feed.xml", title: `New roles on ${site.name}` }],
+      "text/markdown": "/index.md",
     },
   },
 };
@@ -46,8 +47,34 @@ export default function HomePage() {
       : []),
   ];
 
+  // Tells search engines the site's name and that it has its own search (the sitelinks search box).
+  const jsonLd = JSON.stringify([
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: site.name,
+      url: site.url,
+      description: site.description,
+      inLanguage: "en-GB",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: { "@type": "EntryPoint", urlTemplate: `${site.url}/roles?q={search_term_string}` },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: site.name,
+      url: site.url,
+      logo: `${site.url}/apple-icon.png`,
+      sameAs: [site.repoUrl],
+    },
+  ]).replace(/</g, "\\u003c");
+
   return (
     <div className="space-y-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <section className="mx-auto max-w-3xl space-y-8 pt-8 text-center md:pt-16">
         <div className="space-y-5">
           <a

@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
   return {
     title: `${o.title} at ${o.company}${place}`,
     description: `${o.title}: Level ${o.level} degree apprenticeship at ${o.company}${bits.length ? `: ${bits.join(" · ")}` : ""}. Free on ${site.name}.`,
-    alternates: { canonical: `/roles/${o.id}` },
+    alternates: { canonical: `/roles/${o.id}`, types: { "text/markdown": `/roles/${o.id}.md` } },
   };
 }
 
@@ -87,6 +87,16 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
   if (!o) notFound();
 
   const jsonLd = jobPostingJsonLd(o);
+  // Mirrors the visible breadcrumb, so search results can show "Roles › Level 6" instead of the raw URL.
+  const breadcrumbLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Roles", item: `${site.url}/roles` },
+      { "@type": "ListItem", position: 2, name: `Level ${o.level}`, item: `${site.url}/roles?level=${o.level}` },
+      { "@type": "ListItem", position: 3, name: o.title },
+    ],
+  }).replace(/</g, "\\u003c");
   const moreFromCompany = getRoles()
     .filter((x) => x.company === o.company && x.id !== o.id)
     .slice(0, 3)
@@ -95,6 +105,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
   return (
     <div className="space-y-10">
       {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbLd }} />
 
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
         <Link href="/roles" className="hover:text-foreground">Roles</Link>

@@ -46,6 +46,32 @@ const nextConfig: NextConfig = {
       { source: "/guides/:slug", destination: "/course/:slug", permanent: true },
     ];
   },
+  // Markdown for AI agents (src/app/md, src/lib/agent-markdown.ts): add ".md" to a page URL,
+  // or request the page itself with `Accept: text/markdown`.
+  async rewrites() {
+    const wantsMarkdown = [{ type: "header" as const, key: "accept", value: "(.*)text/markdown(.*)" }];
+    const pages: [string, string][] = [
+      ["/", "/md"],
+      ["/roles", "/md/roles"],
+      ["/recent", "/md/recent"],
+      ["/course", "/md/course"],
+      ["/roles/:id", "/md/roles/:id"],
+      ["/course/:slug", "/md/course/:slug"],
+    ];
+    return {
+      beforeFiles: [
+        { source: "/index.md", destination: "/md" },
+        { source: "/roles.md", destination: "/md/roles" },
+        { source: "/recent.md", destination: "/md/recent" },
+        { source: "/course.md", destination: "/md/course" },
+        { source: "/roles/:id.md", destination: "/md/roles/:id" },
+        { source: "/course/:slug.md", destination: "/md/course/:slug" },
+        ...pages.map(([source, destination]) => ({ source, destination, has: wantsMarkdown })),
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   async headers() {
     return [
       {

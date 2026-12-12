@@ -8,7 +8,7 @@ import { PageHeader, PageShell } from "@/components/site/page-header";
 export const metadata: Metadata = {
   title: "All degree apprenticeships",
   description: "Search every UK Level 6 and 7 degree apprenticeship in one place, with salaries and closing dates.",
-  alternates: { canonical: "/roles", types: { "application/rss+xml": "/feed.xml" } },
+  alternates: { canonical: "/roles", types: { "application/rss+xml": "/feed.xml", "text/markdown": "/roles.md" } },
 };
 
 export default function RolesPage() {

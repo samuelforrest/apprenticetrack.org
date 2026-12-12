@@ -15,6 +15,16 @@ export function GET() {
 
 ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by the community. Always confirm details on the employer's official page before applying.
 
+## Markdown for agents
+
+Every role and course lesson has a Markdown version: add \`.md\` to its URL (e.g. ${url("/course/cover-letters.md")}), or send \`Accept: text/markdown\`.
+
+- [Home](${url("/index.md")})
+- [Every role, one line each](${url("/roles.md")}): links to each role's Markdown page
+- [Recently added roles](${url("/recent.md")})
+- [Course outline](${url("/course.md")})
+- [Full text](${url("/llms-full.txt")}): the whole course and every listing in one file
+
 ## Data
 
 - [All listings as JSON](${url("/roles.json")}): every field, including descriptions
@@ -25,7 +35,7 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 
 ## Pages
 
-- [Search roles](${url("/roles")})
+- [Search roles](${url("/roles")}) (interactive; use ${url("/roles.md")} for the full list without JavaScript)
 - [Recently added](${url("/recent")})
 - [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
 - [Situational judgement tests](${url("/situational-judgement")})
@@ -44,7 +54,7 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings, updated by th
 ## Course lessons
 
 ${getGuides()
-  .map((g) => `- [${g.title}](${url(`/course/${g.slug}`)}): ${g.description}`)
+  .map((g) => `- [${g.title}](${url(`/course/${g.slug}.md`)}): ${g.description}`)
   .join("\n")}
 
 ## Practice tests

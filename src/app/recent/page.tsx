@@ -12,7 +12,7 @@ import type { Role } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Recently added degree apprenticeships",
   description: "The newest degree apprenticeship listings, by the date they were added. Subscribe by RSS or calendar.",
-  alternates: { canonical: "/recent", types: { "application/rss+xml": "/feed.xml" } },
+  alternates: { canonical: "/recent", types: { "application/rss+xml": "/feed.xml", "text/markdown": "/recent.md" } },
 };
 
 const LIMIT = 60;
