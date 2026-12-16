@@ -83,7 +83,7 @@ export function OrderGame({ onFinish }: { onFinish: (r: GameResult) => void }) {
           {p.frames.map((f, i) => (
             <Figure key={i} figure={gridToFigure(f, p.shape)} label={`Frame ${i + 1}`} className="size-20 sm:size-24" />
           ))}
-          <div className="grid size-[120px] grid-cols-3 gap-1 rounded-md border-2 border-primary/60 p-1 sm:size-[132px]" aria-label="Your frame">
+          <div className="grid size-[120px] grid-cols-3 gap-1 rounded-md border-2 border-brand/60 p-1 sm:size-[132px]" aria-label="Your frame">
             {grid.map((v, cell) => (
               <button
                 key={cell}
@@ -169,7 +169,7 @@ export function PatternsGame({ onFinish }: { onFinish: (r: GameResult) => void }
               onClick={() => setChoice(i)}
               className={cn(
                 "flex flex-col items-center gap-1 rounded-lg border p-2 transition-colors hover:border-foreground/30",
-                choice === i && "border-primary ring-2 ring-primary/40",
+                choice === i && "border-brand ring-2 ring-primary/40",
                 rounds.checked && i === p.answer && "border-success ring-2 ring-success/40",
               )}
             >
@@ -207,7 +207,7 @@ function PanView({ pan, className }: { pan: Pan; className?: string }) {
   return (
     <div className={cn("flex min-h-10 min-w-24 flex-wrap items-center justify-center gap-1 rounded-lg border-b-4 border-muted-foreground/40 bg-muted/40 px-2 py-1.5", className)}>
       {pan.map((s, i) => (
-        <ShapeIcon key={i} shape={s} className={cn("size-6", s === "square" ? "text-muted-foreground" : "text-primary")} />
+        <ShapeIcon key={i} shape={s} className={cn("size-6", s === "square" ? "text-muted-foreground" : "text-brand")} />
       ))}
     </div>
   );

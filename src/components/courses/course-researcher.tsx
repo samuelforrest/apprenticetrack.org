@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Card, CardContent } from "@/components/ui/card";
 import { plural } from "@/lib/format";
 
 export type CourseCard = {
@@ -136,7 +137,7 @@ export function CourseResearcher({ courses }: { courses: CourseCard[] }) {
       </div>
 
       {results.length === 0 ? (
-        <div className="rounded-2xl border border-dashed p-10 text-center">
+        <div className="rounded-4xl border border-dashed p-10 text-center">
           <p className="font-medium">No courses match</p>
           <p className="mt-1 text-sm text-muted-foreground">Try a job title, such as &ldquo;engineer&rdquo; or &ldquo;analyst&rdquo;.</p>
           {filtersActive && (
@@ -159,15 +160,15 @@ export function CourseResearcher({ courses }: { courses: CourseCard[] }) {
             <li key={c.slug}>
               <Link
                 href={`/courses/${c.slug}`}
-                className="group flex h-full flex-col gap-3 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
-              >
+                className="group block h-full"
+              ><Card size="sm" className="h-full transition-all group-hover:-translate-y-0.5 group-hover:shadow-lg dark:group-hover:ring-brand/40"><CardContent className="flex h-full flex-col gap-3">
                 <div className="flex flex-wrap gap-1.5">
                   <Badge variant="secondary">Level {c.level}</Badge>
                   {c.degree === "integrated" && <Badge variant="outline">Degree included</Badge>}
                   {c.options.length > 0 && <Badge variant="outline">{plural(c.options.length, "specialism")}</Badge>}
                 </div>
                 <div className="space-y-1">
-                  <h2 className="font-semibold tracking-tight group-hover:text-primary">{c.title}</h2>
+                  <h2 className="font-semibold tracking-tight group-hover:text-brand">{c.title}</h2>
                   <p className="line-clamp-2 text-sm text-muted-foreground">{c.overview}</p>
                 </div>
                 {c.jobTitles.length > 0 && (
@@ -180,12 +181,12 @@ export function CourseResearcher({ courses }: { courses: CourseCard[] }) {
                   <span className="flex items-center gap-1.5 text-muted-foreground">
                     <ClockIcon className="size-3.5" aria-hidden /> {c.duration}
                   </span>
-                  <span className={c.openRoles > 0 ? "flex items-center gap-1 font-medium text-primary" : "flex items-center gap-1 text-muted-foreground"}>
+                  <span className={c.openRoles > 0 ? "flex items-center gap-1 font-medium text-brand" : "flex items-center gap-1 text-muted-foreground"}>
                     {c.openRoles > 0 ? plural(c.openRoles, "open role") : "No open roles listed"}
                     <ChevronRightIcon className="size-4" aria-hidden />
                   </span>
                 </div>
-              </Link>
+              </CardContent></Card></Link>
             </li>
           ))}
         </ul>

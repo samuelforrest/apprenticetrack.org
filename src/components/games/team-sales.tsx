@@ -4,6 +4,7 @@ import { useState } from "react";
 
 import { GameProgress, Stage } from "@/components/games/shared";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import type { GameResult } from "@/lib/games";
 import { pct } from "@/lib/games/random";
 import { cn } from "@/lib/utils";
@@ -70,11 +71,11 @@ export function TeamSalesGame({ onFinish }: { onFinish: (r: GameResult) => void 
               { who: "Your team", price: last.you, profit: last.yours },
               { who: "Other team", price: last.them, profit: last.theirs },
             ].map((x) => (
-              <div key={x.who} className="space-y-1 rounded-xl border bg-background p-4">
+              <Card size="sm" key={x.who}><CardContent className="space-y-1">
                 <p className="text-sm text-muted-foreground">{x.who}</p>
                 <p className={cn("text-lg font-semibold capitalize", x.price === "low" ? "text-warning" : "text-success")}>{x.price} price</p>
                 <p className="text-sm tabular-nums">+£{x.profit}k</p>
-              </div>
+              </CardContent></Card>
             ))}
           </div>
         ) : (

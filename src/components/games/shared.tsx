@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import type { BalanceShape } from "@/lib/games/puzzles";
 import { cn } from "@/lib/utils";
+import { Card, CardContent } from "@/components/ui/card";
 
 /** Calls `onKey` for keydowns while `enabled`. Ignores auto-repeat so holding a key can't spam answers. */
 export function useKeys(onKey: (key: string, e: KeyboardEvent) => void, enabled = true) {
@@ -52,9 +53,11 @@ export function GameProgress({ value, total, label }: { value: number; total: nu
 /** The play area: a fixed-height card so the layout doesn't jump between rounds. */
 export function Stage({ children, className }: { children: React.ReactNode; className?: string }) {
   return (
-    <div className={cn("flex min-h-[340px] flex-col items-center justify-center gap-6 rounded-2xl border bg-card p-6 select-none", className)}>
-      {children}
-    </div>
+    <Card className="select-none">
+      <CardContent className={cn("flex min-h-[340px] flex-col items-center justify-center gap-6", className)}>
+        {children}
+      </CardContent>
+    </Card>
   );
 }
 

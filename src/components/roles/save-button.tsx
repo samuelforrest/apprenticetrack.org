@@ -26,9 +26,9 @@ export function SaveButton({ id, title, icon = false, className }: { id: string;
         title={isSaved ? "Saved" : "Save"}
         disabled={saved === null}
         onClick={() => toggleSaved(id)}
-        className={cn("relative z-10 -mt-1 -mr-1 text-muted-foreground hover:text-foreground", isSaved && "text-primary hover:text-primary", className)}
+        className={cn("relative z-10 -mt-1 -mr-1 text-muted-foreground hover:text-foreground", isSaved && "text-brand hover:text-brand", className)}
       >
-        <Icon className={cn(isSaved && "fill-primary/20")} />
+        <Icon className={cn(isSaved && "fill-brand/20")} />
       </Button>
     );
   }
@@ -40,9 +40,9 @@ export function SaveButton({ id, title, icon = false, className }: { id: string;
       aria-label={label}
       disabled={saved === null}
       onClick={() => toggleSaved(id)}
-      className={cn(isSaved && "border-primary/40 text-primary hover:text-primary", className)}
+      className={cn(isSaved && "border-brand/40 text-brand hover:text-brand", className)}
     >
-      <Icon className={cn(isSaved && "fill-primary/20")} />
+      <Icon className={cn(isSaved && "fill-brand/20")} />
       {isSaved ? "Saved" : "Save"}
     </Button>
   );

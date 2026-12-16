@@ -1,14 +1,28 @@
 "use client";
 
-import { BookmarkIcon, ChevronDownIcon, SearchIcon, XIcon } from "lucide-react";
+import { BookmarkIcon, ChevronDownIcon, SearchIcon, SearchXIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 
 import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Input } from "@/components/ui/input";
+import {
+  Empty,
+  EmptyContent,
+  EmptyDescription,
+  EmptyHeader,
+  EmptyMedia,
+  EmptyTitle,
+} from "@/components/ui/empty";
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupButton,
+  InputGroupInput,
+} from "@/components/ui/input-group";
 import { Label } from "@/components/ui/label";
 import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
@@ -47,7 +61,7 @@ export function FilterSelect({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         // text-base on phones stops iOS zooming in when the picker opens.
-        className="h-9 w-full min-w-0 cursor-pointer appearance-none truncate rounded-lg border border-input bg-transparent py-1 pr-8 pl-2.5 text-base transition-colors outline-none hover:bg-input/50 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:h-8 md:text-sm dark:bg-input/30"
+        className="h-9 w-full min-w-0 cursor-pointer appearance-none truncate rounded-4xl border border-transparent bg-input/50 py-1 pr-9 pl-3.5 text-base transition-colors outline-none hover:bg-input/70 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/30 md:text-sm"
       >
         {options.map((o) => (
           <option key={o.value} value={o.value}>
@@ -56,7 +70,7 @@ export function FilterSelect({
         ))}
       </select>
       <ChevronDownIcon
-        className="pointer-events-none absolute top-1/2 right-2.5 size-4 -translate-y-1/2 text-muted-foreground"
+        className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-muted-foreground"
         aria-hidden
       />
     </div>
@@ -152,20 +166,45 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
+  const clearAll = () => {
+    setQuery("");
+    const next = new URLSearchParams(window.location.search);
+    for (const key of ["q", "level", "sector", "location"]) next.delete(key);
+    const qs = next.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  };
+
+  // The filters in force, each removable on its own.
+  const activeChips = [
+    query.trim() && { key: "q", label: `“${query.trim()}”`, clear: () => setQuery("") },
+    level !== "all" && { key: "level", label: `Level ${level}`, clear: () => setParam("level", null) },
+    sector !== "all" && { key: "sector", label: sector, clear: () => setParam("sector", null) },
+    location !== "all" && { key: "location", label: location, clear: () => setParam("location", null) },
+  ].filter((c): c is { key: string; label: string; clear: () => void } => Boolean(c));
+
   return (
-    <div className="space-y-5">
-      <div className="space-y-3">
-        <div className="relative">
-          <SearchIcon className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
-          <Input
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-3">
+        <InputGroup className="h-11">
+          <InputGroupAddon>
+            <SearchIcon />
+          </InputGroupAddon>
+          <InputGroupInput
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by role, company, sector or city"
             aria-label="Search roles"
-            className="h-11 pl-9 text-base md:text-sm"
+            className="text-base md:text-sm"
           />
-        </div>
+          {query && (
+            <InputGroupAddon align="inline-end">
+              <InputGroupButton size="icon-xs" aria-label="Clear search" onClick={() => setQuery("")}>
+                <XIcon />
+              </InputGroupButton>
+            </InputGroupAddon>
+          )}
+        </InputGroup>
         <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
           <FilterSelect
             label="Level"
@@ -190,6 +229,24 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
           />
           <FilterSelect label="Sort" value={sort} onChange={(v) => setParam("sort", v === "deadline" ? null : v)} options={SORTS} />
         </div>
+        {activeChips.length > 0 && (
+          <div className="flex flex-wrap items-center gap-2">
+            {activeChips.map((chip) => (
+              <Badge
+                key={chip.key}
+                variant="secondary"
+                render={<button type="button" onClick={chip.clear} aria-label={`Remove filter: ${chip.label}`} />}
+                className="h-7 cursor-pointer gap-1 pr-2 pl-3 hover:bg-secondary/70"
+              >
+                {chip.label}
+                <XIcon data-icon="inline-end" />
+              </Badge>
+            ))}
+            <Button variant="link" size="sm" onClick={clearAll}>
+              Clear all
+            </Button>
+          </div>
+        )}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <Checkbox
@@ -220,41 +277,45 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
       </div>
 
       {results.length === 0 && savedOnly ? (
-        <div className="rounded-2xl border border-dashed p-10 text-center">
-          <p className="font-medium">{saved && saved.length > 0 ? "None of your saved roles match" : "No saved roles yet"}</p>
-          <p className="mt-1 text-sm text-muted-foreground">
-            {saved && saved.length > 0
-              ? "Try clearing the search or filters."
-              : "Tap the bookmark on any role to save it here. Saved roles stay in this browser."}
-          </p>
-          <Button variant="outline" className="mt-4" onClick={() => setParam("saved", null)}>
-            Show all roles
-          </Button>
-        </div>
+        <Empty className="rounded-4xl border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <BookmarkIcon />
+            </EmptyMedia>
+            <EmptyTitle>{saved && saved.length > 0 ? "None of your saved roles match" : "No saved roles yet"}</EmptyTitle>
+            <EmptyDescription>
+              {saved && saved.length > 0
+                ? "Try clearing the search or filters."
+                : "Tap the bookmark on any role to save it here. Saved roles stay in this browser."}
+            </EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent>
+            <Button variant="outline" onClick={() => setParam("saved", null)}>
+              Show all roles
+            </Button>
+          </EmptyContent>
+        </Empty>
       ) : results.length === 0 ? (
-        <div className="rounded-2xl border border-dashed p-10 text-center">
-          <p className="font-medium">Nothing matches yet</p>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Try a broader search, or tell us about a role we&apos;re missing.
-          </p>
-          <div className="mt-4 flex flex-wrap justify-center gap-2">
+        <Empty className="rounded-4xl border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <SearchXIcon />
+            </EmptyMedia>
+            <EmptyTitle>Nothing matches yet</EmptyTitle>
+            <EmptyDescription>Try a broader search, or tell us about a role we&apos;re missing.</EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent className="flex-row flex-wrap justify-center">
             {filtersActive && (
-              <Button
-                variant="outline"
-                onClick={() => {
-                  setQuery("");
-                  router.replace(pathname, { scroll: false });
-                }}
-              >
-                <XIcon />
+              <Button variant="outline" onClick={clearAll}>
+                <XIcon data-icon="inline-start" />
                 Clear filters
               </Button>
             )}
             <Button nativeButton={false} render={<a href={githubNewIssueUrl("add-role.yml")} target="_blank" rel="noopener noreferrer" />}>
               Suggest a role
             </Button>
-          </div>
-        </div>
+          </EmptyContent>
+        </Empty>
       ) : (
         <section aria-labelledby="results-heading">
         <h2 id="results-heading" className="sr-only">Results</h2>

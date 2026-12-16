@@ -2,6 +2,7 @@
 // Single-series throughout (one hue, no legend); hover or focus a bar for its tooltip,
 // and every chart has a table view.
 import { cn } from "@/lib/utils";
+import { Card, CardContent } from "@/components/ui/card";
 
 type Row = { label: string; value: number; display: string; detail?: string; highlight?: boolean };
 
@@ -148,10 +149,10 @@ export function Columns({
 
 export function Stat({ label, value, note }: { label: string; value: React.ReactNode; note?: React.ReactNode }) {
   return (
-    <div className="space-y-1 rounded-xl border bg-card p-4">
+    <Card size="sm"><CardContent className="space-y-1">
       <p className="text-sm text-muted-foreground">{label}</p>
       <p className="text-2xl font-semibold tracking-tight">{value}</p>
       {note && <p className="text-xs text-muted-foreground">{note}</p>}
-    </div>
+    </CardContent></Card>
   );
 }

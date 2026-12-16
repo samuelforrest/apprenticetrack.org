@@ -19,6 +19,7 @@ import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Card, CardContent } from "@/components/ui/card";
 import type { Rewrite } from "@/lib/cv/insight";
 import { LAYOUTS } from "@/lib/cv/layouts";
 import { EXAMPLES, exampleCv, newEntry, SECTION_PRESETS } from "@/lib/cv/template";
@@ -157,8 +158,8 @@ export function CvBuilder() {
                         aria-checked={active}
                         onClick={() => set({ layout: l.id })}
                         className={cn(
-                          "rounded-lg border p-3 text-left text-sm transition-colors hover:border-primary/50",
-                          active && "border-primary bg-primary/10",
+                          "rounded-lg border p-3 text-left text-sm transition-colors hover:border-brand/50",
+                          active && "border-brand bg-brand/10",
                         )}
                       >
                         <span className="font-medium">{l.label}</span>
@@ -229,7 +230,7 @@ export function CvBuilder() {
             </div>
             <p className="text-xs text-muted-foreground">
               Tailor your CV for every application, and read{" "}
-              <Link href="/course/why-this-apprenticeship" className="text-primary">
+              <Link href="/course/why-this-apprenticeship" className="text-brand">
                 how to explain why you want the role
               </Link>
               .
@@ -259,7 +260,9 @@ function SectionEditor({
   const setEntries = (entries: CvEntry[]) => onChange({ entries } as Partial<CvSection>);
 
   return (
-    <section className={cn("space-y-3 rounded-xl border bg-card p-4", section.hidden && "opacity-60")}>
+    <Card size="sm" className={cn(section.hidden && "opacity-60")}>
+    <CardContent>
+    <section className="space-y-3">
       <div className="flex items-center gap-2">
         <Input
           aria-label="Section title"
@@ -364,16 +367,18 @@ function SectionEditor({
         </div>
       )}
     </section>
+    </CardContent>
+    </Card>
   );
 }
 
 function Panel({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
-    <section className="space-y-3 rounded-xl border bg-card p-4">
+    <Card size="sm"><CardContent><section className="space-y-3">
       <h2 className="px-1 text-base font-semibold">{title}</h2>
       {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
       {children}
-    </section>
+    </section></CardContent></Card>
   );
 }
 

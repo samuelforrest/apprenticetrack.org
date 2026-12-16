@@ -5,6 +5,7 @@ import Link from "next/link";
 import { CourseProgress, LessonTick } from "@/components/course/progress";
 import { GuideCard } from "@/components/guides/guide-card";
 import { PageHeader, PageShell } from "@/components/site/page-header";
+import { Card } from "@/components/ui/card";
 import { githubNewIssueUrl } from "@/config/site";
 import { COURSE_SLUGS, MODULES } from "@/lib/course";
 import { getGuide, getGuides } from "@/lib/guides";
@@ -44,7 +45,7 @@ export default function CoursePage() {
               {i < MODULES.length - 1 && (
                 <span className="absolute top-10 bottom-[-2.5rem] left-3.5 w-px sm:left-4 -translate-x-1/2 bg-border" aria-hidden />
               )}
-              <span className="relative flex size-7 items-center sm:size-8 justify-center rounded-full border bg-card text-sm font-semibold text-primary">
+              <span className="relative flex size-7 items-center sm:size-8 justify-center rounded-full border bg-card text-sm font-semibold text-brand">
                 {i + 1}
               </span>
 
@@ -54,7 +55,7 @@ export default function CoursePage() {
                   <p className="text-sm text-muted-foreground">{m.summary}</p>
                 </div>
 
-                <ul className="divide-y overflow-hidden rounded-xl border bg-card">
+                <Card className="gap-0 py-0"><ul className="divide-y">
                   {m.lessons.map(({ slug }) => {
                     const g = getGuide(slug);
                     if (!g) return null;
@@ -65,17 +66,17 @@ export default function CoursePage() {
                           className="group flex items-center gap-3 px-3 py-3.5 transition-colors hover:bg-muted/50 sm:px-4"
                         >
                           <LessonTick slug={slug} />
-                          <span className="min-w-0 flex-1 font-medium transition-colors group-hover:text-primary">{g.title}</span>
+                          <span className="min-w-0 flex-1 font-medium transition-colors group-hover:text-brand">{g.title}</span>
                           <span className="hidden shrink-0 text-xs text-muted-foreground tabular-nums sm:inline">{g.readingMinutes} min</span>
                           <ChevronRightIcon
-                            className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary"
+                            className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-brand"
                             aria-hidden
                           />
                         </Link>
                       </li>
                     );
                   })}
-                </ul>
+                </ul></Card>
 
               </div>
             </li>
@@ -101,7 +102,7 @@ export default function CoursePage() {
             href={githubNewIssueUrl("suggest-guide.yml")}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-primary underline-offset-4 hover:underline"
+            className="text-brand underline-offset-4 hover:underline"
           >
             Suggest or write a lesson
           </a>

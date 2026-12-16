@@ -5,6 +5,7 @@ import { CopyBlock } from "@/components/ai/copy-button";
 import { ContentCard } from "@/components/site/content-card";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 import { site } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -46,7 +47,7 @@ function Steps({ items }: { items: React.ReactNode[] }) {
 
 function DocsLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm text-primary">
+    <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm text-brand">
       {children} <ExternalLinkIcon className="size-3.5" aria-hidden />
     </a>
   );
@@ -68,7 +69,7 @@ export default function AiPage() {
 
       <div className="space-y-10">
 
-        <section aria-labelledby="server-url" className="space-y-3 rounded-xl border border-primary/30 bg-primary/5 p-5 md:p-6">
+        <Card className="bg-brand/5 dark:ring-brand/30"><CardContent><section aria-labelledby="server-url" className="space-y-3 bg-brand/5">
           <div className="flex flex-wrap items-center gap-2">
             <h2 id="server-url" className="text-lg font-semibold tracking-tight">
               Our MCP server
@@ -80,7 +81,7 @@ export default function AiPage() {
             into any assistant that supports remote MCP servers:
           </p>
           <CopyBlock text={MCP_URL} label="Copy URL" />
-        </section>
+        </section></CardContent></Card>
 
         <ContentCard id="step-1" title="Claude (web, desktop and mobile)">
           <Steps
@@ -136,7 +137,7 @@ export default function AiPage() {
         <ContentCard id="step-4" title="Any other AI chat, without connecting">
           <p className="text-[15px] leading-relaxed text-foreground/90">
             If your assistant can browse the web, paste this at the start of your chat. Or download{" "}
-            <a href="/roles.csv" className="text-primary">
+            <a href="/roles.csv" className="text-brand">
               every listing as a spreadsheet
             </a>{" "}
             and upload it.
@@ -148,14 +149,14 @@ export default function AiPage() {
           <h2 id="tools" className="text-center text-xl font-semibold tracking-tight">
             What your assistant can do
           </h2>
-          <dl className="divide-y rounded-xl border bg-card">
+          <Card className="gap-0 py-0"><dl className="divide-y">
             {TOOLS.map((t) => (
               <div key={t.name} className="grid gap-1 p-4 sm:grid-cols-[10rem_1fr] sm:gap-4">
-                <dt className="font-mono text-[13px] text-primary">{t.name}</dt>
+                <dt className="font-mono text-[13px] text-brand">{t.name}</dt>
                 <dd className="text-sm text-foreground/90">{t.does}</dd>
               </div>
             ))}
-          </dl>
+          </dl></Card>
         </section>
 
         <section aria-labelledby="prompts" className="space-y-4">
@@ -177,10 +178,10 @@ export default function AiPage() {
             </li>
             <li>AI assistants make mistakes. Always check dates and requirements on the employer&apos;s official page before applying.</li>
             <li>
-              Developers can also use the <a href="/roles.json" className="text-primary">JSON</a> and{" "}
-              <a href="/roles.csv" className="text-primary">CSV</a> downloads or{" "}
-              <a href="/llms.txt" className="text-primary">llms.txt</a>. The server&apos;s code is{" "}
-              <a href={`${site.repoUrl}/blob/main/src/lib/mcp.ts`} target="_blank" rel="noopener noreferrer" className="text-primary">
+              Developers can also use the <a href="/roles.json" className="text-brand">JSON</a> and{" "}
+              <a href="/roles.csv" className="text-brand">CSV</a> downloads or{" "}
+              <a href="/llms.txt" className="text-brand">llms.txt</a>. The server&apos;s code is{" "}
+              <a href={`${site.repoUrl}/blob/main/src/lib/mcp.ts`} target="_blank" rel="noopener noreferrer" className="text-brand">
                 open source
               </a>
               .

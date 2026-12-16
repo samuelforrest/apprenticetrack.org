@@ -10,6 +10,7 @@ import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Card, CardContent } from "@/components/ui/card";
 import {
   body,
   checkLetter,
@@ -173,7 +174,7 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
         </div>
 
         <div className="space-y-4 lg:sticky lg:top-16">
-          <section className="space-y-3 rounded-xl border bg-card p-4" aria-labelledby="letter-checks">
+          <Card size="sm"><CardContent><section className="space-y-3" aria-labelledby="letter-checks">
             <h2 id="letter-checks" className="font-medium">
               Checks <span className="text-muted-foreground">{checks.filter((c) => c.ok).length}/{checks.length}</span>
             </h2>
@@ -181,9 +182,9 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
               {checks.map((c) => (
                 <li key={c.label} className="flex gap-2">
                   {c.ok ? (
-                    <CheckIcon className="mt-0.5 size-4 shrink-0 text-emerald-500" aria-label="Done" />
+                    <CheckIcon className="mt-0.5 size-4 shrink-0 text-success" aria-label="Done" />
                   ) : (
-                    <XIcon className="mt-0.5 size-4 shrink-0 text-amber-500" aria-label="To do" />
+                    <XIcon className="mt-0.5 size-4 shrink-0 text-warning" aria-label="To do" />
                   )}
                   <span>
                     <span className="font-medium">{c.label}</span>
@@ -192,7 +193,7 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
                 </li>
               ))}
             </ul>
-          </section>
+          </section></CardContent></Card>
 
           <div
             aria-label="Cover letter preview"
@@ -214,11 +215,11 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
           </div>
           <p className="text-xs text-muted-foreground">
             Read{" "}
-            <Link href="/course/cover-letters" className="text-primary">
+            <Link href="/course/cover-letters" className="text-brand">
               how to write a cover letter
             </Link>{" "}
             and{" "}
-            <Link href="/course/why-this-apprenticeship" className="text-primary">
+            <Link href="/course/why-this-apprenticeship" className="text-brand">
               how to explain why you want the role
             </Link>
             .
@@ -254,11 +255,11 @@ function highlight(text: string) {
 
 function Panel({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
-    <section className="space-y-3 rounded-xl border bg-card p-4">
+    <Card size="sm"><CardContent><section className="space-y-3">
       <h2 className="px-1 text-base font-semibold">{title}</h2>
       {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
       {children}
-    </section>
+    </section></CardContent></Card>
   );
 }
 

@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { createLocalStore, isRecord } from "@/lib/local-store";
 import {
   band,
@@ -106,10 +108,10 @@ export function PersonalityQuestionnaire({ questionnaire }: { questionnaire: Que
             ["Go with your first reaction", "Real questionnaires are often untimed, but overthinking makes answers inconsistent."],
             ["Private", "Your answers stay in this browser. Nothing is sent to us."],
           ].map(([title, body]) => (
-            <div key={title} className="space-y-1 rounded-xl border bg-card p-4">
+            <Card size="sm" key={title}><CardContent className="space-y-1">
               <p className="font-medium">{title}</p>
               <p className="text-sm text-muted-foreground">{body}</p>
-            </div>
+            </CardContent></Card>
           ))}
         </div>
         <p className="mx-auto max-w-2xl text-center text-sm text-muted-foreground">
@@ -146,8 +148,8 @@ export function PersonalityQuestionnaire({ questionnaire }: { questionnaire: Que
             type="button"
             onClick={() => answer(i + 1)}
             className={cn(
-              "rounded-lg border bg-card px-3 py-3 text-sm transition-colors hover:border-primary/50 hover:bg-primary/5",
-              answers[statement.id] === i + 1 && "border-primary bg-primary/10",
+              "rounded-lg border bg-card px-3 py-3 text-sm transition-colors hover:border-brand/50 hover:bg-brand/5",
+              answers[statement.id] === i + 1 && "border-brand bg-brand/10",
             )}
           >
             <span className="mr-1.5 text-xs text-muted-foreground sm:block sm:mr-0">{i + 1}</span>
@@ -198,14 +200,15 @@ function Results({
       />
 
       {clashes >= Math.ceil(statements.length * 0.15) && (
-        <div className="flex gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm">
-          <TriangleAlertIcon className="mt-0.5 size-4 shrink-0 text-amber-500" aria-hidden />
-          <p>
+        <Alert className="border-warning/40 bg-warning/10">
+          <TriangleAlertIcon className="text-warning" aria-hidden />
+          <AlertTitle>Your answers aren&apos;t consistent</AlertTitle>
+          <AlertDescription>
             Some of your answers point in opposite directions, such as agreeing both that you plan ahead and that you
             leave things unfinished. Real questionnaires check for this, and an inconsistent profile can count against
             you. Answering honestly and quickly is the best way to stay consistent.
-          </p>
-        </div>
+          </AlertDescription>
+        </Alert>
       )}
 
       <div className="grid gap-4 lg:grid-cols-2">
@@ -221,7 +224,7 @@ function TraitResult({ id, score }: { id: TraitId; score: number }) {
   const t = TRAITS.find((x) => x.id === id)!;
   const b = band(score);
   return (
-    <section className="space-y-3 rounded-xl border bg-card p-5" aria-labelledby={`trait-${id}`}>
+    <Card size="sm"><CardContent><section className="space-y-3" aria-labelledby={`trait-${id}`}>
       <div className="flex items-baseline justify-between gap-3">
         <h2 id={`trait-${id}`} className="text-lg font-semibold tracking-tight">{t.label}</h2>
         <span className="text-sm text-muted-foreground capitalize">{b}</span>
@@ -232,11 +235,11 @@ function TraitResult({ id, score }: { id: TraitId; score: number }) {
       </div>
       <p className="text-sm">{b === "low" ? t.low : b === "high" ? t.high : "You sit between the two ends, so you can probably adapt to what a role or team needs. Have an example ready that shows each side."}</p>
       <p className="text-sm text-muted-foreground"><span className="font-medium text-foreground">At work: </span>{t.atWork}</p>
-    </section>
+    </section></CardContent></Card>
   );
 }
 
 /** "Taken" on the index card once this browser has a result for the questionnaire. */
 export function PersonalityTaken({ slug }: { slug: string }) {
-  return useHasResult(slug) ? <span className="text-xs font-medium text-primary">Taken</span> : null;
+  return useHasResult(slug) ? <span className="text-xs font-medium text-brand">Taken</span> : null;
 }

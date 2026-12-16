@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { Card, CardContent } from "@/components/ui/card";
 
 /**
  * A titled card for long-form pages (such as AI), so their text sits at the same width and
@@ -17,15 +18,15 @@ export function ContentCard({
 }) {
   const headingId = id ? `${id}-heading` : undefined;
   return (
-    <section
-      id={id}
-      aria-labelledby={headingId}
-      className={cn("scroll-mt-20 space-y-4 rounded-xl border bg-card p-5 md:p-6", className)}
-    >
+    <Card id={id} className={cn("scroll-mt-20", className)}>
+    <CardContent>
+    <section aria-labelledby={headingId} className="space-y-4">
       <h2 id={headingId} className="text-lg font-semibold tracking-tight">
         {title}
       </h2>
       {children}
     </section>
+    </CardContent>
+    </Card>
   );
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { BarList, Columns, Stat } from "@/components/insights/charts";
 import { PageHeader, PageShell } from "@/components/site/page-header";
+import { Card, CardContent } from "@/components/ui/card";
 import { formatDate, formatSalary } from "@/lib/format";
 import { CONTEXT, getInsights, SOURCES, type SourceId } from "@/lib/insights";
 
@@ -25,7 +26,7 @@ function Cite({ id }: { id: SourceId }) {
       {/* The pseudo-element widens the tap area on phones without moving the text. */}
       <a
         href={`#source-${id}`}
-        className="relative text-primary after:absolute after:-inset-x-1.5 after:-inset-y-2.5 hover:underline"
+        className="relative text-brand after:absolute after:-inset-x-1.5 after:-inset-y-2.5 hover:underline"
         aria-label={`Source ${n}`}
       >
         [{n}]
@@ -36,7 +37,7 @@ function Cite({ id }: { id: SourceId }) {
 
 function Section({ id, title, intro, children }: { id: string; title: string; intro?: React.ReactNode; children: React.ReactNode }) {
   return (
-    <section aria-labelledby={id} className="space-y-4 rounded-xl border bg-card p-5 md:p-6">
+    <Card><CardContent><section aria-labelledby={id} className="space-y-4">
       <div className="space-y-1">
         <h2 id={id} className="text-lg font-semibold tracking-tight">
           {title}
@@ -44,7 +45,7 @@ function Section({ id, title, intro, children }: { id: string; title: string; in
         {intro && <p className="text-sm text-muted-foreground">{intro}</p>}
       </div>
       {children}
-    </section>
+    </section></CardContent></Card>
   );
 }
 
@@ -185,7 +186,7 @@ export default function InsightsPage() {
               </>
             )}{" "}
             Browse them on the{" "}
-            <Link href="/roles" className="text-primary hover:underline">
+            <Link href="/roles" className="text-brand hover:underline">
               roles page
             </Link>
             .
@@ -243,11 +244,11 @@ export default function InsightsPage() {
           places: one listing can have several vacancies, and some employers list each region separately. Salaries are the advertised
           starting salary (the lower end where a range is given), and only {d.salaried} of {d.total} listings publish one. The full dataset is
           free to download as{" "}
-          <a href="/roles.csv" className="text-primary hover:underline">
+          <a href="/roles.csv" className="text-brand hover:underline">
             CSV
           </a>{" "}
           or{" "}
-          <a href="/roles.json" className="text-primary hover:underline">
+          <a href="/roles.json" className="text-brand hover:underline">
             JSON
           </a>
           . The minimum-wage figure assumes a {CONTEXT.weeklyHours}-hour week for 52 weeks.
@@ -256,7 +257,7 @@ export default function InsightsPage() {
         <ol className="ml-5 list-decimal space-y-1.5">
           {SOURCES.map((s) => (
             <li key={s.id} id={`source-${s.id}`} className="scroll-mt-20">
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">
                 {s.title}
               </a>
               , {s.publisher}.

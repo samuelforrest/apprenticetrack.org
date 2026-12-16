@@ -8,6 +8,7 @@ import { GuideCard } from "@/components/guides/guide-card";
 import { Markdown } from "@/components/markdown";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { githubEditUrl, site } from "@/config/site";
 import { COURSE_SLUGS, MODULES, nextLesson } from "@/lib/course";
 import { formatDate } from "@/lib/format";
@@ -82,7 +83,7 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
         <Markdown
           className={
             "text-base leading-7 [&_h2]:mt-10 [&_h2]:text-xl [&_h2]:tracking-tight [&_h3]:mt-6 [&_h3]:text-base " +
-            "[&_blockquote]:my-4 [&_blockquote]:border-primary/60 [&_blockquote]:italic [&_li]:pl-1 [&_ol]:space-y-2 [&_ul]:space-y-2"
+            "[&_blockquote]:my-4 [&_blockquote]:border-brand/60 [&_blockquote]:italic [&_li]:pl-1 [&_ol]:space-y-2 [&_ul]:space-y-2"
           }
         >
           {guide.body}
@@ -94,7 +95,7 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
             href={githubEditUrl(guide.file)}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 text-primary"
+            className="flex items-center gap-1.5 text-brand"
           >
             <PencilIcon className="size-3.5" aria-hidden /> Edit this lesson on GitHub
           </a>
@@ -104,7 +105,7 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
       {/* Same page width as the rest of the site; the article keeps a readable line length beside this. */}
       <aside className="space-y-4 lg:sticky lg:top-20">
           {inCourse && lessonModule && (
-            <section aria-label="Course" className="space-y-4 rounded-xl border bg-card p-5">
+            <Card size="sm"><CardContent><section aria-label="Course" className="space-y-4">
               <p className="flex items-center gap-2 text-sm text-muted-foreground">
                 <GraduationCapIcon className="size-4" aria-hidden />
                 <Link href="/course" className="hover:text-foreground">
@@ -131,17 +132,17 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
                     {lessonModule.practice.map((p, i) => (
                       <span key={p.href}>
                         {i > 0 && " · "}
-                        <Link href={p.href} className="text-primary">
+                        <Link href={p.href} className="text-brand">
                           {p.label}
                         </Link>
                       </span>
                     ))}
                 </p>
               )}
-            </section>
+            </section></CardContent></Card>
           )}
 
-          <section aria-labelledby="tools-aside" className="space-y-3 rounded-xl border bg-card p-5 text-sm">
+          <Card size="sm"><CardContent><section aria-labelledby="tools-aside" className="space-y-3 text-sm">
             <h2 id="tools-aside" className="font-semibold">Free tools</h2>
             <ul className="space-y-2">
               {[
@@ -153,13 +154,13 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
                 ["/course", "The full course"],
               ].map(([href, label]) => (
                 <li key={href}>
-                  <Link href={href} className="text-primary hover:underline">
+                  <Link href={href} className="text-brand hover:underline">
                     {label}
                   </Link>
                 </li>
               ))}
             </ul>
-          </section>
+          </section></CardContent></Card>
       </aside>
       </div>
 

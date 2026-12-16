@@ -8,6 +8,7 @@ import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import { Card } from "@/components/ui/card";
 import { formatDate } from "@/lib/format";
 import { isFinished, setNotes, setStage, STAGES, type Stage, type Tracked, useTracker } from "@/lib/tracker";
 import type { RoleSummary } from "@/lib/types";
@@ -35,21 +36,21 @@ export function Tracker({ roles }: { roles: RoleSummary[] }) {
         ))}
       </ul>
 
-      <div className="divide-y rounded-xl border bg-card">
+      <Card className="gap-0 py-0"><div className="divide-y">
         {active.map((o) => (
           <Row key={o.id} role={o} tracked={tracker[o.id]} />
         ))}
         {active.length === 0 && <p className="p-5 text-sm text-muted-foreground">No applications in progress.</p>}
-      </div>
+      </div></Card>
 
       {finished.length > 0 && (
         <section className="space-y-3" aria-labelledby="finished">
           <h3 id="finished" className="font-semibold">Finished</h3>
-          <div className="divide-y rounded-xl border bg-card opacity-80">
+          <Card className="gap-0 py-0 opacity-80"><div className="divide-y">
             {finished.map((o) => (
               <Row key={o.id} role={o} tracked={tracker[o.id]} />
             ))}
-          </div>
+          </div></Card>
         </section>
       )}
     </div>
@@ -67,7 +68,7 @@ function Row({ role: o, tracked }: { role: RoleSummary; tracked: Tracked | undef
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <CompanyLogo src={o.logoUrl} name={o.company} />
           <div className="min-w-0">
-            <Link href={`/roles/${o.id}`} className="line-clamp-1 font-medium hover:text-primary">
+            <Link href={`/roles/${o.id}`} className="line-clamp-1 font-medium hover:text-brand">
               {o.title}
             </Link>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
@@ -95,7 +96,7 @@ function Row({ role: o, tracked }: { role: RoleSummary; tracked: Tracked | undef
             aria-expanded={open}
             className={cn(
               "flex h-8 items-center gap-1 rounded-md px-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground",
-              notes && "text-primary",
+              notes && "text-brand",
             )}
           >
             <StickyNoteIcon className="size-4" aria-hidden />

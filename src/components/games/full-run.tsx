@@ -6,6 +6,7 @@ import { useState } from "react";
 import { GameIntro, GameResults } from "@/components/games/game-shell";
 import { GAME_COMPONENTS } from "@/components/games/registry";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { FULL_RUN, getGame, progressKey, type GameResult } from "@/lib/games";
 import { saveResult } from "@/lib/tests/progress";
 
@@ -29,10 +30,10 @@ export function FullRun() {
         </p>
         <ol className="grid gap-2 sm:grid-cols-3">
           {FULL_RUN.map((slug, i) => (
-            <li key={slug} className="rounded-lg border bg-card px-3 py-2 text-sm">
+            <li key={slug}><Card size="sm"><CardContent className="text-sm">
               <span className="mr-2 text-muted-foreground tabular-nums">{i + 1}</span>
               {getGame(slug)!.title}
-            </li>
+            </CardContent></Card></li>
           ))}
         </ol>
         <Button size="lg" onClick={() => setStep(0)}>

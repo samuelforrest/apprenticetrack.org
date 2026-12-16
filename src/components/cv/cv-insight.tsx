@@ -4,11 +4,12 @@ import { ChevronDownIcon, WandSparklesIcon } from "lucide-react";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { analyseCv, type Rewrite } from "@/lib/cv/insight";
 import type { Cv } from "@/lib/cv/types";
 import { cn } from "@/lib/utils";
 
-const tone = (score: number) => (score >= 80 ? "text-emerald-500" : score >= 60 ? "text-amber-500" : "text-destructive");
+const tone = (score: number) => (score >= 80 ? "text-success" : score >= 60 ? "text-warning" : "text-destructive");
 
 /** A score out of 100 for the CV being edited, with the checks behind it and suggested rewrites. */
 export function CvInsight({ cv, pages, onApply }: { cv: Cv; pages: number; onApply: (r: Rewrite) => void }) {
@@ -16,7 +17,7 @@ export function CvInsight({ cv, pages, onApply }: { cv: Cv; pages: number; onApp
   const { score, checks, rewrites } = analyseCv(cv, pages);
 
   return (
-    <section className="rounded-xl border bg-card" aria-labelledby="cv-check">
+    <Card className="gap-0 py-0"><section aria-labelledby="cv-check">
       <button
         type="button"
         onClick={() => setOpen(!open)}
@@ -42,7 +43,7 @@ export function CvInsight({ cv, pages, onApply }: { cv: Cv; pages: number; onApp
             {checks.map((c) => (
               <li key={c.label} className="grid grid-cols-[1fr_auto] gap-x-3">
                 <span className="font-medium">{c.label}</span>
-                <span className={cn("tabular-nums", c.points === c.max ? "text-emerald-500" : "text-muted-foreground")}>
+                <span className={cn("tabular-nums", c.points === c.max ? "text-success" : "text-muted-foreground")}>
                   {c.points}/{c.max}
                 </span>
                 <span className="col-span-2 text-xs text-muted-foreground">{c.detail}</span>
@@ -76,6 +77,6 @@ export function CvInsight({ cv, pages, onApply }: { cv: Cv; pages: number; onApp
           </p>
         </div>
       )}
-    </section>
+    </section></Card>
   );
 }

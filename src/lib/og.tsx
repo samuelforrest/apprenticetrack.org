@@ -15,7 +15,7 @@ const C = {
   border: "#26272c",
   text: "#f2f2f5",
   muted: "#9a9ca8",
-  primary: "#6d6fe3",
+  primary: "#3b82f6",
   success: "#4cc38a",
 };
 

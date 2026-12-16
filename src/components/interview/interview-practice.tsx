@@ -16,6 +16,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
+import { Card, CardContent } from "@/components/ui/card";
 import { analyseAnswer, mixedSet, QUESTION_TYPES, QUESTIONS, type InterviewQuestion, type QuestionType } from "@/lib/interview";
 import { cn } from "@/lib/utils";
 
@@ -281,12 +282,12 @@ export function InterviewPractice() {
         </Button>
       </div>
 
-      <div className="space-y-2 rounded-xl border bg-card p-5">
+      <Card size="sm"><CardContent className="space-y-2">
         <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
           {QUESTION_TYPES.find((t) => t.id === current.type)!.label}
         </p>
         <h1 className="text-xl font-semibold tracking-tight text-balance md:text-2xl">{current.text}</h1>
-      </div>
+      </CardContent></Card>
 
       {(phase === "prep" || phase === "answer") && (
         <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
@@ -373,7 +374,7 @@ function Setup({
 }) {
   const set = (patch: Partial<Settings>) => onChange({ ...settings, ...patch });
   const option = (active: boolean) =>
-    cn("rounded-lg border bg-card p-3 text-left text-sm transition-colors hover:border-primary/50", active && "border-primary bg-primary/10");
+    cn("rounded-lg border bg-card p-3 text-left text-sm transition-colors hover:border-brand/50", active && "border-brand bg-brand/10");
 
   return (
     <PageShell>
@@ -454,7 +455,7 @@ function Setup({
           <p className="max-w-2xl text-center text-xs text-muted-foreground">
             Your browser will ask to use your {settings.camera ? "camera and microphone" : "microphone"}. In Chrome, speech
             recognition is handled by your browser (Chrome sends audio to Google to transcribe it); nothing is sent to us. Read{" "}
-            <Link href="/course/video-interviews" className="text-primary">
+            <Link href="/course/video-interviews" className="text-brand">
               how to prepare for video interviews
             </Link>
             .
@@ -498,7 +499,7 @@ function Review({
           </label>
         </div>
 
-        <div className="space-y-4 rounded-xl border bg-card p-5">
+        <Card size="sm"><CardContent className="space-y-4">
           <div className="flex items-baseline justify-between">
             <h2 className="font-semibold">Feedback</h2>
             <p className="text-3xl font-semibold tabular-nums">
@@ -510,9 +511,9 @@ function Review({
             {feedback.checks.map((c) => (
               <li key={c.label} className="flex gap-2.5">
                 {c.ok ? (
-                  <CheckIcon className="mt-0.5 size-4 shrink-0 text-emerald-500" aria-label="Good" />
+                  <CheckIcon className="mt-0.5 size-4 shrink-0 text-success" aria-label="Good" />
                 ) : (
-                  <XIcon className="mt-0.5 size-4 shrink-0 text-amber-500" aria-label="To improve" />
+                  <XIcon className="mt-0.5 size-4 shrink-0 text-warning" aria-label="To improve" />
                 )}
                 <span>
                   <span className="font-medium">{c.label}.</span> <span className="text-muted-foreground">{c.detail}</span>
@@ -524,7 +525,7 @@ function Review({
             Automatic feedback checks structure and delivery, not whether your ideas are good. Watch the recording too: eye
             contact with the camera, posture and a tidy background all count.
           </p>
-        </div>
+        </CardContent></Card>
       </div>
 
       <div className="flex flex-wrap justify-end gap-2">
@@ -568,7 +569,7 @@ function Summary({ answers, onRestart }: { answers: Answer[]; onRestart: () => v
       />
       <div className="grid gap-4 lg:grid-cols-2">
         {scored.map((a, i) => (
-          <section key={a.question.id} className="space-y-3 rounded-xl border bg-card p-5">
+          <Card size="sm" key={a.question.id}><CardContent><section className="space-y-3">
             <div className="flex items-start justify-between gap-4">
               <h2 className="font-semibold">
                 {i + 1}. {a.question.text}
@@ -578,11 +579,11 @@ function Summary({ answers, onRestart }: { answers: Answer[]; onRestart: () => v
             {a.videoUrl && <video src={a.videoUrl} controls playsInline className="aspect-video w-full max-w-md rounded-lg border bg-black" />}
             <p className="text-sm whitespace-pre-line text-muted-foreground">{a.transcript || "No transcript."}</p>
             {a.videoUrl && (
-              <a href={a.videoUrl} download={`answer-${i + 1}.${a.ext}`} className="inline-flex items-center gap-1.5 text-sm text-primary">
+              <a href={a.videoUrl} download={`answer-${i + 1}.${a.ext}`} className="inline-flex items-center gap-1.5 text-sm text-brand">
                 <DownloadIcon className="size-4" /> Download recording
               </a>
             )}
-          </section>
+          </section></CardContent></Card>
         ))}
       </div>
     </PageShell>

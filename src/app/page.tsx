@@ -6,15 +6,22 @@ import {
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { ToolCard } from "@/components/tools/tool-card";
+import { ClosingSoon } from "@/components/roles/closing-soon";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupButton,
+  InputGroupInput,
+} from "@/components/ui/input-group";
+import { ToolsGrid } from "@/components/site/tools-grid";
+import { Card } from "@/components/ui/card";
 import { site } from "@/config/site";
 import {
   getEmployers,
   getRoles,
+  toSummary,
 } from "@/lib/roles";
-import { ALL_TOOLS } from "@/lib/tools";
 
 // Page-level `alternates` replaces the layout's, so the RSS link is repeated here.
 export const metadata: Metadata = {
@@ -73,73 +80,58 @@ export default function HomePage() {
   ]).replace(/</g, "\\u003c");
 
   return (
-    <div className="space-y-16">
+    <div className="flex flex-col gap-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
-      <section className="mx-auto max-w-3xl space-y-8 pt-8 text-center md:pt-16">
-        <div className="space-y-5">
+      <section className="mx-auto flex w-full max-w-3xl flex-col items-center gap-8 pt-8 text-center md:pt-16">
+        <div className="flex flex-col items-center gap-5">
           <a
             href={site.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-[13px] text-muted-foreground transition-colors hover:border-foreground/15 hover:text-foreground"
           >
-            <HeartHandshakeIcon className="size-3.5 text-primary" aria-hidden />
+            <HeartHandshakeIcon className="size-3.5 text-brand" aria-hidden />
             Free, open source, no sign-up
             <ArrowRightIcon className="size-3.5" aria-hidden />
           </a>
-          <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-5xl">
-            Free degree apprenticeship platform
+          <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
+            Find your <span className="text-brand">degree apprenticeship</span>
           </h1>
-          <p className="mx-auto max-w-xl text-lg text-balance text-muted-foreground">
+          <p className="max-w-xl text-lg text-balance text-muted-foreground">
             Every Level 6 and 7 degree apprenticeship in the UK, with
             salaries, closing dates and entry requirements in one place.
+            Then the tools to land one.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <form
-            action="/roles"
-            role="search"
-            className="relative mx-auto max-w-2xl"
-          >
-            <SearchIcon
-              className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted-foreground sm:left-5"
-              aria-hidden
-            />
-            <Input
+        <form action="/roles" role="search" className="w-full max-w-2xl">
+          <InputGroup className="h-14 rounded-full bg-card shadow-xl shadow-black/30 sm:h-16">
+            <InputGroupAddon className="pl-5">
+              <SearchIcon />
+            </InputGroupAddon>
+            <InputGroupInput
               name="q"
               type="search"
               placeholder="Role, company or city"
               aria-label="Search roles"
-              className="h-14 rounded-2xl bg-card pr-16 pl-12 text-base shadow-lg shadow-black/20 sm:h-16 sm:pr-32 sm:pl-14 sm:text-lg md:text-lg"
+              className="text-base sm:text-lg"
             />
-            {/* On phones the button shrinks to an icon so the placeholder has room. */}
-            <Button
-              type="submit"
-              size="lg"
-              aria-label="Search"
-              className="absolute top-1/2 right-2 size-10 -translate-y-1/2 px-0 sm:right-3 sm:w-auto sm:px-5"
-            >
-              <ArrowRightIcon className="sm:hidden" aria-hidden />
-              <span className="hidden sm:inline">Search</span>
-            </Button>
-          </form>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
-            <Link
-              href="/roles"
-              className="flex items-center gap-1 font-medium text-primary hover:underline"
-            >
-              Browse all {open.length} roles
-              <ArrowRightIcon className="size-4" aria-hidden />
-            </Link>
-          </div>
-        </div>
+            <InputGroupAddon align="inline-end" className="pr-2">
+              {/* On phones the button shrinks to an icon so the placeholder has room. */}
+              <InputGroupButton type="submit" variant="default" size="sm" aria-label="Search" className="h-10 rounded-full px-3 sm:px-5">
+                <ArrowRightIcon className="sm:hidden" aria-hidden />
+                <span className="hidden sm:inline">Search</span>
+              </InputGroupButton>
+            </InputGroupAddon>
+          </InputGroup>
+        </form>
 
-        <dl className="mx-auto grid max-w-xl grid-cols-3 gap-y-4 pt-2">
+
+        <Card className="gap-0 py-0 w-full max-w-xl"><dl className="grid grid-cols-3 divide-x py-4">
           {stats.map((s) => (
-            <div key={s.label} className="space-y-0.5">
+            <div key={s.label} className="flex flex-col gap-0.5">
               <dt className="sr-only">{s.label}</dt>
-              <dd className="text-2xl font-semibold tracking-tight tabular-nums">
+              <dd className="text-2xl font-semibold tracking-tight tabular-nums md:text-3xl">
                 {s.value}
               </dd>
               <dd className="text-sm text-muted-foreground" aria-hidden>
@@ -147,20 +139,36 @@ export default function HomePage() {
               </dd>
             </div>
           ))}
-        </dl>
+        </dl></Card>
       </section>
 
-      <section id="tools" aria-labelledby="tools-title" className="scroll-mt-16 space-y-4">
-        <h2 id="tools-title" className="text-xl font-semibold tracking-tight">
-          Free tools
-        </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {ALL_TOOLS.map((tool) => (
-            <ToolCard key={tool.href} {...tool} />
-          ))}
+      <section aria-labelledby="closing-title" className="flex flex-col gap-5">
+        <div className="flex items-end justify-between gap-4">
+          <div className="flex flex-col gap-1">
+            <h2 id="closing-title" className="text-2xl font-semibold tracking-tight">
+              Closing soon
+            </h2>
+            <p className="text-sm text-muted-foreground">Don&apos;t miss these deadlines.</p>
+          </div>
+          <Button variant="ghost" size="sm" nativeButton={false} render={<Link href="/roles" />}>
+            All {open.length} roles
+            <ArrowRightIcon data-icon="inline-end" />
+          </Button>
         </div>
+        <ClosingSoon roles={open.map(toSummary)} limit={6} />
       </section>
 
+      <section id="tools" aria-labelledby="tools-title" className="flex scroll-mt-20 flex-col gap-8">
+        <div className="flex flex-col gap-1">
+          <h2 id="tools-title" className="text-2xl font-semibold tracking-tight">
+            Free tools, start to finish
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            From finding a role to passing the assessment centre.
+          </p>
+        </div>
+        <ToolsGrid />
+      </section>
     </div>
   );
 }

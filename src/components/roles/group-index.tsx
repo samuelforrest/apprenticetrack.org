@@ -6,6 +6,7 @@ import { useState } from "react";
 
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { Input } from "@/components/ui/input";
+import { Card, CardContent } from "@/components/ui/card";
 import { plural } from "@/lib/format";
 
 export type GroupIndexItem = { href: string; name: string; count: number; logoUrl: string | null; detail: string };
@@ -38,7 +39,7 @@ export function GroupIndex({ items, kind }: { items: GroupIndexItem[]; kind: "em
       </div>
 
       {shown.length === 0 ? (
-        <div className="rounded-2xl border border-dashed p-10 text-center text-sm text-muted-foreground">
+        <div className="rounded-4xl border border-dashed p-10 text-center text-sm text-muted-foreground">
           No {nouns} match “{query}”.
         </div>
       ) : (
@@ -47,23 +48,23 @@ export function GroupIndex({ items, kind }: { items: GroupIndexItem[]; kind: "em
             <Link
               key={i.href}
               href={i.href}
-              className="group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-4 py-3.5 transition-colors hover:border-foreground/15 hover:bg-muted/40"
-            >
+              className="group block h-full"
+            ><Card size="sm" className="h-full transition-all group-hover:-translate-y-0.5 group-hover:shadow-lg dark:group-hover:ring-brand/40"><CardContent className="flex min-w-0 items-center gap-3">
               {kind === "employer" ? (
                 <CompanyLogo src={i.logoUrl} name={i.name} size="sm" />
               ) : (
-                <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-primary">
+                <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border bg-muted/50 text-muted-foreground transition-colors group-hover:text-brand">
                   <GraduationCapIcon className="size-4" aria-hidden />
                 </span>
               )}
               <span className="min-w-0 flex-1">
-                <span className="block truncate font-medium transition-colors group-hover:text-primary">{i.name}</span>
+                <span className="block truncate font-medium transition-colors group-hover:text-brand">{i.name}</span>
                 <span className="block truncate text-xs text-muted-foreground">{i.detail}</span>
               </span>
               <span className="text-sm text-muted-foreground tabular-nums" aria-label={plural(i.count, "role")}>
                 {i.count}
               </span>
-            </Link>
+            </CardContent></Card></Link>
           ))}
         </div>
       )}

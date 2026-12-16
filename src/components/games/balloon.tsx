@@ -99,9 +99,9 @@ export function BalloonGame({ onFinish }: { onFinish: (r: GameResult) => void })
             <p className="pb-24 text-3xl font-semibold text-destructive">Pop!</p>
           ) : (
             <svg viewBox="-50 -60 100 130" style={{ width: size, height: size * 1.3 }} aria-hidden className="transition-all duration-100">
-              <ellipse cx={0} cy={0} rx={40} ry={50} className={cn("fill-primary/70", status === "banked" && "fill-success/70")} />
+              <ellipse cx={0} cy={0} rx={40} ry={50} className={cn("fill-brand/70", status === "banked" && "fill-success/70")} />
               <ellipse cx={-14} cy={-22} rx={8} ry={12} className="fill-white/25" />
-              <polygon points="-5,49 5,49 0,56" className="fill-primary/70" />
+              <polygon points="-5,49 5,49 0,56" className="fill-brand/70" />
               <path d="M0 56 q 6 8 0 14" className="stroke-muted-foreground" fill="none" strokeWidth={1.5} />
             </svg>
           )}

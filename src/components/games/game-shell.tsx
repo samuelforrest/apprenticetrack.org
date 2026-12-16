@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { GAME_COMPONENTS } from "@/components/games/registry";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { getGame, progressKey, type GameInfo, type GameResult } from "@/lib/games";
 import { saveResult } from "@/lib/tests/progress";
 
@@ -76,7 +77,7 @@ export function GameIntro({ game, onStart, startLabel = "Start" }: { game: GameI
         <Badge variant="secondary">About {game.minutes} min</Badge>
         <Badge variant="outline">{game.measures}</Badge>
       </div>
-      <div className="space-y-2 rounded-xl border bg-card p-5">
+      <Card size="sm"><CardContent className="space-y-2">
         <h2 className="font-semibold">How it works</h2>
         <ul className="ml-5 list-disc space-y-1.5 text-[15px] leading-relaxed text-foreground/90">
           {game.instructions.map((line) => (
@@ -85,7 +86,7 @@ export function GameIntro({ game, onStart, startLabel = "Start" }: { game: GameI
             </li>
           ))}
         </ul>
-      </div>
+      </CardContent></Card>
       <Button size="lg" onClick={onStart}>
         {startLabel}
       </Button>
@@ -96,7 +97,7 @@ export function GameIntro({ game, onStart, startLabel = "Start" }: { game: GameI
 export function GameResults({ game, result }: { game: GameInfo; result: GameResult }) {
   return (
     <div className="space-y-6">
-      <div className="space-y-4 rounded-2xl border bg-card p-6">
+      <Card><CardContent className="space-y-4">
         <div className="space-y-1">
           <p className="text-sm text-muted-foreground">{game.kind === "behavioural" ? "How you played" : "Your result"}</p>
           <p className="text-2xl font-semibold tracking-tight">{result.headline}</p>
@@ -110,8 +111,8 @@ export function GameResults({ game, result }: { game: GameInfo; result: GameResu
           ))}
         </dl>
         <p className="text-[15px] leading-relaxed text-foreground/90">{result.insight}</p>
-      </div>
-      <div className="space-y-2 rounded-xl border p-5">
+      </CardContent></Card>
+      <Card size="sm"><CardContent className="space-y-2">
         <h2 className="font-semibold">Tips for the real thing</h2>
         <ul className="ml-5 list-disc space-y-1.5 text-[15px] leading-relaxed text-foreground/90">
           {game.tips.map((line) => (
@@ -119,7 +120,7 @@ export function GameResults({ game, result }: { game: GameInfo; result: GameResu
           ))}
         </ul>
         <p className="pt-1 text-xs text-muted-foreground">Based on: {game.basedOn}.</p>
-      </div>
+      </CardContent></Card>
     </div>
   );
 }

@@ -10,6 +10,7 @@ import { RoleCard } from "@/components/roles/role-card";
 import { Tracker } from "@/components/roles/tracker";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { Card, CardContent } from "@/components/ui/card";
 import { site } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { plural } from "@/lib/format";
@@ -77,7 +78,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
     <div className="space-y-10">
       {sharedIds.length > 0 && (
         <section aria-labelledby="shared" className="space-y-4">
-          <div className="flex flex-col gap-3 rounded-xl border border-primary/30 bg-primary/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+          <Card size="sm" className="bg-brand/5 dark:ring-brand/30"><CardContent className="flex flex-col gap-3 bg-brand/5 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-1">
               <h2 id="shared" className="font-semibold">Someone shared {plural(shared.length, "role")} with you</h2>
               <p className="text-sm text-muted-foreground">
@@ -92,7 +93,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
                 Save {sharedNew.length === shared.length ? "all" : `${sharedNew.length} new`}
               </Button>
             )}
-          </div>
+          </CardContent></Card>
           <Grid roles={shared} />
         </section>
       )}
@@ -130,7 +131,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
         </div>
 
         {mine.length === 0 ? (
-          <div className="rounded-2xl border border-dashed p-10 text-center">
+          <div className="rounded-4xl border border-dashed p-10 text-center">
             <BookmarkIcon className="mx-auto size-6 text-muted-foreground" aria-hidden />
             <p className="mt-3 font-medium">Nothing saved yet</p>
             <p className="mt-1 text-sm text-muted-foreground">

@@ -86,7 +86,7 @@ export function TicketsGame({ onFinish }: { onFinish: (r: GameResult) => void })
               {run.phase !== "gap" && t.box === box && (
                 <div
                   className={cn(
-                    "flex h-20 w-28 items-center justify-center rounded-lg border-2 border-dashed border-primary/60 bg-primary/10 text-4xl font-semibold tabular-nums",
+                    "flex h-20 w-28 items-center justify-center rounded-lg border-2 border-dashed border-brand/60 bg-brand/10 text-4xl font-semibold tabular-nums",
                     run.phase === "feedback" &&
                       (run.last?.correct ? "border-success bg-success/10" : "border-destructive bg-destructive/10"),
                   )}

@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { KsbExplorer } from "@/components/courses/ksb-explorer";
 import { RoleCard } from "@/components/roles/role-card";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 import { site } from "@/config/site";
 import { plural } from "@/lib/format";
 import { toSummary } from "@/lib/roles";
@@ -100,7 +101,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
 
       <div className="grid gap-8 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0 space-y-10">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-5 rounded-2xl border p-5 lg:grid-cols-3">
+          <Card size="sm"><CardContent><dl className="grid grid-cols-2 gap-x-4 gap-y-5 lg:grid-cols-3">
             <Fact label="Typical length">{formatMonths(s.durationMonths)}</Fact>
             <Fact label="Final assessment">
               {s.assessmentMonths ? `About ${plural(s.assessmentMonths, "month")}, at the end` : "At the end of the course"}
@@ -116,7 +117,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
               </Fact>
             )}
             {s.regulatedBody && <Fact label="Regulated by">{s.regulatedBody}</Fact>}
-          </dl>
+          </dl></CardContent></Card>
 
           {s.summary && (
             <section aria-labelledby="the-job" className="space-y-3">
@@ -150,7 +151,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
         </div>
 
         <aside className="space-y-4">
-          <div className="space-y-3 rounded-2xl border p-5 text-sm">
+          <Card size="sm"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Who&apos;s hiring</h2>
             {roles.length === 0 ? (
               <p className="text-muted-foreground">No listed roles train towards this course yet.</p>
@@ -163,17 +164,17 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
                 <ul className="space-y-1">
                   {employers.slice(0, 8).map((e) => (
                     <li key={e}>
-                      <Link href={`/roles?q=${encodeURIComponent(e)}`} className="text-primary hover:underline">{e}</Link>
+                      <Link href={`/roles?q=${encodeURIComponent(e)}`} className="text-brand hover:underline">{e}</Link>
                     </li>
                   ))}
                 </ul>
                 {employers.length > 8 && <p className="text-muted-foreground">and {employers.length - 8} more</p>}
               </>
             )}
-          </div>
+          </CardContent></Card>
 
           {providers.length > 0 && (
-            <div className="space-y-3 rounded-2xl border p-5 text-sm">
+            <Card size="sm"><CardContent className="space-y-3 text-sm">
               <h2 className="font-semibold">Universities and colleges</h2>
               <p className="text-muted-foreground">Where apprentices in these listings study. Each employer picks its own.</p>
               <ul className="space-y-1">
@@ -184,25 +185,25 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
                   </li>
                 ))}
               </ul>
-            </div>
+            </CardContent></Card>
           )}
 
-          <div className="space-y-3 rounded-2xl border p-5 text-sm">
+          <Card size="sm"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Official documents</h2>
             {s.standardUrl && (
-              <a href={s.standardUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-primary">
+              <a href={s.standardUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
                 <ExternalLinkIcon className="size-4" /> The standard on Skills England
               </a>
             )}
             {s.assessmentPlanUrl && (
-              <a href={s.assessmentPlanUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-primary">
+              <a href={s.assessmentPlanUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
                 <FileTextIcon className="size-4" /> How the final assessment works
               </a>
             )}
             <p className="text-xs text-muted-foreground">
               Version {s.version}. Contains public sector information licensed under the Open Government Licence v3.0.
             </p>
-          </div>
+          </CardContent></Card>
         </aside>
       </div>
 

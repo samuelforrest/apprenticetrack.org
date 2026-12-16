@@ -47,8 +47,8 @@ export function CareerCoach({ roles }: { roles: CoachRole[] }) {
                   aria-pressed={g.id === goalId}
                   onClick={() => setGoalId(g.id)}
                   className={cn(
-                    "rounded-lg border bg-card p-3 text-left text-sm transition-colors hover:border-primary/50",
-                    g.id === goalId && "border-primary bg-primary/10",
+                    "rounded-lg border bg-card p-3 text-left text-sm transition-colors hover:border-brand/50",
+                    g.id === goalId && "border-brand bg-brand/10",
                   )}
                 >
                   <span className="font-medium">{g.label}</span>
@@ -93,7 +93,7 @@ export function CareerCoach({ roles }: { roles: CoachRole[] }) {
         <div className="space-y-3 lg:sticky lg:top-16">
           <p className="font-medium">4. Open it in your assistant</p>
           <pre tabIndex={0} aria-label="Your prompt" className="max-h-80 overflow-y-auto rounded-xl border bg-muted/40 p-4 text-xs whitespace-pre-wrap">{prompt}</pre>
-          {missingRole && <p className="text-sm text-amber-500">Choose a role first: this kind of coaching is about a specific application.</p>}
+          {missingRole && <p className="text-sm text-warning">Choose a role first: this kind of coaching is about a specific application.</p>}
           <div className="flex flex-wrap gap-2">
             {ASSISTANTS.map((a) => (
               <Button
@@ -110,7 +110,7 @@ export function CareerCoach({ roles }: { roles: CoachRole[] }) {
           <p className="text-xs text-muted-foreground">
             You&apos;ll need an account with the assistant you choose; both have free plans. AI can make mistakes, so check
             facts against the listing and the employer&apos;s site. For live listings inside your assistant,{" "}
-            <Link href="/ai" className="text-primary">
+            <Link href="/ai" className="text-brand">
               connect our MCP server
             </Link>
             .

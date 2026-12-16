@@ -5,6 +5,7 @@ import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
 import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 import { formatDate, formatLocations, formatSalary } from "@/lib/format";
 import type { RoleSummary } from "@/lib/types";
 
@@ -12,13 +13,15 @@ import type { RoleSummary } from "@/lib/types";
 export function RoleCard({ role: o, date = "closes" }: { role: RoleSummary; date?: "closes" | "opens" }) {
   const href = `/roles/${o.id}`;
   return (
-    <article className="group relative flex flex-col gap-4 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40">
+    <Card size="sm" className="group relative h-full transition-all hover:-translate-y-0.5 hover:shadow-lg dark:hover:ring-brand/40">
+      <CardContent className="h-full">
+      <article className="flex h-full flex-col gap-4">
       <div className="flex items-start gap-3">
         <CompanyLogo src={o.logoUrl} name={o.company} />
         <div className="min-w-0 flex-1">
           <h3 className="line-clamp-2 leading-snug font-semibold">
             {/* Stretched link: the whole card is clickable. */}
-            <Link href={href} className="transition-colors group-hover:text-primary after:absolute after:inset-0 after:rounded-xl">
+            <Link href={href} className="transition-colors group-hover:text-brand after:absolute after:inset-0 after:rounded-4xl">
               {o.title}
             </Link>
           </h3>
@@ -60,5 +63,7 @@ export function RoleCard({ role: o, date = "closes" }: { role: RoleSummary; date
         </div>
       </dl>
     </article>
+      </CardContent>
+    </Card>
   );
 }

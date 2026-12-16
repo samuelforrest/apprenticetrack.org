@@ -4,6 +4,7 @@ import { ChevronDownIcon } from "lucide-react";
 import { useState } from "react";
 
 import { cn } from "@/lib/utils";
+import { Card } from "@/components/ui/card";
 
 type Item = { id?: string; text: string; options: number[] };
 
@@ -51,7 +52,7 @@ export function KsbExplorer({
                 onClick={() => setChoice(i)}
                 className={cn(
                   "rounded-full border px-3 py-1.5 text-sm transition-colors",
-                  choice === i ? "border-primary bg-primary/10 text-foreground" : "text-muted-foreground hover:border-foreground/20 hover:text-foreground",
+                  choice === i ? "border-brand bg-brand/10 text-foreground" : "text-muted-foreground hover:border-foreground/20 hover:text-foreground",
                 )}
               >
                 {label}
@@ -65,7 +66,7 @@ export function KsbExplorer({
         const items = shown(lists[key]);
         if (items.length === 0) return null;
         return (
-          <details key={key} open={sectionIndex < 2} className="group rounded-xl border bg-card">
+          <Card className="gap-0 py-0" key={key}><details open={sectionIndex < 2} className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 [&::-webkit-details-marker]:hidden">
               <span>
                 <span className="font-semibold">{title}</span>{" "}
@@ -89,7 +90,7 @@ export function KsbExplorer({
                 </li>
               ))}
             </ul>
-          </details>
+          </details></Card>
         );
       })}
     </div>

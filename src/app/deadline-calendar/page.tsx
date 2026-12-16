@@ -5,6 +5,7 @@ import Link from "next/link";
 import { CopyButton } from "@/components/ai/copy-button";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { site } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -31,7 +32,7 @@ const STEPS: { title: string; body: React.ReactNode }[] = [
     title: "Only want some roles?",
     body: (
       <>
-        <Link href="/roles" className="text-primary hover:underline">Search or filter roles</Link>, then use Get alerts on the results
+        <Link href="/roles" className="text-brand hover:underline">Search or filter roles</Link>, then use Get alerts on the results
         for a calendar of just those roles.
       </>
     ),
@@ -61,10 +62,10 @@ export default function DeadlineCalendarPage() {
 
       <div className="mx-auto grid max-w-4xl gap-3 md:grid-cols-3">
         {STEPS.map((s) => (
-          <div key={s.title} className="space-y-1 rounded-xl border bg-card p-5">
+          <Card size="sm" key={s.title}><CardContent className="space-y-1">
             <h2 className="font-semibold tracking-tight">{s.title}</h2>
             <p className="text-sm text-muted-foreground">{s.body}</p>
-          </div>
+          </CardContent></Card>
         ))}
       </div>
 

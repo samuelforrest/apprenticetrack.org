@@ -118,9 +118,9 @@ export function SequenceGame({ onFinish }: { onFinish: (r: GameResult) => void }
                 aria-label={`Tile ${tile + 1}`}
                 className={cn(
                   "size-14 rounded-xl border bg-background transition-colors duration-100 sm:size-16",
-                  phase === "input" && "hover:border-primary/50 active:bg-primary/40",
-                  flashing && (lit.distractor ? "border-warning bg-warning" : "border-primary bg-primary"),
-                  tapped && "border-primary/60 bg-primary/25",
+                  phase === "input" && "hover:border-brand/50 active:bg-brand/40",
+                  flashing && (lit.distractor ? "border-warning bg-warning" : "border-brand bg-primary"),
+                  tapped && "border-brand/60 bg-brand/25",
                   phase === "wrong" && input.at(-1) === tile && "border-destructive bg-destructive/40",
                   phase === "right" && tapped && "border-success bg-success/40",
                 )}

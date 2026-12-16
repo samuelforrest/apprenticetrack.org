@@ -2,6 +2,7 @@ import { ChevronRightIcon, PlayIcon } from "lucide-react";
 import Link from "next/link";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";
+import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 
 export type PracticeItem = {
@@ -39,16 +40,15 @@ export function PracticeIndex({
           <Link
             key={item.href}
             href={item.href}
-            className={cn(
-              "group flex flex-col gap-2 rounded-xl border bg-card p-5 transition-colors hover:border-foreground/15 hover:bg-muted/40",
-              item.featured && "border-primary/40 bg-primary/5",
-            )}
+            className="group block h-full"
           >
+            <Card size="sm" className={cn("h-full transition-all group-hover:-translate-y-0.5 group-hover:shadow-lg dark:group-hover:ring-brand/40", item.featured && "bg-brand/5 dark:ring-brand/40")}>
+            <CardContent className="flex h-full flex-col gap-2">
             <span className="flex items-start justify-between gap-3">
               <span
                 className={cn(
-                  "flex items-center gap-2 font-semibold tracking-tight transition-colors group-hover:text-primary",
-                  item.featured && "text-primary",
+                  "flex items-center gap-2 font-semibold tracking-tight transition-colors group-hover:text-brand",
+                  item.featured && "text-brand",
                 )}
               >
                 {item.featured && <PlayIcon className="size-4" aria-hidden />}
@@ -56,8 +56,8 @@ export function PracticeIndex({
               </span>
               <ChevronRightIcon
                 className={cn(
-                  "mt-0.5 size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary",
-                  item.featured && "text-primary",
+                  "mt-0.5 size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-brand",
+                  item.featured && "text-brand",
                 )}
                 aria-hidden
               />
@@ -67,6 +67,8 @@ export function PracticeIndex({
               {item.meta}
               {item.extra}
             </span>
+            </CardContent>
+            </Card>
           </Link>
         ))}
       </div>

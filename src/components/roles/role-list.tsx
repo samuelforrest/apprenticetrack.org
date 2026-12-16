@@ -36,7 +36,7 @@ export function RoleList({ roles, emptyText = "No roles listed yet." }: { roles:
       {open.length > 0 ? (
         <Grid roles={open} />
       ) : (
-        <div className="rounded-2xl border border-dashed p-8 text-center text-sm text-muted-foreground">
+        <div className="rounded-4xl border border-dashed p-8 text-center text-sm text-muted-foreground">
           Nothing open right now. Get alerts to hear when new roles are added.
         </div>
       )}

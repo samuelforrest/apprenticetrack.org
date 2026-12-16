@@ -8,6 +8,7 @@ import { Figure } from "@/components/tests/figure";
 import { Stimulus } from "@/components/tests/stimulus";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { CATEGORY_PATHS, categoryLabel, formatTimeLimit } from "@/lib/tests";
 import { saveResult } from "@/lib/tests/progress";
 import { isAnswered, scoreQuestion, scoreTest } from "@/lib/tests/scoring";
@@ -117,8 +118,8 @@ export function TestRunner({ test }: { test: Test }) {
               aria-label={`Question ${i + 1}${isAnswered(qq, answers[i]) ? ", answered" : ""}`}
               className={cn(
                 "size-7 rounded-md border text-xs tabular-nums transition-colors hover:border-foreground/30",
-                isAnswered(qq, answers[i]) && "border-primary/40 bg-primary/15 text-foreground",
-                i === index && "border-primary ring-2 ring-primary/40",
+                isAnswered(qq, answers[i]) && "border-brand/40 bg-brand/15 text-foreground",
+                i === index && "border-brand ring-2 ring-primary/40",
               )}
             >
               {i + 1}
@@ -182,14 +183,14 @@ function Intro({ test, onStart }: { test: Test; onStart: (timed: boolean) => voi
           <Badge variant="outline">{formatTimeLimit(test.timeLimit)}</Badge>
         </div>
       </div>
-      <div className="space-y-2 rounded-xl border bg-card p-5">
+      <Card size="sm"><CardContent className="space-y-2">
         <h2 className="font-semibold">Before you start</h2>
         <ul className="ml-5 list-disc space-y-1.5 text-[15px] leading-relaxed text-foreground/90">
           {test.instructions.map((line) => (
             <li key={line}>{line}</li>
           ))}
         </ul>
-      </div>
+      </CardContent></Card>
       <div className="flex flex-wrap gap-2">
         <Button size="lg" onClick={() => onStart(true)}>
           Start timed test
@@ -224,13 +225,13 @@ function OptionButton({
       onClick={onClick}
       className={cn(
         "flex w-full items-start gap-3 rounded-lg border bg-card px-3 py-2.5 text-left text-[15px] transition-colors hover:border-foreground/25",
-        selected && "border-primary bg-primary/10 hover:border-primary",
+        selected && "border-brand bg-brand/10 hover:border-brand",
       )}
     >
       <span
         className={cn(
           "flex size-6 shrink-0 items-center justify-center rounded-md border text-xs font-medium",
-          selected && "border-primary bg-primary text-primary-foreground",
+          selected && "border-brand bg-primary text-primary-foreground",
         )}
       >
         {letter}
@@ -261,14 +262,14 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
         <>
           <h2 className="text-lg font-medium leading-snug">{q.prompt}</h2>
           {q.sequence.length > 0 && (
-            <div className="flex flex-wrap items-center gap-2 rounded-xl border bg-card p-4">
+            <Card size="sm"><CardContent className="flex flex-wrap items-center gap-2">
               {q.sequence.map((f, i) => (
                 <Figure key={i} figure={f} label={`Figure ${i + 1} in the series`} />
               ))}
               <span className="flex size-16 items-center justify-center rounded-md border border-dashed text-2xl text-muted-foreground sm:size-20">
                 ?
               </span>
-            </div>
+            </CardContent></Card>
           )}
           <div role="radiogroup" aria-label="Answers" className="flex flex-wrap gap-3">
             {q.options.map((f, i) => (
@@ -280,7 +281,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
                 onClick={() => onChange({ choice: i })}
                 className={cn(
                   "flex flex-col items-center gap-1.5 rounded-lg border bg-card p-2 text-xs font-medium transition-colors hover:border-foreground/25",
-                  answer?.choice === i && "border-primary bg-primary/10 hover:border-primary",
+                  answer?.choice === i && "border-brand bg-brand/10 hover:border-brand",
                 )}
               >
                 <Figure figure={f} label={`Option ${LETTERS[i]}`} />
@@ -298,7 +299,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
           <h2 className="font-medium">Choose the most effective and the least effective response.</h2>
           <ol className="grid gap-2">
             {q.responses.map((text, i) => (
-              <li key={i} className="space-y-2.5 rounded-lg border bg-card p-3">
+              <li key={i}><Card size="sm"><CardContent className="space-y-2.5">
                 <p className="text-[15px]">
                   <span className="mr-2 font-medium text-muted-foreground">{LETTERS[i]}</span>
                   {text}
@@ -319,7 +320,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
                     Least effective
                   </ToggleChip>
                 </div>
-              </li>
+              </CardContent></Card></li>
             ))}
           </ol>
         </>
@@ -332,7 +333,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
           <h2 className="font-medium">Rate how effective each response would be.</h2>
           <ol className="grid gap-2">
             {q.responses.map((r, i) => (
-              <li key={i} className="space-y-2.5 rounded-lg border bg-card p-3">
+              <li key={i}><Card size="sm"><CardContent className="space-y-2.5">
                 <p className="text-[15px]">
                   <span className="mr-2 font-medium text-muted-foreground">{LETTERS[i]}</span>
                   {r.text}
@@ -354,7 +355,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
                         }}
                         className={cn(
                           "rounded-md border px-2 py-1.5 text-xs transition-colors hover:border-foreground/25",
-                          selected && "border-primary bg-primary/10 font-medium hover:border-primary",
+                          selected && "border-brand bg-brand/10 font-medium hover:border-brand",
                         )}
                       >
                         {label}
@@ -362,7 +363,7 @@ function QuestionView({ question: q, answer, onChange }: { question: Question; a
                     );
                   })}
                 </div>
-              </li>
+              </CardContent></Card></li>
             ))}
           </ol>
         </>
@@ -379,7 +380,7 @@ function ToggleChip({ selected, onClick, label, children }: { selected: boolean;
       onClick={onClick}
       className={cn(
         "rounded-md border px-2.5 py-1 text-xs transition-colors hover:border-foreground/25",
-        selected && "border-primary bg-primary/10 font-medium hover:border-primary",
+        selected && "border-brand bg-brand/10 font-medium hover:border-brand",
       )}
     >
       {children}
@@ -405,9 +406,9 @@ function Results({
   const answered = test.questions.filter((q, i) => isAnswered(q, answers[i])).length;
   return (
     <div className="space-y-8">
-      <div className="space-y-4 rounded-xl border bg-card p-6 text-center">
+      <Card><CardContent className="space-y-4 text-center">
         <p className="text-sm text-muted-foreground">{timedOut ? "Time's up" : "Test complete"}: {test.title}</p>
-        <p className="text-5xl font-semibold tracking-tight tabular-nums text-primary">{score}%</p>
+        <p className="text-5xl font-semibold tracking-tight tabular-nums text-brand">{score}%</p>
         <p className="text-sm text-muted-foreground">
           {answered} of {test.questions.length} answered · {formatClock(seconds)} taken
           {test.category === "situational" && " · partial credit for near-misses"}
@@ -420,7 +421,7 @@ function Results({
             More {categoryLabel(test.category).toLowerCase()} tests
           </Button>
         </div>
-      </div>
+      </CardContent></Card>
 
       <section aria-labelledby="review" className="space-y-4">
         <h2 id="review" className="text-xl font-semibold tracking-tight">Review your answers</h2>
@@ -439,7 +440,7 @@ function ReviewItem({ n, question: q, answer, test }: { n: number; question: Que
   const status = !isAnswered(q, answer) && points === 0 ? "Not answered" : points === 1 ? "Correct" : points === 0 ? "Incorrect" : "Partly right";
 
   return (
-    <li className="space-y-3 rounded-xl border bg-card p-4">
+    <li><Card size="sm"><CardContent className="space-y-3">
       <div className="flex items-start justify-between gap-3">
         <h3 className="font-medium leading-snug">
           <span className="mr-2 text-muted-foreground tabular-nums">{n}.</span>
@@ -454,7 +455,7 @@ function ReviewItem({ n, question: q, answer, test }: { n: number; question: Que
         <p className="text-xs text-muted-foreground">Based on: {test.stimuli[q.stimulus].title}</p>
       )}
       <ReviewBody question={q} answer={answer} />
-    </li>
+    </CardContent></Card></li>
   );
 }
 
@@ -462,7 +463,7 @@ function ReviewBody({ question: q, answer }: { question: Question; answer?: Answ
   const line = (label: string, value: React.ReactNode, good?: boolean) => (
     <p className="text-sm">
       <span className="text-muted-foreground">{label}: </span>
-      <span className={cn(good === true && "text-primary", good === false && "text-destructive")}>{value}</span>
+      <span className={cn(good === true && "text-brand", good === false && "text-destructive")}>{value}</span>
     </p>
   );
 
@@ -528,7 +529,7 @@ function ReviewBody({ question: q, answer }: { question: Question; answer?: Answ
                   <span className="text-muted-foreground">Expert rating: </span>
                   <span className="font-medium">{RATINGS[r.rating - 1]}</span>
                   <span className="text-muted-foreground"> · You: </span>
-                  <span className={cn(given === r.rating ? "text-primary" : given === undefined ? "" : "text-destructive")}>
+                  <span className={cn(given === r.rating ? "text-brand" : given === undefined ? "" : "text-destructive")}>
                     {given ? RATINGS[given - 1] : "Not rated"}
                   </span>
                 </p>

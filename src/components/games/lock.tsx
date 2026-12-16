@@ -125,7 +125,7 @@ export function LockGame({ onFinish }: { onFinish: (r: GameResult) => void }) {
               key={i}
               className={cn(
                 "flex size-10 items-center justify-center rounded-lg border text-lg font-semibold tabular-nums",
-                i < entered || flash === "open" ? "border-success/60 bg-success/15" : i === entered ? "border-primary" : "text-muted-foreground",
+                i < entered || flash === "open" ? "border-success/60 bg-success/15" : i === entered ? "border-brand" : "text-muted-foreground",
               )}
             >
               {i < entered || flash === "open" ? d : "•"}
@@ -139,7 +139,7 @@ export function LockGame({ onFinish }: { onFinish: (r: GameResult) => void }) {
             const isTarget = n === target && flash !== "open";
             return (
               <g key={n}>
-                {isTarget && <circle cx={Math.cos(a) * R} cy={Math.sin(a) * R} r={15} className="fill-primary/25 stroke-primary" strokeWidth={2} />}
+                {isTarget && <circle cx={Math.cos(a) * R} cy={Math.sin(a) * R} r={15} className="fill-brand/25 stroke-brand" strokeWidth={2} />}
                 <text
                   x={Math.cos(a) * R}
                   y={Math.sin(a) * R}

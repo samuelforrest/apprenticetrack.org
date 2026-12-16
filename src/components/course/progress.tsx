@@ -4,6 +4,7 @@ import { ArrowRightIcon, CheckCircle2Icon, CircleIcon } from "lucide-react";
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { createLocalStore } from "@/lib/local-store";
 import { cn } from "@/lib/utils";
 
@@ -22,7 +23,7 @@ export function LessonTick({ slug }: { slug: string }) {
   const done = useDone();
   const isDone = done?.includes(slug) ?? false;
   return isDone ? (
-    <CheckCircle2Icon className="size-5 shrink-0 text-primary" aria-label="Completed" />
+    <CheckCircle2Icon className="size-5 shrink-0 text-brand" aria-label="Completed" />
   ) : (
     <CircleIcon className="size-5 shrink-0 text-muted-foreground/50" aria-label="Not completed" />
   );
@@ -35,7 +36,7 @@ export function CourseProgress({ lessons }: { lessons: { slug: string; title: st
   const pct = Math.round((n / lessons.length) * 100);
   const next = lessons.find((l) => !done?.includes(l.slug));
   return (
-    <div className="flex flex-col gap-4 rounded-xl border bg-card p-5 sm:flex-row sm:items-center sm:gap-6">
+    <Card size="sm"><CardContent className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
       <div className="min-w-0 flex-1 space-y-2">
         <div className="flex items-baseline justify-between gap-3 text-sm">
           <span className="font-medium">
@@ -60,11 +61,11 @@ export function CourseProgress({ lessons }: { lessons: { slug: string; title: st
           <ArrowRightIcon data-icon="inline-end" />
         </Button>
       ) : (
-        <span className="flex shrink-0 items-center gap-1.5 text-sm font-medium text-primary">
+        <span className="flex shrink-0 items-center gap-1.5 text-sm font-medium text-brand">
           <CheckCircle2Icon className="size-4" aria-hidden /> Course complete
         </span>
       )}
-    </div>
+    </CardContent></Card>
   );
 }
 

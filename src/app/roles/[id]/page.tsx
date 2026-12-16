@@ -11,6 +11,7 @@ import { RoleCard } from "@/components/roles/role-card";
 import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles, getRole, toSummary } from "@/lib/roles";
@@ -147,7 +148,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
       <div className="grid gap-8 lg:grid-cols-[1fr_300px]">
         <div className="space-y-8">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-5 rounded-2xl border p-5 lg:grid-cols-3">
+          <Card size="sm"><CardContent><dl className="grid grid-cols-2 gap-x-4 gap-y-5 lg:grid-cols-3">
             <Fact label="Salary">
               {formatSalary(o.salary, o.salaryMax)}
               {o.salaryNote && <span className="block text-muted-foreground">{o.salaryNote}</span>}
@@ -172,7 +173,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
               <Fact label="Qualification" wide={o.qualification.length > 30}>
                 {o.qualification}
                 {course && (
-                  <Link href={`/courses/${course.slug}`} className="block text-primary hover:underline">
+                  <Link href={`/courses/${course.slug}`} className="block text-brand hover:underline">
                     What you&apos;ll learn
                   </Link>
                 )}
@@ -180,7 +181,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             )}
             {!o.qualification && course && (
               <Fact label="Course" wide={course.title.length > 30}>
-                <Link href={`/courses/${course.slug}`} className="text-primary hover:underline">
+                <Link href={`/courses/${course.slug}`} className="text-brand hover:underline">
                   {course.title}
                 </Link>
               </Fact>
@@ -193,7 +194,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             {o.visaSponsorship !== null && (
               <Fact label="Visa sponsorship">{o.visaSponsorship ? "Available" : "Not available"}</Fact>
             )}
-          </dl>
+          </dl></CardContent></Card>
 
           <section aria-labelledby="about-role" className="space-y-3">
             <h2 id="about-role" className="text-lg font-semibold">About the role</h2>
@@ -212,23 +213,23 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         </div>
 
         <aside className="space-y-4">
-          <div className="space-y-3 rounded-2xl border p-5 text-sm">
+          <Card size="sm"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Prepare your application</h2>
-            <Link href={`/cover-letter?role=${o.id}`} className="flex items-center gap-1.5 text-primary">
+            <Link href={`/cover-letter?role=${o.id}`} className="flex items-center gap-1.5 text-brand">
               <MailIcon className="size-4" /> Write a cover letter for this role
             </Link>
-            <Link href={`/coach?role=${o.id}`} className="flex items-center gap-1.5 text-primary">
+            <Link href={`/coach?role=${o.id}`} className="flex items-center gap-1.5 text-brand">
               <MessageCircleIcon className="size-4" /> Mock interview with an AI coach
             </Link>
-            <Link href="/interview" className="flex items-center gap-1.5 text-primary">
+            <Link href="/interview" className="flex items-center gap-1.5 text-brand">
               <VideoIcon className="size-4" /> Practise a video interview
             </Link>
             <p className="text-muted-foreground">
               Save the role to track your application, or follow{" "}
-              <Link href="/course" className="text-primary">the free course</Link>.
+              <Link href="/course" className="text-brand">the free course</Link>.
             </p>
-          </div>
-          <div className="space-y-3 rounded-2xl border p-5 text-sm">
+          </CardContent></Card>
+          <Card size="sm"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Source and accuracy</h2>
             <p className="text-muted-foreground">
               {o.lastVerified ? (
@@ -238,21 +239,21 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
               )}{" "}
               Always confirm dates and eligibility on the official page before applying.
             </p>
-            <a href={o.sourceUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-primary">
+            <a href={o.sourceUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
               <ExternalLinkIcon className="size-4" /> Official source
             </a>
-            <a href={githubEditUrl(o.file)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-primary">
+            <a href={githubEditUrl(o.file)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
               <PencilIcon className="size-4" /> Edit this listing
             </a>
             <a
               href={githubNewIssueUrl("report-problem.yml", `Problem with ${o.id}`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-primary"
+              className="flex items-center gap-1.5 text-brand"
             >
               <FlagIcon className="size-4" /> Report a problem
             </a>
-          </div>
+          </CardContent></Card>
         </aside>
       </div>
 

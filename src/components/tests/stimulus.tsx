@@ -1,9 +1,10 @@
 import type { Stimulus as StimulusData } from "@/lib/tests/types";
+import { Card, CardContent } from "@/components/ui/card";
 
 /** The data table or passage that a group of questions refers to. */
 export function Stimulus({ stimulus }: { stimulus: StimulusData }) {
   return (
-    <figure className="space-y-3 rounded-xl border bg-card p-4">
+    <Card size="sm"><CardContent><figure className="space-y-3">
       <figcaption className="text-sm font-semibold">{stimulus.title}</figcaption>
       {stimulus.kind === "passage" ? (
         <p className="text-[15px] leading-relaxed text-foreground/90">{stimulus.text}</p>
@@ -42,6 +43,6 @@ export function Stimulus({ stimulus }: { stimulus: StimulusData }) {
           {stimulus.note && <p className="text-xs text-muted-foreground">{stimulus.note}</p>}
         </>
       )}
-    </figure>
+    </figure></CardContent></Card>
   );
 }

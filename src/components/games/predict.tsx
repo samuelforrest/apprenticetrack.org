@@ -84,14 +84,14 @@ export function PredictGame({ onFinish }: { onFinish: (r: GameResult) => void })
         <div className={cn("flex items-center gap-6 transition-opacity", run.phase === "gap" && "opacity-0")}>
           {[A, B].map((Icon, i) => (
             <span key={i} className="flex size-24 items-center justify-center rounded-2xl border bg-background">
-              <Icon className="size-12 text-primary" aria-hidden />
+              <Icon className="size-12 text-brand" aria-hidden />
             </span>
           ))}
         </div>
         <div className="h-7 text-sm font-medium">
           {fb && (
             <span className="flex items-center gap-2">
-              {fb.trial.outcome === "day" ? <SunIcon className="size-5 text-warning" /> : <MoonIcon className="size-5 text-primary" />}
+              {fb.trial.outcome === "day" ? <SunIcon className="size-5 text-warning" /> : <MoonIcon className="size-5 text-brand" />}
               It was {fb.trial.outcome}.
               <span className={fb.correct ? "text-success" : "text-muted-foreground"}>
                 {fb.answer === null ? "Too slow." : fb.correct ? "You got it." : `You said ${fb.answer}.`}

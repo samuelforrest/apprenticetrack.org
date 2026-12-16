@@ -9,5 +9,5 @@ export function BestScore({ slug }: { slug: string }) {
   const raw = useSyncExternalStore(subscribeProgress, getProgressSnapshot, () => null);
   const result = readProgress(raw)[slug];
   if (!result) return null;
-  return <span className="text-xs font-medium text-primary tabular-nums">Best: {result.best}%</span>;
+  return <span className="text-xs font-medium text-brand tabular-nums">Best: {result.best}%</span>;
 }

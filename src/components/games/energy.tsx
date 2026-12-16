@@ -96,8 +96,8 @@ export function EnergyGame({ onFinish }: { onFinish: (r: GameResult) => void }) 
                 onClick={() => run(i)}
                 disabled={done}
                 className={cn(
-                  "flex aspect-square flex-col items-center justify-center gap-1 rounded-xl border bg-background transition-colors hover:border-primary/50 hover:bg-muted/50",
-                  active && "border-primary",
+                  "flex aspect-square flex-col items-center justify-center gap-1 rounded-xl border bg-background transition-colors hover:border-brand/50 hover:bg-muted/50",
+                  active && "border-brand",
                 )}
               >
                 <ZapIcon className="size-7 text-warning" aria-hidden />

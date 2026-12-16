@@ -6,8 +6,9 @@ import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 import { site } from "@/config/site";
 import "./globals.css";
+import { cn } from "@/lib/utils";
 
-const inter = Inter({ variable: "--font-sans", subsets: ["latin"] });
+const inter = Inter({subsets:['latin'],variable:'--font-sans'});
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0f1013",
+  themeColor: "#0a0a0a",
   colorScheme: "dark",
 };
 
@@ -41,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-GB"
-      className={`dark ${inter.variable} ${geistMono.variable} h-full antialiased`}
+      className={cn("dark", "h-full", "antialiased", geistMono.variable, "font-sans", inter.variable)}
     >
       <body className="flex min-h-full flex-col">
         <a
