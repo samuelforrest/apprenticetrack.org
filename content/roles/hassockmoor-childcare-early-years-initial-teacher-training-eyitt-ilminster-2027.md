@@ -1,7 +1,7 @@
 ---
 title: "Early Years Initial Teacher Training (EYITT) – Hassockmoor Childcare & Out of School Club Apprentice"
 company: "Hassockmoor Childcare"
-company_website: "https://www.gov.uk/national-minimum-wage-rates"
+company_website: null
 level: 6
 sectors: ["Education"]
 locations: ["Ilminster"]

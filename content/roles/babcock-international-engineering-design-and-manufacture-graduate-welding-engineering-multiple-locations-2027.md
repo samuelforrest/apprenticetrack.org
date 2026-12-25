@@ -4,23 +4,23 @@ company: "Babcock International"
 company_website: "https://www.babcockinternational.com"
 level: 6
 sectors: ["Engineering", "Defence & Aerospace"]
-locations: ["Rosyth", "Scotland)"]
+locations: ["Rosyth"]
 work_pattern: null
 salary: 18819
 salary_max: null
-salary_note: null
+salary_note: "Year 2: £22,857; year 3: £26,884; year 4: £32,261"
 duration: null
 eligibility: null
 qualification: "BEng (Hons) in Engineering (Design and Manufacture)"
 training_provider: "Glasgow Caledonian University"
 opens: null
-closes: 2026-12-08
+closes: 2027-01-07
 rolling: false
 starts: null
 apply_url: "https://www.babcockinternational.com/careers/early-careers/"
-source_url: "https://www.gradcracker.com/hub/113/babcock-international-group/degree-apprenticeship/85741/engineering-design-and-manufacture-graduate-apprenticeship-welding-engineering"
+source_url: "https://higherin.com/jobs/46405/babcock-international-group/engineering-design-and-manufacture-degree-apprenticeship-welding-engineering-2027-rosyth"
 added: 2026-12-05
-last_verified: 2026-12-05
+last_verified: 2026-12-25
 ---
 
 A Level 6 degree apprenticeship with Babcock International, working towards a BEng (Hons) in Engineering (Design and Manufacture) with Glasgow Caledonian University.
@@ -32,4 +32,4 @@ A Level 6 degree apprenticeship with Babcock International, working towards a BE
 
 ## How to apply
 
-Apply on Babcock International's careers site. These details come from Babcock International's advert on Gradcracker; the careers site has the latest entry requirements and dates.
+Apply on Babcock International's careers site. These details come from Babcock International's advert on HigherIn; the careers site has the latest entry requirements and dates.

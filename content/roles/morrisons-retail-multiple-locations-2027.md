@@ -13,12 +13,12 @@ eligibility: "GCSE: English (4); GCSE: Maths (4); UCAS Points: Any (112 UCAS Poi
 qualification: "Retail leadership (Level 6)"
 training_provider: "University of Bradford"
 opens: 2026-10-26
-closes: 2027-01-09
+closes: 2027-02-01
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000060939"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000060939"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 ---
 
 A Level 6 retail leadership apprenticeship with Morrisons, studying with University of Bradford.

@@ -1,7 +1,7 @@
 ---
 title: "Apprentice Dispensing Optician (Funded Level 6 Apprenticeship)"
 company: "Winscombe Eye Clinic"
-company_website: "https://www.gov.uk/national-minimum-wage-rates"
+company_website: null
 level: 6
 sectors: ["Healthcare & Life Sciences", "Consumer & Retail"]
 locations: ["Winscombe"]

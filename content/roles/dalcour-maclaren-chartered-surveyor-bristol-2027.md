@@ -13,12 +13,12 @@ eligibility: "Other: Three A Levels (C)"
 qualification: "Chartered surveyor (Level 6)"
 training_provider: "Harper Adams University"
 opens: 2026-10-15
-closes: 2027-01-22
+closes: 2026-12-15
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059345"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059345"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 ---
 
 A Level 6 chartered surveyor apprenticeship with Dalcour Maclaren, studying with Harper Adams University.

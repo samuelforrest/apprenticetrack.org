@@ -1,7 +1,7 @@
 ---
 title: "Accountancy Apprenticeship - ACCA"
 company: "Hardcastle Burton"
-company_website: "https://www.gov.uk/national-minimum-wage-rates"
+company_website: null
 level: 7
 sectors: ["Accounting & Audit"]
 locations: ["Herts"]

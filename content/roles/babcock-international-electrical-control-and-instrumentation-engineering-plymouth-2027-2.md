@@ -13,12 +13,12 @@ eligibility: "GCSE: Any Subject (C); GCSE: Any Subject (C); GCSE: English (C); G
 qualification: "Product design and development engineer (degree) (Level 6)"
 training_provider: "University of Central Lancashire"
 opens: 2026-12-09
-closes: 2027-01-07
+closes: 2027-03-11
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067686"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067686"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 product design and development engineer (degree) apprenticeship with Babcock International, studying with University of Central Lancashire.

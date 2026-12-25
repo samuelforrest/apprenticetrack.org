@@ -13,12 +13,12 @@ eligibility: null
 qualification: "Chartered surveyor (degree) (Level 6)"
 training_provider: "University College of Estate Management"
 opens: 2026-12-07
-closes: 2027-01-03
+closes: 2026-12-22
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067459"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067459"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 chartered surveyor (degree) apprenticeship with Laing O'Rourke, studying with University College of Estate Management.

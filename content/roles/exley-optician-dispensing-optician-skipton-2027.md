@@ -1,7 +1,7 @@
 ---
 title: "Level 6 Dispensing Optician Apprenticeship"
 company: "Exley Optician"
-company_website: "https://www.gov.uk/national-minimum-wage-rates"
+company_website: null
 level: 6
 sectors: ["Healthcare & Life Sciences", "Consumer & Retail"]
 locations: ["Skipton"]

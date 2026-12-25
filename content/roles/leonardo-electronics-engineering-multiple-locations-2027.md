@@ -20,7 +20,7 @@ starts: null
 apply_url: "https://uk.leonardo.com/en/people/apprenticeships"
 source_url: "https://www.gradcracker.com/hub/679/leonardo/degree-apprenticeship/86503/electronics-engineering-degree-apprentice"
 added: 2026-12-05
-last_verified: 2026-12-05
+last_verified: 2026-12-25
 ---
 
 A Level 6 degree apprenticeship with Leonardo, working towards a BEng (Hons) in Electrical and Electronic Engineering.
@@ -31,7 +31,7 @@ Leonardo advertises this programme separately for each location, so check which 
 
 - **Duration:** 4 years
 - **Qualification:** BEng (Hons) in Electrical and Electronic Engineering
-- **Deadline:** applications are reviewed as they come in, so apply early
+- **Deadline:** applications are reviewed as they come in, so apply early. Basildon has two adverts on GOV.UK, closing 22 January and 27 February 2027
 
 ## How to apply
 

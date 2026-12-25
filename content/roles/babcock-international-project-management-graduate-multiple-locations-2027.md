@@ -4,7 +4,7 @@ company: "Babcock International"
 company_website: "https://www.babcockinternational.com"
 level: 6
 sectors: ["Business & Management", "Defence & Aerospace"]
-locations: ["Rosyth", "Scotland)"]
+locations: ["Rosyth"]
 work_pattern: null
 salary: 18819
 salary_max: null
