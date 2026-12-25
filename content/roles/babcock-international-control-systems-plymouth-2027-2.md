@@ -13,12 +13,12 @@ eligibility: "GCSE: English (C); GCSE: Maths (C); GCSE: Science (C)"
 qualification: "Control systems engineer (degree) (Level 6)"
 training_provider: "University of Warwick"
 opens: 2026-12-09
-closes: 2027-01-07
+closes: 2027-03-11
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067683"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067683"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 control systems engineer (degree) apprenticeship with Babcock International, studying with University of Warwick.

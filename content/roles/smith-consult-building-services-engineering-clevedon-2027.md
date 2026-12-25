@@ -1,7 +1,7 @@
 ---
 title: "Building Services Engineering Degree Apprenticeship"
 company: "Smith Consult"
-company_website: "https://www.gov.uk/national-minimum-wage-rates"
+company_website: "https://www.smithconsult.co.uk"
 level: 6
 sectors: ["Engineering", "Construction & Property"]
 locations: ["Clevedon"]

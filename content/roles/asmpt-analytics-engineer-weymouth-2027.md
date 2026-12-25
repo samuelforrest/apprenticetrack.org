@@ -15,10 +15,10 @@ training_provider: "University of Exeter"
 opens: 2026-12-07
 closes: 2027-02-28
 starts: 2027-08-01
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066832"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066832"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068770"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068770"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 digital and technology solutions professional apprenticeship with ASMPT, studying with University of Exeter.

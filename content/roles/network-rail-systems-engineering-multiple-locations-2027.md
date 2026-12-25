@@ -13,12 +13,12 @@ eligibility: "GCSE: Any subject (4); GCSE: Any subject (4); GCSE: Any subject (4
 qualification: "Rail and rail systems senior engineer (Level 6)"
 training_provider: "Network Rail"
 opens: 2026-11-16
-closes: 2026-12-21
+closes: 2027-01-11
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064248"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064248"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 ---
 
 A Level 6 rail and rail systems senior engineer apprenticeship with Network Rail, studying with Network Rail.

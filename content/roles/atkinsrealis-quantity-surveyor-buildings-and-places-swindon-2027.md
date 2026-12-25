@@ -13,12 +13,12 @@ eligibility: "GCSE: English and Maths (C/4 or above); A Level: Any (C (96 UCAS P
 qualification: "Chartered surveyor (degree) (Level 6)"
 training_provider: "University College of Estate Management"
 opens: 2026-12-11
-closes: 2027-02-25
+closes: 2026-12-16
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068272"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068272"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 chartered surveyor (degree) apprenticeship with AtkinsRéalis, studying with University College of Estate Management.

@@ -1,0 +1,43 @@
+---
+title: "Electrical Engineering Apprentice"
+company: "Jacobs"
+company_website: "https://www.jacobs.com"
+level: 6
+sectors: ["Engineering", "Consulting"]
+locations: ["Manchester"]
+salary: 21000
+salary_max: null
+salary_note: null
+duration: "4 years"
+eligibility: "GCSE: English Language ((grade 4 or C)); GCSE: Maths ((grade 4 or C)); A Level: Maths (B or Above); A Level: Science (B or Above)"
+qualification: "Electrical and electronic engineer (degree) (Level 6)"
+training_provider: "University of Greater Manchester"
+opens: 2026-12-21
+closes: 2027-01-31
+starts: 2027-09-01
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069354"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069354"
+added: 2026-12-25
+last_verified: 2026-12-25
+---
+
+A Level 6 electrical and electronic engineer (degree) apprenticeship with Jacobs, studying with University of Greater Manchester.
+
+## Key facts
+
+- **Start date:** 1 September 2027
+- **Duration:** 4 years
+- **Hours:** 40 hours a week
+- **Positions:** 1
+- **Training course:** Electrical and electronic engineer (degree) (Level 6)
+
+## Entry requirements
+
+- GCSE: English Language ((grade 4 or C))
+- GCSE: Maths ((grade 4 or C))
+- A Level: Maths (B or Above)
+- A Level: Science (B or Above)
+
+## How to apply
+
+Apply through GOV.UK Find an apprenticeship. After signing in, you'll finish your application on the employer's website.

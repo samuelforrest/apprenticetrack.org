@@ -13,12 +13,12 @@ eligibility: "GCSE: English and Maths (C)"
 qualification: "Professional forester (integrated degree) (Level 6)"
 training_provider: null
 opens: 2026-12-11
-closes: 2027-02-21
+closes: 2026-12-17
 starts: 2027-05-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068265"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068265"
 added: 2026-12-12
-last_verified: 2026-12-12
+last_verified: 2026-12-25
 ---
 
 A Level 6 professional forester (integrated degree) apprenticeship with the Forestry Commission. The university is still to be confirmed.

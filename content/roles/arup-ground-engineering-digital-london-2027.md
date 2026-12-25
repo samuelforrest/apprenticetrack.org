@@ -14,13 +14,13 @@ eligibility: null
 qualification: null
 training_provider: null
 opens: null
-closes: 2026-12-18
+closes: 2027-01-22
 rolling: true
-starts: null
+starts: 2027-09-01
 apply_url: "https://www.arup.com/careers/early-careers/apprenticeships/"
-source_url: "https://www.gradcracker.com/hub/169/arup/degree-apprenticeship/88254/apprenticeship-level-6-ground-engineering-digital"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068765"
 added: 2026-12-05
-last_verified: 2026-12-05
+last_verified: 2026-12-25
 ---
 
 A Level 6 degree apprenticeship with Arup.
@@ -33,4 +33,4 @@ A Level 6 degree apprenticeship with Arup.
 
 ## How to apply
 
-Apply on Arup's careers site. These details come from Arup's advert on Gradcracker; the careers site has the latest entry requirements and dates.
+Apply on Arup's careers site. These details come from Arup's advert on GOV.UK Find an apprenticeship; the careers site has the latest entry requirements and dates.

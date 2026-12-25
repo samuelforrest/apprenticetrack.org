@@ -13,12 +13,12 @@ eligibility: "GCSE: Any Subject (C); GCSE: Any Subject (C); GCSE: English (C); G
 qualification: "Manufacturing engineer (Level 6)"
 training_provider: "University of the West of England, Bristol"
 opens: 2026-10-15
-closes: 2026-12-07
+closes: 2027-01-07
 starts: 2027-09-01
-apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058766"
-source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058766"
+apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068862"
+source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068862"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 ---
 
 A Level 6 manufacturing engineer apprenticeship with Babcock International, studying with University of the West of England, Bristol.

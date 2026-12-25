@@ -1,9 +1,10 @@
 // Finds Level 6 and 7 apprenticeships on GOV.UK Find an apprenticeship that aren't listed yet,
 // and drafts a content/roles/*.md file for each one.
 //
-//   bun scripts/import-govuk.ts           report only: new, re-posted and closed-early vacancies
+//   bun scripts/import-govuk.ts           report only: new, re-posted, changed and closed-early vacancies
 //   bun scripts/import-govuk.ts --write   write files for new vacancies, point re-posts at their new
-//                                         advert, and set the real closing date on ones closed early
+//                                         advert, update closing dates that have moved, and set the
+//                                         real closing date on ones closed early
 //   bun scripts/import-govuk.ts --cached  reuse pages already downloaded to .cache/govuk
 //
 // GOV.UK content is Crown copyright, published under the Open Government Licence. Requests are
@@ -64,6 +65,33 @@ const EMPLOYERS: Record<string, Employer> = {
   "babcock integrated technology": { name: "Babcock International", sectors: ["Defence & Aerospace"] },
   "asmpt smt": { name: "ASMPT", website: "https://www.asmpt.com", sectors: ["Engineering", "Technology"] },
   "allianz global corporate and specialty ag": { name: "Allianz Commercial", website: "https://commercial.allianz.com", sectors: ["Insurance"] },
+  "babcock mission critical services": { name: "Babcock International", sectors: ["Defence & Aerospace"] },
+  "leonardo mw": { name: "Leonardo", sectors: ["Defence & Aerospace"] },
+  "r a b consultants": { name: "RAB Consultants", sectors: ["Consulting"] },
+  cummins: { name: "Cummins", sectors: ["Engineering"] },
+  "vital energi": { name: "Vital Energi", sectors: ["Energy & Utilities"] },
+  teledyne: { name: "Teledyne", sectors: ["Engineering", "Defence & Aerospace"] },
+  "assure technical": { name: "Assure Technical", sectors: ["Technology"] },
+  "rhotic media": { name: "Rhotic Media", sectors: ["Creative & Media"] },
+  gnt: { name: "GNT", sectors: ["Consumer & Retail"] },
+  "troup bywaters anders": { name: "Troup Bywaters + Anders", sectors: ["Engineering", "Construction & Property"] },
+  innospec: { name: "Innospec", sectors: ["Engineering"] },
+  noveum: { name: "Noveum", sectors: ["Engineering"] },
+  lubrizol: { name: "Lubrizol", sectors: ["Engineering"] },
+  "hollis global": { name: "Hollis", sectors: ["Construction & Property"] },
+  "fisher care group": { name: "Fisher Care Group", sectors: ["Healthcare & Life Sciences"] },
+  "e on": { name: "E.ON", website: "https://www.eonenergy.com", sectors: ["Energy & Utilities"] },
+  "magnum icc": { name: "The Magnum Ice Cream Company", website: "https://corporate.magnumicecream.com", sectors: ["Consumer & Retail"] },
+  "ve3 global": { name: "VE3", sectors: ["Technology"] },
+  monaghans: { name: "Monaghans", sectors: ["Construction & Property"] },
+  "clegg construction": { name: "Clegg Construction", sectors: ["Construction & Property"] },
+};
+
+// Cogent Skills advertises for several life science employers, named at the end of the title:
+// "Analytical Scientist Apprentice - Viatris". Pfizer (above) is the default.
+const COGENT_EMPLOYERS: Record<string, Employer> = {
+  viatris: { name: "Viatris", website: "https://www.viatris.com", sectors: ["Healthcare & Life Sciences"] },
+  asymchem: { name: "Asymchem", website: "https://www.asymchem.com", sectors: ["Healthcare & Life Sciences"] },
 };
 
 const PROVIDERS: Record<string, string> = {
@@ -75,6 +103,29 @@ const PROVIDERS: Record<string, string> = {
   "lincoln bishop university": "Lincoln Bishop University",
   "staffordshire university": "University of Staffordshire",
   "university of keele": "Keele University",
+  "bpp professional education": "BPP University",
+  "kaplan financial": "Kaplan",
+};
+
+// Vacancies that a listing from another source already covers, where the titles or sites differ too
+// much to match automatically: vacancy reference → listing.
+const COVERED: Record<string, string> = {
+  VAC2000068599: "accenture-career-changer-equivalent-ai-engineer-multiple-locations-2027",
+  VAC2000068600: "accenture-career-changer-equivalent-ai-engineer-multiple-locations-2027",
+  VAC2000068142: "haskoning-transport-planning-peterborough-2027",
+  VAC2000060482: "leonardo-electronics-engineering-multiple-locations-2027",
+  VAC2000069087: "leonardo-electronics-engineering-multiple-locations-2027",
+  // Rolls-Royce names the site (Raynesway, Annesley) where the listing names the town.
+  VAC2000068777: "rolls-royce-nuclear-submarines-software-engineering-derby-2027",
+  VAC2000068834: "rolls-royce-nuclear-submarines-business-management-derby-2027",
+  VAC2000068842: "rolls-royce-nuclear-submarines-project-management-derby-2027",
+  VAC2000069265: "rolls-royce-nuclear-submarines-non-destructive-testing-derby-2027",
+  VAC2000069289: "rolls-royce-manufacturing-engineering-annesley-2027",
+  // Babcock advertised these twice, a week or less apart, with identical text.
+  VAC2000068898: "babcock-international-building-services-engineer-plymouth-2027",
+  VAC2000068899: "babcock-international-control-systems-plymouth-2027-2",
+  VAC2000068901: "babcock-international-process-and-plant-engineer-plymouth-2027-2",
+  VAC2000068911: "babcock-international-electronic-and-communication-engineering-bristol-2027",
 };
 
 // Training course → the sector it trains for. Employers add their industry on top (EMPLOYERS).
@@ -89,6 +140,7 @@ const COURSE_SECTORS: [RegExp, string[]][] = [
   [/building services|civil engineer|structural/i, ["Engineering", "Construction & Property"]],
   [/surveyor|construction|quantity|geospatial|site manage/i, ["Construction & Property"]],
   [/engineer|manufacturing|electro|electronic|mechanical|systems|product design|process and plant|nuclear/i, ["Engineering"]],
+  [/geoscien|materials science/i, ["Engineering"]],
   [/scientist|laboratory|optician|optical|pharma|healthcare|nurs/i, ["Healthcare & Life Sciences"]],
   [/supply chain|logistic|transport|rail/i, ["Transport & Logistics"]],
   [/environmental practitioner|ecolog/i, ["Consulting"]],
@@ -112,17 +164,21 @@ async function get(url: string, file: string): Promise<string> {
   return html;
 }
 
-async function liveVacancies(): Promise<string[]> {
-  const ids = new Set<string>();
+/** Every live vacancy and its closing date. */
+async function liveVacancies(): Promise<Map<string, string | null>> {
+  const ids = new Map<string, string | null>();
   const first = await get(SEARCH, path.join(CACHE, "search", "1.html"));
   const total = Number((first.match(/([\d,]+) results?/) ?? [])[1]?.replace(/,/g, "") ?? 0);
   const pages = Math.max(1, Math.ceil(total / 10));
   for (let p = 1; p <= pages; p++) {
     const html = p === 1 ? first : await get(`${SEARCH}&pageNumber=${p}`, path.join(CACHE, "search", `${p}.html`));
-    for (const m of html.matchAll(/href="\/apprenticeship\/(VAC\d+)"/g)) ids.add(m[1]);
+    // Split into one chunk per result, so each closing date is read from its own vacancy.
+    for (const card of html.split(/(?=href="\/apprenticeship\/VAC\d+")/).slice(1)) {
+      ids.set(card.match(/VAC\d+/)![0], isoDate(card.match(/Closes[^<]*/)?.[0] ?? null));
+    }
   }
   console.log(`GOV.UK: ${total} results across ${pages} pages, ${ids.size} unique vacancies`);
-  return [...ids];
+  return ids;
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -192,7 +248,7 @@ const nameKey = (s: string) =>
 
 const slug = (s: string) =>
   // "AtkinsRéalis" → "atkinsrealis" and "Laing O'Rourke" → "laing-orourke".
-  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['’]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[.'’]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const COUNTIES = ["west berkshire", "kent", "surrey", "staffordshire", "dorset", "essex", "hampshire", "berkshire", "somerset", "cheshire", "lancashire", "yorkshire", "devon", "cornwall", "norfolk", "suffolk", "wiltshire", "cambridgeshire", "oxfordshire", "gloucestershire", "derbyshire", "nottinghamshire", "leicestershire", "lincolnshire", "cumbria", "durham", "northumberland", "shropshire", "warwickshire", "worcestershire", "herefordshire", "hertfordshire", "bedfordshire", "buckinghamshire", "northamptonshire", "suffolk", "west sussex", "east sussex", "sussex"];
 const isCounty = (s: string) => COUNTIES.includes(s.toLowerCase());
@@ -209,7 +265,11 @@ function locations(lines: string[]): string[] {
   // Several sites: "1 Centenary Way, Birmingham, B3 3AY"
   const multi = where.filter((l) => l.includes(",") && POSTCODE.test(l.split(",").at(-1)!.trim()));
   const towns = multi.length
-    ? multi.map((l) => l.split(",").map((p) => p.trim()).at(-2)!)
+    ? multi.map((l) => {
+        // "..., Dartford, Kent, DA2 6SN": step over the county.
+        const parts = l.split(",").map((p) => p.trim());
+        return isCounty(parts.at(-2)!) ? parts.at(-3)! : parts.at(-2)!;
+      })
     : (() => {
         const pc = where.findIndex((l) => POSTCODE.test(l));
         if (pc < 1) return [];
@@ -218,7 +278,7 @@ function locations(lines: string[]): string[] {
         if (isCounty(town) && pc >= 2) town = where[pc - 2].split(",").at(-1)!.trim();
         return [town];
       })();
-  return [...new Set(towns.map((t) => titleCase(dropCounty(t))))].sort();
+  return [...new Set(towns.map((t) => titleCase(dropCounty(t)).replace(/^Stockton on Tees$/, "Stockton-on-Tees")))].sort();
 }
 
 function salary(wage: string | null) {
@@ -267,19 +327,26 @@ function slugTitle(title: string, company: string, towns: string[]): string {
     // "Early Years Teacher – Hassockmoor Childcare & Out of School Club": drop the employer part.
     .replace(new RegExp(`\\s[–-]\\s[^–-]*\\b${firstWord}\\b.*$`, "i"), " ")
     .replace(/\((level \d|funded level \d apprenticeship|[^)]*llp[^)]*)\)/gi, " ")
-    .replace(/\blevel \d\b\s*,?/gi, " ")
+    .replace(/\b(level \d|l\d)\b\s*,?/gi, " ")
     .replace(/\b20\d\d\s*-?\s*(20\d\d)?\b/g, " ")
     .replace(/\b(degree|apprentice(ship)?|apprentices)\b/gi, " ")
     .replace(new RegExp(`\\b${company}\\b`, "gi"), " ");
   for (const town of towns) {
-    t = t.replace(new RegExp(`\\b${town}\\b`, "gi"), " ").replace(new RegExp(`\\b${town.split(" ")[0]}\\b`, "gi"), " ");
+    t = t.replace(new RegExp(`\\b${town.replace(/-/g, "[- ]")}\\b`, "gi"), " ").replace(new RegExp(`\\b${town.split(" ")[0]}\\b`, "gi"), " ");
   }
   return slug(t) || "degree-apprenticeship";
 }
 
 // ---------------------------------------------------------------------------------------------
 
-type Existing = { file: string; id: string; company: string; qualification: string; locations: string[]; vac: string | null };
+/** The words that identify a programme: "Project Management Degree Apprenticeship - Derby, UK" → "derby management project". */
+function programmeKey(title: string, drop: string[] = []): string {
+  const noise = new Set(["uk", "level", "degree", "apprentice", "apprenticeship", "apprenticeships", "programme", "and", "the", "in", "6", "7"]);
+  for (const w of drop.flatMap((d) => slug(d).split("-"))) noise.add(w);
+  return [...new Set(slug(title).split("-").filter((w) => !noise.has(w) && !/^20\d\d$/.test(w)))].sort().join(" ");
+}
+
+type Existing = { file: string; id: string; company: string; title: string; qualification: string; locations: string[]; vac: string | null };
 
 function existingRoles(): Existing[] {
   return fs
@@ -288,7 +355,7 @@ function existingRoles(): Existing[] {
     .map((f) => {
       const { data } = matter(fs.readFileSync(path.join(ROLES, f), "utf8"));
       const vac = `${data.apply_url} ${data.source_url}`.match(/VAC\d{10}/)?.[0] ?? null;
-      return { file: f, id: f.replace(/\.md$/, ""), company: data.company, qualification: data.qualification ?? "", locations: data.locations ?? [], vac };
+      return { file: f, id: f.replace(/\.md$/, ""), company: data.company, title: data.title, qualification: data.qualification ?? "", locations: data.locations ?? [], vac };
     });
 }
 
@@ -313,13 +380,13 @@ async function main() {
   }
 
   const live = await liveVacancies();
-  const liveSet = new Set(live);
-  const fresh = live.filter((v) => !known.has(v));
-  const gone = existing.filter((e) => e.vac && !liveSet.has(e.vac));
+  const fresh = [...live.keys()].filter((v) => !known.has(v) && !COVERED[v]);
+  const gone = existing.filter((e) => e.vac && !live.has(e.vac));
 
   const taken = new Set(existing.map((e) => e.id));
   const warnings: string[] = [];
   const reposts: string[] = [];
+  const matched: string[] = [];
   let written = 0;
 
   for (const vac of fresh) {
@@ -329,7 +396,7 @@ async function main() {
     const title = h1.replace(/^job posting title\s*/i, "").replace(/\s+,/g, ",").replace(/\s+/g, " ").trim();
     const rawEmployer = lines[1];
     const key = nameKey(rawEmployer);
-    const known = EMPLOYERS[key];
+    const known = (key === "cogent ssc" && COGENT_EMPLOYERS[nameKey(title.split(" - ").at(-1)!)]) || EMPLOYERS[key];
     const company = known?.name ?? companyByKey.get(key) ?? titleCase(rawEmployer.replace(/\b(limited|ltd|plc)\b\.?/gi, "").trim());
     if (!known && !companyByKey.has(key)) warnings.push(`${vac}: new employer "${rawEmployer}" → "${company}" (add to EMPLOYERS)`);
     const employer: Employer = { ...known, name: company };
@@ -356,14 +423,44 @@ async function main() {
     const website =
       employer.website ??
       websiteByCompany.get(company) ??
-      (html.match(/About this employer[\s\S]*?href="(https?:\/\/[^"]+)"/)?.[1] ?? null)?.replace(/^http:/, "https:") ??
+      // The last mention is the section itself; the first is the contents menu.
+      (html.slice(html.lastIndexOf("About this employer")).match(/^[\s\S]*?href="(https?:\/\/(?!\w+(?:\.\w+)*\.gov\.uk|dferesearch)[^"]+)"/)?.[1] ?? null)?.replace(/^http:/, "https:") ??
       null;
 
+    const intake = starts?.slice(0, 4);
+    const sameProgramme = (e: Existing) => {
+      if (e.company !== company || (intake && /20\d\d/.test(e.id) && !e.id.includes(intake))) return false;
+      // Either the titles match with their towns in, or they match without them and the places overlap.
+      if (programmeKey(e.title) === programmeKey(title) && e.locations.length === 1 && programmeKey(title) !== programmeKey(title, towns)) return true;
+      return (
+        programmeKey(e.title, e.locations) === programmeKey(title, towns) &&
+        (towns.length === 0 || e.locations.some((l) => towns.includes(l)))
+      );
+    };
+
+    // Already listed from the employer's site or another job board: keep that listing (and its link
+    // to the employer) and take the dates from GOV.UK, rather than add a duplicate.
+    const other = existing.find((e) => !e.vac && sameProgramme(e));
+    if (other) {
+      other.vac = vac;
+      matched.push(`${other.file} is also ${vac}`);
+      if (WRITE) {
+        const p = path.join(ROLES, other.file);
+        const text = fs
+          .readFileSync(p, "utf8")
+          .replace(/^closes: .*$/m, `closes: ${closes ?? "null"}`)
+          .replace(/^starts: null$/m, `starts: ${starts ?? "null"}`)
+          .replace(/^source_url: .*$/m, `source_url: "${BASE}/apprenticeship/${vac}"`)
+          .replace(/^last_verified: .*$/m, `last_verified: ${TODAY}`)
+          .replace(/advert on (Gradcracker|HigherIn)/, "advert on GOV.UK Find an apprenticeship");
+        fs.writeFileSync(p, text);
+      }
+      console.log(`= ${other.id}  also on GOV.UK as ${vac}`);
+      continue;
+    }
+
     // A re-advert of a listing whose own GOV.UK page has gone: update that file rather than add a duplicate.
-    const repost = gone.find(
-      (e) => e.company === company && e.qualification.toLowerCase() === (qualification ?? "").toLowerCase() &&
-        (towns.length === 0 || e.locations.some((l) => towns.includes(l))),
-    );
+    const repost = gone.find(sameProgramme);
     if (repost) {
       reposts.push(`${repost.file} was re-advertised as ${vac}`);
       if (WRITE) {
@@ -372,6 +469,8 @@ async function main() {
           .readFileSync(p, "utf8")
           .replaceAll(repost.vac!, vac)
           .replace(/^locations: .*$/m, `locations: ${yamlList(towns.length ? towns : repost.locations)}`)
+          .replace(/^salary: .*$/m, `salary: ${pay.salary ?? "null"}`)
+          .replace(/^salary_max: .*$/m, `salary_max: ${pay.salaryMax ?? "null"}`)
           .replace(/^closes: .*$/m, `closes: ${closes ?? "null"}`)
           .replace(/^last_verified: .*$/m, `last_verified: ${TODAY}`);
         fs.writeFileSync(p, text);
@@ -390,7 +489,7 @@ async function main() {
 
     const eligibility = req.length ? req.join("; ").slice(0, 200) : null;
     const url = `${BASE}/apprenticeship/${vac}`;
-    const lead = `A Level ${level} ${(qualification ?? "degree").replace(/ \(Level \d\)$/, "").toLowerCase()} apprenticeship with ${company}${provider ? `, studying with ${provider}` : ""}.${key === "cogent ssc" ? " The vacancy is advertised on GOV.UK by Cogent Skills (Cogent SSC Limited) for Pfizer." : ""}`;
+    const lead = `A Level ${level} ${(qualification ?? "degree").replace(/ \(Level \d\)$/, "").toLowerCase()} apprenticeship with ${company}${provider ? `, studying with ${provider}` : ""}.${key === "cogent ssc" ? ` The vacancy is advertised on GOV.UK by Cogent Skills (Cogent SSC Limited) for ${company}.` : ""}`;
     const body = [
       lead,
       "",
@@ -442,9 +541,22 @@ ${body}
     }
   }
 
-  console.log(`\n${fresh.length} vacancies not yet listed, ${reposts.length} of them re-posts; ${WRITE ? `${written} files written` : "run with --write to add them"}.`);
+  console.log(`\n${fresh.length} vacancies not yet listed, ${reposts.length} of them re-posts and ${matched.length} already listed from another source; ${WRITE ? `${written} files written` : "run with --write to add them"}.`);
   if (reposts.length) console.log(`\nRe-posts${WRITE ? " (updated)" : ""}:\n  ${reposts.join("\n  ")}`);
+  if (matched.length) console.log(`\nListed from another source${WRITE ? " (updated)" : ""}:\n  ${matched.join("\n  ")}`);
   if (warnings.length) console.log(`\nCheck:\n  ${warnings.join("\n  ")}`);
+  // Still advertised, but the employer has moved the closing date.
+  console.log("\nClosing date changed:");
+  for (const e of existing) {
+    const closes = e.vac && known.has(e.vac) ? live.get(e.vac) : null;
+    if (!closes) continue;
+    const p = path.join(ROLES, e.file);
+    const text = fs.readFileSync(p, "utf8");
+    const listed = text.match(/^closes: (.*)$/m)?.[1];
+    if (listed === closes) continue;
+    console.log(`  ${e.file}  ${listed} → ${closes}`);
+    if (WRITE) fs.writeFileSync(p, text.replace(/^closes: .*$/m, `closes: ${closes}`).replace(/^last_verified: .*$/m, `last_verified: ${TODAY}`));
+  }
   // Listings GOV.UK no longer shows while ours still say open: the employer closed applications
   // early. The old advert page states the real closing date, so record it.
   const stillOpen = gone.filter((e) => {

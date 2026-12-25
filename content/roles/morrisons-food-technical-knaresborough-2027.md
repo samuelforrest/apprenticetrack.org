@@ -13,12 +13,12 @@ eligibility: "GCSE: English (4); GCSE: Maths (4); UCAS Points: Any (96 Points)"
 qualification: "Food industry technical professional (Level 6)"
 training_provider: "Sheffield Hallam University"
 opens: 2026-09-01
-closes: 2026-12-01
+closes: 2027-02-01
 starts: 2027-09-01
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000050834"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000050834"
 added: 2026-11-20
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 ---
 
 A Level 6 food industry technical professional apprenticeship with Morrisons, studying with Sheffield Hallam University.
