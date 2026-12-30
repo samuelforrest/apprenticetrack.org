@@ -1,5 +1,5 @@
 import { BanknoteIcon, CalendarIcon, MapPinIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";

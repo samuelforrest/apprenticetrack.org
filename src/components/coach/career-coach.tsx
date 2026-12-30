@@ -1,7 +1,7 @@
 "use client";
 
 import { ExternalLinkIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 

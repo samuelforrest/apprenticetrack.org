@@ -1,7 +1,7 @@
 "use client";
 
 import { CheckIcon, CopyIcon, DownloadIcon, LoaderCircleIcon, RotateCcwIcon, XIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 

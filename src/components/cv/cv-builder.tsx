@@ -10,7 +10,7 @@ import {
   PlusIcon,
   Trash2Icon,
 } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { CvInsight } from "@/components/cv/cv-insight";

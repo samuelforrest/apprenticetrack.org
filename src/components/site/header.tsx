@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { MobileNav } from "@/components/site/mobile-nav";
 import { LogoMark } from "@/components/site/logo";

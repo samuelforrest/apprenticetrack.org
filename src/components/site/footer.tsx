@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { LogoMark } from "@/components/site/logo";
 import { site } from "@/config/site";

@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, ClockIcon, RotateCcwIcon, XIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useCallback, useEffect, useState } from "react";
 
 import { Figure } from "@/components/tests/figure";

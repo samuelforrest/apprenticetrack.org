@@ -1,7 +1,7 @@
 "use client";
 
 import { GraduationCapIcon, SearchIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useState } from "react";
 
 import { CompanyLogo } from "@/components/roles/company-logo";

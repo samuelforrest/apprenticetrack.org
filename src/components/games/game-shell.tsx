@@ -1,7 +1,7 @@
 "use client";
 
 import { RotateCcwIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useEffect, useState } from "react";
 
 import { GAME_COMPONENTS } from "@/components/games/registry";
