@@ -13,12 +13,12 @@ eligibility: "GCSE: x5 including Maths and English (C/4 or above); A Level: x3 o
 qualification: "Business to business sales professional (integrated degree) (Level 6)"
 training_provider: "Consalia"
 opens: 2026-12-14
-closes: 2027-01-31
+closes: 2026-12-30
 starts: 2027-09-06
 apply_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367"
 source_url: "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367"
 added: 2026-12-25
-last_verified: 2026-12-25
+last_verified: 2026-12-30
 ---
 
 A Level 6 business to business sales professional (integrated degree) apprenticeship with Amazon, studying with Consalia.
