@@ -1,7 +1,7 @@
 "use client";
 
 import { BriefcaseIcon, ChevronRightIcon, ClockIcon, SearchIcon, XIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useMemo, useSyncExternalStore } from "react";
 
 import { FilterSelect } from "@/components/roles/directory";

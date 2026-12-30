@@ -10,7 +10,7 @@ import {
   VideoIcon,
   XIcon,
 } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";

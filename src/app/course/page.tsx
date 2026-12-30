@@ -1,6 +1,6 @@
 import { ChevronRightIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { CourseProgress, LessonTick } from "@/components/course/progress";
 import { GuideCard } from "@/components/guides/guide-card";

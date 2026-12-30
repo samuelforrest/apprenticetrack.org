@@ -4,7 +4,7 @@ import {
   SearchIcon,
 } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { ClosingSoon } from "@/components/roles/closing-soon";
 import { Button } from "@/components/ui/button";

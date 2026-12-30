@@ -1,5 +1,5 @@
 import { ArrowRightIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";

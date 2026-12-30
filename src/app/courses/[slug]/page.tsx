@@ -1,6 +1,6 @@
 import { ArrowRightIcon, ExternalLinkIcon, FileTextIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { notFound } from "next/navigation";
 
 import { KsbExplorer } from "@/components/courses/ksb-explorer";

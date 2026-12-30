@@ -1,6 +1,6 @@
 import { BracesIcon, DownloadIcon, FileSpreadsheetIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";

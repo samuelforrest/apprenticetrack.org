@@ -1,6 +1,6 @@
 import { CalendarIcon, DownloadIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { CopyButton } from "@/components/ai/copy-button";
 import { PageHeader, PageShell } from "@/components/site/page-header";

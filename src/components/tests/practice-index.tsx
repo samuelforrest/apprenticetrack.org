@@ -1,5 +1,5 @@
 import { ChevronRightIcon, PlayIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Card, CardContent } from "@/components/ui/card";

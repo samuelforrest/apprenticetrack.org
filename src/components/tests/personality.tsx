@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowLeftIcon, RotateCcwIcon, TriangleAlertIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/link";
 import { useEffect, useState } from "react";
 
 import { PageHeader, PageShell } from "@/components/site/page-header";
