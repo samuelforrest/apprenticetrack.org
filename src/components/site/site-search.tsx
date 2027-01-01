@@ -19,6 +19,7 @@ import {
 } from "@/components/ui/command";
 import { Kbd } from "@/components/ui/kbd";
 import { formatDate } from "@/lib/format";
+import { isFullSite } from "@/lib/site-mode";
 import { TOOL_GROUPS, toolsIn } from "@/lib/tools";
 
 // Loaded once, the first time the search opens, and shared by every later open.
@@ -31,7 +32,7 @@ const loadIndex = () =>
       return [];
     }));
 
-/** Site-wide search: every role and every tool, opened with ⌘K / Ctrl+K or "/". */
+/** Site-wide search: every role and every tool, opened with ⌘K / Ctrl+K or "/". Full site only. */
 export function SiteSearch() {
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -39,6 +40,7 @@ export function SiteSearch() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (!isFullSite()) return;
       const target = e.target as HTMLElement | null;
       const typing = target?.closest("input, textarea, select, [contenteditable=true]");
       if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {

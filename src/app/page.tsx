@@ -79,12 +79,20 @@ export default function HomePage() {
     <div className="flex flex-col gap-20 md:gap-28">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
 
-      <section className="mx-auto flex w-full max-w-3xl flex-col items-center gap-8 pt-8 text-center md:pt-20">
-        <div className="flex flex-col gap-5">
+      <section className="mx-auto flex w-full max-w-3xl flex-col items-center gap-8 pt-8 text-center in-data-[site=normal]:min-h-[65svh] in-data-[site=normal]:justify-center in-data-[site=normal]:pt-0 md:pt-20">
+        <div className="flex flex-col items-center gap-5">
+          <a
+            href={site.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="normal-only rounded-full border bg-card px-3.5 py-1.5 text-sm text-muted-foreground transition-colors outline-none hover:border-foreground/30 hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+          >
+            Free and open source
+          </a>
           <h1 data-home className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
             Find your <span className="text-brand">degree apprenticeship</span>
           </h1>
-          <p className="mx-auto max-w-xl text-base text-pretty text-muted-foreground md:text-lg">
+          <p className="full-only mx-auto max-w-xl text-base text-pretty text-muted-foreground md:text-lg">
             {open.length} open roles at {employers} employers, with salaries, deadlines and honest advice. Free, with no
             sign-up.
           </p>
@@ -94,16 +102,16 @@ export default function HomePage() {
         <form
           action="/roles"
           role="search"
-          className="flex w-full flex-col gap-2 rounded-[1.75rem] border border-input bg-card p-2 transition-colors focus-within:border-brand sm:flex-row sm:items-center sm:rounded-full"
+          className="flex w-full flex-col gap-2 rounded-[1.75rem] border border-input bg-card p-2 transition-colors focus-within:border-brand in-data-[site=normal]:flex-row in-data-[site=normal]:rounded-full sm:flex-row sm:items-center sm:rounded-full"
         >
           <input
             name="q"
             type="search"
             placeholder="Subject, job or employer"
             aria-label="Subject, job or employer"
-            className="h-12 w-full min-w-0 shrink-0 rounded-full bg-transparent px-4 text-base outline-none placeholder:text-muted-foreground focus-visible:bg-input/40 sm:w-auto sm:flex-1 sm:shrink"
+            className="h-12 w-full min-w-0 shrink-0 rounded-full bg-transparent px-4 text-base in-data-[site=normal]:w-auto in-data-[site=normal]:flex-1 in-data-[site=normal]:shrink outline-none placeholder:text-muted-foreground focus-visible:bg-input/40 sm:w-auto sm:flex-1 sm:shrink"
           />
-          <div className="relative border-t pt-2 sm:w-52 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-2">
+          <div className="full-only relative border-t pt-2 sm:w-52 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-2">
             <select
               name="location"
               aria-label="Near"
@@ -126,7 +134,32 @@ export default function HomePage() {
           </Button>
         </form>
 
-        <nav aria-label="Popular sectors" className="flex flex-wrap justify-center gap-2 text-sm">
+        <ul className="normal-only flex flex-wrap justify-center gap-2.5">
+          {ASSISTANTS.filter(({ id }) => id === "claude" || id === "chatgpt").map(({ id, name, logo, href }) => {
+            const button = "flex items-center gap-2 rounded-full border bg-card px-4 py-2 text-sm font-medium transition-colors outline-none hover:border-brand focus-visible:border-brand focus-visible:ring-3 focus-visible:ring-brand/30";
+            const content = (
+              <>
+                <AssistantLogo name={logo} className="size-4" />
+                Add to {name}
+              </>
+            );
+            return (
+              <li key={id}>
+                {href ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className={button}>
+                    {content}
+                  </a>
+                ) : (
+                  <Link href={`/ai#${id}`} className={button}>
+                    {content}
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+
+        <nav aria-label="Popular sectors" className="full-only flex flex-wrap justify-center gap-2 text-sm">
           {sectors.map((p) => (
             <Link
               key={p.slug}
@@ -139,7 +172,7 @@ export default function HomePage() {
         </nav>
       </section>
 
-      <section aria-labelledby="closing-title" className="flex flex-col gap-6">
+      <section aria-labelledby="closing-title" className="full-only flex flex-col gap-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
           <h2 id="closing-title" className="text-2xl font-semibold tracking-tight">
             Closing soon
@@ -154,7 +187,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="next-title" className="flex flex-col gap-6">
+      <section aria-labelledby="next-title" className="full-only flex flex-col gap-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
           <h2 id="next-title" className="text-2xl font-semibold tracking-tight">
             Then get the offer
@@ -175,7 +208,7 @@ export default function HomePage() {
         </ol>
       </section>
 
-      <section aria-labelledby="ai-title" className="flex flex-col gap-6">
+      <section aria-labelledby="ai-title" className="full-only flex flex-col gap-6">
         <div className="flex flex-col gap-1.5">
           <h2 id="ai-title" className="text-2xl font-semibold tracking-tight">
             Or ask your own AI

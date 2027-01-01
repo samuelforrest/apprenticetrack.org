@@ -38,7 +38,7 @@ export default function PrivacyPage() {
         <Section title="What we count for everyone">
           <p>
             We count page views to see which pages are useful. This uses no cookies and stores nothing in your browser
-            except your cookie choice, once you make one. Each page view includes:
+            except choices you make, such as cookies or the full site. Each page view includes:
           </p>
           <ul>
             <li>the page address, including any search or filters in it, and the site you came from</li>

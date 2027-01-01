@@ -6,7 +6,7 @@ import { TOOL_GROUPS, toolsIn } from "@/lib/tools";
 
 export function Footer() {
   return (
-    <footer className="mt-24 border-t bg-card/40 print:hidden">
+    <footer className="full-only mt-24 border-t bg-card/40 print:hidden">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:grid-cols-2 lg:grid-cols-6 lg:px-6">
         <div className="flex flex-col gap-3 lg:col-span-2">
           <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">

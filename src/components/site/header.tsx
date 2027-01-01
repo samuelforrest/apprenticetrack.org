@@ -1,6 +1,7 @@
 import Link from "@/components/site/link";
 
 import { MobileNav } from "@/components/site/mobile-nav";
+import { ModeToggle } from "@/components/site/mode-toggle";
 import { LogoMark } from "@/components/site/logo";
 import { SiteSearch } from "@/components/site/site-search";
 import {
@@ -18,13 +19,15 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md print:hidden">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 lg:px-6">
-        <MobileNav />
+        <div className="full-only lg:hidden">
+          <MobileNav />
+        </div>
         <Link href="/" className="mr-2 flex items-center gap-2 text-sm font-semibold tracking-tight">
           <LogoMark className="size-7" />
           <span className="hidden sm:inline">{site.name}</span>
         </Link>
 
-        <NavigationMenu className="hidden lg:flex">
+        <NavigationMenu className="full-only hidden lg:flex">
           <NavigationMenuList>
             {TOOL_GROUPS.map((group) => (
               <NavigationMenuItem key={group.id}>
@@ -52,7 +55,10 @@ export function Header() {
         </NavigationMenu>
 
         <div className="ml-auto flex items-center gap-2">
-          <SiteSearch />
+          <ModeToggle />
+          <div className="full-only">
+            <SiteSearch />
+          </div>
         </div>
       </div>
     </header>

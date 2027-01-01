@@ -146,7 +146,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
               <Fact label="Qualification" wide={o.qualification.length > 30}>
                 {o.qualification}
                 {course && (
-                  <Link href={`/courses/${course.slug}`} className="block text-brand hover:underline">
+                  <Link href={`/courses/${course.slug}`} className="full-only block text-brand hover:underline">
                     What you&apos;ll learn
                   </Link>
                 )}
@@ -186,7 +186,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         </div>
 
         <aside className="space-y-4">
-          <Card size="sm"><CardContent className="space-y-3 text-sm">
+          <Card size="sm" className="full-only"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Prepare your application</h2>
             <Link href={`/cover-letter?role=${o.id}`} className="flex items-center gap-1.5 text-brand">
               <MailIcon className="size-4" /> Write a cover letter for this role
