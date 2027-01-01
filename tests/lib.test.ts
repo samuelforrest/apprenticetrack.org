@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
+import { aboutText } from "@/lib/about";
 import { daysBetween, deadlineStatus } from "@/lib/dates";
 import { describeFilters, filtersToQuery, matchesFilters, NO_FILTERS, parseFilters } from "@/lib/filter";
 import { jobPostingJsonLd } from "@/lib/job-posting";
@@ -54,4 +55,19 @@ test("only the employer's own site is described as such", () => {
   assert.match(sourceOf("https://higherin.com/x").label, /Higherin/);
   assert.equal(sourceOf("https://www.findapprenticeship.service.gov.uk/x").kind, "govuk");
   assert.equal(sourceOf("https://careers.rolls-royce.com/x").kind, "employer");
+});
+
+test("key facts the card already shows are left out", () => {
+  const facts = (...lines: string[]) => ["Intro.", "", "## Key facts", "", ...lines, "", "## How to apply", "", "Apply."].join("\n");
+  const o = { starts: "2027-09-01", duration: "4 years", closes: null, rolling: true };
+  const about = (...lines: string[]) => aboutText(role({ ...o, description: facts(...lines) }));
+  assert.equal(
+    about("- **Start:** September 2027", "- **Duration:** 4 years, with block release", "- **Hours:** 37 hours a week"),
+    facts("- **Duration:** 4 years, with block release", "- **Hours:** 37 hours a week"),
+  );
+  // Different from the card, so worth showing.
+  assert.match(about("- **Start date:** 1 October 2027")!, /October/);
+  assert.equal(about("- **Start date:** 1 September 2027", "- **Duration:** 4 years"), "Intro.\n\n## How to apply\n\nApply.");
+  assert.equal(aboutText(role({ description: "## Key facts" })), "");
+  assert.equal(aboutText(role({ description: null })), null);
 });

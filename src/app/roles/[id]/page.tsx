@@ -8,10 +8,12 @@ import { AddToCalendar } from "@/components/roles/add-to-calendar";
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
 import { RoleCard } from "@/components/roles/role-card";
+import { BackLink } from "@/components/site/back-link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
+import { aboutText } from "@/lib/about";
 import { formatDate, formatSalary } from "@/lib/format";
 import { jobPostingJsonLd } from "@/lib/job-posting";
 import { getRoles, getRole, serverToday, toSummary } from "@/lib/roles";
@@ -45,7 +47,7 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
 function Fact({ label, children, wide = false }: { label: string; children: React.ReactNode; wide?: boolean }) {
   return (
     <div className={wide ? "col-span-2 space-y-0.5 sm:col-span-1" : "min-w-0 space-y-0.5"}>
-      <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">{label}</dt>
+      <dt className="text-sm font-semibold">{label}</dt>
       <dd className="text-sm">{children}</dd>
     </div>
   );
@@ -59,7 +61,8 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
   const jsonLd = jobPostingJsonLd(o, serverToday());
   const source = sourceOf(o.sourceUrl);
-  // Mirrors the visible breadcrumb, so search results can show "Roles › Level 6" instead of the raw URL.
+  const about = aboutText(o);
+  // For search engines only, so results can show "Roles › Level 6" instead of the raw URL.
   const breadcrumbLd = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -79,11 +82,9 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
       {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbLd }} />
 
-      <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
-        <Link href="/" className="hover:text-foreground">Roles</Link>
-        {" / "}
-        <Link href={`/?level=${o.level}`} className="hover:text-foreground">Level {o.level}</Link>
-      </nav>
+      <div>
+        <BackLink />
+      </div>
 
       <header className="flex flex-col gap-5 md:flex-row md:items-start">
         <CompanyLogo src={o.logoUrl} name={o.company} size="lg" />
@@ -108,68 +109,69 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             nativeButton={false}
             render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}
           >
-            Apply on {o.company}&apos;s site
+            Apply
             <ExternalLinkIcon />
           </Button>
         </div>
       </header>
 
       <div className="grid gap-8 lg:grid-cols-[1fr_300px]">
-        <div className="space-y-8">
-          <Card size="sm"><CardContent><dl className="grid grid-cols-2 gap-x-4 gap-y-5 lg:grid-cols-3">
-            <Fact label="Salary">
-              {formatSalary(o.salary, o.salaryMax)}
-              {o.salaryNote && <span className="block text-muted-foreground">{o.salaryNote}</span>}
+        <Card size="sm"><CardContent><dl className="grid grid-cols-2 gap-x-4 gap-y-5 lg:grid-cols-3">
+          <Fact label="Salary">
+            {formatSalary(o.salary, o.salaryMax)}
+            {o.salaryNote && <span className="block text-muted-foreground">{o.salaryNote}</span>}
+          </Fact>
+          <Fact label="Locations" wide={o.locations.length > 2}>
+            {o.locations.length ? o.locations.join(", ") : "Not published"}
+            {o.workPattern && <span className="block text-muted-foreground">{WORK_PATTERN[o.workPattern]}</span>}
+          </Fact>
+          <Fact label="Applications close">
+            {o.closes ? formatDate(o.closes) : o.rolling ? "Rolling" : "Not published"}
+            {o.rolling && o.closes && <span className="block text-muted-foreground">May close early</span>}
+          </Fact>
+          <Fact label="Applications open">{formatDate(o.opens)}</Fact>
+          <Fact label="Start date">{formatDate(o.starts)}</Fact>
+          <Fact label="Duration">{o.duration ?? "Not published"}</Fact>
+          {o.eligibility && (
+            <Fact label="Who can apply" wide>
+              {o.eligibility}
             </Fact>
-            <Fact label="Locations" wide={o.locations.length > 2}>
-              {o.locations.length ? o.locations.join(", ") : "Not published"}
-              {o.workPattern && <span className="block text-muted-foreground">{WORK_PATTERN[o.workPattern]}</span>}
+          )}
+          {o.qualification && (
+            <Fact label="Qualification" wide={o.qualification.length > 30}>
+              {o.qualification}
             </Fact>
-            <Fact label="Applications close">
-              {o.closes ? formatDate(o.closes) : o.rolling ? "Rolling" : "Not published"}
-              {o.rolling && o.closes && <span className="block text-muted-foreground">May close early</span>}
+          )}
+          {o.trainingProvider && (
+            <Fact label="Training provider" wide={o.trainingProvider.length > 30}>
+              {o.trainingProvider}
             </Fact>
-            <Fact label="Applications open">{formatDate(o.opens)}</Fact>
-            <Fact label="Start date">{formatDate(o.starts)}</Fact>
-            <Fact label="Duration">{o.duration ?? "Not published"}</Fact>
-            {o.eligibility && (
-              <Fact label="Who can apply" wide>
-                {o.eligibility}
-              </Fact>
-            )}
-            {o.qualification && (
-              <Fact label="Qualification" wide={o.qualification.length > 30}>
-                {o.qualification}
-              </Fact>
-            )}
-            {o.trainingProvider && (
-              <Fact label="Training provider" wide={o.trainingProvider.length > 30}>
-                {o.trainingProvider}
-              </Fact>
-            )}
-            {o.visaSponsorship !== null && (
-              <Fact label="Visa sponsorship">{o.visaSponsorship ? "Available" : "Not available"}</Fact>
-            )}
-          </dl></CardContent></Card>
+          )}
+          {o.visaSponsorship !== null && (
+            <Fact label="Visa sponsorship">{o.visaSponsorship ? "Available" : "Not available"}</Fact>
+          )}
+        </dl></CardContent></Card>
 
-          <section aria-labelledby="about-role" className="space-y-3">
-            <h2 id="about-role" className="text-lg font-semibold">About the role</h2>
-            {o.description ? (
-              <Markdown>{o.description}</Markdown>
-            ) : (
-              <p className="text-sm text-muted-foreground">
-                No description yet.{" "}
-                <a href={githubEditUrl(o.file)} target="_blank" rel="noopener noreferrer" className="underline">
-                  Add one from the employer&apos;s page
-                </a>
-                .
-              </p>
-            )}
-          </section>
-        </div>
+        {/* Full width under both columns; on phones it stays above the source card. */}
+        <Card size="sm" className="lg:col-span-2 lg:row-start-2"><CardContent>
+        <section aria-labelledby="about-role" className="max-w-3xl space-y-3">
+          <h2 id="about-role" className="text-lg font-semibold">About the role</h2>
+          {about ? (
+            <Markdown>{about}</Markdown>
+          ) : (
+            <p className="text-sm text-muted-foreground">
+              No description yet.{" "}
+              <a href={githubEditUrl(o.file)} target="_blank" rel="noopener noreferrer" className="underline">
+                Add one from the employer&apos;s page
+              </a>
+              .
+            </p>
+          )}
+        </section>
+        </CardContent></Card>
 
-        <aside className="space-y-4">
-          <Card size="sm"><CardContent className="space-y-3 text-sm">
+        <aside className="lg:col-start-2 lg:row-start-1">
+          <Card size="sm" className="h-full"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Source and accuracy</h2>
             <p className="text-muted-foreground">
               {o.lastVerified ? (
@@ -223,7 +225,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           nativeButton={false}
           render={<a href={o.applyUrl} target="_blank" rel="noopener noreferrer" />}
         >
-          Apply on {o.company}&apos;s site
+          Apply
           <ExternalLinkIcon />
         </Button>
       </div>
