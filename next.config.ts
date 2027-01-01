@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Every test type has its own top-level page.
-      { source: "/tests", destination: "/#tools", permanent: true },
+      { source: "/tests", destination: "/tools", permanent: true },
       { source: "/tests/sjt-:test", destination: "/situational-judgement/:test", permanent: true },
       { source: "/tests/numerical-:test", destination: "/numerical-reasoning/:test", permanent: true },
       { source: "/tests/verbal-:test", destination: "/verbal-reasoning/:test", permanent: true },
@@ -33,8 +33,6 @@ const nextConfig: NextConfig = {
       // The university hub was removed before launch.
       { source: "/universities", destination: "/roles", permanent: true },
       { source: "/universities/:slug*", destination: "/roles", permanent: true },
-      // Tools are listed on the home page.
-      { source: "/tools", destination: "/#tools", permanent: false },
       { source: "/contribute", destination: "https://github.com/samuelforrest/apprenticetrack.org/blob/main/CONTRIBUTING.md", permanent: false },
       { source: "/apprenticeships", destination: "/roles", permanent: true },
       // The employer pages (Company Hub) were removed.

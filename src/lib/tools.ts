@@ -1,4 +1,4 @@
-// The free tools listed on the home page.
+// The free tools, listed on /tools.
 import {
   BarChart3Icon,
   BotIcon,
@@ -29,7 +29,7 @@ export type Tool = {
   external?: boolean;
 };
 
-/** How the tools are grouped in the header, home page and footer. */
+/** How the tools are grouped in the header and footer. */
 export type ToolGroup = { id: string; title: string; description: string; hrefs: string[] };
 
 export const TOOL_GROUPS: ToolGroup[] = [
@@ -43,7 +43,7 @@ export const TOOL_GROUPS: ToolGroup[] = [
 export const toolsIn = (group: ToolGroup): Tool[] =>
   group.hrefs.map((href) => ALL_TOOLS.find((t) => t.href === href)).filter((t): t is Tool => Boolean(t));
 
-/** The free tools on the home page, in display order. */
+/** Every free tool. */
 export const ALL_TOOLS: Tool[] = [
   { href: "/roles", title: "Search Roles", description: "Degree apprenticeships, with filters for sector, level and location.", icon: SearchIcon },
   { href: "/insights", title: "Salary Insights", description: "Pay by sector and level, and where the roles are.", icon: BarChart3Icon },

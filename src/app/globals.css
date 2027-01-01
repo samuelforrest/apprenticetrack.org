@@ -92,6 +92,11 @@
   color-scheme: dark;
 }
 
+/* The home page is pure black, header included. */
+:root:has([data-home]) {
+  --background: #000;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
