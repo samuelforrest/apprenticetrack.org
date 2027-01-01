@@ -23,7 +23,7 @@ bun install
 bun run dev
 ```
 
-No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_DEV_TOKEN` to a [logo.dev](https://www.logo.dev) publishable key for sharper company logos.
+No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_DEV_TOKEN` to a [logo.dev](https://www.logo.dev) publishable key for sharper company logos, and `NEXT_PUBLIC_POSTHOG_TOKEN` to a [PostHog](https://posthog.com) project token for analytics and opt-in session replay (EU region; set `NEXT_PUBLIC_POSTHOG_HOST` for another).
 
 | Command | |
 |---|---|

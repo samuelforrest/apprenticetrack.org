@@ -104,7 +104,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
             <h2 id="mine" className="text-xl font-semibold tracking-tight">
               {sharedIds.length > 0 ? "Your saved roles" : plural(mine.length, "saved role")}
             </h2>
-            <p className="text-sm text-muted-foreground">Kept in this browser only. Nothing is sent to us.</p>
+            <p className="text-sm text-muted-foreground">Kept in this browser. There&apos;s no account.</p>
           </div>
           {mine.length > 0 && (
             <div className="flex flex-wrap gap-2">

@@ -8,7 +8,7 @@ Order matters: each step should be pulling its weight before the next starts.
 - [ ] Add employers who only recruit on their own sites (PwC, Deloitte, KPMG, BAE, Rolls-Royce…)
 - [x] Choose the final name and domain: ApprenticeTrack (apprenticetrack.org)
 - [ ] Deploy (Vercel or any static-friendly host) and submit the sitemap to Google Search Console
-- [x] Add privacy-friendly analytics (Vercel Web Analytics, cookieless)
+- [x] Add privacy-friendly analytics (PostHog, EU-hosted; cookieless page views, with session replay on browsing pages only if cookies are accepted)
 
 ## Next: keep data fresh
 
