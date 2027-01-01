@@ -9,6 +9,7 @@ import * as z from "zod/v4";
 import { site } from "@/config/site";
 import { getGuide, getGuides } from "@/lib/guides";
 import { getExportedRoles } from "@/lib/export";
+import { isWithin, placeNames } from "@/lib/places";
 import { getRoles } from "@/lib/roles";
 import { standardMarkdown } from "@/lib/agent-markdown";
 import { getStandard, getStandardSummaries } from "@/lib/standards";
@@ -18,7 +19,7 @@ import type { Role } from "@/lib/types";
 
 const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's), plus a free course and practice tests for applicants.
 
-- Use search_roles to find apprenticeships by keyword, sector, level or location. Closed roles are hidden unless include_closed is true.
+- Use search_roles to find apprenticeships by keyword, sector, level, location, minimum salary or closing date. For "near" a town, pass within_miles (30 is a sensible default). Closed roles are hidden unless include_closed is true.
 - Use get_role for the full details of one role, including entry requirements and the description.
 - Use list_filters to see valid sectors and the most common locations.
 - Use list_guides and get_guide for the course lessons: advice on applying, online tests, interviews and assessment centres.
@@ -63,28 +64,41 @@ export function createServer() {
     {
       title: "Search degree apprenticeships",
       description:
-        "Search UK degree apprenticeship listings. Every word in `query` must appear in the title, employer, sectors, locations or qualification. Results are sorted by closing date (soonest first) unless sort is 'salary'.",
+        "Search UK degree apprenticeship listings. Every word in `query` must appear in the title, employer, sectors, locations or qualification. Results are sorted by closing date (soonest first) unless `sort` says otherwise. Page through long lists with `offset`.",
       inputSchema: z.object({
         query: z.string().optional().describe("Keywords, e.g. 'software', 'civil engineering' or 'Rolls-Royce'"),
         sector: z.enum(SECTORS).optional().describe("Only roles in this sector"),
         level: z.union([z.literal(6), z.literal(7)]).optional().describe("6 = bachelor's degree, 7 = master's degree"),
         location: z.string().optional().describe("Town, city or region, e.g. 'Manchester' or 'London'"),
+        within_miles: z.number().int().min(1).max(200).optional().describe("Include roles this many miles around `location`, which must then be a UK town or city"),
+        min_salary: z.number().int().min(0).optional().describe("Only roles paying at least this much a year, in pounds. Leaves out roles with no published salary"),
+        closes_by: z.iso.date().optional().describe("Only roles closing on or before this date, YYYY-MM-DD"),
         include_closed: z.boolean().optional().describe("Include roles whose closing date has passed (default false)"),
-        sort: z.enum(["deadline", "salary"]).optional().describe("deadline (default) or salary (highest first)"),
+        sort: z.enum(["deadline", "salary", "newest"]).optional().describe("deadline (default), salary (highest first) or newest (most recently listed)"),
         limit: z.number().int().min(1).max(50).optional().describe("Maximum results to return (default 20)"),
+        offset: z.number().int().min(0).optional().describe("Results to skip, for the next page"),
       }),
       annotations: READ_ONLY,
     },
-    async ({ query, sector, level, location, include_closed, sort, limit }) => {
+    async ({ query, sector, level, location, within_miles, min_salary, closes_by, include_closed, sort, limit, offset }) => {
       const today = todayUK();
       const terms = (query ?? "").toLowerCase().split(/\s+/).filter(Boolean);
       const place = location?.toLowerCase().trim();
+      const centre = within_miles && place ? placeNames.find((p) => p.toLowerCase() === place) : undefined;
+      if (within_miles && !centre) {
+        const text = place
+          ? `"${location}" isn't a town we can measure from. Try the nearest larger town, or leave out within_miles.`
+          : "within_miles needs a location to measure from.";
+        return { content: [{ type: "text" as const, text }], isError: true };
+      }
 
       const matches = getRoles().filter((r) => {
         if (!include_closed && r.closes && r.closes < today) return false;
         if (sector && !r.sectors.includes(sector)) return false;
         if (level && r.level !== level) return false;
-        if (place && !r.locations.some((l) => l.toLowerCase().includes(place))) return false;
+        if (place && !r.locations.some((l) => l.toLowerCase().includes(place) || (centre && within_miles && isWithin(centre, l, within_miles)))) return false;
+        if (min_salary && (r.salaryMax ?? r.salary ?? -1) < min_salary) return false;
+        if (closes_by && (!r.closes || r.closes > closes_by)) return false;
         if (terms.length) {
           const haystack = [r.title, r.company, r.qualification ?? "", ...r.sectors, ...r.locations].join(" ").toLowerCase();
           if (!terms.every((t) => haystack.includes(t))) return false;
@@ -95,10 +109,12 @@ export function createServer() {
       matches.sort((a, b) =>
         sort === "salary"
           ? (b.salaryMax ?? b.salary ?? -1) - (a.salaryMax ?? a.salary ?? -1)
-          : (a.closes ?? "9999").localeCompare(b.closes ?? "9999"),
+          : sort === "newest"
+            ? (b.added ?? "").localeCompare(a.added ?? "")
+            : (a.closes ?? "9999").localeCompare(b.closes ?? "9999"),
       );
 
-      const roles = matches.slice(0, limit ?? 20).map(summary);
+      const roles = matches.slice(offset ?? 0, (offset ?? 0) + (limit ?? 20)).map(summary);
       return json({ today, total: matches.length, returned: roles.length, roles });
     },
   );

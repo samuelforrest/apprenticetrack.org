@@ -7,6 +7,9 @@ export const DISTANCES = [10, 20, 30, 50] as const;
 
 export const hasCoordinates = (place: string) => Object.hasOwn(PLACES, place);
 
+/** Every town with known coordinates, A to Z. */
+export const placeNames = Object.keys(PLACES);
+
 /** Straight-line miles between two towns, or null if either isn't in content/places.json. */
 export function milesBetween(a: string, b: string): number | null {
   if (a === b) return 0;

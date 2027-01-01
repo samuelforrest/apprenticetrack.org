@@ -1,23 +1,14 @@
-import {
-  ArrowRightIcon,
-  HeartHandshakeIcon,
-  SearchIcon,
-} from "lucide-react";
+import { ChevronDownIcon } from "lucide-react";
 import type { Metadata } from "next";
-import Link from "@/components/site/link";
 
-import { BrowseLinks } from "@/components/roles/browse-links";
+import { AssistantLogo } from "@/components/ai/logos";
 import { ClosingSoon } from "@/components/roles/closing-soon";
+import Link from "@/components/site/link";
 import { Button } from "@/components/ui/button";
-import {
-  InputGroup,
-  InputGroupAddon,
-  InputGroupButton,
-  InputGroupInput,
-} from "@/components/ui/input-group";
-import { ToolsGrid } from "@/components/site/tools-grid";
-import { Card } from "@/components/ui/card";
 import { site } from "@/config/site";
+import { ASSISTANTS } from "@/lib/connect";
+import { getLandingPages } from "@/lib/landing";
+import { hasCoordinates } from "@/lib/places";
 import { getOpenRoles, serverToday, toSummary } from "@/lib/roles";
 
 // Page-level `alternates` replaces the layout's, so the RSS link is repeated here.
@@ -31,30 +22,33 @@ export const metadata: Metadata = {
   },
 };
 
+/** What to do once you've found a role, in the order people meet it. */
+const NEXT_STEPS = [
+  { href: "/course/what-is-a-degree-apprenticeship", title: "Learn how it works", text: "What a degree apprenticeship is, when to apply and how it compares with uni." },
+  { href: "/cv", title: "Build your CV", text: "Write it here, get it scored out of 100 and fix what's missing." },
+  { href: "/course/online-assessments", title: "Practise the tests", text: "Numerical, verbal, logical and situational tests like the ones employers use." },
+  { href: "/interview", title: "Rehearse the interview", text: "Answer timed questions on camera, then watch yourself back." },
+];
+
 export default function HomePage() {
   const open = getOpenRoles();
-  const employers = new Set(open.map((o) => o.company));
   const today = serverToday();
-  // Only the next deadlines are sent to the browser, with spares for days the site isn't rebuilt.
+  const employers = new Set(open.map((o) => o.company)).size;
+  const sectors = getLandingPages()
+    .filter((p) => p.kind === "sector")
+    .sort((a, b) => b.roles.length - a.roles.length)
+    .slice(0, 5);
+  const towns = [...new Set(open.flatMap((o) => o.locations))].filter(hasCoordinates).sort((a, b) => a.localeCompare(b));
+
+  // One role per employer, with a few days left to apply. Spares cover days the site isn't rebuilt.
+  const seen = new Set<string>();
+  const from = new Date(Date.parse(today) + 3 * 86_400_000).toISOString().slice(0, 10);
   const closingSoon = open
-    .filter((o) => o.closes && (!o.opens || o.opens <= today))
+    .filter((o) => o.closes && o.closes >= from && (!o.opens || o.opens <= today))
     .sort((a, b) => a.closes!.localeCompare(b.closes!))
-    .slice(0, 60)
+    .filter((o) => !seen.has(o.company) && seen.add(o.company))
+    .slice(0, 24)
     .map(toSummary);
-  const salaries = open
-    .map((o) => o.salary)
-    .filter((n): n is number => n !== null)
-    .sort((a, b) => a - b);
-  const medianSalary = salaries.length
-    ? salaries[Math.floor(salaries.length / 2)]
-    : null;
-  const stats = [
-    { value: open.length, label: "open roles" },
-    { value: employers.size, label: "employers" },
-    ...(medianSalary
-      ? [{ value: `£${Math.round(medianSalary / 1000)}k`, label: "typical salary" }]
-      : []),
-  ];
 
   // Tells search engines the site's name and that it has its own search (the sitelinks search box).
   const jsonLd = JSON.stringify([
@@ -82,97 +76,143 @@ export default function HomePage() {
   ]).replace(/</g, "\\u003c");
 
   return (
-    <div className="flex flex-col gap-20">
+    <div className="flex flex-col gap-20 md:gap-28">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
-      <section className="mx-auto flex w-full max-w-3xl flex-col items-center gap-8 pt-8 text-center md:pt-16">
-        <div className="flex flex-col items-center gap-5">
-          <a
-            href={site.repoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-[13px] text-muted-foreground transition-colors hover:border-foreground/15 hover:text-foreground"
-          >
-            <HeartHandshakeIcon className="size-3.5 text-brand" aria-hidden />
-            Free, open source, no sign-up
-            <ArrowRightIcon className="size-3.5" aria-hidden />
-          </a>
-          <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
+
+      <section className="mx-auto flex w-full max-w-3xl flex-col items-center gap-8 pt-8 text-center md:pt-20">
+        <div className="flex flex-col gap-5">
+          <h1 data-home className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
             Find your <span className="text-brand">degree apprenticeship</span>
           </h1>
-          <p className="max-w-xl text-lg text-balance text-muted-foreground">
-            {open.length} open Level 6 and 7 roles across the UK, with
-            salaries, closing dates and entry requirements in one place.
-            Then the tools to land one.
+          <p className="mx-auto max-w-xl text-base text-pretty text-muted-foreground md:text-lg">
+            {open.length} open roles at {employers} employers, with salaries, deadlines and honest advice. Free, with no
+            sign-up.
           </p>
         </div>
 
-        <form action="/roles" role="search" className="w-full max-w-2xl">
-          <InputGroup className="h-14 rounded-full bg-card shadow-xl shadow-black/30 sm:h-16">
-            <InputGroupAddon className="pl-5">
-              <SearchIcon />
-            </InputGroupAddon>
-            <InputGroupInput
-              name="q"
-              type="search"
-              placeholder="Role, company or city"
-              aria-label="Search roles"
-              className="text-base sm:text-lg"
-            />
-            <InputGroupAddon align="inline-end" className="pr-2">
-              {/* On phones the button shrinks to an icon so the placeholder has room. */}
-              <InputGroupButton type="submit" variant="default" size="sm" aria-label="Search" className="h-10 rounded-full px-3 sm:px-5">
-                <ArrowRightIcon className="sm:hidden" aria-hidden />
-                <span className="hidden sm:inline">Search</span>
-              </InputGroupButton>
-            </InputGroupAddon>
-          </InputGroup>
+        {/* A plain form, so it works before any JavaScript loads. The names match the filters on /roles. */}
+        <form
+          action="/roles"
+          role="search"
+          className="flex w-full flex-col gap-2 rounded-[1.75rem] border border-input bg-card p-2 transition-colors focus-within:border-brand sm:flex-row sm:items-center sm:rounded-full"
+        >
+          <input
+            name="q"
+            type="search"
+            placeholder="Subject, job or employer"
+            aria-label="Subject, job or employer"
+            className="h-12 w-full min-w-0 shrink-0 rounded-full bg-transparent px-4 text-base outline-none placeholder:text-muted-foreground focus-visible:bg-input/40 sm:w-auto sm:flex-1 sm:shrink"
+          />
+          <div className="relative border-t pt-2 sm:w-52 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-2">
+            <select
+              name="location"
+              aria-label="Near"
+              defaultValue="all"
+              className="h-12 w-full cursor-pointer appearance-none truncate rounded-full bg-transparent pr-10 pl-4 text-base outline-none focus-visible:bg-input/40"
+            >
+              <option value="all">Anywhere</option>
+              {towns.map((town) => (
+                <option key={town} value={town}>
+                  Near {town}
+                </option>
+              ))}
+            </select>
+            <ChevronDownIcon className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+          </div>
+          {/* Miles around the town. Ignored when no town is chosen. */}
+          <input type="hidden" name="within" value="30" />
+          <Button type="submit" className="h-12 rounded-full px-6 text-base">
+            Search
+          </Button>
         </form>
 
-
-        <Card className="gap-0 py-0 w-full max-w-xl"><dl className="grid grid-cols-3 divide-x py-4">
-          {stats.map((s) => (
-            <div key={s.label} className="flex flex-col gap-0.5">
-              <dt className="sr-only">{s.label}</dt>
-              <dd className="text-2xl font-semibold tracking-tight tabular-nums md:text-3xl">
-                {s.value}
-              </dd>
-              <dd className="text-sm text-muted-foreground" aria-hidden>
-                {s.label}
-              </dd>
-            </div>
+        <nav aria-label="Popular sectors" className="flex flex-wrap justify-center gap-2 text-sm">
+          {sectors.map((p) => (
+            <Link
+              key={p.slug}
+              href={`/degree-apprenticeships/${p.slug}`}
+              className="rounded-full border px-3.5 py-1.5 text-muted-foreground transition-colors hover:border-foreground/30 hover:text-foreground"
+            >
+              {p.name}
+            </Link>
           ))}
-        </dl></Card>
+        </nav>
       </section>
 
-      <section aria-labelledby="closing-title" className="flex flex-col gap-5">
-        <div className="flex items-end justify-between gap-4">
-          <div className="flex flex-col gap-1">
-            <h2 id="closing-title" className="text-2xl font-semibold tracking-tight">
-              Closing soon
-            </h2>
-            <p className="text-sm text-muted-foreground">Don&apos;t miss these deadlines.</p>
-          </div>
-          <Button variant="ghost" size="sm" nativeButton={false} render={<Link href="/roles" />}>
-            All {open.length} roles
-            <ArrowRightIcon data-icon="inline-end" />
-          </Button>
-        </div>
-        <ClosingSoon roles={closingSoon} buildDay={today} limit={6} />
-      </section>
-
-      <section id="tools" aria-labelledby="tools-title" className="flex scroll-mt-20 flex-col gap-8">
-        <div className="flex flex-col gap-1">
-          <h2 id="tools-title" className="text-2xl font-semibold tracking-tight">
-            Free tools, start to finish
+      <section aria-labelledby="closing-title" className="flex flex-col gap-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+          <h2 id="closing-title" className="text-2xl font-semibold tracking-tight">
+            Closing soon
           </h2>
-          <p className="text-sm text-muted-foreground">
-            From finding a role to passing the assessment centre.
+          <Link href="/roles" className="text-sm underline underline-offset-4 hover:text-brand">
+            All {open.length} roles
+          </Link>
+        </div>
+        {/* Three on phones, where they stack. */}
+        <div className="max-md:[&>div>*:nth-child(n+4)]:hidden">
+          <ClosingSoon roles={closingSoon} buildDay={today} limit={6} />
+        </div>
+      </section>
+
+      <section aria-labelledby="next-title" className="flex flex-col gap-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+          <h2 id="next-title" className="text-2xl font-semibold tracking-tight">
+            Then get the offer
+          </h2>
+          <Link href="/tools" className="text-sm underline underline-offset-4 hover:text-brand">
+            All free tools
+          </Link>
+        </div>
+        <ol className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
+          {NEXT_STEPS.map(({ href, title, text }) => (
+            <li key={href}>
+              <Link href={href} className="group flex h-full flex-col gap-1.5 border-t py-5 transition-colors hover:border-brand">
+                <span className="text-lg font-semibold tracking-tight group-hover:text-brand">{title}</span>
+                <span className="text-sm text-pretty text-muted-foreground">{text}</span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="ai-title" className="flex flex-col gap-6">
+        <div className="flex flex-col gap-1.5">
+          <h2 id="ai-title" className="text-2xl font-semibold tracking-tight">
+            Or ask your own AI
+          </h2>
+          <p className="max-w-xl text-pretty text-muted-foreground">
+            Connect the listings and advice to an assistant you already use, then ask it things like &ldquo;law near Leeds
+            paying over £22,000&rdquo;.
           </p>
         </div>
-        <ToolsGrid />
+        <ul className="grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 md:gap-3">
+          {ASSISTANTS.map(({ id, name, logo, href }) => {
+            const tile = "flex h-full flex-col items-center justify-center gap-3 rounded-3xl border bg-card px-2 py-5 text-center text-sm font-medium transition-colors outline-none hover:border-brand focus-visible:border-brand focus-visible:ring-3 focus-visible:ring-brand/30";
+            const content = (
+              <>
+                <AssistantLogo name={logo} className="size-7" />
+                <span>
+                  <span className="sr-only">Add to </span>
+                  {name}
+                </span>
+              </>
+            );
+            return (
+              <li key={id}>
+                {href ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className={tile}>
+                    {content}
+                  </a>
+                ) : (
+                  <Link href={`/ai#${id}`} className={tile}>
+                    {content}
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
       </section>
-
-      <BrowseLinks />
     </div>
   );
 }
