@@ -75,6 +75,15 @@ export function getRoles(): Role[] {
   return cache;
 }
 
+/** Today in the UK when the page is built (or, for feeds, requested). */
+export const serverToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+
+/** Roles whose closing date hasn't passed, as of the build. */
+export function getOpenRoles(): Role[] {
+  const today = serverToday();
+  return getRoles().filter((o) => !o.closes || o.closes >= today);
+}
+
 export const getRole = (id: string) => getRoles().find((o) => o.id === id) ?? null;
 
 export function toSummary(o: Role): RoleSummary {

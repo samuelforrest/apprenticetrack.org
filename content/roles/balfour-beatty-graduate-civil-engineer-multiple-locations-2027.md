@@ -4,7 +4,7 @@ company: "Balfour Beatty"
 company_website: "https://www.balfourbeatty.com"
 level: 6
 sectors: ["Engineering", "Construction & Property"]
-locations: ["Aberdeen", "Bute", "Lochgilphead", "Motherwell", "Scotland)"]
+locations: ["Aberdeen", "Bute", "Lochgilphead", "Motherwell"]
 work_pattern: null
 salary: null
 salary_max: null

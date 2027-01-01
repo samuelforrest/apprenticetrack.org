@@ -170,14 +170,19 @@ async function liveVacancies(): Promise<Map<string, string | null>> {
   const first = await get(SEARCH, path.join(CACHE, "search", "1.html"));
   const total = Number((first.match(/([\d,]+) results?/) ?? [])[1]?.replace(/,/g, "") ?? 0);
   const pages = Math.max(1, Math.ceil(total / 10));
+  let read = 0;
   for (let p = 1; p <= pages; p++) {
     const html = p === 1 ? first : await get(`${SEARCH}&pageNumber=${p}`, path.join(CACHE, "search", `${p}.html`));
     // Split into one chunk per result, so each closing date is read from its own vacancy.
     for (const card of html.split(/(?=href="\/apprenticeship\/VAC\d+")/).slice(1)) {
+      read++;
       ids.set(card.match(/VAC\d+/)![0], isoDate(card.match(/Closes[^<]*/)?.[0] ?? null));
     }
   }
   console.log(`GOV.UK: ${total} results across ${pages} pages, ${ids.size} unique vacancies`);
+  // A blocked or redesigned page must not look like every vacancy closing at once. (A vacancy in
+  // several towns is one result per town, so count results, not vacancies.)
+  if (read === 0 || read < total * 0.9) throw new Error(`Only read ${read} of ${total} results: has the GOV.UK page changed?`);
   return ids;
 }
 
@@ -216,7 +221,7 @@ function section(lines: string[], start: string, ends: string[]): string[] {
 const after = (lines: string[], label: string) => lines[lines.indexOf(label) + 1] ?? null;
 
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
-function isoDate(text: string | null): string | null {
+export function isoDate(text: string | null): string | null {
   const m = text?.match(/(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})/i);
   if (!m) return null;
   return `${m[3]}-${String(MONTHS.indexOf(m[2].toLowerCase()) + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
@@ -224,7 +229,7 @@ function isoDate(text: string | null): string | null {
 
 const SMALL = new Set(["of", "and", "the", "for", "at", "upon", "in", "on", "to", "with", "de", "la", "le"]);
 const ACRONYMS = new Set(["uk", "bpp", "qa", "abdo", "cu", "ucl", "lsbu", "nhs", "it", "llp"]);
-function titleCase(s: string): string {
+export function titleCase(s: string): string {
   return s
     .toLowerCase()
     .split(/(\s+|-)/)
@@ -259,7 +264,7 @@ const dropCounty = (s: string) => {
 };
 const POSTCODE = /^[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}$/i;
 
-function locations(lines: string[]): string[] {
+export function locations(lines: string[]): string[] {
   const where = section(lines, "Where you'll work", ["Training"]);
   if (where.some((l) => /recruiting nationally/i.test(l))) return [];
   // Several sites: "1 Centenary Way, Birmingham, B3 3AY"
@@ -278,10 +283,11 @@ function locations(lines: string[]): string[] {
         if (isCounty(town) && pc >= 2) town = where[pc - 2].split(",").at(-1)!.trim();
         return [town];
       })();
-  return [...new Set(towns.map((t) => titleCase(dropCounty(t)).replace(/^Stockton on Tees$/, "Stockton-on-Tees")))].sort();
+  // A bracketed county split on its comma leaves "Scotland)", which isn't a town.
+  return [...new Set(towns.filter((t) => t && !t.includes(")")).map((t) => titleCase(dropCounty(t)).replace(/^Stockton on Tees$/, "Stockton-on-Tees")))].sort();
 }
 
-function salary(wage: string | null) {
+export function salary(wage: string | null) {
   const nums = [...(wage ?? "").matchAll(/£([\d,]+(?:\.\d+)?)/g)].map((m) => Math.round(Number(m[1].replace(/,/g, ""))));
   const ageBased = /depending on your age|depending on age/i.test(wage ?? "");
   if (!nums.length) return { salary: null, salaryMax: null, note: /competitive/i.test(wage ?? "") ? "Competitive" : null };
@@ -340,7 +346,7 @@ function slugTitle(title: string, company: string, towns: string[]): string {
 // ---------------------------------------------------------------------------------------------
 
 /** The words that identify a programme: "Project Management Degree Apprenticeship - Derby, UK" → "derby management project". */
-function programmeKey(title: string, drop: string[] = []): string {
+export function programmeKey(title: string, drop: string[] = []): string {
   const noise = new Set(["uk", "level", "degree", "apprentice", "apprenticeship", "apprenticeships", "programme", "and", "the", "in", "6", "7"]);
   for (const w of drop.flatMap((d) => slug(d).split("-"))) noise.add(w);
   return [...new Set(slug(title).split("-").filter((w) => !noise.has(w) && !/^20\d\d$/.test(w)))].sort().join(" ");
@@ -580,4 +586,5 @@ ${body}
   }
 }
 
-await main();
+// Only run when started as a script, so tests can import the parsing helpers.
+if (process.argv[1]?.endsWith("import-govuk.ts")) await main();

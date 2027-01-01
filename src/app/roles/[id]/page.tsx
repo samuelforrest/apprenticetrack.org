@@ -14,9 +14,11 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
-import { getRoles, getRole, toSummary } from "@/lib/roles";
+import { jobPostingJsonLd } from "@/lib/job-posting";
+import { getRoles, getRole, serverToday, toSummary } from "@/lib/roles";
+import { slugify } from "@/lib/slug";
+import { sourceOf } from "@/lib/source";
 import { standardForRole } from "@/lib/standards";
-import type { Role } from "@/lib/types";
 
 // Anything not pre-rendered is a real 404, not a soft one.
 export const dynamicParams = false;
@@ -43,36 +45,6 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
   };
 }
 
-// schema.org JobPosting, only emitted when we have enough for it to be valid.
-function jobPostingJsonLd(o: Role) {
-  const datePosted = o.opens ?? o.lastVerified;
-  if (!o.description || !datePosted || o.locations.length === 0) return null;
-  const json = {
-    "@context": "https://schema.org",
-    "@type": "JobPosting",
-    title: o.title,
-    description: o.description,
-    datePosted,
-    ...(o.closes && { validThrough: `${o.closes}T23:59:59Z` }),
-    employmentType: "FULL_TIME",
-    hiringOrganization: { "@type": "Organization", name: o.company, ...(o.companyWebsite && { sameAs: o.companyWebsite }) },
-    jobLocation: o.locations.map((l) => ({
-      "@type": "Place",
-      address: { "@type": "PostalAddress", addressLocality: l, addressCountry: "GB" },
-    })),
-    ...(o.salary !== null && {
-      baseSalary: {
-        "@type": "MonetaryAmount",
-        currency: "GBP",
-        value: { "@type": "QuantitativeValue", minValue: o.salary, maxValue: o.salaryMax ?? o.salary, unitText: "YEAR" },
-      },
-    }),
-    directApply: false,
-  };
-  // Escape "<" so a description can never close the script tag.
-  return JSON.stringify(json).replace(/</g, "\\u003c");
-}
-
 function Fact({ label, children, wide = false }: { label: string; children: React.ReactNode; wide?: boolean }) {
   return (
     <div className={wide ? "col-span-2 space-y-0.5 sm:col-span-1" : "min-w-0 space-y-0.5"}>
@@ -88,7 +60,8 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
   const o = getRole((await params).id);
   if (!o) notFound();
 
-  const jsonLd = jobPostingJsonLd(o);
+  const jsonLd = jobPostingJsonLd(o, serverToday());
+  const source = sourceOf(o.sourceUrl);
   const course = standardForRole(o);
   // Mirrors the visible breadcrumb, so search results can show "Roles › Level 6" instead of the raw URL.
   const breadcrumbLd = JSON.stringify({
@@ -126,7 +99,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           <div className="flex flex-wrap gap-1.5">
             <Badge variant="secondary">Level {o.level}</Badge>
             {o.sectors.map((s) => (
-              <Badge key={s} variant="outline">{s}</Badge>
+              <Badge key={s} variant="outline" render={<Link href={`/degree-apprenticeships/${slugify(s)}`} />}>{s}</Badge>
             ))}
             <DeadlineBadge opens={o.opens} closes={o.closes} rolling={o.rolling} />
           </div>
@@ -233,14 +206,14 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             <h2 className="font-semibold">Source and accuracy</h2>
             <p className="text-muted-foreground">
               {o.lastVerified ? (
-                <>Last checked against the employer&apos;s site on <strong className="text-foreground">{formatDate(o.lastVerified)}</strong>.</>
+                <>Last checked against {source.checkedAgainst} on <strong className="text-foreground">{formatDate(o.lastVerified)}</strong>.</>
               ) : (
-                <>These details haven&apos;t been verified yet.</>
+                <>These details haven&apos;t been checked yet.</>
               )}{" "}
-              Always confirm dates and eligibility on the official page before applying.
+              Always confirm dates and eligibility on the employer&apos;s own page before applying.
             </p>
             <a href={o.sourceUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
-              <ExternalLinkIcon className="size-4" /> Official source
+              <ExternalLinkIcon className="size-4" /> {source.label}
             </a>
             <a href={githubEditUrl(o.file)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-brand">
               <PencilIcon className="size-4" /> Edit this listing

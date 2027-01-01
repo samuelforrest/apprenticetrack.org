@@ -1,6 +1,6 @@
 # ApprenticeTrack
 
-**A free, open-source directory of every UK degree apprenticeship** (Level 6 and 7), with salaries, closing dates and entry requirements. No accounts, no paywalls, no ads.
+**A free, open-source directory of UK degree apprenticeships** (Level 6 and 7), with salaries, closing dates and entry requirements. No accounts, no paywalls, no ads.
 
 Every listing is one Markdown file in [`content/roles/`](content/roles). Anyone can add or fix one with a pull request; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -29,7 +29,10 @@ No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_
 |---|---|
 | `bun run dev` | Dev server |
 | `bun run validate` | Check every listing against the schema |
-| `bun run check` | Validate, lint and typecheck (what CI runs, plus a build) |
+| `bun run test` | Unit tests |
+| `bun run check` | Validate, lint, typecheck and test (what CI runs, plus a build) |
+| `bun run places` | Look up coordinates for new towns, for the distance filter |
+| `bun run freshness` | List undated roles nobody has checked for 30 days |
 | `bun run build` | Production build |
 
 ## Project layout

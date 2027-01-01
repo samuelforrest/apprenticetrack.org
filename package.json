@@ -9,8 +9,11 @@
     "start": "next start",
     "lint": "eslint",
     "validate": "bun scripts/validate-content.ts",
+    "test": "bun test tests",
+    "places": "bun scripts/build-places.ts",
+    "freshness": "bun scripts/check-freshness.ts",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "bun run validate && bun run lint && bun run typecheck"
+    "check": "bun run validate && bun run lint && bun run typecheck && bun run test"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
@@ -22,6 +25,7 @@
     "cn": "^0.5.2",
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.91.0",
+    "micromark": "^4",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",

@@ -43,7 +43,7 @@ export function rssFeed(filters: RoleFilters, roles: Role[]) {
       "<item>",
       `<title>${xml(`${o.title} at ${o.company}`)}</title>`,
       `<link>${xml(url)}</link>`,
-      `<guid isPermaLink="true">${xml(url)}</guid>`,
+      `<guid isPermaLink="false">${xml(`https://${site.feedId}/roles/${o.id}`)}</guid>`,
       o.added || o.opens ? `<pubDate>${rfc822((o.added ?? o.opens)!)}</pubDate>` : "",
       ...o.sectors.map((s) => `<category>${xml(s)}</category>`),
       `<description>${xml(facts)}</description>`,

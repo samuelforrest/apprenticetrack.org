@@ -4,7 +4,7 @@ company: "Arup"
 company_website: "https://www.arup.com"
 level: 6
 sectors: ["Consulting"]
-locations: ["One Centenary Way"]
+locations: ["Birmingham"]
 salary: null
 salary_max: null
 salary_note: "Competitive"

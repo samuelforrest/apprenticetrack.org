@@ -4,7 +4,7 @@ company: "Balfour Beatty"
 company_website: "https://www.balfourbeatty.com"
 level: 6
 sectors: ["Construction & Property"]
-locations: ["Peterhead", "Scotland)"]
+locations: ["Peterhead"]
 work_pattern: null
 salary: null
 salary_max: null

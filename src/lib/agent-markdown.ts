@@ -9,6 +9,7 @@ import { formatDate, formatSalary } from "@/lib/format";
 import { getGuide, getGuides, type Guide } from "@/lib/guides";
 import { getRecentRoles, getRoles } from "@/lib/roles";
 import { formatMonths, getStandardSummaries, isOpen, providersForStandard, rolesForStandard, type Standard } from "@/lib/standards";
+import { sourceOf } from "@/lib/source";
 import { ALL_TOOLS } from "@/lib/tools";
 import type { Role } from "@/lib/types";
 
@@ -50,8 +51,8 @@ export function roleMarkdown(o: Role, heading = "#") {
     ["Training provider", o.trainingProvider],
     ["Visa sponsorship", o.visaSponsorship === null ? null : o.visaSponsorship ? "Available" : "Not available"],
     ["Apply", o.applyUrl],
-    ["Official source", o.sourceUrl],
-    ["Last verified", o.lastVerified ? formatDate(o.lastVerified) : "Not yet verified"],
+    [sourceOf(o.sourceUrl).label, o.sourceUrl],
+    ["Last checked", o.lastVerified ? `${formatDate(o.lastVerified)}, against ${sourceOf(o.sourceUrl).checkedAgainst}` : "Not yet checked"],
     ["Page", abs(`/roles/${o.id}`)],
   ];
   return [
@@ -192,7 +193,7 @@ export function homeMarkdown() {
     .sort((a, b) => a.closes!.localeCompare(b.closes!))
     .slice(0, 10);
   return [
-    `# ${site.name}: every UK degree apprenticeship`,
+    `# ${site.name}: UK degree apprenticeships`,
     "",
     `> ${site.description}`,
     "",

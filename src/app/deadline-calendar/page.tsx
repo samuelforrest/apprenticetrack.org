@@ -11,7 +11,7 @@ import { site } from "@/config/site";
 export const metadata: Metadata = {
   title: "Degree apprenticeship deadline calendar",
   description:
-    "Every degree apprenticeship opening date and closing date in Google Calendar, Apple Calendar or Outlook. Updates on its own. Free, no sign-up.",
+    "Degree apprenticeship opening and closing dates in Google Calendar, Apple Calendar or Outlook. Updates on its own. Free, no sign-up.",
   alternates: { canonical: "/deadline-calendar" },
 };
 
@@ -44,7 +44,7 @@ export default function DeadlineCalendarPage() {
     <PageShell>
       <PageHeader
         title="Deadline calendar"
-        description="Every degree apprenticeship opening and closing date, in your own calendar. No account or email needed."
+        description="Opening and closing dates for the roles we list, in your own calendar. No account or email needed."
         actions={
           <>
             <Button size="lg" nativeButton={false} render={<a href={googleUrl} target="_blank" rel="noopener noreferrer" />}>

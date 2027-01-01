@@ -6,6 +6,7 @@ import {
 import type { Metadata } from "next";
 import Link from "@/components/site/link";
 
+import { BrowseLinks } from "@/components/roles/browse-links";
 import { ClosingSoon } from "@/components/roles/closing-soon";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,11 +18,7 @@ import {
 import { ToolsGrid } from "@/components/site/tools-grid";
 import { Card } from "@/components/ui/card";
 import { site } from "@/config/site";
-import {
-  getEmployers,
-  getRoles,
-  toSummary,
-} from "@/lib/roles";
+import { getOpenRoles, serverToday, toSummary } from "@/lib/roles";
 
 // Page-level `alternates` replaces the layout's, so the RSS link is repeated here.
 export const metadata: Metadata = {
@@ -35,10 +32,15 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const roles = getRoles();
-  const buildDay = new Date().toISOString().slice(0, 10);
-  const open = roles.filter((o) => !o.closes || o.closes >= buildDay);
-  const employers = getEmployers();
+  const open = getOpenRoles();
+  const employers = new Set(open.map((o) => o.company));
+  const today = serverToday();
+  // Only the next deadlines are sent to the browser, with spares for days the site isn't rebuilt.
+  const closingSoon = open
+    .filter((o) => o.closes && (!o.opens || o.opens <= today))
+    .sort((a, b) => a.closes!.localeCompare(b.closes!))
+    .slice(0, 60)
+    .map(toSummary);
   const salaries = open
     .map((o) => o.salary)
     .filter((n): n is number => n !== null)
@@ -48,7 +50,7 @@ export default function HomePage() {
     : null;
   const stats = [
     { value: open.length, label: "open roles" },
-    { value: employers.length, label: "employers" },
+    { value: employers.size, label: "employers" },
     ...(medianSalary
       ? [{ value: `£${Math.round(medianSalary / 1000)}k`, label: "typical salary" }]
       : []),
@@ -98,7 +100,7 @@ export default function HomePage() {
             Find your <span className="text-brand">degree apprenticeship</span>
           </h1>
           <p className="max-w-xl text-lg text-balance text-muted-foreground">
-            Every Level 6 and 7 degree apprenticeship in the UK, with
+            {open.length} open Level 6 and 7 roles across the UK, with
             salaries, closing dates and entry requirements in one place.
             Then the tools to land one.
           </p>
@@ -155,7 +157,7 @@ export default function HomePage() {
             <ArrowRightIcon data-icon="inline-end" />
           </Button>
         </div>
-        <ClosingSoon roles={open.map(toSummary)} limit={6} />
+        <ClosingSoon roles={closingSoon} buildDay={today} limit={6} />
       </section>
 
       <section id="tools" aria-labelledby="tools-title" className="flex scroll-mt-20 flex-col gap-8">
@@ -169,6 +171,8 @@ export default function HomePage() {
         </div>
         <ToolsGrid />
       </section>
+
+      <BrowseLinks />
     </div>
   );
 }
