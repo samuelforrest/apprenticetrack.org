@@ -4,8 +4,7 @@
 // - Until someone accepts cookies, page views are counted without cookies or browser storage.
 // - If they accept, PostHog sets cookies and may record the pages listed in RECORDED_PAGES.
 //
-// The CV, cover letter, interview and test pages promise that what people type stays in their
-// browser. Check those promises, and /privacy, before changing what is collected here.
+// Check the promises on /privacy before changing what is collected here.
 import type { PostHog } from "posthog-js";
 
 const token = process.env.NEXT_PUBLIC_POSTHOG_TOKEN;
@@ -13,17 +12,12 @@ const token = process.env.NEXT_PUBLIC_POSTHOG_TOKEN;
 /**
  * The only pages replay may record, including anything beneath them. This is an allowlist so that a
  * new page is never recorded by accident. Never add pages where people enter or see their own
- * details: CV, cover letter, interview, coach, saved roles, tests, personality or games.
+ * details.
  */
 const RECORDED_PAGES = [
   "/roles",
-  "/recent",
   "/degree-apprenticeships",
   "/courses",
-  "/course",
-  "/insights",
-  "/deadline-calendar",
-  "/open-data",
   "/ai",
 ];
 

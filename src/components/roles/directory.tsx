@@ -1,6 +1,6 @@
 "use client";
 
-import { BookmarkIcon, ChevronDownIcon, SearchXIcon, SlidersHorizontalIcon, XIcon } from "lucide-react";
+import { ChevronDownIcon, SearchXIcon, SlidersHorizontalIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
@@ -23,7 +23,6 @@ import { useToday } from "@/lib/dates";
 import { matchesFilters, parseFilters } from "@/lib/filter";
 import { plural } from "@/lib/format";
 import { DISTANCES, hasCoordinates } from "@/lib/places";
-import { useSaved } from "@/lib/saved";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import type { RoleSummary } from "@/lib/types";
 
@@ -104,18 +103,15 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
   const { level, sector, location, within } = filters;
   const sort = params.get("sort") ?? "deadline";
   const includeClosed = params.get("closed") === "1";
-  // Saved only: the shortlist kept in this browser, closed roles included so nothing goes missing.
-  const savedOnly = params.get("saved") === "1";
   // How many cards are shown. In the URL so the back button returns to the same place in the list.
   const show = Math.max(PAGE_SIZE, Math.min(Number(params.get("show")) || 0, roles.length));
-  const saved = useSaved();
 
   // The search box updates instantly; the URL catches up after a short pause.
   const [query, setQuery] = useState(params.get("q") ?? "");
 
   // The filters start hidden, unless the link already uses one.
   const [filtersOpen, setFiltersOpen] = useState(() =>
-    ["level", "sector", "location", "sort", "closed", "saved"].some((key) => params.get(key)),
+    ["level", "sector", "location", "sort", "closed"].some((key) => params.get(key)),
   );
   const resultsRef = useRef<HTMLDivElement>(null);
 
@@ -155,9 +151,7 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
   const results = useMemo(() => {
     // The search box is ahead of the URL while typing, so match on its live value.
     const live = { q: query.trim(), level, sector, location, within };
-    const savedIds = new Set(saved ?? []);
     const items = roles.filter((o) => {
-      if (savedOnly) return savedIds.has(o.id) && matchesFilters(o, live);
       if (!includeClosed && o.closes && o.closes < today) return false;
       return matchesFilters(o, live);
     });
@@ -188,7 +182,7 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
         return items.sort((a, b) => key(a).localeCompare(key(b)) || byCompany(a, b));
       }
     }
-  }, [roles, query, level, sector, location, within, includeClosed, savedOnly, saved, sort, today]);
+  }, [roles, query, level, sector, location, within, includeClosed, sort, today]);
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
@@ -307,15 +301,6 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
                 <p className="text-sm text-muted-foreground" aria-hidden>
                   {plural(results.length, "role", "roles")}
                 </p>
-                <Button
-                  variant={savedOnly ? "default" : "outline"}
-                  size="sm"
-                  aria-pressed={savedOnly}
-                  onClick={() => setParam("saved", savedOnly ? null : "1")}
-                >
-                  <BookmarkIcon data-icon="inline-start" className={savedOnly ? "fill-current" : undefined} />
-                  Saved{saved && saved.length > 0 ? ` (${saved.length})` : ""}
-                </Button>
                 <AlertsMenu filters={filters} />
               </div>
             </div>
@@ -342,26 +327,7 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
       </div>
 
       <div ref={resultsRef} className="scroll-mt-6">
-      {results.length === 0 && savedOnly ? (
-        <Empty className="rounded-4xl border">
-          <EmptyHeader>
-            <EmptyMedia variant="icon">
-              <BookmarkIcon />
-            </EmptyMedia>
-            <EmptyTitle>{saved && saved.length > 0 ? "None of your saved roles match" : "No saved roles yet"}</EmptyTitle>
-            <EmptyDescription>
-              {saved && saved.length > 0
-                ? "Try clearing the search or filters."
-                : "Tap the bookmark on any role to save it here. Saved roles stay in this browser."}
-            </EmptyDescription>
-          </EmptyHeader>
-          <EmptyContent>
-            <Button variant="outline" onClick={() => setParam("saved", null)}>
-              Show all roles
-            </Button>
-          </EmptyContent>
-        </Empty>
-      ) : results.length === 0 ? (
+      {results.length === 0 ? (
         <Empty className="rounded-4xl border">
           <EmptyHeader>
             <EmptyMedia variant="icon">

@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 // Every listing page is pre-rendered from content/roles at build time.
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // These endpoints read listings (and, for /mcp, guides) from disk at request time.
+  // These endpoints read listings (and, for /mcp, courses) from disk at request time.
   outputFileTracingIncludes: {
     "/mcp": ["./content/**/*"],
     "/feed.xml": ["./content/roles/**/*"],
@@ -27,17 +27,10 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
-      // Every test type has its own top-level page.
-      { source: "/tests", destination: "/tools", permanent: true },
-      { source: "/tests/sjt-:test", destination: "/situational-judgement/:test", permanent: true },
-      { source: "/tests/numerical-:test", destination: "/numerical-reasoning/:test", permanent: true },
-      { source: "/tests/verbal-:test", destination: "/verbal-reasoning/:test", permanent: true },
-      { source: "/tests/logical-:test", destination: "/logical-reasoning/:test", permanent: true },
-      { source: "/tests/personality", destination: "/personality", permanent: true },
-      { source: "/tests/games", destination: "/arctic-shores", permanent: true },
-      { source: "/tests/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
-      { source: "/games", destination: "/arctic-shores", permanent: true },
-      { source: "/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
+      // The newest-first list is now a sort order on the home page.
+      { source: "/recent", destination: "/?sort=opened", permanent: true },
+      { source: "/saved", destination: "/", permanent: true },
+      { source: "/tools", destination: "/", permanent: true },
       // The university hub was removed before launch.
       { source: "/universities", destination: "/", permanent: true },
       { source: "/universities/:slug*", destination: "/", permanent: true },
@@ -47,9 +40,6 @@ const nextConfig: NextConfig = {
       { source: "/employers", destination: "/", permanent: true },
       { source: "/employers/:slug*", destination: "/", permanent: true },
       { source: "/apprenticeships/:id", destination: "/roles/:id", permanent: true },
-      // Guides became lessons in the course.
-      { source: "/guides", destination: "/course", permanent: true },
-      { source: "/guides/:slug", destination: "/course/:slug", permanent: true },
     ];
   },
   // Markdown for AI agents (src/app/md, src/lib/agent-markdown.ts): add ".md" to a page URL,
@@ -59,10 +49,7 @@ const nextConfig: NextConfig = {
     const pages: [string, string][] = [
       ["/", "/md"],
       ["/roles", "/md/roles"],
-      ["/recent", "/md/recent"],
-      ["/course", "/md/course"],
       ["/roles/:id", "/md/roles/:id"],
-      ["/course/:slug", "/md/course/:slug"],
       ["/courses", "/md/courses"],
       ["/courses/:slug", "/md/courses/:slug"],
     ];
@@ -70,10 +57,7 @@ const nextConfig: NextConfig = {
       beforeFiles: [
         { source: "/index.md", destination: "/md" },
         { source: "/roles.md", destination: "/md/roles" },
-        { source: "/recent.md", destination: "/md/recent" },
-        { source: "/course.md", destination: "/md/course" },
         { source: "/roles/:id.md", destination: "/md/roles/:id" },
-        { source: "/course/:slug.md", destination: "/md/course/:slug" },
         { source: "/courses.md", destination: "/md/courses" },
         { source: "/courses/:slug.md", destination: "/md/courses/:slug" },
         ...pages.map(([source, destination]) => ({ source, destination, has: wantsMarkdown })),
@@ -90,7 +74,7 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "DENY" },
-          { key: "Permissions-Policy", value: "camera=(self), microphone=(self), geolocation=()" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
     ];

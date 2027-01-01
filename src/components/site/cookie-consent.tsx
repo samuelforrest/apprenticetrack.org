@@ -23,8 +23,7 @@ export function CookieBanner() {
       className="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-2xl flex-col gap-3 rounded-2xl border bg-card p-4 text-sm shadow-lg sm:flex-row sm:items-center print:hidden"
     >
       <p className="flex-1 text-muted-foreground">
-        Can we use cookies to see how people use the site? If you accept, we may record how you browse our listings and
-        guides, but never your CV, cover letter or practice tests.{" "}
+        Can we use cookies to see how people use the site? If you accept, we may record how you browse our listings.{" "}
         <Link href="/privacy" className="text-foreground underline underline-offset-4">
           Privacy
         </Link>
