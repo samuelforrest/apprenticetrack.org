@@ -3,8 +3,6 @@
 import { site } from "@/config/site";
 import type { Role } from "@/lib/types";
 
-const host = new URL(site.url).hostname;
-
 // YYYY-MM-DD → YYYYMMDD, and the day after (all-day events end exclusively).
 const icsDate = (d: string) => d.replaceAll("-", "");
 const nextDay = (d: string) => icsDate(new Date(Date.parse(`${d}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10));
@@ -49,7 +47,7 @@ function roleEvents(o: CalendarRole, stamp: string) {
 
   const event = (kind: "opens" | "closes", date: string, summary: string, detail: string, alarms: string[][]) => [
     "BEGIN:VEVENT",
-    `UID:${o.id}-${kind}@${host}`,
+    `UID:${o.id}-${kind}@${site.feedId}`,
     `DTSTAMP:${stamp}`,
     `DTSTART;VALUE=DATE:${icsDate(date)}`,
     `DTEND;VALUE=DATE:${nextDay(date)}`,

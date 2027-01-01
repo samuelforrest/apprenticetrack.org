@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { site } from "@/config/site";
 import { getGuides } from "@/lib/guides";
+import { getLandingPages } from "@/lib/landing";
 import { getRoles } from "@/lib/roles";
 import { getStandards } from "@/lib/standards";
 import { PLAYABLE } from "@/lib/games";
@@ -19,6 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
+    ...getLandingPages()
+      .filter((p) => p.roles.length > 0)
+      .map((p) => ({ url: url(`/degree-apprenticeships/${p.slug}`), changeFrequency: "daily" as const, priority: 0.8 })),
     { url: url("/recent"), changeFrequency: "daily", priority: 0.8 },
     { url: url("/courses"), changeFrequency: "weekly", priority: 0.8 },
     ...getStandards().map((c) => ({

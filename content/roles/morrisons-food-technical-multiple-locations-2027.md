@@ -4,7 +4,7 @@ company: "Morrisons"
 company_website: "https://www.morrisons-corporate.com"
 level: 6
 sectors: ["Technology", "Consumer & Retail"]
-locations: ["Greenside", "Wear)", "Winsford"]
+locations: ["Greenside", "Winsford"]
 work_pattern: null
 salary: null
 salary_max: null

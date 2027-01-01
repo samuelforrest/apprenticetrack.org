@@ -9,9 +9,9 @@ import { site } from "@/config/site";
 import { getRoles } from "@/lib/roles";
 
 export const metadata: Metadata = {
-  title: "Open data: download every degree apprenticeship",
+  title: "Open data: download our degree apprenticeship listings",
   description:
-    "Download every UK degree apprenticeship listing as CSV or JSON: employer, salary, location, level, opening and closing dates. Free and open.",
+    "Download our UK degree apprenticeship listings as CSV or JSON: employer, salary, location, level, opening and closing dates. Free and open.",
   alternates: { canonical: "/open-data" },
 };
 
@@ -66,7 +66,7 @@ export default function OpenDataPage() {
           <a href={`${site.repoUrl}/blob/main/LICENSE`} className="text-brand hover:underline" target="_blank" rel="noopener noreferrer">
             AGPL-3.0
           </a>
-          , like the rest of {site.name}. Every listing links to its official source, but always check the employer&apos;s own page before
+          , like the rest of {site.name}. Every listing links to its source, but always check the employer&apos;s own page before
           applying.
         </p>
         <p>

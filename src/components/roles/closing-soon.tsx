@@ -1,29 +1,20 @@
 "use client";
 
 import { RoleCard } from "@/components/roles/role-card";
-import { Skeleton } from "@/components/ui/skeleton";
 import { useToday } from "@/lib/dates";
 import type { RoleSummary } from "@/lib/types";
 
-/** The next few deadlines. Needs today's date, so it fills in after hydration. */
+/** The next few deadlines. Pre-rendered as of the build day, then corrected to today's date in the browser. */
 export function ClosingSoon({
   roles,
+  buildDay,
   limit = 3,
 }: {
   roles: RoleSummary[];
+  buildDay: string;
   limit?: number;
 }) {
-  const today = useToday();
-
-  if (!today) {
-    return (
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {Array.from({ length: 3 }, (_, i) => (
-          <Skeleton key={i} className="h-64 rounded-2xl" />
-        ))}
-      </div>
-    );
-  }
+  const today = useToday() ?? buildDay;
 
   const upcoming = roles
     .filter(

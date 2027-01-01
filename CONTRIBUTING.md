@@ -112,7 +112,7 @@ Don't delete a listing because it has closed: it shows as "Closed" automatically
 
 ## Rules
 
-- **Official sources only.** No details from forums, agencies or other job boards.
+- **Official sources only.** No details from forums or agencies. Some roles were found through Gradcracker or Higherin: their pages say so, and replacing those details and `source_url` with the employer's own page is one of the most useful fixes you can make.
 - **Real UK apprenticeships only**, from the employer directly. No agencies, and nothing that charges applicants.
 - **Descriptions in your own words**, kept short.
 - One listing per programme per intake. When the same scheme opens for a new year, add a new file (see [Each intake is its own listing](#each-intake-is-its-own-listing)).

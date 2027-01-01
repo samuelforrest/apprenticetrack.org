@@ -5,6 +5,7 @@ import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { Button } from "@/components/ui/button";
+import { NO_FILTERS } from "@/lib/filter";
 import { formatDate, plural } from "@/lib/format";
 import { getRecentRoles, toSummary } from "@/lib/roles";
 import type { Role } from "@/lib/types";
@@ -37,7 +38,7 @@ export default function RecentPage() {
         description="The newest listings first. Follow along by RSS, or get a calendar that fills itself in as roles are added."
         actions={
           <>
-            <AlertsMenu filters={{ q: "", level: "all", sector: "all", location: "all" }} />
+            <AlertsMenu filters={NO_FILTERS} />
             <Button variant="outline" size="sm" nativeButton={false} render={<a href="/feed.xml" />}>
               <RssIcon data-icon="inline-start" />
               RSS

@@ -28,6 +28,7 @@ import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { matchesFilters, parseFilters } from "@/lib/filter";
 import { plural } from "@/lib/format";
+import { DISTANCES, hasCoordinates } from "@/lib/places";
 import { useSaved } from "@/lib/saved";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import type { RoleSummary } from "@/lib/types";
@@ -77,23 +78,41 @@ export function FilterSelect({
   );
 }
 
+type DirectoryProps = { roles: RoleSummary[]; buildDay: string };
+
+const PAGE_SIZE = 60;
+const NO_PARAMS = new URLSearchParams();
+
 /**
  * Searchable, filterable list of roles. Filters live in the URL so
  * results can be shared and survive the back button.
  */
-export function Directory({ roles }: { roles: RoleSummary[] }) {
+export function Directory(props: DirectoryProps) {
+  return <DirectoryView {...props} params={useSearchParams()} />;
+}
+
+/**
+ * The directory with no filters set. It's the Suspense fallback for Directory, so the
+ * pre-rendered page holds real links to roles instead of a skeleton.
+ */
+export function DirectoryFallback(props: DirectoryProps) {
+  return <DirectoryView {...props} params={NO_PARAMS} />;
+}
+
+function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: { get(key: string): string | null } }) {
   const router = useRouter();
   const pathname = usePathname();
-  const params = useSearchParams();
-  const today = useToday();
+  const today = useToday() ?? buildDay;
 
   // Validated filters from the URL; these also drive the alert feeds.
   const filters = parseFilters(params);
-  const { level, sector, location } = filters;
+  const { level, sector, location, within } = filters;
   const sort = params.get("sort") ?? "deadline";
   const includeClosed = params.get("closed") === "1";
   // Saved only: the shortlist kept in this browser, closed roles included so nothing goes missing.
   const savedOnly = params.get("saved") === "1";
+  // How many cards are shown. In the URL so the back button returns to the same place in the list.
+  const show = Math.max(PAGE_SIZE, Math.min(Number(params.get("show")) || 0, roles.length));
   const saved = useSaved();
 
   // The search box updates instantly; the URL catches up after a short pause.
@@ -118,6 +137,12 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only the query should trigger a URL write
   }, [query]);
 
+  // A distance only means something alongside a place, so clearing the place clears both.
+  const setLocation = (value: string) => {
+    if (value === "all" || !hasCoordinates(value)) setParam("within", null);
+    setParam("location", value);
+  };
+
   const locationOptions = useMemo(() => {
     const counts = new Map<string, number>();
     for (const o of roles) for (const l of o.locations) counts.set(l, (counts.get(l) ?? 0) + 1);
@@ -128,11 +153,11 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
 
   const results = useMemo(() => {
     // The search box is ahead of the URL while typing, so match on its live value.
-    const live = { q: query.trim(), level, sector, location };
+    const live = { q: query.trim(), level, sector, location, within };
     const savedIds = new Set(saved ?? []);
     const items = roles.filter((o) => {
       if (savedOnly) return savedIds.has(o.id) && matchesFilters(o, live);
-      if (!includeClosed && today && o.closes && o.closes < today) return false;
+      if (!includeClosed && o.closes && o.closes < today) return false;
       return matchesFilters(o, live);
     });
 
@@ -145,7 +170,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
         return items.sort(byCompany);
       case "opened": {
         // Already open, newest first; then opening later, soonest first; then no published date.
-        const rank = (o: RoleSummary) => (!o.opens ? 2 : today && o.opens > today ? 1 : 0);
+        const rank = (o: RoleSummary) => (!o.opens ? 2 : o.opens > today ? 1 : 0);
         return items.sort((a, b) => {
           const ra = rank(a);
           const rb = rank(b);
@@ -158,18 +183,18 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
       default: {
         // Open roles with a known deadline first, soonest first; then everything else.
         const key = (o: RoleSummary) =>
-          o.closes && (!today || o.closes >= today) ? o.closes : "9999-12-31";
+          o.closes && o.closes >= today ? o.closes : "9999-12-31";
         return items.sort((a, b) => key(a).localeCompare(key(b)) || byCompany(a, b));
       }
     }
-    }, [roles, query, level, sector, location, includeClosed, savedOnly, saved, sort, today]);
+  }, [roles, query, level, sector, location, within, includeClosed, savedOnly, saved, sort, today]);
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
   const clearAll = () => {
     setQuery("");
     const next = new URLSearchParams(window.location.search);
-    for (const key of ["q", "level", "sector", "location"]) next.delete(key);
+    for (const key of ["q", "level", "sector", "location", "within"]) next.delete(key);
     const qs = next.toString();
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   };
@@ -179,7 +204,7 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
     query.trim() && { key: "q", label: `“${query.trim()}”`, clear: () => setQuery("") },
     level !== "all" && { key: "level", label: `Level ${level}`, clear: () => setParam("level", null) },
     sector !== "all" && { key: "sector", label: sector, clear: () => setParam("sector", null) },
-    location !== "all" && { key: "location", label: location, clear: () => setParam("location", null) },
+    location !== "all" && { key: "location", label: within ? `Within ${within} miles of ${location}` : location, clear: () => setLocation("all") },
   ].filter((c): c is { key: string; label: string; clear: () => void } => Boolean(c));
 
   return (
@@ -224,11 +249,24 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
           <FilterSelect
             label="Location"
             value={location}
-            onChange={(v) => setParam("location", v)}
+            onChange={setLocation}
             options={[{ value: "all", label: "All locations" }, ...locationOptions]}
           />
           <FilterSelect label="Sort" value={sort} onChange={(v) => setParam("sort", v === "deadline" ? null : v)} options={SORTS} />
         </div>
+        {location !== "all" && hasCoordinates(location) && (
+          <div className="sm:w-64">
+            <FilterSelect
+              label="Distance"
+              value={String(within)}
+              onChange={(v) => setParam("within", v === "0" ? null : v)}
+              options={[
+                { value: "0", label: `${location} only` },
+                ...DISTANCES.map((d) => ({ value: String(d), label: `Within ${d} miles of ${location}` })),
+              ]}
+            />
+          </div>
+        )}
         {activeChips.length > 0 && (
           <div className="flex flex-wrap items-center gap-2">
             {activeChips.map((chip) => (
@@ -320,10 +358,17 @@ export function Directory({ roles }: { roles: RoleSummary[] }) {
         <section aria-labelledby="results-heading">
         <h2 id="results-heading" className="sr-only">Results</h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-          {results.map((o) => (
+          {results.slice(0, show).map((o) => (
             <RoleCard key={o.id} role={o} date={sort === "opened" ? "opens" : "closes"} />
           ))}
         </div>
+        {results.length > show && (
+          <div className="mt-6 text-center">
+            <Button variant="outline" onClick={() => setParam("show", String(show + PAGE_SIZE))}>
+              Show more ({results.length - show} left)
+            </Button>
+          </div>
+        )}
         </section>
       )}
     </div>

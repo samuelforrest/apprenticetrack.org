@@ -4,7 +4,7 @@ company: "Morgan Sindall Infrastructure"
 company_website: "https://www.morgansindallinfrastructure.com"
 level: 6
 sectors: ["Business & Management", "Construction & Property"]
-locations: ["Mow Row"]
+locations: ["Moor Row"]
 salary: 26785
 salary_max: null
 salary_note: null

@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name}: every UK degree apprenticeship`,
+    default: `${site.name}: UK degree apprenticeships`,
     template: `%s | ${site.name}`,
   },
   description: site.description,

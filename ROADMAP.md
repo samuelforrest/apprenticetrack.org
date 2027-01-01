@@ -12,7 +12,8 @@ Order matters: each step should be pulling its weight before the next starts.
 
 ## Next: keep data fresh
 
-- [ ] Scheduled job that opens an issue for listings whose `closes` has passed, or whose `last_verified` is older than 90 days
+- [x] Daily GOV.UK import that opens a pull request, and an issue listing undated roles not checked for 30 days ([freshness.yml](.github/workflows/freshness.yml))
+- [ ] Check the roles sourced from Gradcracker and Higherin against the employers' own pages
 - [ ] Link checker for `apply_url` / `source_url` in CI
 
 ## Later: only once students are coming back
