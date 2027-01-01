@@ -31,6 +31,7 @@ No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_
 | `bun run validate` | Check every listing against the schema |
 | `bun run test` | Unit tests |
 | `bun run check` | Validate, lint, typecheck and test (what CI runs, plus a build) |
+| `bun run import` | Find new roles on GOV.UK and Gradcracker. Reports only; add `--write` to draft the files, or `govuk` or `gradcracker` for one source |
 | `bun run freshness` | List undated roles nobody has checked for 30 days |
 | `bun run build` | Production build |
 
@@ -39,7 +40,7 @@ No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_
 ```
 content/roles/   one .md file per listing (the filename is the URL)
 content/schema/          JSON Schema for listing frontmatter
-scripts/                 content validation
+scripts/                 role import, content validation
 src/app/                 routes
 src/components/          UI (ui/ is shadcn)
 src/config/site.ts       name, URLs: rename the project here

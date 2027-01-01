@@ -30,7 +30,7 @@ jobs:
       - name: Import from GOV.UK
         run: |
           set -o pipefail
-          bun scripts/import-govuk.ts --write | tee "$RUNNER_TEMP/import.log"
+          bun run import govuk --write | tee "$RUNNER_TEMP/import.log"
       # GitHub doesn't start CI on pull requests opened by a workflow, so check here and say so.
       - name: Check
         id: check
