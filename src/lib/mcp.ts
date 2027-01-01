@@ -1,5 +1,5 @@
 // The public MCP server behind /mcp: lets AI assistants such as Claude and ChatGPT search
-// the listings and read the guides. Read-only, no sign-in, and stateless (a fresh server
+// the listings and courses. Read-only, no sign-in, and stateless (a fresh server
 // per request), so it runs as an ordinary serverless function.
 import "server-only";
 
@@ -7,22 +7,19 @@ import { McpServer } from "@modelcontextprotocol/server";
 import * as z from "zod/v4";
 
 import { site } from "@/config/site";
-import { getGuide, getGuides } from "@/lib/guides";
 import { getExportedRoles } from "@/lib/export";
 import { isWithin, placeNames } from "@/lib/places";
 import { getRoles } from "@/lib/roles";
 import { standardMarkdown } from "@/lib/agent-markdown";
 import { getStandard, getStandardSummaries } from "@/lib/standards";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
-import { TESTS, testPath } from "@/lib/tests";
 import type { Role } from "@/lib/types";
 
-const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's), plus a free course and practice tests for applicants.
+const INSTRUCTIONS = `${site.name} is a free, open-source directory of UK degree apprenticeships (Level 6 bachelor's and Level 7 master's).
 
 - Use search_roles to find apprenticeships by keyword, sector, level, location, minimum salary or closing date. For "near" a town, pass within_miles (30 is a sensible default). Closed roles are hidden unless include_closed is true.
 - Use get_role for the full details of one role, including entry requirements and the description.
 - Use list_filters to see valid sectors and the most common locations.
-- Use list_guides and get_guide for the course lessons: advice on applying, online tests, interviews and assessment centres.
 - Use search_courses and get_course to research apprenticeship courses (standards): what you'd learn (knowledge, skills and behaviours), specialisms, job titles, length, and the listed roles on each.
 
 Always give the user the role's url and remind them to confirm details on the employer's official page (applyUrl) before applying, because listings can change.`;
@@ -161,41 +158,6 @@ export function createServer() {
         levels: LEVELS.map((l) => ({ level: l.id, qualification: l.qualification, openRoles: open.filter((r) => r.level === l.id).length })),
         topLocations: locations.map(([location, openRoles]) => ({ location, openRoles })),
       });
-    },
-  );
-
-  server.registerTool(
-    "list_guides",
-    {
-      title: "List course lessons and practice tests",
-      description: "Lessons from the free course on applying for degree apprenticeships, plus the free practice tests on the site.",
-      inputSchema: z.object({}),
-      annotations: READ_ONLY,
-    },
-    async () =>
-      json({
-        guides: getGuides().map((g) => ({ slug: g.slug, title: g.title, description: g.description, type: g.type, url: `${site.url}/course/${g.slug}` })),
-        practiceTests: TESTS.map((t) => ({ title: t.title, category: t.category, questions: t.questions.length, url: `${site.url}${testPath(t)}` })),
-        cvBuilder: `${site.url}/cv`,
-      }),
-  );
-
-  server.registerTool(
-    "get_guide",
-    {
-      title: "Read a course lesson",
-      description: "The full text (Markdown) of one course lesson, by its slug from list_guides.",
-      inputSchema: z.object({ slug: z.string().describe("e.g. 'video-interviews'") }),
-      annotations: READ_ONLY,
-    },
-    async ({ slug }) => {
-      const guide = getGuide(slug);
-      if (!guide) {
-        return { content: [{ type: "text" as const, text: `No lesson with slug "${slug}". Use list_guides to find valid slugs.` }], isError: true };
-      }
-      return {
-        content: [{ type: "text" as const, text: `# ${guide.title}\n\n${guide.body}\n\nSource: ${site.url}/course/${guide.slug}` }],
-      };
     },
   );
 

@@ -29,12 +29,6 @@ export default function PrivacyPage() {
         <Section title="Your cookie choice">
           <CookieChoice />
         </Section>
-        <Section title="What stays in your browser">
-          <p>
-            What you enter in the CV builder, cover letter builder, interview practice, career coach and practice tests is
-            not sent to us or recorded. Your saved roles, notes and scores are stored in your browser.
-          </p>
-        </Section>
         <Section title="What we count for everyone">
           <p>
             We count page views to see which pages are useful. This uses no cookies and stores nothing in your browser
@@ -49,12 +43,11 @@ export default function PrivacyPage() {
         <Section title="What we collect if you accept cookies">
           <p>
             Cookies and browser storage let us tell when the same browser comes back. We may also record visits to the
-            home page, role listings, courses and guides: what was on screen, clicks, scrolling and mouse movement.
+            home page, role listings and courses: what was on screen, clicks, scrolling and mouse movement.
             Text boxes are hidden in recordings, but what you search for can still show in the page address or results.
           </p>
           <p>
-            We never record the CV, cover letter, interview, career coach, saved roles, personality, practice test or game
-            pages. If you decline later, recording stops and we go back to counting page views without cookies.
+            If you decline later, recording stops and we go back to counting page views without cookies.
           </p>
         </Section>
         <Section title="Who handles the data">

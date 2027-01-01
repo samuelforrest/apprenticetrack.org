@@ -8,7 +8,6 @@ import { AddToCalendar } from "@/components/roles/add-to-calendar";
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
 import { RoleCard } from "@/components/roles/role-card";
-import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -105,8 +104,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          {/* On phones, Save and Apply live in the bar pinned to the bottom of the screen instead. */}
-          <SaveButton id={o.id} title={`${o.title} at ${o.company}`} className="hidden md:inline-flex" />
+          {/* On phones, Apply lives in the bar pinned to the bottom of the screen instead. */}
           <AddToCalendar id={o.id} opens={o.opens} closes={o.closes} />
           <Button
             className="hidden md:inline-flex"
@@ -230,7 +228,6 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
       {/* Phones: Apply stays in reach while reading. Sticky (not fixed), so it stops at the end of the page. */}
       <div className="sticky bottom-0 z-30 -mx-4 flex gap-2 border-t bg-background/90 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md md:hidden">
-        <SaveButton id={o.id} title={`${o.title} at ${o.company}`} className="h-11" />
         <Button
           className="h-11 flex-1"
           nativeButton={false}

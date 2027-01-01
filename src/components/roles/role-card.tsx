@@ -3,7 +3,6 @@ import Link from "@/components/site/link";
 
 import { CompanyLogo } from "@/components/roles/company-logo";
 import { DeadlineBadge } from "@/components/roles/deadline-badge";
-import { SaveButton } from "@/components/roles/save-button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { formatDate, formatLocations, formatSalary } from "@/lib/format";
@@ -27,7 +26,6 @@ export function RoleCard({ role: o, date = "closes" }: { role: RoleSummary; date
           </h3>
           <p className="text-sm text-muted-foreground">{o.company}</p>
         </div>
-        <SaveButton id={o.id} title={`${o.title} at ${o.company}`} icon />
       </div>
 
       <div className="flex flex-wrap gap-1.5">

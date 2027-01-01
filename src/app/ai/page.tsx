@@ -13,7 +13,7 @@ import { INSTALL, MCP_ID, MCP_URL } from "@/lib/connect";
 
 export const metadata: Metadata = {
   title: "Use with AI: Claude, ChatGPT and MCP",
-  description: `Connect Claude, ChatGPT or your coding assistant to ${site.name}'s degree apprenticeship listings and course with our free MCP server. No sign-in.`,
+  description: `Connect Claude, ChatGPT or your coding assistant to ${site.name}'s degree apprenticeship listings and courses with our free MCP server. No sign-in.`,
   alternates: { canonical: "/ai" },
 };
 
@@ -23,15 +23,12 @@ const TOOLS = [
   { name: "list_filters", does: "Valid sectors and levels, and the most common locations, with counts." },
   { name: "search_courses", does: "Search every Level 6 and 7 apprenticeship course by job, skill or subject." },
   { name: "get_course", does: "What you'd learn on a course, its length and who's hiring for it." },
-  { name: "list_guides", does: "Lessons from our free course, and our practice tests." },
-  { name: "get_guide", does: "The full text of a lesson, such as how to prepare for a video interview." },
 ];
 
 const PROMPTS = [
   "Find software engineering degree apprenticeships near Manchester that close in the next month.",
   "Which open Level 6 engineering apprenticeships pay the most? Show salaries and closing dates.",
   "I'm predicted ABB in Maths, Physics and Chemistry. Which open roles could suit me, and why?",
-  "Using the video interview lesson, give me five practice questions for this role, then mark my answers.",
 ];
 
 const NO_MCP_PROMPT = `Use the degree apprenticeship data from ${site.name}. A summary of the site is at ${site.url}/llms.txt and every listing is at ${site.url}/roles.json. Only use information from those pages, and include each role's link.`;
@@ -63,7 +60,7 @@ export default function AiPage() {
         title="Use with AI"
         description={
           <>
-            Connect Claude, ChatGPT or your coding assistant to our listings and course, then ask in plain English, such
+            Connect Claude, ChatGPT or your coding assistant to our listings and courses, then ask in plain English, such
             as &ldquo;find civil engineering apprenticeships in Leeds closing this month&rdquo;. It&apos;s free, needs no
             sign-in, and only reads public data.
           </>
@@ -274,8 +271,7 @@ export default function AiPage() {
         <ContentCard title="Good to know">
           <ul className="ml-5 list-disc space-y-2 text-[15px] leading-relaxed text-foreground/90">
             <li>
-              The server only reads public listings and lessons. It can&apos;t see your CV, test scores or anything else
-              in your browser.
+              The server only reads public listings and courses. It can&apos;t see anything in your browser.
             </li>
             <li>AI assistants make mistakes. Always check dates and requirements on the employer&apos;s official page before applying.</li>
             <li>

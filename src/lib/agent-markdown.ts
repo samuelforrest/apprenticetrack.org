@@ -1,16 +1,13 @@
 // Plain Markdown versions of the content pages, for AI agents and LLM crawlers.
-// Every page below is also served at its HTML URL + ".md" (e.g. /roles/abc.md, /course/cover-letters.md),
+// Every page below is also served at its HTML URL + ".md" (e.g. /roles/abc.md, /courses/some-course.md),
 // and to any request that sends `Accept: text/markdown` (see the rewrites in next.config.ts).
 import "server-only";
 
 import { site } from "@/config/site";
-import { COURSE_SLUGS, MODULES } from "@/lib/course";
 import { formatDate, formatSalary } from "@/lib/format";
-import { getGuide, getGuides, type Guide } from "@/lib/guides";
-import { getRecentRoles, getRoles } from "@/lib/roles";
+import { getRoles } from "@/lib/roles";
 import { formatMonths, getStandardSummaries, isOpen, providersForStandard, rolesForStandard, type Standard } from "@/lib/standards";
 import { sourceOf } from "@/lib/source";
-import { ALL_TOOLS } from "@/lib/tools";
 import type { Role } from "@/lib/types";
 
 const abs = (path: string) => `${site.url}${path}`;
@@ -116,75 +113,6 @@ export function rolesIndexMarkdown() {
   ].join("\n");
 }
 
-export function recentMarkdown() {
-  const recent = getRecentRoles()
-    .filter((o) => !o.closes || o.closes >= today())
-    .slice(0, 60);
-  return [
-    "# Recently added degree apprenticeships",
-    "",
-    `The newest open listings, by the date they were added. Subscribe with the [RSS feed](${abs("/feed.xml")}).`,
-    "",
-    ...recent.map((o) => roleLine(o).replace(/^- /, `- ${o.added ?? "Undated"}: `)),
-    "",
-  ].join("\n");
-}
-
-export function guideMarkdown(g: Guide, heading = "#") {
-  const lessonModule = MODULES.find((m) => m.lessons.some((l) => l.slug === g.slug));
-  return [
-    `${heading} ${g.title}`,
-    "",
-    `> ${g.description}`,
-    "",
-    [
-      lessonModule ? `Course module: ${lessonModule.title}` : null,
-      `Published ${formatDate(g.published)}`,
-      g.updated ? `updated ${formatDate(g.updated)}` : null,
-      `${g.readingMinutes} min read`,
-      `Page: ${abs(`/course/${g.slug}`)}`,
-    ]
-      .filter(Boolean)
-      .join(" · "),
-    "",
-    heading === "#" ? g.body : g.body.replace(/^(#{1,4}) /gm, `${heading.slice(1)}$1 `),
-  ].join("\n");
-}
-
-export function guidePageMarkdown(g: Guide) {
-  const lessonModule = MODULES.find((m) => m.lessons.some((l) => l.slug === g.slug));
-  const practice = lessonModule?.practice ?? [];
-  return [
-    guideMarkdown(g),
-    ...(practice.length ? ["", "## Practise", "", ...practice.map((p) => `- [${p.label}](${abs(p.href)})`)] : []),
-    "",
-  ].join("\n");
-}
-
-export function courseMarkdown() {
-  const extra = getGuides().filter((g) => !COURSE_SLUGS.includes(g.slug));
-  const lessonLine = (g: Guide) => `- [${g.title}](${abs(mdPath(`/course/${g.slug}`))}): ${g.description}`;
-  return [
-    "# Free degree apprenticeship course",
-    "",
-    "> Short lessons on every stage of applying for a degree apprenticeship: choosing a route, CVs and cover letters, online tests, interviews and assessment centres.",
-    "",
-    ...MODULES.flatMap((m) => [
-      `## ${m.title}`,
-      "",
-      m.summary,
-      "",
-      ...m.lessons.flatMap((l) => {
-        const g = getGuide(l.slug);
-        return g ? [lessonLine(g)] : [];
-      }),
-      ...(m.practice.length ? ["", `Practise: ${m.practice.map((p) => `[${p.label}](${abs(p.href)})`).join(" · ")}`] : []),
-      "",
-    ]),
-    ...(extra.length ? ["## More lessons", "", ...extra.map(lessonLine), ""] : []),
-  ].join("\n");
-}
-
 export function homeMarkdown() {
   const roles = getRoles();
   const open = roles.filter((o) => !o.closes || o.closes >= today());
@@ -202,8 +130,6 @@ export function homeMarkdown() {
     "## Start here",
     "",
     `- [All roles](${abs("/roles.md")}): every listing, with salary, location and closing date`,
-    `- [Recently added](${abs("/recent.md")})`,
-    `- [The free course](${abs("/course.md")}): how to apply, from CV to assessment centre`,
     `- [Course Researcher](${abs("/courses.md")}): what you'd learn on every Level 6 and 7 apprenticeship course`,
     `- [Site map for AI assistants](${abs("/llms.txt")}) and [full text](${abs("/llms-full.txt")})`,
     "",
@@ -211,13 +137,9 @@ export function homeMarkdown() {
     "",
     ...closingSoon.map(roleLine),
     "",
-    "## Free tools",
-    "",
-    ...ALL_TOOLS.map((t) => `- [${t.title}](${abs(t.href)}): ${t.description}`),
-    "",
     "## For AI agents",
     "",
-    `- Add \`.md\` to any role or lesson URL for Markdown, or send \`Accept: text/markdown\`.`,
+    `- Add \`.md\` to any role or course URL for Markdown, or send \`Accept: text/markdown\`.`,
     `- [All listings as JSON](${abs("/roles.json")}) · [CSV](${abs("/roles.csv")}) · [RSS](${abs("/feed.xml")}) · [iCalendar](${abs("/calendar.ics")})`,
     `- MCP server: ${abs("/mcp")} (read-only, no sign-in). Setup: ${abs("/ai")}`,
     "",
