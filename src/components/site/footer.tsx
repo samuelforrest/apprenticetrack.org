@@ -23,6 +23,9 @@ export function Footer() {
             <a href="/feed.xml" className="hover:text-foreground">
               RSS
             </a>
+            <Link href="/privacy" className="hover:text-foreground">
+              Privacy and cookies
+            </Link>
           </div>
         </div>
         {TOOL_GROUPS.map((group) => (
