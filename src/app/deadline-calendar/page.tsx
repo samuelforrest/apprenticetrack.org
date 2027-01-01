@@ -32,7 +32,7 @@ const STEPS: { title: string; body: React.ReactNode }[] = [
     title: "Only want some roles?",
     body: (
       <>
-        <Link href="/roles" className="text-brand hover:underline">Search or filter roles</Link>, then use Get alerts on the results
+        <Link href="/" className="text-brand hover:underline">Search or filter roles</Link>, then use Get alerts on the results
         for a calendar of just those roles.
       </>
     ),

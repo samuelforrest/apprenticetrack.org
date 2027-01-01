@@ -27,7 +27,7 @@ const rfc822 = (d: string) => new Date(`${d}T08:00:00Z`).toUTCString();
 
 export function rssFeed(filters: RoleFilters, roles: Role[]) {
   const query = filtersToQuery(filters);
-  const pageUrl = `${site.url}/roles${query ? `?${query}` : ""}`;
+  const pageUrl = `${site.url}/${query ? `?${query}` : ""}`;
   const selfUrl = `${site.url}/feed.xml${query ? `?${query}` : ""}`;
   const title = `${describeFilters(filters)} | ${site.name}`;
 

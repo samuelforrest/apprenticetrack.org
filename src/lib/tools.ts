@@ -29,11 +29,11 @@ export type Tool = {
   external?: boolean;
 };
 
-/** How the tools are grouped in the header and footer. */
+/** How the tools are grouped on /tools. */
 export type ToolGroup = { id: string; title: string; description: string; hrefs: string[] };
 
 export const TOOL_GROUPS: ToolGroup[] = [
-  { id: "find", title: "Find roles", description: "Search, compare and track every listing.", hrefs: ["/roles", "/insights", "/courses", "/deadline-calendar"] },
+  { id: "find", title: "Find roles", description: "Search, compare and track every listing.", hrefs: ["/", "/insights", "/courses", "/deadline-calendar"] },
   { id: "apply", title: "Apply", description: "Write a strong application and rehearse the interview.", hrefs: ["/cv", "/cover-letter", "/interview", "/coach"] },
   { id: "practise", title: "Practise tests", description: "The online assessments employers use to shortlist.", hrefs: ["/situational-judgement", "/numerical-reasoning", "/verbal-reasoning", "/logical-reasoning", "/arctic-shores", "/personality"] },
   { id: "learn", title: "Learn", description: "Guides, data and AI access.", hrefs: ["/course", "/ai", "/open-data"] },
@@ -45,7 +45,7 @@ export const toolsIn = (group: ToolGroup): Tool[] =>
 
 /** Every free tool. */
 export const ALL_TOOLS: Tool[] = [
-  { href: "/roles", title: "Search Roles", description: "Degree apprenticeships, with filters for sector, level and location.", icon: SearchIcon },
+  { href: "/", title: "Search Roles", description: "Degree apprenticeships, with filters for sector, level and location.", icon: SearchIcon },
   { href: "/insights", title: "Salary Insights", description: "Pay by sector and level, and where the roles are.", icon: BarChart3Icon },
   { href: "/cv", title: "CV Builder", description: "Build your CV and get it scored out of 100.", icon: FileTextIcon },
   { href: "/cover-letter", title: "Cover Letter Builder", description: "Write a tailored cover letter with live checks.", icon: MailIcon },

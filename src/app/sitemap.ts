@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${site.url}${path}`;
   return [
     { url: url("/"), changeFrequency: "daily", priority: 1 },
-    { url: url("/roles"), changeFrequency: "daily", priority: 0.9 },
     ...getRoles().map((o) => ({
       url: url(`/roles/${o.id}`),
       ...(o.lastVerified && { lastModified: o.lastVerified }),

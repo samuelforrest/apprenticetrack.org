@@ -18,7 +18,7 @@ export function ContentCard({
 }) {
   const headingId = id ? `${id}-heading` : undefined;
   return (
-    <Card id={id} className={cn("scroll-mt-20", className)}>
+    <Card id={id} className={cn("scroll-mt-6", className)}>
     <CardContent>
     <section aria-labelledby={headingId} className="space-y-4">
       <h2 id={headingId} className="text-lg font-semibold tracking-tight">

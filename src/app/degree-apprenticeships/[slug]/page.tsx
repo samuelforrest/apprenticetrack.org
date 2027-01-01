@@ -52,7 +52,7 @@ export default async function DegreeApprenticeshipsPage({ params }: PageProps<"/
         title={page.title}
         description={summarise(page)}
         actions={
-          <Button variant="outline" size="sm" nativeButton={false} render={<Link href={`/roles?${page.query}`} />}>
+          <Button variant="outline" size="sm" nativeButton={false} render={<Link href={`/?${page.query}`} />}>
             {page.kind === "town" ? "Search nearby and filter" : "Filter these roles"}
           </Button>
         }

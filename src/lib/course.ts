@@ -15,7 +15,7 @@ export const MODULES: Module[] = [
       { slug: "degree-apprenticeship-vs-university" },
       { slug: "applying-to-uni-and-apprenticeships" },
     ],
-    practice: [{ href: "/roles", label: "Browse open roles and save a shortlist" }],
+    practice: [{ href: "/", label: "Browse open roles and save a shortlist" }],
   },
   {
     id: "plan",

@@ -92,13 +92,7 @@
   color-scheme: dark;
 }
 
-/* The toggle in the header: the minimalist site ("normal") is just search (src/lib/site-mode.ts). */
-:root[data-site="normal"] .full-only,
-:root:not([data-site="normal"]) .normal-only {
-  display: none !important;
-}
-
-/* The home page is pure black, header included. */
+/* The home page is pure black. */
 :root:has([data-home]) {
   --background: #000;
 }

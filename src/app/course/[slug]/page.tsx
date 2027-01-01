@@ -103,7 +103,7 @@ export default async function LessonPage({ params }: PageProps<"/course/[slug]">
       </article>
 
       {/* Same page width as the rest of the site; the article keeps a readable line length beside this. */}
-      <aside className="space-y-4 lg:sticky lg:top-20">
+      <aside className="space-y-4 lg:sticky lg:top-6">
           {inCourse && lessonModule && (
             <Card size="sm"><CardContent><section aria-label="Course" className="space-y-4">
               <p className="flex items-center gap-2 text-sm text-muted-foreground">

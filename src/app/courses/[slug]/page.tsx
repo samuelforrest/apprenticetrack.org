@@ -164,7 +164,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
                 <ul className="space-y-1">
                   {employers.slice(0, 8).map((e) => (
                     <li key={e}>
-                      <Link href={`/roles?q=${encodeURIComponent(e)}`} className="text-brand hover:underline">{e}</Link>
+                      <Link href={`/?q=${encodeURIComponent(e)}`} className="text-brand hover:underline">{e}</Link>
                     </li>
                   ))}
                 </ul>
@@ -211,7 +211,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
         <section aria-labelledby="open-roles" className="space-y-4">
           <div className="flex items-end justify-between gap-4">
             <h2 id="open-roles" className="text-lg font-semibold">Open roles on this course</h2>
-            <Link href="/roles" className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+            <Link href="/" className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
               All roles <ArrowRightIcon className="size-4" />
             </Link>
           </div>

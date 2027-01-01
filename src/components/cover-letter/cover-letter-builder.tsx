@@ -173,7 +173,7 @@ export function CoverLetterBuilder({ roles }: { roles: RoleOption[] }) {
           </Button>
         </div>
 
-        <div className="space-y-4 lg:sticky lg:top-16">
+        <div className="space-y-4 lg:sticky lg:top-6">
           <Card size="sm"><CardContent><section className="space-y-3" aria-labelledby="letter-checks">
             <h2 id="letter-checks" className="font-medium">
               Checks <span className="text-muted-foreground">{checks.filter((c) => c.ok).length}/{checks.length}</span>
