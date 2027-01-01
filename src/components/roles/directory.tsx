@@ -1,8 +1,8 @@
 "use client";
 
-import { BookmarkIcon, ChevronDownIcon, SearchIcon, SearchXIcon, XIcon } from "lucide-react";
+import { BookmarkIcon, ChevronDownIcon, SearchXIcon, SlidersHorizontalIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
@@ -17,12 +17,6 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@/components/ui/empty";
-import {
-  InputGroup,
-  InputGroupAddon,
-  InputGroupButton,
-  InputGroupInput,
-} from "@/components/ui/input-group";
 import { Label } from "@/components/ui/label";
 import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
@@ -78,7 +72,8 @@ export function FilterSelect({
   );
 }
 
-type DirectoryProps = { roles: RoleSummary[]; buildDay: string };
+/** `children` sit between the search bar and the filters. */
+type DirectoryProps = { roles: RoleSummary[]; buildDay: string; children?: ReactNode };
 
 const PAGE_SIZE = 60;
 const NO_PARAMS = new URLSearchParams();
@@ -99,7 +94,7 @@ export function DirectoryFallback(props: DirectoryProps) {
   return <DirectoryView {...props} params={NO_PARAMS} />;
 }
 
-function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: { get(key: string): string | null } }) {
+function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & { params: { get(key: string): string | null } }) {
   const router = useRouter();
   const pathname = usePathname();
   const today = useToday() ?? buildDay;
@@ -117,6 +112,12 @@ function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: {
 
   // The search box updates instantly; the URL catches up after a short pause.
   const [query, setQuery] = useState(params.get("q") ?? "");
+
+  // The filters start hidden, unless the link already uses one.
+  const [filtersOpen, setFiltersOpen] = useState(() =>
+    ["level", "sector", "location", "sort", "closed", "saved"].some((key) => params.get(key)),
+  );
+  const resultsRef = useRef<HTMLDivElement>(null);
 
   const setParam = (key: string, value: string | null) => {
     // Read the live URL, not the render-time snapshot, so the delayed search
@@ -208,67 +209,120 @@ function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: {
   ].filter((c): c is { key: string; label: string; clear: () => void } => Boolean(c));
 
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-3">
-        <InputGroup className="h-11">
-          <InputGroupAddon>
-            <SearchIcon />
-          </InputGroupAddon>
-          <InputGroupInput
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by role, company, sector or city"
-            aria-label="Search roles"
-            className="text-base md:text-sm"
-          />
-          {query && (
-            <InputGroupAddon align="inline-end">
-              <InputGroupButton size="icon-xs" aria-label="Clear search" onClick={() => setQuery("")}>
-                <XIcon />
-              </InputGroupButton>
-            </InputGroupAddon>
-          )}
-        </InputGroup>
-        <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
-          <FilterSelect
-            label="Level"
-            value={level}
-            onChange={(v) => setParam("level", v)}
-            options={[
-              { value: "all", label: "All levels" },
-              ...LEVELS.map((l) => ({ value: String(l.id), label: `${l.label} (${l.qualification.toLowerCase()})` })),
-            ]}
-          />
-          <FilterSelect
-            label="Sector"
-            value={sector}
-            onChange={(v) => setParam("sector", v)}
-            options={[{ value: "all", label: "All sectors" }, ...SECTORS.map((s) => ({ value: s, label: s }))]}
-          />
-          <FilterSelect
-            label="Location"
-            value={location}
-            onChange={setLocation}
-            options={[{ value: "all", label: "All locations" }, ...locationOptions]}
-          />
-          <FilterSelect label="Sort" value={sort} onChange={(v) => setParam("sort", v === "deadline" ? null : v)} options={SORTS} />
-        </div>
-        {location !== "all" && hasCoordinates(location) && (
-          <div className="sm:w-64">
-            <FilterSelect
-              label="Distance"
-              value={String(within)}
-              onChange={(v) => setParam("within", v === "0" ? null : v)}
-              options={[
-                { value: "0", label: `${location} only` },
-                ...DISTANCES.map((d) => ({ value: String(d), label: `Within ${d} miles of ${location}` })),
-              ]}
-            />
+    <div className="flex flex-col gap-8">
+      {/* Results update while typing, so searching just moves down to them. */}
+      <form
+        role="search"
+        onSubmit={(e) => {
+          e.preventDefault();
+          (document.activeElement as HTMLElement | null)?.blur();
+          resultsRef.current?.scrollIntoView({ behavior: "smooth" });
+        }}
+        className="mx-auto flex w-full max-w-3xl items-center gap-2 rounded-full border border-input bg-card p-2 transition-colors focus-within:border-brand"
+      >
+        <input
+          name="q"
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Subject, job or employer"
+          aria-label="Subject, job or employer"
+          className="h-12 min-w-0 flex-1 rounded-full bg-transparent px-4 text-base outline-none placeholder:text-muted-foreground focus-visible:bg-input/40"
+        />
+        {/* Just the icon on phones, to leave room for typing. */}
+        <Button
+          type="button"
+          variant="ghost"
+          className="h-12 rounded-full px-4 text-base text-muted-foreground"
+          aria-label={filtersOpen ? "Hide additional filters" : "Show additional filters"}
+          title={filtersOpen ? "Hide additional filters" : "Show additional filters"}
+          aria-expanded={filtersOpen}
+          aria-controls="role-filters"
+          onClick={() => setFiltersOpen((open) => !open)}
+        >
+          <SlidersHorizontalIcon data-icon="inline-start" />
+          <span className="hidden sm:inline">Filters</span>
+        </Button>
+        <Button type="submit" className="h-12 rounded-full px-6 text-base">
+          Search
+        </Button>
+      </form>
+      {/* Sets the search apart from the filters and roles below. */}
+      <div className="mb-8 md:mb-16">{children}</div>
+      <p className="sr-only" aria-live="polite">
+        {plural(results.length, "role", "roles")}
+      </p>
+      <div className="flex flex-col gap-4" hidden={!filtersOpen && activeChips.length === 0}>
+        <div id="role-filters" hidden={!filtersOpen}>
+          <div className="flex flex-col gap-3">
+            <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
+              <FilterSelect
+                label="Level"
+                value={level}
+                onChange={(v) => setParam("level", v)}
+                options={[
+                  { value: "all", label: "All levels" },
+                  ...LEVELS.map((l) => ({ value: String(l.id), label: `${l.label} (${l.qualification.toLowerCase()})` })),
+                ]}
+              />
+              <FilterSelect
+                label="Sector"
+                value={sector}
+                onChange={(v) => setParam("sector", v)}
+                options={[{ value: "all", label: "All sectors" }, ...SECTORS.map((s) => ({ value: s, label: s }))]}
+              />
+              <FilterSelect
+                label="Location"
+                value={location}
+                onChange={setLocation}
+                options={[{ value: "all", label: "All locations" }, ...locationOptions]}
+              />
+              <FilterSelect label="Sort" value={sort} onChange={(v) => setParam("sort", v === "deadline" ? null : v)} options={SORTS} />
+            </div>
+            {location !== "all" && hasCoordinates(location) && (
+              <div className="sm:w-64">
+                <FilterSelect
+                  label="Distance"
+                  value={String(within)}
+                  onChange={(v) => setParam("within", v === "0" ? null : v)}
+                  options={[
+                    { value: "0", label: `${location} only` },
+                    ...DISTANCES.map((d) => ({ value: String(d), label: `Within ${d} miles of ${location}` })),
+                  ]}
+                />
+              </div>
+            )}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2">
+                <Checkbox
+                  id="include-closed"
+                  checked={includeClosed}
+                  onCheckedChange={(checked) => setParam("closed", checked ? "1" : null)}
+                />
+                <Label htmlFor="include-closed" className="font-normal text-muted-foreground">
+                  Show closed
+                </Label>
+              </div>
+              <div className="flex items-center gap-3">
+                <p className="text-sm text-muted-foreground" aria-hidden>
+                  {plural(results.length, "role", "roles")}
+                </p>
+                <Button
+                  variant={savedOnly ? "default" : "outline"}
+                  size="sm"
+                  aria-pressed={savedOnly}
+                  onClick={() => setParam("saved", savedOnly ? null : "1")}
+                >
+                  <BookmarkIcon data-icon="inline-start" className={savedOnly ? "fill-current" : undefined} />
+                  Saved{saved && saved.length > 0 ? ` (${saved.length})` : ""}
+                </Button>
+                <AlertsMenu filters={filters} />
+              </div>
+            </div>
           </div>
-        )}
+        </div>
         {activeChips.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center justify-center gap-2">
             {activeChips.map((chip) => (
               <Badge
                 key={chip.key}
@@ -285,35 +339,9 @@ function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: {
             </Button>
           </div>
         )}
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <Checkbox
-              id="include-closed"
-              checked={includeClosed}
-              onCheckedChange={(checked) => setParam("closed", checked ? "1" : null)}
-            />
-            <Label htmlFor="include-closed" className="font-normal text-muted-foreground">
-              Show closed
-            </Label>
-          </div>
-          <div className="flex items-center gap-3">
-            <p className="text-sm text-muted-foreground" aria-live="polite">
-              {plural(results.length, "role", "roles")}
-            </p>
-            <Button
-              variant={savedOnly ? "default" : "outline"}
-              size="sm"
-              aria-pressed={savedOnly}
-              onClick={() => setParam("saved", savedOnly ? null : "1")}
-            >
-              <BookmarkIcon data-icon="inline-start" className={savedOnly ? "fill-current" : undefined} />
-              Saved{saved && saved.length > 0 ? ` (${saved.length})` : ""}
-            </Button>
-            <AlertsMenu filters={filters} />
-          </div>
-        </div>
       </div>
 
+      <div ref={resultsRef} className="scroll-mt-6">
       {results.length === 0 && savedOnly ? (
         <Empty className="rounded-4xl border">
           <EmptyHeader>
@@ -371,6 +399,7 @@ function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: {
         )}
         </section>
       )}
+      </div>
     </div>
   );
 }

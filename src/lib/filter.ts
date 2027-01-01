@@ -1,4 +1,4 @@
-// The directory's filters, shared by the /roles page (in the browser) and the RSS and
+// The directory's filters, shared by the home page (in the browser) and the RSS and
 // calendar feeds (on the server), so a subscribed feed always matches the search it came from.
 import { formatLocations } from "@/lib/format";
 import { DISTANCES, isWithin } from "@/lib/places";

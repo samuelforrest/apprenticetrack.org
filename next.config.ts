@@ -19,6 +19,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // The roles list moved to the home page; filters in the URL carry over. Requests for Markdown
+      // still get the full list (see rewrites).
+      {
+        source: "/roles",
+        missing: [{ type: "header", key: "accept", value: "(.*)text/markdown(.*)" }],
+        destination: "/",
+        permanent: true,
+      },
       // Every test type has its own top-level page.
       { source: "/tests", destination: "/tools", permanent: true },
       { source: "/tests/sjt-:test", destination: "/situational-judgement/:test", permanent: true },
@@ -31,13 +39,13 @@ const nextConfig: NextConfig = {
       { source: "/games", destination: "/arctic-shores", permanent: true },
       { source: "/games/:path*", destination: "/arctic-shores/:path*", permanent: true },
       // The university hub was removed before launch.
-      { source: "/universities", destination: "/roles", permanent: true },
-      { source: "/universities/:slug*", destination: "/roles", permanent: true },
+      { source: "/universities", destination: "/", permanent: true },
+      { source: "/universities/:slug*", destination: "/", permanent: true },
       { source: "/contribute", destination: "https://github.com/samuelforrest/apprenticetrack.org/blob/main/CONTRIBUTING.md", permanent: false },
-      { source: "/apprenticeships", destination: "/roles", permanent: true },
+      { source: "/apprenticeships", destination: "/", permanent: true },
       // The employer pages (Company Hub) were removed.
-      { source: "/employers", destination: "/roles", permanent: true },
-      { source: "/employers/:slug*", destination: "/roles", permanent: true },
+      { source: "/employers", destination: "/", permanent: true },
+      { source: "/employers/:slug*", destination: "/", permanent: true },
       { source: "/apprenticeships/:id", destination: "/roles/:id", permanent: true },
       // Guides became lessons in the course.
       { source: "/guides", destination: "/course", permanent: true },

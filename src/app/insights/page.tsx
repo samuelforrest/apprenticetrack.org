@@ -186,7 +186,7 @@ export default function InsightsPage() {
               </>
             )}{" "}
             Browse them on the{" "}
-            <Link href="/roles" className="text-brand hover:underline">
+            <Link href="/" className="text-brand hover:underline">
               roles page
             </Link>
             .
@@ -256,7 +256,7 @@ export default function InsightsPage() {
         <h3 className="font-semibold text-foreground">Sources</h3>
         <ol className="ml-5 list-decimal space-y-1.5">
           {SOURCES.map((s) => (
-            <li key={s.id} id={`source-${s.id}`} className="scroll-mt-20">
+            <li key={s.id} id={`source-${s.id}`} className="scroll-mt-6">
               <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">
                 {s.title}
               </a>

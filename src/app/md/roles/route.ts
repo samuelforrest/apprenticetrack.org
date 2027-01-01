@@ -4,5 +4,5 @@ import { markdownResponse, rolesIndexMarkdown } from "@/lib/agent-markdown";
 export const dynamic = "force-static";
 
 export function GET() {
-  return markdownResponse(rolesIndexMarkdown(), "/roles");
+  return markdownResponse(rolesIndexMarkdown(), "/");
 }

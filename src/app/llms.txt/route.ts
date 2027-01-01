@@ -36,7 +36,7 @@ Every role and course lesson has a Markdown version: add \`.md\` to its URL (e.g
 
 ## Pages
 
-- [Search roles](${url("/roles")}) (interactive; use ${url("/roles.md")} for the full list without JavaScript)
+- [Search roles](${url("/")}) (interactive; use ${url("/roles.md")} for the full list without JavaScript)
 - [Recently added](${url("/recent")})
 - [Saved roles](${url("/saved")}): a shortlist kept in the browser, shareable as a link
 - [Situational judgement tests](${url("/situational-judgement")})

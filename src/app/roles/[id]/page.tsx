@@ -1,4 +1,4 @@
-import { ArrowRightIcon, ExternalLinkIcon, FlagIcon, MailIcon, MessageCircleIcon, PencilIcon, VideoIcon } from "lucide-react";
+import { ArrowRightIcon, ExternalLinkIcon, FlagIcon, PencilIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "@/components/site/link";
 import { notFound } from "next/navigation";
@@ -68,8 +68,8 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Roles", item: `${site.url}/roles` },
-      { "@type": "ListItem", position: 2, name: `Level ${o.level}`, item: `${site.url}/roles?level=${o.level}` },
+      { "@type": "ListItem", position: 1, name: "Roles", item: `${site.url}/` },
+      { "@type": "ListItem", position: 2, name: `Level ${o.level}`, item: `${site.url}/?level=${o.level}` },
       { "@type": "ListItem", position: 3, name: o.title },
     ],
   }).replace(/</g, "\\u003c");
@@ -84,9 +84,9 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbLd }} />
 
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground [&_a]:-my-2 [&_a]:inline-block [&_a]:py-2">
-        <Link href="/roles" className="hover:text-foreground">Roles</Link>
+        <Link href="/" className="hover:text-foreground">Roles</Link>
         {" / "}
-        <Link href={`/roles?level=${o.level}`} className="hover:text-foreground">Level {o.level}</Link>
+        <Link href={`/?level=${o.level}`} className="hover:text-foreground">Level {o.level}</Link>
       </nav>
 
       <header className="flex flex-col gap-5 md:flex-row md:items-start">
@@ -145,11 +145,6 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             {o.qualification && (
               <Fact label="Qualification" wide={o.qualification.length > 30}>
                 {o.qualification}
-                {course && (
-                  <Link href={`/courses/${course.slug}`} className="full-only block text-brand hover:underline">
-                    What you&apos;ll learn
-                  </Link>
-                )}
               </Fact>
             )}
             {!o.qualification && course && (
@@ -186,22 +181,6 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         </div>
 
         <aside className="space-y-4">
-          <Card size="sm" className="full-only"><CardContent className="space-y-3 text-sm">
-            <h2 className="font-semibold">Prepare your application</h2>
-            <Link href={`/cover-letter?role=${o.id}`} className="flex items-center gap-1.5 text-brand">
-              <MailIcon className="size-4" /> Write a cover letter for this role
-            </Link>
-            <Link href={`/coach?role=${o.id}`} className="flex items-center gap-1.5 text-brand">
-              <MessageCircleIcon className="size-4" /> Mock interview with an AI coach
-            </Link>
-            <Link href="/interview" className="flex items-center gap-1.5 text-brand">
-              <VideoIcon className="size-4" /> Practise a video interview
-            </Link>
-            <p className="text-muted-foreground">
-              Save the role to track your application, or follow{" "}
-              <Link href="/course" className="text-brand">the free course</Link>.
-            </p>
-          </CardContent></Card>
           <Card size="sm"><CardContent className="space-y-3 text-sm">
             <h2 className="font-semibold">Source and accuracy</h2>
             <p className="text-muted-foreground">
@@ -235,7 +214,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           <div className="flex items-end justify-between gap-4">
             <h2 id="more" className="text-lg font-semibold">More from {o.company}</h2>
             <Link
-              href={`/roles?q=${encodeURIComponent(o.company)}`}
+              href={`/?q=${encodeURIComponent(o.company)}`}
               className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
             >
               All {o.company} roles <ArrowRightIcon className="size-4" />
@@ -249,7 +228,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
         </section>
       )}
 
-      {/* Phones: Apply stays in reach while reading. Sticky (not fixed), so it stops above the footer. */}
+      {/* Phones: Apply stays in reach while reading. Sticky (not fixed), so it stops at the end of the page. */}
       <div className="sticky bottom-0 z-30 -mx-4 flex gap-2 border-t bg-background/90 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md md:hidden">
         <SaveButton id={o.id} title={`${o.title} at ${o.company}`} className="h-11" />
         <Button

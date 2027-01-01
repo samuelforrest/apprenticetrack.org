@@ -137,7 +137,7 @@ export function SavedList({ roles }: { roles: RoleSummary[] }) {
             <p className="mt-1 text-sm text-muted-foreground">
               Use the bookmark on any role to build a shortlist, then add every deadline to your calendar at once.
             </p>
-            <Button className="mt-4" nativeButton={false} render={<Link href="/roles" />}>
+            <Button className="mt-4" nativeButton={false} render={<Link href="/" />}>
               Browse roles
             </Button>
           </div>

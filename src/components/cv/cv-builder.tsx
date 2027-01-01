@@ -217,7 +217,7 @@ export function CvBuilder() {
             </div>
           </div>
 
-          <div className={cn("space-y-3 lg:sticky lg:top-16", view === "edit" && "hidden lg:block")}>
+          <div className={cn("space-y-3 lg:sticky lg:top-6", view === "edit" && "hidden lg:block")}>
             <CvInsight cv={cv} pages={pages} onApply={applyRewrite} />
             <div className="flex items-center justify-between gap-3 text-sm">
               <span className="font-medium">Preview</span>
