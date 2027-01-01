@@ -13,16 +13,14 @@ import { INSTALL, MCP_ID, MCP_URL } from "@/lib/connect";
 
 export const metadata: Metadata = {
   title: "Use with AI: Claude, ChatGPT and MCP",
-  description: `Connect Claude, ChatGPT or your coding assistant to ${site.name}'s degree apprenticeship listings and courses with our free MCP server. No sign-in.`,
+  description: `Connect Claude, ChatGPT or your coding assistant to ${site.name}'s degree apprenticeship listings with our free MCP server. No sign-in.`,
   alternates: { canonical: "/ai" },
 };
 
 const TOOLS = [
-  { name: "search_roles", does: "Search listings by keyword, sector, level, distance from a town, minimum pay and closing date." },
+  { name: "search_roles", does: "Search listings by keyword, sector, level, town, minimum pay and closing date." },
   { name: "get_role", does: "Full details of one role: salary, dates, entry requirements and description." },
   { name: "list_filters", does: "Valid sectors and levels, and the most common locations, with counts." },
-  { name: "search_courses", does: "Search every Level 6 and 7 apprenticeship course by job, skill or subject." },
-  { name: "get_course", does: "What you'd learn on a course, its length and who's hiring for it." },
 ];
 
 const PROMPTS = [
@@ -60,7 +58,7 @@ export default function AiPage() {
         title="Use with AI"
         description={
           <>
-            Connect Claude, ChatGPT or your coding assistant to our listings and courses, then ask in plain English, such
+            Connect Claude, ChatGPT or your coding assistant to our listings, then ask in plain English, such
             as &ldquo;find civil engineering apprenticeships in Leeds closing this month&rdquo;. It&apos;s free, needs no
             sign-in, and only reads public data.
           </>
@@ -271,7 +269,7 @@ export default function AiPage() {
         <ContentCard title="Good to know">
           <ul className="ml-5 list-disc space-y-2 text-[15px] leading-relaxed text-foreground/90">
             <li>
-              The server only reads public listings and courses. It can&apos;t see anything in your browser.
+              The server only reads public listings. It can&apos;t see anything in your browser.
             </li>
             <li>AI assistants make mistakes. Always check dates and requirements on the employer&apos;s official page before applying.</li>
             <li>

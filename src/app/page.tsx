@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
+import { AssistantLogo } from "@/components/ai/logos";
 import { Directory, DirectoryFallback } from "@/components/roles/directory";
+import Link from "@/components/site/link";
 import { site } from "@/config/site";
+import { ASSISTANTS } from "@/lib/connect";
 import { getRoles, serverToday, toSummary } from "@/lib/roles";
 
 // Page-level `alternates` replaces the layout's, so the RSS link is repeated here.
@@ -11,6 +14,7 @@ export const metadata: Metadata = {
     canonical: "/",
     types: {
       "application/rss+xml": [{ url: "/feed.xml", title: `New roles on ${site.name}` }],
+      "text/markdown": "/index.md",
     },
   },
 };
@@ -44,6 +48,33 @@ export default function HomePage() {
     },
   ]).replace(/</g, "\\u003c");
 
+  const pill = "flex items-center gap-2 rounded-full border bg-card px-4 py-2 text-sm font-medium transition-colors outline-none hover:border-brand focus-visible:border-brand focus-visible:ring-3 focus-visible:ring-brand/30";
+  const assistants = (
+    <ul className="flex flex-wrap justify-center gap-2.5">
+      {ASSISTANTS.map(({ id, name, logo, href }) => {
+        const content = (
+          <>
+            <AssistantLogo name={logo} className="size-4" />
+            Add to {name}
+          </>
+        );
+        return (
+          <li key={id}>
+            {href ? (
+              <a href={href} target="_blank" rel="noopener noreferrer" className={pill}>
+                {content}
+              </a>
+            ) : (
+              <Link href={`/ai#${id}`} className={pill}>
+                {content}
+              </Link>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  );
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
@@ -65,8 +96,8 @@ export default function HomePage() {
       </section>
 
       {/* useSearchParams needs a Suspense boundary so the page can pre-render. */}
-      <Suspense fallback={<DirectoryFallback roles={summaries} buildDay={buildDay} />}>
-        <Directory roles={summaries} buildDay={buildDay} />
+      <Suspense fallback={<DirectoryFallback roles={summaries} buildDay={buildDay}>{assistants}</DirectoryFallback>}>
+        <Directory roles={summaries} buildDay={buildDay}>{assistants}</Directory>
       </Suspense>
     </>
   );

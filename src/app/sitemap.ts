@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 
 import { site } from "@/config/site";
-import { getLandingPages } from "@/lib/landing";
 import { getRoles } from "@/lib/roles";
 import type { Role } from "@/lib/types";
 
@@ -24,14 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
-    ...getLandingPages()
-      .filter((p) => p.roles.length > 0)
-      .map((p) => ({
-        url: url(`/degree-apprenticeships/${p.slug}`),
-        ...modified(roleDates(p.roles)),
-        changeFrequency: "daily" as const,
-        priority: 0.8,
-      })),
-    { url: url("/privacy"), changeFrequency: "yearly", priority: 0.2 },
+    { url: url("/ai"), changeFrequency: "monthly", priority: 0.5 },
   ];
 }

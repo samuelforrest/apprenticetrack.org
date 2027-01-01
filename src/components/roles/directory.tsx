@@ -2,7 +2,7 @@
 
 import { ChevronDownIcon, SearchXIcon, SlidersHorizontalIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
@@ -70,7 +70,8 @@ function FilterSelect({
   );
 }
 
-type DirectoryProps = { roles: RoleSummary[]; buildDay: string };
+/** `children` sit between the search bar and the filters. */
+type DirectoryProps = { roles: RoleSummary[]; buildDay: string; children?: ReactNode };
 
 const PAGE_SIZE = 60;
 const NO_PARAMS = new URLSearchParams();
@@ -91,7 +92,7 @@ export function DirectoryFallback(props: DirectoryProps) {
   return <DirectoryView {...props} params={NO_PARAMS} />;
 }
 
-function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: { get(key: string): string | null } }) {
+function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & { params: { get(key: string): string | null } }) {
   const router = useRouter();
   const pathname = usePathname();
   const today = useToday() ?? buildDay;
@@ -233,6 +234,8 @@ function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: {
           Search
         </Button>
       </form>
+      {/* Sets the search apart from the filters and roles below. */}
+      <div className="mb-8 md:mb-16">{children}</div>
       <p className="sr-only" aria-live="polite">
         {plural(results.length, "role", "roles")}
       </p>

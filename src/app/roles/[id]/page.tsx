@@ -15,7 +15,6 @@ import { githubEditUrl, githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { jobPostingJsonLd } from "@/lib/job-posting";
 import { getRoles, getRole, serverToday, toSummary } from "@/lib/roles";
-import { slugify } from "@/lib/slug";
 import { sourceOf } from "@/lib/source";
 
 // Anything not pre-rendered is a real 404, not a soft one.
@@ -39,7 +38,7 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
   return {
     title: `${o.title} at ${o.company}${place}`,
     description: `${o.title}: Level ${o.level} degree apprenticeship at ${o.company}${bits.length ? `: ${bits.join(" · ")}` : ""}. Free on ${site.name}.`,
-    alternates: { canonical: `/roles/${o.id}` },
+    alternates: { canonical: `/roles/${o.id}`, types: { "text/markdown": `/roles/${o.id}.md` } },
   };
 }
 
@@ -96,7 +95,7 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
           <div className="flex flex-wrap gap-1.5">
             <Badge variant="secondary">Level {o.level}</Badge>
             {o.sectors.map((s) => (
-              <Badge key={s} variant="outline" render={<Link href={`/degree-apprenticeships/${slugify(s)}`} />}>{s}</Badge>
+              <Badge key={s} variant="outline" render={<Link href={`/?sector=${encodeURIComponent(s)}`} />}>{s}</Badge>
             ))}
             <DeadlineBadge opens={o.opens} closes={o.closes} rolling={o.rolling} />
           </div>

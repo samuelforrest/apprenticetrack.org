@@ -4,6 +4,7 @@ import { CheckIcon, CopyIcon } from "lucide-react";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { copyText } from "@/lib/copy";
 import { cn } from "@/lib/utils";
 
 export function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) {
@@ -23,25 +24,6 @@ export function CopyButton({ text, label = "Copy" }: { text: string; label?: str
       {copied ? "Copied" : label}
     </Button>
   );
-}
-
-export async function copyText(text: string) {
-  try {
-    await navigator.clipboard.writeText(text);
-    return true;
-  } catch {
-    // The async clipboard API can be blocked (no focus, older browsers): fall back to a hidden textarea.
-    const el = document.createElement("textarea");
-    el.value = text;
-    el.setAttribute("readonly", "");
-    el.style.position = "fixed";
-    el.style.opacity = "0";
-    document.body.append(el);
-    el.select();
-    const ok = document.execCommand("copy");
-    el.remove();
-    return ok;
-  }
 }
 
 /** A block of code or text with a copy button. */
