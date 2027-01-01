@@ -17,7 +17,6 @@ import { jobPostingJsonLd } from "@/lib/job-posting";
 import { getRoles, getRole, serverToday, toSummary } from "@/lib/roles";
 import { slugify } from "@/lib/slug";
 import { sourceOf } from "@/lib/source";
-import { standardForRole } from "@/lib/standards";
 
 // Anything not pre-rendered is a real 404, not a soft one.
 export const dynamicParams = false;
@@ -40,7 +39,7 @@ export async function generateMetadata({ params }: PageProps<"/roles/[id]">): Pr
   return {
     title: `${o.title} at ${o.company}${place}`,
     description: `${o.title}: Level ${o.level} degree apprenticeship at ${o.company}${bits.length ? `: ${bits.join(" · ")}` : ""}. Free on ${site.name}.`,
-    alternates: { canonical: `/roles/${o.id}`, types: { "text/markdown": `/roles/${o.id}.md` } },
+    alternates: { canonical: `/roles/${o.id}` },
   };
 }
 
@@ -61,7 +60,6 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
 
   const jsonLd = jobPostingJsonLd(o, serverToday());
   const source = sourceOf(o.sourceUrl);
-  const course = standardForRole(o);
   // Mirrors the visible breadcrumb, so search results can show "Roles › Level 6" instead of the raw URL.
   const breadcrumbLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -143,13 +141,6 @@ export default async function RolePage({ params }: PageProps<"/roles/[id]">) {
             {o.qualification && (
               <Fact label="Qualification" wide={o.qualification.length > 30}>
                 {o.qualification}
-              </Fact>
-            )}
-            {!o.qualification && course && (
-              <Fact label="Course" wide={course.title.length > 30}>
-                <Link href={`/courses/${course.slug}`} className="text-brand hover:underline">
-                  {course.title}
-                </Link>
               </Fact>
             )}
             {o.trainingProvider && (

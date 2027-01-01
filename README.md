@@ -23,7 +23,7 @@ bun install
 bun run dev
 ```
 
-No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_DEV_TOKEN` to a [logo.dev](https://www.logo.dev) publishable key for sharper company logos, and `NEXT_PUBLIC_POSTHOG_TOKEN` to a [PostHog](https://posthog.com) project token for analytics and opt-in session replay (EU region; set `NEXT_PUBLIC_POSTHOG_HOST` for another).
+No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_DEV_TOKEN` to a [logo.dev](https://www.logo.dev) publishable key for sharper company logos. Page views are counted with [Vercel Web Analytics](https://vercel.com/docs/analytics), which only runs on Vercel.
 
 | Command | |
 |---|---|
@@ -31,7 +31,6 @@ No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_
 | `bun run validate` | Check every listing against the schema |
 | `bun run test` | Unit tests |
 | `bun run check` | Validate, lint, typecheck and test (what CI runs, plus a build) |
-| `bun run places` | Look up coordinates for new towns, for the distance filter |
 | `bun run freshness` | List undated roles nobody has checked for 30 days |
 | `bun run build` | Production build |
 

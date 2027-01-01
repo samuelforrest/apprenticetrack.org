@@ -2,7 +2,7 @@
 
 import { ChevronDownIcon, SearchXIcon, SlidersHorizontalIcon, XIcon } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { AlertsMenu } from "@/components/roles/alerts-menu";
 import { RoleCard } from "@/components/roles/role-card";
@@ -22,7 +22,6 @@ import { githubNewIssueUrl } from "@/config/site";
 import { useToday } from "@/lib/dates";
 import { matchesFilters, parseFilters } from "@/lib/filter";
 import { plural } from "@/lib/format";
-import { DISTANCES, hasCoordinates } from "@/lib/places";
 import { LEVELS, SECTORS } from "@/lib/taxonomy";
 import type { RoleSummary } from "@/lib/types";
 
@@ -37,7 +36,7 @@ type Option = { value: string; label: string };
 
 // A real <select>, so phones show their own picker (the iOS wheel, Android's sheet) and
 // desktops their own menu. Styled to match the other inputs; the menu itself is the system's.
-export function FilterSelect({
+function FilterSelect({
   label,
   value,
   options,
@@ -71,8 +70,7 @@ export function FilterSelect({
   );
 }
 
-/** `children` sit between the search bar and the filters. */
-type DirectoryProps = { roles: RoleSummary[]; buildDay: string; children?: ReactNode };
+type DirectoryProps = { roles: RoleSummary[]; buildDay: string };
 
 const PAGE_SIZE = 60;
 const NO_PARAMS = new URLSearchParams();
@@ -93,14 +91,14 @@ export function DirectoryFallback(props: DirectoryProps) {
   return <DirectoryView {...props} params={NO_PARAMS} />;
 }
 
-function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & { params: { get(key: string): string | null } }) {
+function DirectoryView({ roles, buildDay, params }: DirectoryProps & { params: { get(key: string): string | null } }) {
   const router = useRouter();
   const pathname = usePathname();
   const today = useToday() ?? buildDay;
 
   // Validated filters from the URL; these also drive the alert feeds.
   const filters = parseFilters(params);
-  const { level, sector, location, within } = filters;
+  const { level, sector, location } = filters;
   const sort = params.get("sort") ?? "deadline";
   const includeClosed = params.get("closed") === "1";
   // How many cards are shown. In the URL so the back button returns to the same place in the list.
@@ -134,12 +132,6 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only the query should trigger a URL write
   }, [query]);
 
-  // A distance only means something alongside a place, so clearing the place clears both.
-  const setLocation = (value: string) => {
-    if (value === "all" || !hasCoordinates(value)) setParam("within", null);
-    setParam("location", value);
-  };
-
   const locationOptions = useMemo(() => {
     const counts = new Map<string, number>();
     for (const o of roles) for (const l of o.locations) counts.set(l, (counts.get(l) ?? 0) + 1);
@@ -150,7 +142,7 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
 
   const results = useMemo(() => {
     // The search box is ahead of the URL while typing, so match on its live value.
-    const live = { q: query.trim(), level, sector, location, within };
+    const live = { q: query.trim(), level, sector, location };
     const items = roles.filter((o) => {
       if (!includeClosed && o.closes && o.closes < today) return false;
       return matchesFilters(o, live);
@@ -182,14 +174,14 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
         return items.sort((a, b) => key(a).localeCompare(key(b)) || byCompany(a, b));
       }
     }
-  }, [roles, query, level, sector, location, within, includeClosed, sort, today]);
+  }, [roles, query, level, sector, location, includeClosed, sort, today]);
 
   const filtersActive = query !== "" || level !== "all" || sector !== "all" || location !== "all";
 
   const clearAll = () => {
     setQuery("");
     const next = new URLSearchParams(window.location.search);
-    for (const key of ["q", "level", "sector", "location", "within"]) next.delete(key);
+    for (const key of ["q", "level", "sector", "location"]) next.delete(key);
     const qs = next.toString();
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   };
@@ -199,7 +191,7 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
     query.trim() && { key: "q", label: `“${query.trim()}”`, clear: () => setQuery("") },
     level !== "all" && { key: "level", label: `Level ${level}`, clear: () => setParam("level", null) },
     sector !== "all" && { key: "sector", label: sector, clear: () => setParam("sector", null) },
-    location !== "all" && { key: "location", label: within ? `Within ${within} miles of ${location}` : location, clear: () => setLocation("all") },
+    location !== "all" && { key: "location", label: location, clear: () => setParam("location", null) },
   ].filter((c): c is { key: string; label: string; clear: () => void } => Boolean(c));
 
   return (
@@ -241,8 +233,6 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
           Search
         </Button>
       </form>
-      {/* Sets the search apart from the filters and roles below. */}
-      <div className="mb-8 md:mb-16">{children}</div>
       <p className="sr-only" aria-live="polite">
         {plural(results.length, "role", "roles")}
       </p>
@@ -268,24 +258,11 @@ function DirectoryView({ roles, buildDay, params, children }: DirectoryProps & {
               <FilterSelect
                 label="Location"
                 value={location}
-                onChange={setLocation}
+                onChange={(v) => setParam("location", v)}
                 options={[{ value: "all", label: "All locations" }, ...locationOptions]}
               />
               <FilterSelect label="Sort" value={sort} onChange={(v) => setParam("sort", v === "deadline" ? null : v)} options={SORTS} />
             </div>
-            {location !== "all" && hasCoordinates(location) && (
-              <div className="sm:w-64">
-                <FilterSelect
-                  label="Distance"
-                  value={String(within)}
-                  onChange={(v) => setParam("within", v === "0" ? null : v)}
-                  options={[
-                    { value: "0", label: `${location} only` },
-                    ...DISTANCES.map((d) => ({ value: String(d), label: `Within ${d} miles of ${location}` })),
-                  ]}
-                />
-              </div>
-            )}
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
                 <Checkbox

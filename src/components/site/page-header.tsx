@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * The centred title block at the top of every main page (Courses, AI, Privacy), so
+ * The centred title block at the top of the sector, town and privacy pages, so
  * headings, intro text and spacing match across the site. `actions` sit centred underneath.
  */
 export function PageHeader({

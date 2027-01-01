@@ -1,16 +1,13 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
-import { Geist_Mono, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 
-import { CookieBanner } from "@/components/site/cookie-consent";
+import Link from "@/components/site/link";
 import { site } from "@/config/site";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 
 const inter = Inter({subsets:['latin'],variable:'--font-sans'});
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -40,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-GB"
-      className={cn("dark", "h-full", "antialiased", geistMono.variable, "font-sans", inter.variable)}
+      className={cn("dark", "h-full", "antialiased", "font-sans", inter.variable)}
     >
       <body className="flex min-h-full flex-col">
         <a
@@ -55,7 +52,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           {children}
         </main>
-        <CookieBanner />
+        <footer className="px-4 py-6 text-center text-sm text-muted-foreground print:hidden">
+          <Link href="/privacy" className="transition-colors hover:text-foreground">
+            Privacy
+          </Link>
+        </footer>
+        {/* Cookieless page views. Keep /privacy in step with what this collects. */}
+        <Analytics />
       </body>
     </html>
   );

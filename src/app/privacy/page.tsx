@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 
-import { CookieChoice } from "@/components/site/cookie-consent";
 import { PageHeader, PageShell } from "@/components/site/page-header";
 import { site } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Privacy and cookies",
-  description: `What ${site.name} collects when you use the site, what it never collects, and how to change your cookie choice.`,
+  title: "Privacy",
+  description: `What ${site.name} collects when you use the site, what it doesn't, and who handles the data.`,
   alternates: { canonical: "/privacy" },
 };
 
@@ -24,40 +23,31 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 export default function PrivacyPage() {
   return (
     <PageShell>
-      <PageHeader title="Privacy and cookies" description="What we collect, what we don't, and how to change your mind." />
+      <PageHeader title="Privacy" description="What we collect, what we don't, and who handles it." />
       <div className="mx-auto max-w-2xl space-y-8">
-        <Section title="Your cookie choice">
-          <CookieChoice />
-        </Section>
-        <Section title="What we count for everyone">
+        <Section title="What we collect">
           <p>
-            We count page views to see which pages are useful. This uses no cookies and stores nothing in your browser
-            except your cookie choice, once you make one. Each page view includes:
+            We count page views to see which pages are useful. There are no cookies, no accounts and no recordings of
+            what you do. Each page view may include:
           </p>
           <ul>
-            <li>the page address, including any search or filters in it, and the site you came from</li>
-            <li>your browser, device type, screen size, language and time zone</li>
-            <li>your IP address, which is used to estimate your location and tell visits apart</li>
+            <li>the time, the page address, including any search or filters in it, and the site you came from</li>
+            <li>your browser, operating system and device type</li>
+            <li>your approximate location, such as your city</li>
           </ul>
-        </Section>
-        <Section title="What we collect if you accept cookies">
           <p>
-            Cookies and browser storage let us tell when the same browser comes back. We may also record visits to the
-            home page, role listings and courses: what was on screen, clicks, scrolling and mouse movement.
-            Text boxes are hidden in recordings, but what you search for can still show in the page address or results.
-          </p>
-          <p>
-            If you decline later, recording stops and we go back to counting page views without cookies.
+            To count visitors without cookies, each visit is given a code worked out from your browser&apos;s request.
+            It&apos;s discarded after 24 hours.
           </p>
         </Section>
         <Section title="Who handles the data">
           <p>
             We use{" "}
-            <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer" className="text-foreground underline underline-offset-4">
-              PostHog
-            </a>{" "}
-            for analytics, with data stored in the EU. We use it only to improve the site. We don&apos;t sell it or use it
-            for ads.
+            <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-foreground underline underline-offset-4">
+              Vercel Web Analytics
+            </a>
+            , from the company that hosts this site. We use it only to improve the site. We don&apos;t sell the data or
+            use it for ads.
           </p>
         </Section>
         <Section title="Questions">

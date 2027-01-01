@@ -31,7 +31,6 @@ jobs:
         run: |
           set -o pipefail
           bun scripts/import-govuk.ts --write | tee "$RUNNER_TEMP/import.log"
-          bun run places | tee "$RUNNER_TEMP/places.log"
       # GitHub doesn't start CI on pull requests opened by a workflow, so check here and say so.
       - name: Check
         id: check
@@ -53,8 +52,6 @@ jobs:
             echo
             echo '````'
             head -c 50000 "$RUNNER_TEMP/import.log"
-            echo
-            cat "$RUNNER_TEMP/places.log"
             echo '````'
           } > "$RUNNER_TEMP/body.md"
           number=$(gh pr list --head automation/govuk-listings --state open --json number --jq '.[0].number // empty')

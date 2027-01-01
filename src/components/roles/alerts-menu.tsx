@@ -3,7 +3,6 @@
 import { BellIcon, CalendarIcon, CheckIcon, LinkIcon, RssIcon } from "lucide-react";
 import { useState } from "react";
 
-import { copyText } from "@/components/ai/copy-button";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -15,6 +14,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { site } from "@/config/site";
+import { copyText } from "@/lib/copy";
 import { describeFilters, filtersToQuery, type RoleFilters } from "@/lib/filter";
 
 /**

@@ -4,7 +4,6 @@ import { test } from "node:test";
 import { daysBetween, deadlineStatus } from "@/lib/dates";
 import { describeFilters, filtersToQuery, matchesFilters, NO_FILTERS, parseFilters } from "@/lib/filter";
 import { jobPostingJsonLd } from "@/lib/job-posting";
-import { milesBetween } from "@/lib/places";
 import { sourceOf } from "@/lib/source";
 import { role } from "./role";
 
@@ -18,27 +17,17 @@ test("a role is open on its closing day and closed the day after", () => {
   assert.equal(daysBetween("2027-03-27", "2027-03-29"), 2);
 });
 
-test("distances are about right, and unknown places have none", () => {
-  const miles = milesBetween("London", "Birmingham")!;
-  assert.ok(miles > 95 && miles < 110, String(miles));
-  assert.equal(milesBetween("London", "Nowhere"), null);
-  assert.equal(milesBetween("London", "toString"), null);
-});
-
-test("location matches exactly, or within a distance", () => {
+test("location matches exactly", () => {
   const nottingham = role({ locations: ["Nottingham"] });
+  assert.equal(matchesFilters(nottingham, { ...NO_FILTERS, location: "Nottingham" }), true);
   assert.equal(matchesFilters(nottingham, { ...NO_FILTERS, location: "Derby" }), false);
-  assert.equal(matchesFilters(nottingham, { ...NO_FILTERS, location: "Derby", within: 20 }), true);
-  assert.equal(matchesFilters(role({ locations: ["London"] }), { ...NO_FILTERS, location: "Derby", within: 50 }), false);
-  assert.equal(matchesFilters(role({ locations: [] }), { ...NO_FILTERS, location: "Derby", within: 50 }), false);
 });
 
 test("filters survive a round trip through the URL, and junk is ignored", () => {
-  const f = { q: "data", level: "6", sector: "Technology", location: "Derby", within: 30 };
+  const f = { q: "data", level: "6", sector: "Technology", location: "Derby" };
   assert.deepEqual(parseFilters(new URLSearchParams(filtersToQuery(f))), f);
-  assert.deepEqual(parseFilters(new URLSearchParams("level=9&sector=x&within=30")), NO_FILTERS);
-  assert.equal(parseFilters(new URLSearchParams("location=Derby&within=31")).within, 0);
-  assert.match(describeFilters(f), /within 30 miles of Derby/);
+  assert.deepEqual(parseFilters(new URLSearchParams("level=9&sector=x")), NO_FILTERS);
+  assert.match(describeFilters(f), /in Derby/);
 });
 
 test("job data is only given for roles that are verifiably open", () => {
