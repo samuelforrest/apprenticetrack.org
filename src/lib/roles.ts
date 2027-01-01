@@ -7,7 +7,6 @@ import path from "node:path";
 import matter from "gray-matter";
 
 import type { Level, Sector } from "@/lib/taxonomy";
-import { slugify } from "@/lib/slug";
 import type { Role, RoleSummary } from "@/lib/types";
 
 const DIR = path.join(process.cwd(), "content", "roles");
@@ -102,48 +101,3 @@ export function getRecentRoles(): Role[] {
       a.company.localeCompare(b.company),
   );
 }
-
-/** A group of listings sharing an employer. */
-export type RoleGroup = {
-  slug: string;
-  name: string;
-  roles: Role[];
-  logoUrl: string | null;
-  website: string | null;
-  sectors: string[];
-  locations: string[];
-};
-
-function groupBy(key: (o: Role) => string | null): RoleGroup[] {
-  const groups = new Map<string, RoleGroup>();
-  for (const o of getRoles()) {
-    const name = key(o);
-    if (!name) continue;
-    const slug = slugify(name);
-    if (!slug) continue;
-    const g = groups.get(slug) ?? { slug, name, roles: [], logoUrl: null, website: null, sectors: [], locations: [] };
-    g.roles.push(o);
-    groups.set(slug, g);
-  }
-  for (const g of groups.values()) {
-    const tally = (values: string[]) => {
-      const counts = new Map<string, number>();
-      for (const v of values) counts.set(v, (counts.get(v) ?? 0) + 1);
-      return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([v]) => v);
-    };
-    g.sectors = tally(g.roles.flatMap((o) => o.sectors));
-    g.locations = tally(g.roles.flatMap((o) => o.locations));
-  }
-  return [...groups.values()].sort((a, b) => b.roles.length - a.roles.length || a.name.localeCompare(b.name));
-}
-
-let employers: RoleGroup[] | undefined;
-
-export function getEmployers(): RoleGroup[] {
-  employers ??= groupBy((o) => o.company).map((g) => {
-    const withSite = g.roles.find((o) => o.companyWebsite);
-    return { ...g, website: withSite?.companyWebsite ?? null, logoUrl: withSite?.logoUrl ?? null };
-  });
-  return employers;
-}
-

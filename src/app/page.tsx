@@ -51,7 +51,7 @@ export default function HomePage() {
   const pill = "flex items-center gap-2 rounded-full border bg-card px-4 py-2 text-sm font-medium transition-colors outline-none hover:border-brand focus-visible:border-brand focus-visible:ring-3 focus-visible:ring-brand/30";
   const assistants = (
     <ul className="flex flex-wrap justify-center gap-2.5">
-      {ASSISTANTS.filter(({ id }) => id === "claude" || id === "chatgpt").map(({ id, name, logo, href }) => {
+      {ASSISTANTS.map(({ id, name, logo, href }) => {
         const content = (
           <>
             <AssistantLogo name={logo} className="size-4" />

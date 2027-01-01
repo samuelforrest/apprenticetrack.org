@@ -16,7 +16,6 @@ const C = {
   text: "#f2f2f5",
   muted: "#9a9ca8",
   primary: "#3b82f6",
-  success: "#4cc38a",
 };
 
 export type OgFact = { label: string; value: string };
@@ -55,8 +54,10 @@ export function ogImage({
         <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 28, color: C.muted }}>
           <svg width="40" height="40" viewBox="0 0 64 64">
             <rect width="64" height="64" rx="15" fill={C.primary} />
-            <path d="M14 50H24V40H34V30H44V24" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-            <circle cx="44" cy="15.5" r="5.5" fill={C.success} />
+            <g transform="translate(11.6 11.6) scale(1.7)" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.34-4.34" />
+            </g>
           </svg>
           <span style={{ color: C.text, fontWeight: 600 }}>{site.name}</span>
           <span>·</span>
