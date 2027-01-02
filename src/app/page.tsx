@@ -93,7 +93,7 @@ export default function HomePage() {
             data-home
             className="text-4xl font-semibold tracking-tight text-balance md:text-6xl"
           >
-            Find your <span className="text-brand">degree apprenticeship</span>
+            Find every <span className="text-brand">degree apprenticeship</span>
           </h1>
         </div>
       </section>
