@@ -26,12 +26,11 @@ Every role has a Markdown version: add \`.md\` to its URL (${url("/roles/<id>.md
 - [All listings as CSV](${url("/roles.csv")}): spreadsheet-friendly, without descriptions
 - [RSS feed of new roles](${url("/feed.xml")}): accepts the same filters as the directory, e.g. ${url("/feed.xml?sector=Technology&location=London")}
 - [Calendar feed of deadlines](${url("/calendar.ics")}): subscribable iCalendar with the same filters (q, level, sector, location)
-- MCP server: ${url("/mcp")} (Streamable HTTP, read-only, no sign-in). Tools: search_roles, get_role, list_filters. Setup: ${url("/ai")}
+- MCP server: ${url("/mcp")} (Streamable HTTP, read-only, no sign-in). Tools: search_roles, get_role, list_filters.
 
 ## Pages
 
 - [Search roles](${url("/")}) (interactive; use ${url("/roles.md")} for the full list without JavaScript)
-- [Use with AI](${url("/ai")}): connect Claude, ChatGPT and other assistants to these listings
 
 ## Optional
 

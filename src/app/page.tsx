@@ -3,7 +3,6 @@ import { Suspense } from "react";
 
 import { AssistantLogo } from "@/components/ai/logos";
 import { Directory, DirectoryFallback } from "@/components/roles/directory";
-import Link from "@/components/site/link";
 import { site } from "@/config/site";
 import { ASSISTANTS } from "@/lib/connect";
 import { getRoles, serverToday, toSummary } from "@/lib/roles";
@@ -57,32 +56,19 @@ export default function HomePage() {
     "flex items-center gap-2 rounded-full border bg-card px-4 py-2 text-sm font-medium transition-colors outline-none hover:border-brand focus-visible:border-brand focus-visible:ring-3 focus-visible:ring-brand/30";
   const assistants = (
     <ul className="flex flex-wrap justify-center gap-2.5">
-      {ASSISTANTS.map(({ id, name, logo, href }) => {
-        const content = (
-          <>
+      {ASSISTANTS.map(({ id, label, logo, href }) => (
+        <li key={id}>
+          <a
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={pill}
+          >
             <AssistantLogo name={logo} className="size-4" />
-            Add to {name}
-          </>
-        );
-        return (
-          <li key={id}>
-            {href ? (
-              <a
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={pill}
-              >
-                {content}
-              </a>
-            ) : (
-              <Link href={`/ai#${id}`} className={pill}>
-                {content}
-              </Link>
-            )}
-          </li>
-        );
-      })}
+            {label}
+          </a>
+        </li>
+      ))}
     </ul>
   );
 

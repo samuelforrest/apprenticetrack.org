@@ -2,7 +2,7 @@ import { createMcpHandler } from "@modelcontextprotocol/server";
 
 import { createServer } from "@/lib/mcp";
 
-// The public MCP endpoint that AI assistants connect to. See /ai for setup instructions.
+// The public MCP endpoint that AI assistants connect to.
 const handler = createMcpHandler(() => createServer());
 
 // Read-only public data, so any origin may call it (browser-based MCP clients need CORS).

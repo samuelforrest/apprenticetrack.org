@@ -23,6 +23,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
-    { url: url("/ai"), changeFrequency: "monthly", priority: 0.5 },
   ];
 }

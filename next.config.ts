@@ -40,6 +40,7 @@ const nextConfig: NextConfig = {
       { source: "/recent", destination: "/?sort=opened", permanent: true },
       { source: "/saved", destination: "/", permanent: true },
       { source: "/tools", destination: "/", permanent: true },
+      { source: "/ai", destination: "/", permanent: true },
       // The sector and town pages are now searches on the home page.
       ...[...SECTORS.map((name) => ["sector", name]), ...TOWNS.map((name) => ["location", name])].map(([filter, name]) => ({
         source: `/degree-apprenticeships/${slugify(name)}`,

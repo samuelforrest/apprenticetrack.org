@@ -1,26 +1,25 @@
-// Links that add the MCP server (src/lib/mcp.ts) to AI assistants.
+// The home page's links into AI assistants.
 import type { LogoName } from "@/components/ai/logos";
 import { site } from "@/config/site";
 
 export const MCP_URL = `${site.url}/mcp`;
 
-/** The server's name where spaces and capitals aren't allowed. */
-export const MCP_ID = "apprenticetrack";
+// ChatGPT has no link that adds an MCP server, so its button starts a chat pointed at the listings.
+const CHATGPT_PROMPT = `Help me find a UK degree apprenticeship using the data from ${site.name}. A summary of the site is at ${site.url}/llms.txt and every listing is at ${site.url}/roles.json. Only use information from those pages, and include each role's link. Start by asking me what subject, location and level I'm looking for.`;
 
-/** Links that open an app with the server filled in, ready to confirm. */
-export const INSTALL = {
-  // https://claude.com/docs/connectors/building/directory-vs-custom
-  claude: `https://claude.ai/customize/connectors?${new URLSearchParams({ modal: "add-custom-connector", connectorName: site.name, connectorUrl: MCP_URL })}`,
-  // https://cursor.com/docs/mcp/install-links
-  cursor: `cursor://anysphere.cursor-deeplink/mcp/install?${new URLSearchParams({ name: MCP_ID, config: btoa(JSON.stringify({ url: MCP_URL })) })}`,
-  // https://code.visualstudio.com/api/extension-guides/ai/mcp
-  vscode: `vscode:mcp/install?${encodeURIComponent(JSON.stringify({ name: MCP_ID, type: "http", url: MCP_URL }))}`,
-  // https://lmstudio.ai/docs/app/mcp/deeplink
-  lmstudio: `lmstudio://add_mcp?${new URLSearchParams({ name: MCP_ID, config: btoa(JSON.stringify({ url: MCP_URL })) })}`,
-};
-
-/** The assistants offered on the home page. Each has a section with its `id` on /ai, used when there's no one-click link. */
-export const ASSISTANTS: { id: string; name: string; logo: LogoName; href?: string }[] = [
-  { id: "claude", name: "Claude", logo: "claude", href: INSTALL.claude },
-  { id: "chatgpt", name: "ChatGPT", logo: "openai" },
+export const ASSISTANTS: { id: string; label: string; logo: LogoName; href: string }[] = [
+  {
+    id: "claude",
+    label: "Add to Claude",
+    logo: "claude",
+    // Opens Claude with the MCP server (src/lib/mcp.ts) filled in, ready to confirm.
+    // https://claude.com/docs/connectors/building/directory-vs-custom
+    href: `https://claude.ai/customize/connectors?${new URLSearchParams({ modal: "add-custom-connector", connectorName: site.name, connectorUrl: MCP_URL })}`,
+  },
+  {
+    id: "chatgpt",
+    label: "Ask ChatGPT",
+    logo: "openai",
+    href: `https://chatgpt.com/?q=${encodeURIComponent(CHATGPT_PROMPT)}`,
+  },
 ];

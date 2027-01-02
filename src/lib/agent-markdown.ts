@@ -139,7 +139,7 @@ export function homeMarkdown() {
     "",
     `- Add \`.md\` to any role URL for Markdown, or send \`Accept: text/markdown\`.`,
     `- [All listings as JSON](${abs("/roles.json")}) · [CSV](${abs("/roles.csv")}) · [RSS](${abs("/feed.xml")}) · [iCalendar](${abs("/calendar.ics")})`,
-    `- MCP server: ${abs("/mcp")} (read-only, no sign-in). Setup: ${abs("/ai")}`,
+    `- MCP server: ${abs("/mcp")} (read-only, no sign-in).`,
     "",
     `${site.name} is free and open source: ${site.repoUrl}`,
     "",
