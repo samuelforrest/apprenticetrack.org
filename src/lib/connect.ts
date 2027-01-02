@@ -7,7 +7,12 @@ export const MCP_URL = `${site.url}/mcp`;
 // ChatGPT has no link that adds an MCP server, so its button starts a chat pointed at the listings.
 const CHATGPT_PROMPT = `Help me find a UK degree apprenticeship using the data from ${site.name}. A summary of the site is at ${site.url}/llms.txt and every listing is at ${site.url}/roles.json. Only use information from those pages, and include each role's link. Start by asking me what subject, location and level I'm looking for.`;
 
-export const ASSISTANTS: { id: string; label: string; logo: LogoName; href: string }[] = [
+export const ASSISTANTS: {
+  id: string;
+  label: string;
+  logo: LogoName;
+  href: string;
+}[] = [
   {
     id: "claude",
     label: "Add to Claude",
@@ -18,7 +23,7 @@ export const ASSISTANTS: { id: string; label: string; logo: LogoName; href: stri
   },
   {
     id: "chatgpt",
-    label: "Ask ChatGPT",
+    label: "Add to ChatGPT",
     logo: "openai",
     href: `https://chatgpt.com/?q=${encodeURIComponent(CHATGPT_PROMPT)}`,
   },
