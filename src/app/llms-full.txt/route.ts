@@ -1,5 +1,5 @@
 import { site } from "@/config/site";
-import { roleMarkdown } from "@/lib/agent-markdown";
+import { aboutMarkdown, roleMarkdown } from "@/lib/agent-markdown";
 import { getRoles } from "@/lib/roles";
 
 // Every listing's text in one file, for AI assistants that want everything at once (see https://llmstxt.org).
@@ -15,6 +15,7 @@ export function GET() {
     "",
     `Generated ${new Date().toISOString().slice(0, 10)}. Contains all ${roles.length} listings. The short map is at ${site.url}/llms.txt. Listings are community-maintained: always confirm details on the employer's official page before applying.`,
     "",
+    aboutMarkdown(),
     "# Degree apprenticeship listings",
     "",
     ...roles.flatMap((o) => [roleMarkdown(o, "##"), ""]),

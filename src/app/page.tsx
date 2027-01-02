@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { AssistantLogo } from "@/components/ai/logos";
 import { Directory, DirectoryFallback } from "@/components/roles/directory";
+import Link from "@/components/site/link";
 import { site } from "@/config/site";
 import { ASSISTANTS } from "@/lib/connect";
 import { getRoles, serverToday, toSummary } from "@/lib/roles";
@@ -81,14 +82,12 @@ export default function HomePage() {
 
       <section className="mx-auto flex w-full max-w-3xl flex-col items-center pt-10 pb-8 text-center md:pt-20">
         <div className="flex flex-col items-center gap-5">
-          <a
-            href={site.repoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/about"
             className="rounded-full border bg-card px-3.5 py-1.5 text-sm text-muted-foreground transition-colors outline-none hover:border-foreground/30 hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
           >
             Free, open source & 2000 users
-          </a>
+          </Link>
           <h1
             data-home
             className="text-4xl font-semibold tracking-tight text-balance md:text-6xl"

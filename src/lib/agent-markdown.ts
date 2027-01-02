@@ -3,7 +3,7 @@
 // and to any request that sends `Accept: text/markdown` (see the rewrites in next.config.ts).
 import "server-only";
 
-import { site } from "@/config/site";
+import { githubNewIssueUrl, site } from "@/config/site";
 import { formatDate, formatSalary } from "@/lib/format";
 import { getRoles } from "@/lib/roles";
 import { sourceOf } from "@/lib/source";
@@ -112,6 +112,30 @@ export function rolesIndexMarkdown() {
   ].join("\n");
 }
 
+/** The About page. Keep the wording in step with src/app/about/page.tsx. */
+export function aboutMarkdown() {
+  return [
+    `# About ${site.name}`,
+    "",
+    `${site.name} is a free directory of UK degree apprenticeships at Level 6 and 7, with salaries, closing dates and entry requirements in one place. There are no ads, paywalls or sign-ups.`,
+    "",
+    "## Open source",
+    "",
+    `The code and every listing are public on [GitHub](${site.repoUrl}). Anyone can add a role, fix a mistake or suggest an improvement.`,
+    "",
+    "## For companies",
+    "",
+    "Promote your degree apprenticeships to students who are looking for one. Listing is free.",
+    "",
+    "- Each role gets its own page, with an Apply button that goes straight to your careers site.",
+    "- Roles must be Level 6 or 7 apprenticeships in the UK, offered directly by the employer.",
+    "- Send us the link to your official page. We check the details against it before publishing.",
+    "",
+    `[List an apprenticeship](${githubNewIssueUrl("add-role.yml")}) (a short form on GitHub; needs a free account).`,
+    "",
+  ].join("\n");
+}
+
 export function homeMarkdown() {
   const roles = getRoles();
   const open = roles.filter((o) => !o.closes || o.closes >= today());
@@ -129,6 +153,7 @@ export function homeMarkdown() {
     "## Start here",
     "",
     `- [All roles](${abs("/roles.md")}): every listing, with salary, location and closing date`,
+    `- [About](${abs("/about.md")}): what this site is, and how companies can list a role for free`,
     `- [Site map for AI assistants](${abs("/llms.txt")}) and [full text](${abs("/llms-full.txt")})`,
     "",
     "## Closing soon",

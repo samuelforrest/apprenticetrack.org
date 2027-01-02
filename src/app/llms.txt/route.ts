@@ -19,6 +19,10 @@ Every role has a Markdown version: add \`.md\` to its URL (${url("/roles/<id>.md
 - [Every role, one line each](${url("/roles.md")}): links to each role's Markdown page
 - [Full text](${url("/llms-full.txt")}): every listing in one file
 
+## About
+
+- [About ${site.name}](${url("/about.md")}): what this site is, and how companies can list their degree apprenticeships for free
+
 ## Data
 
 - [All listings as JSON](${url("/roles.json")}): every field, including descriptions

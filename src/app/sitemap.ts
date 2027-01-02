@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${site.url}${path}`;
   return [
     { url: url("/"), ...modified(roleDates(getRoles())) },
+    { url: url("/about") },
     ...getRoles().map((o) => ({ url: url(`/roles/${o.id}`), ...modified(roleDates([o])) })),
   ];
 }

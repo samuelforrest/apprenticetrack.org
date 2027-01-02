@@ -70,12 +70,14 @@ const nextConfig: NextConfig = {
     const wantsMarkdown = [{ type: "header" as const, key: "accept", value: "(.*)text/markdown(.*)" }];
     const pages: [string, string][] = [
       ["/", "/md"],
+      ["/about", "/md/about"],
       ["/roles", "/md/roles"],
       ["/roles/:id", "/md/roles/:id"],
     ];
     return {
       beforeFiles: [
         { source: "/index.md", destination: "/md" },
+        { source: "/about.md", destination: "/md/about" },
         { source: "/roles.md", destination: "/md/roles" },
         { source: "/roles/:id.md", destination: "/md/roles/:id" },
         ...pages.map(([source, destination]) => ({ source, destination, has: wantsMarkdown })),
