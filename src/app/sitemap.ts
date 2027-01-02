@@ -16,12 +16,7 @@ const roleDates = (roles: Role[]) => roles.flatMap((o) => [o.added, o.lastVerifi
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${site.url}${path}`;
   return [
-    { url: url("/"), ...modified(roleDates(getRoles())), changeFrequency: "daily", priority: 1 },
-    ...getRoles().map((o) => ({
-      url: url(`/roles/${o.id}`),
-      ...modified(roleDates([o])),
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
+    { url: url("/"), ...modified(roleDates(getRoles())) },
+    ...getRoles().map((o) => ({ url: url(`/roles/${o.id}`), ...modified(roleDates([o])) })),
   ];
 }

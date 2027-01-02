@@ -16,7 +16,6 @@ ${getRoles().length} Level 6 and 7 degree apprenticeship listings (${getOpenRole
 
 Every role has a Markdown version: add \`.md\` to its URL (${url("/roles/<id>.md")}), or send \`Accept: text/markdown\`.
 
-- [Home](${url("/index.md")})
 - [Every role, one line each](${url("/roles.md")}): links to each role's Markdown page
 - [Full text](${url("/llms-full.txt")}): every listing in one file
 
@@ -28,14 +27,9 @@ Every role has a Markdown version: add \`.md\` to its URL (${url("/roles/<id>.md
 - [Calendar feed of deadlines](${url("/calendar.ics")}): subscribable iCalendar with the same filters (q, level, sector, location)
 - MCP server: ${url("/mcp")} (Streamable HTTP, read-only, no sign-in). Tools: search_roles, get_role, list_filters.
 
-## Pages
-
-- [Search roles](${url("/")}) (interactive; use ${url("/roles.md")} for the full list without JavaScript)
-
 ## Optional
 
 - [Source code and how to contribute](${site.repoUrl})
-- [Sitemap](${url("/sitemap.xml")})
 `;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }
