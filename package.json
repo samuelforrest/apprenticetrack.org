@@ -11,7 +11,6 @@
     "validate": "bun scripts/validate-content.ts",
     "test": "bun test tests",
     "import": "bun scripts/import.ts",
-    "freshness": "bun scripts/check-freshness.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "check": "bun run validate && bun run lint && bun run typecheck && bun run test"
   },

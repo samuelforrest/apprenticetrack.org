@@ -32,7 +32,6 @@ No setup or environment variables are needed. Optionally, set `NEXT_PUBLIC_LOGO_
 | `bun run test` | Unit tests |
 | `bun run check` | Validate, lint, typecheck and test (what CI runs, plus a build) |
 | `bun run import` | Find new roles on GOV.UK and Gradcracker. Reports only; add `--write` to draft the files, or `govuk` or `gradcracker` for one source |
-| `bun run freshness` | List undated roles nobody has checked for 30 days |
 | `bun run build` | Production build |
 
 ## Project layout
